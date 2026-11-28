@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:20:05-05:00",
+ "generated": "2026-11-28T18:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -817,6 +817,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Nov 27",
+     "source": "Kiara Streety visit report, Nov 27 morning",
+     "office": false,
+     "note": "Nov 27 morning walk: it was very cold and Chloe was shaking from the cold. She went #1 twice and then wanted to go straight back inside, and the sitter cut the walk short for the weather - the report's walk field was answered 'We didn't stay out long because of the weather'. No #2 logged.",
+     "quote": "It is very cold out this morning Chloe was shaking from being so cold"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Nov 26",
      "source": "Kiara Streety visit report 9:31 AM",
      "office": true,
@@ -922,16 +932,6 @@
      "office": true,
      "note": "Alex Miller's Nov 11 mid-morning report flags a possible limp: Chloe's back left leg appeared to be used less, as if she was putting less pressure on it. The sitter asks whether whoever comes in the afternoon can give a second opinion so it does not go unnoticed. One sitter, one visit - not confirmed by anyone else, and the client has not responded in the notification mail.",
      "quote": "Something to note is it almost looked like Chloe had a limp today."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 11",
-     "source": "Elizabeth Sigler visit report, 1:05 PM visit",
-     "office": true,
-     "note": "Second sitter of the day confirms Chloe's limp. Elizabeth Sigler reports the FRONT LEFT paw looked maybe a little swollen or twisted, Chloe seemed to be trying not to put weight on it, and she had a slight limp getting up from her dog bed. Back paws looked alright to her. The limp mostly went away once Chloe got moving but she stayed very slow. This follows Alex Miller's 10:31 AM flag the same morning, so two independent sitters now. Chloe already carries a pneumonia diagnosis and a no-walking restriction. No vet contact and no medication mentioned - the office has had two flags in one day and nothing in the mail shows the client or a vet has been contacted.",
-     "quote": "Unfortunately it seems like her front left paw is giving her some trouble."
     }
    ],
    "dormant": false
@@ -2340,6 +2340,16 @@
      "quote": "I brought in the copy paper through the front door, leaving it inside, next to the front door"
     },
     {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Nov 27",
+     "source": "Tiarra Roberts visit report, Nov 27 6:13 PM",
+     "office": false,
+     "note": "Nov 27 evening visit, for the put-away routine a sitter would otherwise have to guess at: Ripley's dinner is three ingredients mixed together, and afterwards the Nutra Complete and the Farmer's Dog go back in the fridge while the scoop and ziplok bag go back into the lidded pantry container. She ate the whole bowl. Walk was down to the cul-de-sac, #1 twice, back quickly. Entry through the garage, garage door fully closed on leaving.",
+     "quote": "I put the Nutra Complete and Farmer's Dog back into the fridge."
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -2348,16 +2358,6 @@
      "office": false,
      "note": "Ripley went #1 only, no #2, on the Nov 24 visit.",
      "quote": "She only went number 1 today."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Monica Hopewell visit report, Nov 24",
-     "office": false,
-     "note": "Nov 24 sitter brought in a package that had been left on the front porch and put it on the dining room table.",
-     "quote": "I also brought in a package that was delivered while we were out that was on the front porch"
     }
    ],
    "dormant": false
@@ -7822,6 +7822,16 @@
    "items": [
     {
      "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Nov 28",
+     "source": "Marie Newlove message, Nov 28 10:50 AM",
+     "office": true,
+     "note": "Travelling home from vacation. She asks again to confirm the Sunday Nov 29 morning visit is coming, and adds the new detail that they do not get home until after 8:30 at night - so Sunday needs cover through the evening, not just the morning. She wrote 'Thank you.' three minutes later, which suggests someone answered, but no reply appears in the mail, so treat the Sunday schedule as unconfirmed.",
+     "quote": "We don’t get home until after 8:30 at night."
+    },
+    {
+     "cat": "schedule",
      "sev": "medium",
      "type": "recent",
      "date": "Nov 28",
@@ -7929,16 +7939,6 @@
      "office": false,
      "note": "Client is away on a cruise from today - she writes that they board the ship at one o'clock, and that she was glad to hear both cats were out and is missing them. No return date is given in the message, so the household should be treated as empty until the office confirms when she is back.",
      "quote": "We get on the ship at one and we’re excited!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Margaret Bill visit report, Nov 21 mid-morning",
-     "office": false,
-     "note": "Nov 21 mid-morning visit: both cats met the sitter at the door. Phil was friendly and rubbed up to her and ate right away; Abbey was out in the open, which surprised the sitter, but stayed standoffish. Both ate a little before she left and neither drank while she was there.",
-     "quote": "Abbey was still a little standoffish, but I didn't expect more today."
     }
    ],
    "dormant": false
