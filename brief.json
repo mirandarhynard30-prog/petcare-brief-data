@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T11:20:05-05:00",
+ "generated": "2026-11-28T12:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8712,6 +8712,16 @@
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
+     "date": "Nov 28",
+     "source": "Margaret Bill visit report",
+     "office": true,
+     "note": "Nov 28 midday walk with Luc again went to the LEFT out of the house, which is the direction the standing warning covers - a neighbour's loose, aggressive Newfoundland. This is now the second report in four days taking that route (Nov 25 was the other). The office should confirm with walking staff which direction is actually allowed, because the standing note and what sitters are doing do not match.",
+     "quote": "We went out the door and to the left.."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
      "date": "Nov 25",
      "source": "Margaret Bill visit report, Nov 25",
      "office": true,
@@ -8792,6 +8802,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Nov 28",
+     "source": "Margaret Bill visit report",
+     "office": false,
+     "note": "Lola declined her walk again on the Nov 28 midday visit - she took the treats but would not go out, so the sitter walked Luc alone. Same pattern as Nov 27. Not yet recorded as a standing rule, but sitters should expect it and not force her.",
+     "quote": "Lola was only interested in the treats and didn't want to walk so I didn't take her."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Nov 27",
      "source": "Margaret Bill visit report, Nov 27 11:30 AM",
      "office": false,
@@ -8807,26 +8827,6 @@
      "office": false,
      "note": "On the Nov 27 walk Luc passed several dogs and a squirrel. The sitter gave him a treat as they passed the dogs and he stayed excited and wanted to greet one of them. By the time they reached the squirrel she had run out of treats and crossed the road with him instead. Consistent with the standing squirrel and dog triggers already on file; worth having enough treats for the whole walk.",
      "quote": "He was still very excited and wanted to see greet the one dog."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 27",
-     "source": "Margaret Bill visit report, Nov 27 11:30 AM",
-     "office": true,
-     "note": "Route needs clarifying. The brief carries a standing warning about walking to the LEFT from the house because a neighbour's loose Newfoundland is described as aggressive, and a left-hand route was already flagged on Nov 25. The Nov 27 report says the walk went up the street to Graham Rd and then turned left, and that the sitter meant to reach Edgerton but went the wrong way. It is NOT clear from the email whether a left turn at Graham Rd crosses the hazard the warning covers or is a different stretch entirely. Office should settle the approved route with the sitter and the client.",
-     "quote": "Our route took us up to Graham Rd. and then to the left."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 27",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "Nov 27: Lola did not want to walk at all - weather switching between snow and rain. The other dog went out alone.",
-     "quote": "Lola did not want to walk"
     }
    ],
    "dormant": false
