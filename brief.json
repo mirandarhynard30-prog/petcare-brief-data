@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T12:20:06-05:00",
+ "generated": "2026-11-28T13:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7336,6 +7336,16 @@
     {
      "cat": "behavior",
      "sev": "medium",
+     "type": "recent",
+     "date": "Nov 28",
+     "source": "Kristin Aldridge visit report",
+     "office": false,
+     "note": "On the Nov 28 midday visit Bruno was a little hesitant with sitter Kristin Aldridge, who says this was only her second time meeting the dogs; she says he warmed up during the visit. Both dogs greeted her at the door and listened well outside despite UPS, kids on bikes, other dogs and squirrels. One sitter's observation, not a standing rule.",
+     "quote": "This is my second time meeting them, so Bruno was a little hesitant"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
      "type": "standing",
      "date": "Nov 27",
      "source": "Client message",
@@ -7362,16 +7372,6 @@
      "office": false,
      "note": "Suka still favouring one leg, though the sitter said it looked a little better than the day before.",
      "quote": "Suka's leg seemed a little better than yesterday, although he seemed to be favoring the one"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "Bruno was shaky on returning from the walk; sitter removed harness and leash at once and the shaking stopped within a couple of minutes. Single observation, not a known pattern.",
-     "quote": "When we got back from our walk, Bruno was shaky."
     }
    ],
    "dormant": false
