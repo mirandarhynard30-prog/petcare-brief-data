@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T14:20:05-05:00",
+ "generated": "2026-11-28T15:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2609,6 +2609,26 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Nov 28",
+     "source": "Harvett Ellington visit report, Nov 28 11:08 AM",
+     "office": true,
+     "note": "Nov 28 morning cat visit: a pet got sick and sitter Harvett Ellington cleaned it up, with before and after pictures attached. The report does not say which animal, so that is unconfirmed.",
+     "quote": "The pet got sick and I cleaned it up"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Nov 28",
+     "source": "Harvett Ellington visit report, Nov 28 11:08 AM",
+     "office": true,
+     "note": "Same Nov 28 morning visit: the sitter reports there are no gloves at the property, and the report's pet-supplies-getting-low question is answered Yes. That visit also included a complete litter change out and cleaning up after a sick pet.",
+     "quote": "Also, there are no gloves"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Nov 26",
      "source": "Kiara Streety visit report, 10:50 AM",
      "office": true,
@@ -2704,26 +2724,6 @@
      "office": false,
      "note": "Client left the front door open for the day and asked that it be left unlocked for the afternoon visits.",
      "quote": "the front door is unlocked please leave unlocked for afternoon people"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 14",
-     "source": "Client message, Nov 14 2:31 PM",
-     "office": false,
-     "note": "Lock-up instructions the client sent mid-afternoon on Nov 14: she left the front door unlocked for the sitter. On the way out, lock the front door, leave by the side door, pull it shut and check that it is shut and locked, and also lock the door to the back porch. She asks to be told if there are any issues.",
-     "quote": "please make sure you lock the front door when u leave go out the side when u pull it shut"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 14",
-     "source": "Vicki Davey message",
-     "office": false,
-     "note": "Locking routine the client gave: lock the front door on the way out, leave by the side door and pull it shut, check it is shut and locked, and lock the back porch door too.",
-     "quote": "please make sure you lock the front door when u leave go out the side"
     }
    ],
    "dormant": false
@@ -2836,14 +2836,24 @@
      "quote": "Client was home during visit/ Client asked not to lock door"
     },
     {
-     "cat": "schedule",
+     "cat": "health",
      "sev": "low",
      "type": "recent",
-     "date": "Nov 24",
-     "source": "client private message",
+     "date": "Nov 28",
+     "source": "Kathy Pastor visit report, Nov 28 10:23 AM",
      "office": false,
-     "note": "Client confirmed the visit is a walk only for Bella.",
-     "quote": "Bella will just need a walk."
+     "note": "Nov 28 morning walk with sitter Kathy Pastor: Bella ate some grass on the walk and went #2 twice, with consistency recorded as firm and healthy. The sitter did not raise it as a concern, so this is one observation and not a pattern.",
+     "quote": "She ate some grass"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Nov 28",
+     "source": "Kathy Pastor visit report, Nov 28 10:23 AM",
+     "office": false,
+     "note": "On the Nov 28 morning visit the client was home, so the sitter did not go in or check the house, and the client asked that the door not be locked. This is how that one visit went, not a standing rule.",
+     "quote": "Client was home during visit/ Client asked not to lock door"
     }
    ],
    "dormant": false
