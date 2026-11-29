@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T22:20:07-05:00",
+ "generated": "2026-11-29T05:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -221,26 +221,6 @@
      "office": false,
      "note": "Nova is shy and still warming up to sitters, but she is settling into the visits. Client's point is that consistency is what is working - keep the same routine rather than trying something new with her.",
      "quote": "She’s definitely a creature of habit and it sounds like these visits are part of her routine now."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 7",
-     "source": "Shannon Anderson visit report, 5:07 PM",
-     "office": false,
-     "note": "Nova's Prednisone goes in her wet food. On this visit she ate the wet food with the Prednisone with no trouble, and all three animals were fed from the bowls set up per the post-it notes in the kitchen. Nova went #1 outside and had no #2 on this visit.",
-     "quote": "She ate her wet food with the Prednisone without a worry."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 7",
-     "source": "Shannon Anderson visit report, 5:07 PM",
-     "office": false,
-     "note": "Nova went out to the fenced back yard to potty with no leash and no harness - Shannon notes this was the second day Nova has done that for her. Reported as a one-off observation by one sitter, not a standing instruction; the standing escape warnings for the two indoor cats are unchanged.",
-     "quote": "It was the 2nd day she went outside without her leash and harness for me."
     }
    ],
    "dormant": false
@@ -2826,16 +2806,6 @@
      "quote": "Client was home during visit/ Client asked not to lock door"
     },
     {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 7",
-     "source": "Kathy Pastor visit report",
-     "office": false,
-     "note": "Client was home during the visit and asked that the door not be locked. Recorded once on this visit, so it is not confirmed as a standing rule.",
-     "quote": "Client was home during visit/ Client asked not to lock door"
-    },
-    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -4663,29 +4633,9 @@
      "office": true,
      "note": "New standing feeding rule from the client: Miguel has turned picky about his wet food, so put out a variety of options and let him choose, then refrigerate the rest. This replaces the plain one-food routine and follows the Sep 7 appetite reports.",
      "quote": "Miguel is getting rather picky with his wet food. Please put out a variety for him to choose from."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Sep 30",
-     "source": "Kari Majewski private message, 11:03 PM",
-     "office": true,
-     "note": "Routine change: the raccoons are NO LONGER to be fed. Birdseed for the birds only, kept in the kitchen closet on the floor. The published standing note still says bird food generally, so it needs correcting in Time To Pet.",
-     "quote": "We are no longer feeding the raccoons, just the birdseed for the birds."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 7",
-     "source": "Kari Majewski message, Nov 7 10:19 AM ET",
-     "office": false,
-     "note": "Kari asked that a heavy delivered box be left in the garage rather than carried upstairs. Separately, Margaret Bill replied that she had already taken it upstairs before the message came in, calling it awkward rather than heavy.",
-     "quote": "There is a heavy box that has been delivered. Please do not take it upstairs. It can just stay in the garage."
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Alexandria Francis",
@@ -5562,16 +5512,6 @@
      "office": true,
      "note": "Nov 8 evening visit: the sitter found throw up on the upstairs carpet and cleaned it up. Which cat was sick is not stated. The report notes Chloe stayed hidden upstairs under the bed, and the same report answers the accidents question with 'There were no accidents', so the two entries do not agree - treat the vomit as reported in the written note. Food and water were done for both pets and all three litter boxes were scooped; no supplies flagged low.",
      "quote": "There was throw up on the carpet upstairs I clean up."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 7",
-     "source": "Chelsea Tompkins visit report, Nov 7 10:25 PM",
-     "office": false,
-     "note": "Nov 7 evening visit, as the sitter described it: three packages were brought in with the mail, Bella's water and dry food were done downstairs, the hallway water bowl upstairs was refreshed, Chloe's water and food were topped up in the upstairs bedroom, and all three litter boxes were scooped and vacuumed around. The litter genie bag goes out to the garbage can in the garage. Both pets were logged as a little shy on this visit. One report only, so treat as this visit's routine rather than a written standing rule.",
-     "quote": "I cleaned out the litter genie and disposed of the bag in the garbage can in the garage."
     }
    ],
    "dormant": false
@@ -7486,44 +7426,24 @@
      "quote": ""
     },
     {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 7",
-     "source": "Client private message",
-     "office": true,
-     "note": "Client cancelled today's visit because she could not get the lockbox to open.",
-     "quote": "I have to cancel today. I couldn't get the code to work on the Lockbox."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 7",
-     "source": "Client private message",
-     "office": true,
-     "note": "Client is asking about tomorrow morning instead - she works until 8 tonight and 11-6 tomorrow. This needs an answer from the office; no reply had gone out when this was read.",
-     "quote": "I work til 8 tonight and 11-6 tomorrow. So tomorrow morning? If you have the time."
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Nov 28",
+     "source": "Client message from Karen Grosser, Nov 28",
+     "office": false,
+     "note": "The large bowls of water standing around the apartment are deliberate - the client puts them out to add humidity to the air and stop static sparks at the light switches. They are not spills and not pet bowls. Leave them where they are.",
+     "quote": "I place large bowls of water around the apartment to add humidity back into the air"
     },
     {
      "cat": "home",
-     "sev": "high",
+     "sev": "low",
      "type": "recent",
-     "date": "Nov 7",
-     "source": "Client private message",
-     "office": true,
-     "note": "Lockbox access is not working reliably - it is a small iron lock and the client cannot reach the locksmith who installed it. Get current access details from Time To Pet or the office; nothing is recorded here.",
-     "quote": "It's a small Iron Lock. I'm trying to get ahold of the locksmith who put it up, but I'm not having much luck."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 7",
-     "source": "Karen Grosser private message",
-     "office": true,
-     "note": "Asks to move the cancelled visit to Sunday Nov 8 morning; says she works until 8 Saturday night and 11-6 Sunday. Needs an office reply to confirm.",
-     "quote": "So tomorrow morning? If you have the time."
+     "date": "Nov 28",
+     "source": "Client message from Karen Grosser, Nov 28",
+     "office": false,
+     "note": "The client's new coat hanger came off the wall on the morning of Nov 28, so the coats are piled on the table. The treats had been covered by the coats, so she moved the treats to a newly cleared area.",
+     "quote": "my new coat hanger fell off the wall this morning so I just threw all the coats on the table"
     }
    ],
    "dormant": false
