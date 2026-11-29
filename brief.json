@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:20:05-05:00",
+ "generated": "2026-11-29T12:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3142,6 +3142,16 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "recent",
+     "date": "Nov 29",
+     "source": "Client message 11:22 AM, replying to Shannon Anderson's 12:15 ETA",
+     "office": false,
+     "note": "Replying to sitter Shannon Anderson's message that she would arrive around 12:15 for Holly today, the client says she may be out running errands and that Holly will be ready to go. This qualifies the standing note that the client is home for a leash hand-off at the front door - on today's visit she may not be in. Shannon answered 'No problem' at 11:30 AM. The client does not say how the sitter gets in or whether Holly will be waiting inside or in the backyard.",
+     "quote": "Ok, I might be out running around. She will be ready to go."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "standing",
      "date": "Nov 26",
      "source": "Pet Care Note updated by Tiarra Roberts",
@@ -3158,16 +3168,6 @@
      "office": false,
      "note": "On the usual Gatewood Dr route Holly was startled by a holiday nativity display. One observation from this visit, not a standing rule. Walk otherwise went as planned, no accidents, client was home.",
      "quote": "She was startled by Mary, Joseph, and baby Jesus."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Nov 26",
-     "source": "Tiarra Roberts edit to Important Notes, 12:39 PM",
-     "office": false,
-     "note": "One-line change to Important Notes: the bags kept with the purple slip lead by the front door (coat rack) are now described as grocery bags rather than poop bags. Everything else in the note is unchanged. Used bags can still be left by the front door.",
-     "quote": "Purple slip lead/grocery bags by front door (coat rack)"
     }
    ],
    "dormant": false
