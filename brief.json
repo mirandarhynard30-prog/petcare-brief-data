@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T05:20:05-05:00",
+ "generated": "2026-11-29T06:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4902,6 +4902,16 @@
     "Keke"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Nov 28",
+     "source": "Jen Moyse has sent you a new message (Nov 28, 8:17 AM Eastern)",
+     "office": true,
+     "note": "Client writes that her travel plans for January and February have fallen through and she will not need pet care for that period. Her message is still unanswered in the mailbox. Any January-February visits already on the schedule for her need to come off.",
+     "quote": "We’ve had an unexpected change of our plans and sadly we won’t be traveling in Jan - Feb."
+    },
     {
      "cat": "schedule",
      "sev": "medium",
