@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T18:20:05-05:00",
+ "generated": "2026-11-28T19:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -121,14 +121,14 @@
      "quote": "Use blue pill cutter in cat drawer (check pill cutter tray first to see if there is a half pill from previous day)."
     },
     {
-     "cat": "home",
+     "cat": "behavior",
      "sev": "medium",
      "type": "standing",
-     "date": "Nov 16",
-     "source": "Tiarra Roberts updated contact information for Kelly Huntington - Important Notes, Nov 16 2:00 PM ET",
+     "date": "Nov 28",
+     "source": "Client message, 6:26 PM",
      "office": false,
-     "note": "New line at the end of the Important Notes: when Kelly is traveling, turn off the living room light and turn on a different light, at every visit. Everything else in the note - the AM Prednisolone and Gabapentin, the wet/dry feeding, the litter boxes and the scooper routine - is word for word what the brief already carries. The only other change is housekeeping: the line about extra wet food cans in the cupboard under the coffee maker moved out of Important Notes into Company Notes.",
-     "quote": "When Kelly is traveling, turn off living room light and turn on a different light, at each visit"
+     "note": "Client is getting the pets used to her bedroom door being closed for when she is away, and asks that the sitter leave it closed. She also says there is something on the counter for the sitter.",
+     "quote": "I am getting them used to my bedroom door being closed for when Im gone so please leave it closed."
     }
    ],
    "dormant": false
@@ -7901,6 +7901,16 @@
      "quote": "Cat hides: check in corner underneath parents' bed"
     },
     {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Nov 28",
+     "source": "Sitter Margaret Bill, 10:41 AM",
+     "office": false,
+     "note": "Better than the recent pattern of Abbey hiding: on the Nov 28 morning visit only Phil met the sitter at the door, but Abbey stayed relaxed on the couch and let the sitter approach and stroke her. Both cats were fed and neither ran away.",
+     "quote": "Only Phil was at the door when I came in today. However, Abbey was sitting on the couch, relaxing."
+    },
+    {
      "cat": "schedule",
      "sev": "low",
      "type": "recent",
@@ -7929,16 +7939,6 @@
      "office": false,
      "note": "Phil meets the sitter at the door; Abbey came out for pets early in the visit but then went and hid. Fed dry food, 1/2 can wet, five treats each in their designated spots; litter boxes are downstairs.",
      "quote": "Phil greeted us at the door, and Abbey came out for pets!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Client message, 10:52 AM",
-     "office": false,
-     "note": "Client is away on a cruise from today - she writes that they board the ship at one o'clock, and that she was glad to hear both cats were out and is missing them. No return date is given in the message, so the household should be treated as empty until the office confirms when she is back.",
-     "quote": "We get on the ship at one and we’re excited!"
     }
    ],
    "dormant": false
