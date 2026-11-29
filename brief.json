@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:20:05-05:00",
+ "generated": "2026-11-29T10:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2403,6 +2403,16 @@
      "quote": "Automated litter box in living room near patio door (leave alone unless directed otherwise)"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Nov 29",
+     "source": "Client message via Time To Pet",
+     "office": false,
+     "note": "Litter Robot is out of service while a new liner is on the way; a large manual litter box in the living room is in use instead.",
+     "quote": "i have the litter robot put up waiting for a new liner to be delivered."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -2729,6 +2739,26 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Nov 29",
+     "source": "Visit report from Chelsea Tompkins",
+     "office": false,
+     "note": "Bella's stool was slightly loose on the Nov 29 morning walk; the sitter did not consider it concerning. She went #1 several times and #2 once.",
+     "quote": "It was a little loose but not concerning"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Nov 28",
+     "source": "Visit report from Kathy Pastor",
+     "office": false,
+     "note": "Client was home during the Nov 28 visit and asked that the door not be locked on leaving. Recorded once, so not confirmed as a standing rule.",
+     "quote": "Client asked not to lock door"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Nov 26",
      "source": "Chelsea Tompkins visit report, Nov 26 5:34 PM",
      "office": false,
@@ -2814,16 +2844,6 @@
      "office": false,
      "note": "Nov 28 morning walk with sitter Kathy Pastor: Bella ate some grass on the walk and went #2 twice, with consistency recorded as firm and healthy. The sitter did not raise it as a concern, so this is one observation and not a pattern.",
      "quote": "She ate some grass"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Kathy Pastor visit report, Nov 28 10:23 AM",
-     "office": false,
-     "note": "On the Nov 28 morning visit the client was home, so the sitter did not go in or check the house, and the client asked that the door not be locked. This is how that one visit went, not a standing rule.",
-     "quote": "Client was home during visit/ Client asked not to lock door"
     }
    ],
    "dormant": false
@@ -7317,6 +7337,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
+     "date": "Nov 28",
+     "source": "Client message via Time To Pet",
+     "office": false,
+     "note": "Bruno has a new coat (medium this year) for cold weather plus a couple of pairs of boots for snow, since he gets cold and does not want to walk. Client says it will be with the leashes by the door and sent a video showing how she puts it on him.",
+     "quote": "I wanted to let you know that we got Bruno a new coat because he gets so cold when the weather changes."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
      "date": "Nov 27",
      "source": "Client message",
      "office": false,
@@ -7332,16 +7362,6 @@
      "office": false,
      "note": "Bruno gets very cold when weather changes; has a new winter coat (medium this year) and boots - once it snows he gets cold and does not want to walk. Client will send a video of how to put the coat on.",
      "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "Suka still favouring one leg, though the sitter said it looked a little better than the day before.",
-     "quote": "Suka's leg seemed a little better than yesterday, although he seemed to be favoring the one"
     }
    ],
    "dormant": false
