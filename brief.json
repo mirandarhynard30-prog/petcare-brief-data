@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T17:20:05-05:00",
+ "generated": "2026-11-29T18:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1068,6 +1068,16 @@
     {
      "cat": "health",
      "sev": "high",
+     "type": "recent",
+     "date": "Nov 28",
+     "source": "Tiarra Roberts evening visit report, Nov 28 8:30 PM",
+     "office": false,
+     "note": "Georgie's eyedrops and medicine were given at the Nov 28 evening visit with the sitter helping and Mary Ann at home, and the report records medication administered. The email names no medication or dose. Same pattern as the Nov 24, Nov 26 and Nov 27 evening visits.",
+     "quote": "I helped with his eyedrops and medicine"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
      "type": "standing",
      "date": "Nov 27",
      "source": "Tiarra Roberts evening visit report",
@@ -1174,16 +1184,6 @@
      "office": true,
      "note": "Mary Ann asks to cancel the Nov 26 and Nov 27 morning visits and keep the evening visits on both days. Georgie's evening medicine and eyedrops fall on the shifts she is keeping.",
      "quote": "I want to cancel 26 and 27 mornings but leave evenings on those days."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Client message",
-     "office": true,
-     "note": "Writing the morning after the Nov 14 evening visit, the client thanks the sitter for helping with Georgie's eye drops. Her wording leaves it unclear whether she gives the drops herself and the sitter assists, or the sitter gives them. Nothing in the mail says the drops are written into a care note, so the office should confirm what sitters are expected to do.",
-     "quote": "Thanks for helping me with his eye drops!"
     }
    ],
    "dormant": false
