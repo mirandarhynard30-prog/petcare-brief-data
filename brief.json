@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:20:05-05:00",
+ "generated": "2026-11-29T15:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2596,6 +2596,16 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Nov 29",
+     "source": "Harvett Ellington morning visit report, Nov 29 10:21 AM",
+     "office": true,
+     "note": "Nov 29 morning cat visit: sitter reports there are still no gloves at the property and that the dry cat food pitcher is now empty. Dry food was fed on this visit, so the next visit may find none left. The pet-supplies-getting-low question is answered Yes. Needs the office to arrange gloves and dry food.",
+     "quote": "No gloves and dry cat food pitcher is empty."
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -2704,16 +2714,6 @@
      "office": true,
      "note": "Thirty-five minutes after the client said the front door was unlocked, the 9:30 AM sitter reported finding it locked. No reply from the client appears anywhere in the mail, so it is not clear whether the sitter got in. Office should confirm the visit happened.",
      "quote": "Good morning Vicki the front door is locked"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Kiara Streety post-visit report 11:00 AM Nov 15",
-     "office": false,
-     "note": "Morning cat visit: the front door was locked, the sitter had to wait to be let in, and she both entered and left through the side door. Her report ends by saying the front door will stay locked for now, which runs against the client's 8:59 AM message asking that it be left unlocked for the afternoon team. Client was home during the visit.",
-     "quote": "Front door is going to stay locked for right now!"
     }
    ],
    "dormant": false
@@ -7784,6 +7784,16 @@
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
+     "date": "Nov 29",
+     "source": "Marie Newlove client message, Nov 29 11:21 AM",
+     "office": true,
+     "note": "Client writes about the trip in the past tense, which may mean they are back or close to it, but she does not say so and gives no return time. This matters because her earlier messages asked to confirm today's morning visit and said they were not home until after 8:30 PM. Needs the office to confirm with her whether today's remaining visits are still wanted.",
+     "quote": "You’ve made our trip a lot less stressful knowing our fur babies were being so well taken care of."
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
      "date": "Nov 28",
      "source": "Client message from Marie Newlove",
      "office": true,
@@ -7879,16 +7889,6 @@
      "office": false,
      "note": "At this morning's cat visit Phil was at the door and affectionate, but Abby bolted after a second and stayed under the bed for the whole visit. Both ate and were fed and watered. One visit only - not recorded as a standing rule.",
      "quote": "Abby I saw her for a split second before she ran off and she was hiding underneath the bed"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 22",
-     "source": "Gretchen Gipson visit report",
-     "office": false,
-     "note": "Phil meets the sitter at the door; Abbey came out for pets early in the visit but then went and hid. Fed dry food, 1/2 can wet, five treats each in their designated spots; litter boxes are downstairs.",
-     "quote": "Phil greeted us at the door, and Abbey came out for pets!"
     }
    ],
    "dormant": false
