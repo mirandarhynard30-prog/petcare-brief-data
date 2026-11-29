@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T06:20:07-05:00",
+ "generated": "2026-11-29T07:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2606,6 +2606,16 @@
      "quote": "Also, there are no gloves"
     },
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Nov 28",
+     "source": "Harvett Ellington",
+     "office": true,
+     "note": "The Nov 28 afternoon sitter signed off as though the next visit were a week away, yet this client IS on the Nov 29 roster. Ambiguous - it may refer only to that sitter's own next shift rather than to the schedule. Confirm someone is going today.",
+     "quote": "Will see you all next week..."
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -2694,16 +2704,6 @@
      "office": false,
      "note": "Morning cat visit: the front door was locked, the sitter had to wait to be let in, and she both entered and left through the side door. Her report ends by saying the front door will stay locked for now, which runs against the client's 8:59 AM message asking that it be left unlocked for the afternoon team. Client was home during the visit.",
      "quote": "Front door is going to stay locked for right now!"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Vicki Davey message",
-     "office": false,
-     "note": "Client left the front door open for the day and asked that it be left unlocked for the afternoon visits.",
-     "quote": "the front door is unlocked please leave unlocked for afternoon people"
     }
    ],
    "dormant": false
