@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:20:09-05:00",
+ "generated": "2026-11-29T13:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3152,22 +3152,22 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "recent",
+     "date": "Nov 29",
+     "source": "Shannon Anderson visit report, Nov 29 12:40 PM",
+     "office": true,
+     "note": "The Nov 29 12:15 visit went ahead with the client out. Shannon reports she let herself in without the client present, walked Holly and found no accidents; stool firm and healthy. The standing note has the client home for a leash hand-off at the front door, so the access arrangement for days she is out needs confirming with her. The report's narrative and its structured entry name different points of entry, so which one was used is unclear.",
+     "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "standing",
      "date": "Nov 26",
      "source": "Pet Care Note updated by Tiarra Roberts",
      "office": false,
      "note": "Standing notes as of Nov 26: send ETA when on the way; client home, leash hand-off at front door; if Holly/Lynne not inside check the backyard; there is a cat, take care entering and exiting; purple slip lead and grocery bags by front door on coat rack; water bowl in living room, refill from bathroom near front door; used poop bags can be left by front door. Only change was poop bags becoming grocery bags.",
      "quote": "Client has a cat, careful when entering/exiting"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Shannon Anderson visit report, Nov 28 afternoon",
-     "office": false,
-     "note": "On the usual Gatewood Dr route Holly was startled by a holiday nativity display. One observation from this visit, not a standing rule. Walk otherwise went as planned, no accidents, client was home.",
-     "quote": "She was startled by Mary, Joseph, and baby Jesus."
     }
    ],
    "dormant": false
@@ -8546,6 +8546,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Nov 29",
+     "source": "Client private message, Nov 29 1:02 PM",
+     "office": true,
+     "note": "Client replies by private message that she does not need any visits this week and will take the dogs to work with her. She does not name the days or which booked visits that covers, so the exact visits to release need confirming with her.",
+     "quote": "Hey there! Uhmm, none this week, thanks! I'm gonna take them to work with me"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -8654,16 +8664,6 @@
      "source": "Client message, Nov 17 1:54 PM",
      "note": "Client says Suzaiko sniffs and marks rather than playing at parks, and adds that she is spayed. Context for a sitter who sees the marking and wonders.",
      "quote": "Suzaiko tends to just walk around sniffing and marking at parks"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 17",
-     "office": false,
-     "source": "Monica Hopewell visit report, Nov 17 1:50 PM",
-     "note": "All three dogs went #1 and #2 on the midday visit and every consistency field was answered firm and healthy. That clears the client's morning worry that none of them had gone #2 yet.",
-     "quote": "all three pops went both one and two today so thumbs up in that regard"
     }
    ],
    "dormant": false
