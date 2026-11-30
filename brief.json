@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:20:06-05:00",
+ "generated": "2026-11-30T15:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1834,6 +1834,16 @@
      "quote": "Would like to watch how you give the cat insulin."
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Nov 30",
+     "source": "Client text message, Nov 30 11:58 AM",
+     "office": true,
+     "note": "OFFICE: client asks to be reminded on Wednesday. Neither of her two messages says what about, so the subject needs confirming before Wednesday.",
+     "quote": "Remind me Wednesday. Been busy cooking & baking bread."
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -1862,16 +1872,6 @@
      "office": true,
      "note": "A visit change at this client went through on Nov 9. Robin Lewis's message thanks the client for the change and apologises for today, giving as the reason that both dogs got skunked. Logged in Time To Pet as Robin Lewis messaging the client, sent by text message only, so the wording reads as the sitter's own two dogs rather than the client's - but it is ambiguous from the email alone whose dogs are meant, and the message names no new date or time for the moved visit. Worth settling because Robin Lewis is the sitter who gives Buttercup the insulin injection, and the client said the same day she would try Tue Nov 10 for Buttercup's glucose check.",
      "quote": "Thank you for the change sorry about today both my dogs got skunked"
-    },
-    {
-     "cat": "schedule",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Client text message",
-     "office": true,
-     "note": "Client replied OK and then asked to be reminded Wednesday. The notification does not say what the reminder is for, so what she is agreeing to is unclear from the email alone.",
-     "quote": "Remind me Wednesday."
     }
    ],
    "dormant": false
