@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T09:20:06-05:00",
+ "generated": "2026-11-30T10:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1038,6 +1038,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Nov 29",
+     "source": "Noella Assi visit report, Nov 29 evening",
+     "office": true,
+     "note": "Georgie was given a single ice cube at the Nov 29 evening visit. This runs against the standing no-ice-cubes rule from his dental work, which the client last addressed on Nov 19 saying ice cube treats were still on hold. The office needs to confirm whether the rule is now lifted and tell the sitters either way.",
+     "quote": "he also got a single ice cube and some soft treats"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Nov 28",
      "source": "Tiarra Roberts evening visit report, Nov 28 8:30 PM",
      "office": false,
@@ -1143,16 +1153,6 @@
      "office": false,
      "note": "Update to the standing NO ICE CUBES rule. The client reports Georgie got a good report on his oral surgery, but says ice cube treats are still on hold and that he can have them soon. She gives no date, so the no-ice-cubes rule stays in force until the office says otherwise.",
      "quote": "We still need to hold off on ice cube treats, but he can have them soon."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 17",
-     "source": "Mary Ann Mckeever, private message to the office",
-     "office": true,
-     "note": "Mary Ann asks to cancel the Nov 26 and Nov 27 morning visits and keep the evening visits on both days. Georgie's evening medicine and eyedrops fall on the shifts she is keeping.",
-     "quote": "I want to cancel 26 and 27 mornings but leave evenings on those days."
     }
    ],
    "dormant": false
@@ -7887,6 +7887,16 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Nov 30",
+     "source": "Shannon Anderson, Nov 30 morning message",
+     "office": true,
+     "note": "Sitter flags the dogs' fresh food and broth are running low - she has enough for tonight but says they may have no breakfast tomorrow. Needs the office to reach the client or arrange food today. Separate message sent just after her Nov 30 morning report.",
+     "quote": "The girls are low on fresh pet and broth. I should have enough for tonight"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
@@ -7995,16 +8005,6 @@
      "office": false,
      "note": "Client corrects how much Stash is being treated: ONE cat treat tube per day, given at the evening visit only. She adds he is fine on just his normal kibble the rest of the day. This followed sitters giving him treats at more than one visit.",
      "quote": "we only give Stash 1 of the cat treat tubes a day and do it during the evening"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 20",
-     "source": "Client message 3:35 PM",
-     "office": false,
-     "note": "Client says the white bin on top of the counter in the upstairs room holds salmon and other cat treats and Stash may have any of them - but the bags must go into a cabinet or drawer before the sitter leaves, or he chews through them. Read with the one-tube-a-day limit above.",
-     "quote": "You'd just have to put those bags in a cabinet or drawer when you leave or he'll eat through the bag"
     }
    ],
    "dormant": false
