@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:20:05-05:00",
+ "generated": "2026-11-30T13:20:12-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -448,6 +448,16 @@
      "quote": "He also does not like the liver one and giblet one."
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Nov 30",
+     "source": "Margaret Bill msg Nov 30",
+     "office": true,
+     "note": "OFFICE: timer started on the wrong client, so the 10 AM visit logs about one minute. Full walk happened. Fix the record.",
+     "quote": ""
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -496,16 +506,6 @@
      "office": false,
      "note": "Client had been up 24 hours and was going to sleep, telling the sitter to take the dog out for his walk without her. She wrote that the dog had already been out for #2 after she got home - she spells the name two ways in the message (Gordy and Girdy), so it is unclear whether one dog or two are meant.",
      "quote": "You can grab Gordy and take him for his walk."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 13",
-     "source": "Chelsea Tompkins morning walk report, Nov 13 10:29 AM",
-     "office": false,
-     "note": "Gordy passed four other dogs on the Nov 13 walk and was not bothered by any of them - one of the other dogs was barking and pulling toward him. The sitter changed direction at the first pair and stood as far back as she could while they passed. This runs against his standing reactive-with-other-dogs warning; it is one walk, so keep handling him as the standing note says.",
-     "quote": "Gordy really wasn’t bothered by them"
     }
    ],
    "dormant": false
@@ -3149,6 +3149,16 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Nov 30",
+     "source": "Client msg Nov 30",
+     "office": false,
+     "note": "Client out at probate court, told Dan to take Holly without her. Visit went ahead. Second day running she was out.",
+     "quote": "Just take her"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -3167,16 +3177,6 @@
      "office": true,
      "note": "The Nov 29 12:15 visit went ahead with the client out. Shannon reports she let herself in without the client present, walked Holly and found no accidents; stool firm and healthy. The standing note has the client home for a leash hand-off at the front door, so the access arrangement for days she is out needs confirming with her. The report's narrative and its structured entry name different points of entry, so which one was used is unclear.",
      "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 29",
-     "source": "Visit report - Shannon Anderson",
-     "office": false,
-     "note": "Sitter arrived to find the client out and the front door unlocked, and entered that way for the visit.",
-     "quote": "Upon arrival, I saw you weren't home, so I went to check the front door for access. It was unlocked"
     }
    ],
    "dormant": false
@@ -7860,6 +7860,16 @@
      "quote": "Cat hides: check in corner underneath parents' bed"
     },
     {
+     "cat": "schedule",
+     "sev": "low",
+     "type": "recent",
+     "date": "Nov 30",
+     "source": "Client msg Nov 30",
+     "office": false,
+     "note": "Client confirms they are home; the cat sit is over.",
+     "quote": "We are home"
+    },
+    {
      "cat": "behavior",
      "sev": "low",
      "type": "recent",
@@ -7878,16 +7888,6 @@
      "office": false,
      "note": "Client travelling - wrote Nov 27 from Cozumel. Cats Phil and Abbey covered at home. No return date given.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Chrissy George visit report",
-     "office": false,
-     "note": "At this morning's cat visit Phil was at the door and affectionate, but Abby bolted after a second and stayed under the bed for the whole visit. Both ate and were fed and watered. One visit only - not recorded as a standing rule.",
-     "quote": "Abby I saw her for a split second before she ran off and she was hiding underneath the bed"
     }
    ],
    "dormant": false
