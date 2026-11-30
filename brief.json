@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:20:05-05:00",
+ "generated": "2026-11-29T19:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -10,6 +10,35 @@
     "Caleb"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Nov 29",
+     "source": "Client private message, 7:05 PM",
+     "office": true,
+     "note": "Client saw the schedule for her NYC trip and is not comfortable with the new team member training on a couple of visits and then going solo next Sunday. She asks whether anything else can be done, and says she is fine meeting someone new while she is home or in town. Needs an office answer and probably a staffing change before that trip. She does not give the trip dates in this message.",
+     "quote": "Is there anything else you can do? Im totally fine introducing someone new when Im home or at least in town"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Nov 29",
+     "source": "Client private message, 7:05 PM",
+     "office": false,
+     "note": "Client says Caleb reacts badly to a new person, and that is her main worry about an unfamiliar sitter. She words it as how he generally is with someone new, not as a one-off."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Nov 29",
+     "source": "Client private message, 7:05 PM",
+     "office": false,
+     "note": "There has been a fire at this home, mentioned here for the first time. Client says the upcoming trip is the first time the pets are being left since the fire and expects them to be anxious while she is gone. No date or detail for the fire is given in the message.",
+     "quote": "This is the first time they are being left since the fire and they are probably going to be pretty anxious that Im gone."
+    },
     {
      "cat": "health",
      "sev": "high",
@@ -99,36 +128,6 @@
      "office": false,
      "note": "Client confirms Caleb has to be watched around bags generally, not only the litter bag.",
      "quote": "And yes you got to watch that boy! Hes obsessed with bags!"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Sep 15",
-     "source": "Client updated their own profile details, Sep 15",
-     "office": false,
-     "note": "Client rewrote her own General Information on Sep 15 and ADDED a second AM medication for Livvie. The only change from the previous version is Gabapentin: 0.4 mls at AM visits, kept in the refrigerator, drawn with the syringe on the counter and measured to the red line on the syringe, then squirted into her mouth. The PrednisOLONE instruction (1 and a 1/2, purple pill cutter, check the tray for a half pill from the previous day) was already there and is unchanged. Feeding, litter box and water instructions are unchanged.",
-     "quote": "Livvie also gets 0.4 mls of Gabapentin. It is in the refrigerator."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Sep 15",
-     "source": "Client profile edit - Other/General Information",
-     "office": false,
-     "note": "Client re-edited Livvie's AM medication instructions three times between 5:10pm and 5:13pm. Current text: 1 and a 1/2 PrednisOLONE cut with the BLUE pill cutter in the cat drawer - this replaces the earlier 'purple pill cutter' wording from the 10:34am version. The Gabapentin line was also changed to 0.4 mls kept in the refrigerator next to the canned food. Use the latest profile text, not any printed copy.",
-     "quote": "Use blue pill cutter in cat drawer (check pill cutter tray first to see if there is a half pill from previous day)."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 28",
-     "source": "Client message, 6:26 PM",
-     "office": false,
-     "note": "Client is getting the pets used to her bedroom door being closed for when she is away, and asks that the sitter leave it closed. She also says there is something on the counter for the sitter.",
-     "quote": "I am getting them used to my bedroom door being closed for when Im gone so please leave it closed."
     }
    ],
    "dormant": false
