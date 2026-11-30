@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T22:20:06-05:00",
+ "generated": "2026-11-30T06:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -553,6 +553,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Nov 30",
+     "source": "Terry M private message",
+     "office": true,
+     "note": "Client messaged at 6:00 AM Mon Nov 30 to say she is home today and no services are needed today. Terry M is on today's roster, so today's visit needs pulling off the schedule. The message gives no end date, so it reads as today only.",
+     "quote": "I’ll be home today no need for services today.. thanks you."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Nov 15",
      "source": "Terry M private message, Nov 15 3:23 PM",
      "office": true,
@@ -578,26 +588,6 @@
      "office": true,
      "note": "Terry sent two weeks of dates with no service needed: Nov 19-20 and Nov 25-27. Miranda replied in the thread and Terry thanked her, but the visits still need to be off the schedule.",
      "quote": "I wanted to give you our schedule for the next 2 weeks going into the Holiday."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 8",
-     "source": "Client private message",
-     "office": true,
-     "note": "Client will not be working Monday Nov 9 and says no dog walker is needed that day. Needs the Monday visit pulled from the schedule.",
-     "quote": "I will not be working tomorrow so we will not need a dog walker tomorrow."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 8",
-     "source": "client private message 6:26 PM",
-     "office": true,
-     "note": "Second message the same evening, signed \"Toni\": Friday is off as well - both dogs have a 1:30 vet appointment and she gets off work at noon - and she now needs a Wednesday visit because she is in the office that day. She sums the week up as Tuesday and Wednesday only. Read against the message date (Sun Nov 8) that means visits Tue Nov 10 and Wed Nov 11, nothing Mon Nov 9 or Fri Nov 13; she did not write the dates herself, so confirm them with her. This revises, not repeats, the earlier Nov 8 message that only cancelled Monday. No reply sent yet.",
-     "quote": "our week looks like Tuesday and Wednesday for visits this week"
     },
     {
      "cat": "schedule",
@@ -638,16 +628,6 @@
      "office": true,
      "note": "Wendy signed off expecting to see Rex and CJ next week, which implies no visits for this client over the Thanksgiving week. This is the sitter's own remark, not a client request or a confirmed schedule change - worth confirming against the schedule.",
      "quote": "Have a great Thanksgiving and I will see these cuties next week"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 8",
-     "source": "client private message 6:26 PM",
-     "office": false,
-     "note": "Client says both dogs (\"the boys\") have a vet appointment Friday at 1:30 PM - by the message date that is Fri Nov 13. No visit is scheduled that day, so this is background only; no instruction came with it.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -758,16 +738,6 @@
      "office": true,
      "note": "Client cancelled tomorrow's (Tue Nov 10) service at 9:54 PM, saying her husband will be home. No end date given and no mention of when service resumes - this is the second cancellation in two days, after she cancelled Mon Nov 9 on Nov 8. Lucy's Nov 10 walk needs taking off the schedule and the assigned walker told; the message is still unanswered. Signed \"Carol\" although the account is Angela Jozsa, as with her earlier messages.",
      "quote": "We are going to cancel service again for tomorrow. My husband will be home."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 8",
-     "source": "Client private message to Miranda, Nov 8 12:25 PM",
-     "office": true,
-     "note": "Client cancelled tomorrow's walk - she wrote at 12:25 PM that no walker is needed Monday Nov 9 for Lucy and that service resumes Tuesday Nov 10. Monday needs to come off the schedule and the message is still unanswered. The message is signed by neither name, but it came from the Angela Jozsa account.",
-     "quote": "We won’t need a walker for tomorrow for Lucy. We will see you guys Tuesday!"
     },
     {
      "cat": "behavior",
@@ -3529,7 +3499,7 @@
      "quote": "Client was home during visit/ Client asked not to lock door"
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Roseann Fekete",
@@ -3858,16 +3828,6 @@
      "office": false,
      "note": "Aayla went both #1 and #2 on the Nov 13 morning walk and the consistency was logged as firm and healthy.",
      "quote": "She went number one, and number two both looked healthy."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 8",
-     "source": "Visit report - Kristin Aldridge",
-     "office": false,
-     "note": "A package was waiting at the front door on Sunday; the sitter brought it in and left it on the table inside.",
-     "quote": "there was a package at your front door, so we brought that in and left it on the table inside"
     }
    ],
    "dormant": false
@@ -5553,7 +5513,7 @@
      "quote": "There was throw up on the carpet upstairs I clean up."
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Christine Jenison",
@@ -5838,26 +5798,6 @@
      "office": false,
      "note": "Standing: keep the hamster enclosure doors and the bedroom door closed - the cats will try to get in.",
      "quote": "Keep hamster enclosure doors CLOSED and bedroom door CLOSED (cats will try to get in)"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 8",
-     "source": "Client message",
-     "office": true,
-     "note": "Client message at 9:58 AM Nov 8 cancels Thanksgiving outright - she asks that ALL Thanksgiving visits to her home be cancelled. This supersedes her Nov 5 message, which only said she would need fewer days and possibly none. She says she will finalize Christmas plans in the next few weeks and will write if sitters are needed then. Someone has to actually pull the Thanksgiving visits off the schedule.",
-     "quote": "We will no longer be needing the pet sitters to do any visits for Thanksgiving."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 8",
-     "source": "Client message",
-     "office": true,
-     "note": "Client's Thanksgiving plans changed - cancel every Thanksgiving visit at this home. Christmas is still undecided; she will write if sitters are needed.",
-     "quote": "Please cancel all of their visits to our home for Thanksgiving."
     },
     {
      "cat": "behavior",
@@ -7071,16 +7011,6 @@
      "quote": "It was a little loose but not concerning"
     },
     {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 8",
-     "source": "Client message, Nov 8 10:20 PM",
-     "office": false,
-     "note": "Client will not be home for the Monday Nov 9 morning walk - she wrote 'tomorrow morning' on Sunday night. Boo will be waiting inside. Past reports repeatedly note the client was home during visits, so this is a change for that visit only. Dan Dantimo replied at 10:21 PM that he will be there at 10:30.",
-     "quote": "I will not be home tomorrow morning but Boo will be waiting."
-    },
-    {
      "cat": "behavior",
      "sev": "low",
      "type": "standing",
@@ -7453,16 +7383,6 @@
      "office": true,
      "note": "Chloe's treats have run out. The sitter gave her the last treat in the bag on the Nov 14 mid-afternoon visit and took the empty bag out with her. The same report answers No to the pet-supplies-low question, so nothing in Time To Pet flags this - the client needs asking to restock before the next visit.",
      "quote": "it was the last of Chloe treat so I took the empty bag out"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 8",
-     "source": "Karen Grosser client message, Nov 8 11:41 AM",
-     "office": true,
-     "note": "Karen wrote at 11:41 AM that the lock box code has changed again and gave the new code in that message. The code itself is deliberately not recorded here. The office has to read it out of her Nov 8 11:41 AM Time To Pet message and get it into her Pet Care Note and to whoever covers her 1:00 PM visit today. This is the second code change in two days - she also sent a re-set code on Nov 7 at 8:46 PM. She sent a second, content-free message at 11:53 AM.",
-     "quote": ""
     },
     {
      "cat": "home",
