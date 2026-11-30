@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:20:07-05:00",
+ "generated": "2026-11-30T07:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3758,6 +3758,16 @@
      "office": false,
      "note": "Client asks every sitter to double-check the door is locked before leaving after Aayla's walk. She found it left unlocked on Aug 27. She raised it warmly and followed up saying she appreciates the team, so this is a standing check, not a complaint to resolve.",
      "quote": "please double check that the door is locked before you leave after walking her. I noticed it was left unlocked today"
+    },
+    {
+     "cat": "schedule",
+     "sev": "low",
+     "type": "recent",
+     "date": "Nov 30",
+     "source": "Client private message, Mon Nov 30 6:39 AM",
+     "office": true,
+     "note": "Client replied to a check-in to say she has added all of her December visits herself. Nothing is asked of the sitter; the office may want to confirm the December visits are on the schedule as she expects.",
+     "quote": "Thank you for checking in, I have added all of Decembers visits"
     },
     {
      "cat": "behavior",
