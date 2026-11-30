@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T19:20:05-05:00",
+ "generated": "2026-11-29T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -38,6 +38,36 @@
      "office": false,
      "note": "There has been a fire at this home, mentioned here for the first time. Client says the upcoming trip is the first time the pets are being left since the fire and expects them to be anxious while she is gone. No date or detail for the fire is given in the message.",
      "quote": "This is the first time they are being left since the fire and they are probably going to be pretty anxious that Im gone."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Nov 29",
+     "source": "Client private message, 7:20 PM",
+     "office": true,
+     "note": "Follow-up to her 7:05 PM concern about the NYC trip. She asks to hold off introducing the new sitter until she is back, so the pets are not overwhelmed while she is away. She does say she likes that the new sitter lives close by. This needs the trip visits restaffed with someone the pets already know. She still gives no trip dates.",
+     "quote": "I would prefer to hold off until Im back before introducing anyone new. I just dont want them overwhelmed."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Nov 29",
+     "source": "Client private message, 7:20 PM",
+     "office": true,
+     "note": "In the same 7:20 PM message she asks that the new sitter's first visit here be one where she is home, so she can meet her too. An introductory visit on a date when the client is home still needs scheduling.",
+     "quote": "I would kinda like to start with a visit when Im home too so I can meet her too if we can."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Nov 29",
+     "source": "Client private message, 7:20 PM",
+     "office": false,
+     "note": "Client's own description of Caleb's separation anxiety: he follows her everywhere, and when she leaves he follows her to the door and looks at her as if asking whether she is coming back. She says he still has some issues. She does not name a cause here, and this is separate from her earlier note about how he reacts to a new person.",
+     "quote": "Caleb still follows me everywhere and when I do leave he follows me to the door"
     },
     {
      "cat": "health",
@@ -98,36 +128,6 @@
      "office": true,
      "note": "Sep 22 rewrite: the medication section for Livvie now lists only Prednisolone (AM only, 1 1/2 pills, purple pill cutter, check the tray for a saved half pill). The client-added General Information was cleared in the same edit, and that was where the 0.4 ml Gabapentin instruction lived. Gabapentin no longer appears anywhere in the notes. The email does not say if Gabapentin was stopped or just lost in the rewrite. Office to confirm with Kelly before the next AM visit.",
      "quote": "1½ Prednisolone pills"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Sep 18",
-     "source": "Client updated their own profile - General Information",
-     "office": false,
-     "note": "Client rewrote Livvie's AM medication instructions. Doses are unchanged - 1 and a 1/2 PrednisOLONE, plus 0.4 mls Gabapentin measured to the red line on the syringe - but the pill cutter changed from the blue one to the PURPLE one in the cat drawer, and she added syringe aftercare: rinse well with warm water and put it back on the paper towel on the counter. Check the pill cutter tray first in case there is a half pill from the previous day.",
-     "quote": "Use purple pill cutter in cat drawer (check pill cutter tray first to see if there is a half pill from previous day)."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Sep 18",
-     "source": "Tiarra Roberts visit report",
-     "office": false,
-     "note": "Caleb will lick and bite the tied-up litter waste bag - keep the bag out of his reach and carry it out with you. Reported by Tiarra Roberts on her first shadowed visit.",
-     "quote": "keeping it away from Caleb because he will lick and bite it"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Sep 18",
-     "source": "Kelly Huntington",
-     "office": false,
-     "note": "Client confirms Caleb has to be watched around bags generally, not only the litter bag.",
-     "quote": "And yes you got to watch that boy! Hes obsessed with bags!"
     }
    ],
    "dormant": false
