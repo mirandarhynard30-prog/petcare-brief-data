@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:20:12-05:00",
+ "generated": "2026-11-30T14:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -618,6 +618,16 @@
      "office": true,
      "note": "Standing arrangement the client is proposing: she is approved to work from home one day a week and is trying to make it Wednesday, but it may change and she may have to go in some weeks. She asks that the recurring schedule be left as is and says she will tell the office every Monday whether that Wednesday is remote. She asks directly whether this is acceptable - needs an answer from the office. This supersedes the Oct 13 one-off Friday cancellation pattern.",
      "quote": "So let’s keep the schedule as is and l will ensure I communicate to you every Monday. Is this ok?"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Nov 30",
+     "source": "Client private message, Nov 30 12:56 PM",
+     "office": true,
+     "note": "OFFICE: following this morning's missed cancellation, the client says she has not cancelled through the portal before and offers to learn it if that is the preferred method. She is waiting on an answer.",
+     "quote": "I can try to figure it out if that is your preferred method."
     },
     {
      "cat": "home",
@@ -2282,6 +2292,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Nov 30",
+     "source": "Monica Hopewell visit report, Nov 30 1:51 PM",
+     "office": false,
+     "note": "Ripley came running out at the door when the sitter arrived and startled her; the sitter says that was a first. The client was home for this visit. One observation, not an established pattern.",
+     "quote": "Ripley almost scared me today when she came running out"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Nov 25",
      "source": "Matt Konn private message, Nov 25 8:01 AM ET",
      "office": false,
@@ -2337,16 +2357,6 @@
      "office": false,
      "note": "Nov 27 evening visit, for the put-away routine a sitter would otherwise have to guess at: Ripley's dinner is three ingredients mixed together, and afterwards the Nutra Complete and the Farmer's Dog go back in the fridge while the scoop and ziplok bag go back into the lidded pantry container. She ate the whole bowl. Walk was down to the cul-de-sac, #1 twice, back quickly. Entry through the garage, garage door fully closed on leaving.",
      "quote": "I put the Nutra Complete and Farmer's Dog back into the fridge."
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Visit report from Monica Hopewell",
-     "office": false,
-     "note": "Ripley went #1 only, no #2, on the Nov 24 visit.",
-     "quote": "She only went number 1 today."
     }
    ],
    "dormant": false
