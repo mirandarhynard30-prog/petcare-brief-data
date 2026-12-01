@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T11:20:08-05:00",
+ "generated": "2026-12-01T12:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4633,6 +4633,16 @@
      "office": true,
      "note": "Sitter arrived to find no food or water set out for Lilly - only a little food left in her bowl. She located water in the closet and asked the office what to do. Needs an answer from the office before the next visit.",
      "quote": "Good morning when i got to the house there was no food or water in the fridge for Lilly."
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 1",
+     "source": "Robin Lewis visit report",
+     "office": true,
+     "note": "Follow-up to the earlier no-food-or-water message: on the completed Dec 1 visit the sitter still could not find Lilly's food, and refilled the water bowl using water she found in the closet. The sitter had asked the office what to do; no reply from the client appears in the notification mail.",
+     "quote": "Brought her back inside and added more water to the bowl. Unable to locate her food."
     },
     {
      "cat": "behavior",
