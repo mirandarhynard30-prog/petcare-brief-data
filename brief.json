@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T12:20:05-05:00",
+ "generated": "2026-12-01T13:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3252,6 +3252,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 1",
+     "source": "Ashley Corall visit report, 12:18 PM",
+     "office": false,
+     "note": "Oakley started eating grass as soon as he got outside and stopped once out of the cul-de-sac. He then pushed to go home, so Ashley headed back early in case he was not feeling well. She checked the basement and found nothing, and he ate and drank once inside. She flagged the grass eating to the client in case it repeats.",
+     "quote": "Once we got outside he immediately started to eat grass"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Nov 18",
      "source": "Ashley Corall visit report",
      "office": false,
@@ -3317,16 +3327,6 @@
      "office": false,
      "note": "New line on the hiding note: hardwood floors frighten Oakley. If he does not come down, check the main-floor bedroom, possibly the closet.",
      "quote": "The hardwood floors can scare him."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Sep 10",
-     "source": "Pet Care Note updated by Tiarra Roberts, Sep 10 2:34pm",
-     "office": false,
-     "note": "Take shoes off on entering. Paw care is the paw wash in the laundry room plus the towel on the back of the laundry room door; the line about extra towels by the back door was removed.",
-     "quote": "Please take shoes off when entering house."
     }
    ],
    "dormant": false
