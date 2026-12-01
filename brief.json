@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T19:20:06-05:00",
+ "generated": "2026-11-30T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2524,12 +2524,12 @@
     {
      "cat": "home",
      "sev": "low",
-     "type": "standing",
-     "date": "Nov 25",
-     "source": "Tiarra Roberts contact information update",
-     "office": false,
-     "note": "Standing: leave the automated litter box alone unless directed otherwise. White Litter Robot tray bags in the clear tote beside it; litter and wet food cans go in the trash compactor by the entrance.",
-     "quote": "Automated litter box in living room near patio door (leave alone, unless directed otherwise)"
+     "type": "recent",
+     "date": "Nov 30",
+     "source": "Tiarra Roberts visit report, Nov 30 7:44 PM ET",
+     "office": true,
+     "note": "Open question from the Nov 30 evening visit: the sitter noticed a black trash bag sitting on the patio and asked the client whether she should throw it out on tomorrow's visit. No answer yet, so the next sitter should leave it unless the client has replied.",
+     "quote": "I noticed a black trash bag on the patio, do you want me to throw it out tomorrow, when I come back?"
     }
    ],
    "dormant": false
