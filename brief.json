@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T18:20:06-05:00",
+ "generated": "2026-11-30T19:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -780,14 +780,14 @@
      "quote": "We are going to cancel service again for tomorrow. My husband will be home."
     },
     {
-     "cat": "behavior",
+     "cat": "schedule",
      "sev": "medium",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Margaret Bill visit report, Nov 24 11:15 AM visit",
-     "office": false,
-     "note": "Collar swap at this home as the Nov 24 sitter describes it: she took a monitor collar off Lucy and put the purple collar on for the walk, then took the collar off again when Lucy went back in her pen. Reported by one sitter on one visit, so not recorded as a standing rule yet.",
-     "quote": "I got her out of her pen and took the monitor collar off of her and put the purple collar on her."
+     "type": "standing",
+     "date": "Nov 30",
+     "source": "Angela Jozsa private message, Nov 30 6:41 PM ET",
+     "office": true,
+     "note": "Carol clarifies her own 11:00/11:30 request: she asked back in October for a slightly earlier time, and says every walker since has in fact been coming between 11:00 and 11:30, so that window is already the established pattern and works better for Lucy going forward. She also walks back the complaint about today - Nov 30 was the first day Margaret arrived that late, she raised it with her in the moment, and she says it was no big deal and has not been a problem recently. The office still has not given her an actual yes on the rest of this week, but this message makes it a confirmation of an existing time rather than a new demand.",
+     "quote": "It was just today but going forward it does work better for Lucy."
     }
    ],
    "dormant": false
