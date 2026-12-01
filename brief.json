@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T10:20:06-05:00",
+ "generated": "2026-12-01T11:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1833,6 +1833,16 @@
      "office": true,
      "note": "Separate message in the same conversation: the client is cancelling Murphy's visit on the Friday after Thanksgiving, which is Nov 27 this year. She says \"I think I will just cancel\", so treat it as her decision but worth a confirming reply. No other Thanksgiving-week dates are mentioned.",
      "quote": "I think I will just cancel his Friday visit, the day after thanksgiving."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 1",
+     "source": "Client message",
+     "office": false,
+     "note": "Murphy's brother Beau is visiting. Client asks that the garage door be put down on arrival.",
+     "quote": "Please put garage door down when you get here because I have Murphy’s brother, Beau visiting!"
     },
     {
      "cat": "behavior",
@@ -4615,14 +4625,14 @@
    ],
    "items": [
     {
-     "cat": "behavior",
-     "sev": "medium",
+     "cat": "home",
+     "sev": "high",
      "type": "recent",
-     "date": "Nov 4",
-     "source": "Robin Lewis visit report",
-     "office": false,
-     "note": "Client asked that Lily be kept inside with no walk on this visit; Robin Lewis did so. The report does not say whether the no-walk instruction applies only to this visit or to upcoming ones, so check before walking her.",
-     "quote": "I did keep her inside and no walk today like you asked."
+     "date": "Dec 1",
+     "source": "Robin Lewis visit message",
+     "office": true,
+     "note": "Sitter arrived to find no food or water set out for Lilly - only a little food left in her bowl. She located water in the closet and asked the office what to do. Needs an answer from the office before the next visit.",
+     "quote": "Good morning when i got to the house there was no food or water in the fridge for Lilly."
     },
     {
      "cat": "behavior",
@@ -4645,7 +4655,7 @@
      "quote": "Entry: Front door."
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Lauren Stuy",
