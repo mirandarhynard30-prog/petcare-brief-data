@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T20:20:05-05:00",
+ "generated": "2026-11-30T21:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2425,6 +2425,26 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Nov 30",
+     "source": "Client message",
+     "office": false,
+     "note": "Client confirmed the dry food dispensers were moved into the bedroom because maintenance was coming. Tiarra had to hunt for them on the Nov 30 evening visit; levels were good once found. Client did not say whether they will move back.",
+     "quote": "the feeders got moved into the bedroom from maintenance coming"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Nov 30",
+     "source": "Client message",
+     "office": false,
+     "note": "Bedroom light: pull the SHORTER chain to switch it on. Client volunteered this when explaining the feeders are now in the bedroom.",
+     "quote": "the bedroom light you’ll have to pull the shorter chain to turn it on"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Nov 29",
      "source": "Client message via Time To Pet",
      "office": false,
@@ -2510,26 +2530,6 @@
      "note": "The white cat's hiding places were deleted from the Pet Care Note in this morning's rewrite. It previously told sitters to look under the bed, in the closet on the left shelf or back right corner, and on top of the kitchen cabinets. Nothing replaced it. The same edit also dropped the keep-a-basket-in-front-of-the-bathroom-sink instruction.",
      "quote": "Closet (left shelf or back right corner)",
      "source": "Tiarra Roberts, Pet Care Note edit"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Sep 20",
-     "office": false,
-     "note": "Wet food plate placement is now more specific. Blue fish and shrimp can on ONE plate, second can (any flavor except fish and shrimp) on another, both near the dry food dispensers at opposite ends of the room. Earlier wording only said to place the second can near the dispensers.",
-     "quote": "Place plates near dry food dispensers at opposite ends",
-     "source": "Tiarra Roberts, Pet Care Note edit"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Tiarra Roberts visit report, Nov 30 7:44 PM ET",
-     "office": true,
-     "note": "Open question from the Nov 30 evening visit: the sitter noticed a black trash bag sitting on the patio and asked the client whether she should throw it out on tomorrow's visit. No answer yet, so the next sitter should leave it unless the client has replied.",
-     "quote": "I noticed a black trash bag on the patio, do you want me to throw it out tomorrow, when I come back?"
     }
    ],
    "dormant": false
