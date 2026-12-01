@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T09:20:06-05:00",
+ "generated": "2026-12-01T10:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3379,6 +3379,16 @@
      "quote": "I would not like you to keep Tommy from walking Archie. Archie and I don’t like change."
     },
     {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 1",
+     "source": "Thomas Rakovec post-visit report, Dec 1 morning",
+     "office": false,
+     "note": "On the Dec 1 morning visit the client was home and asked that the door not be locked, so the sitter did not go in to check the home. Tied to the client being there that day; not recorded as a standing rule.",
+     "quote": "Client was home during visit/ Client asked not to lock door"
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -3437,16 +3447,6 @@
      "office": false,
      "note": "Ray was home again for the Nov 16 walk - both the accident-check and home-security fields read client was home. Same as the Nov 6 and Nov 12 reports. No water refill and no mail or packages this visit.",
      "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 12",
-     "source": "Thomas Rakovec visit report, 10:11 AM",
-     "office": false,
-     "note": "Ray was home for the Nov 12 walk and asked that the door not be locked on the way out. Archie walked fine, went #1 only.",
-     "quote": "Client was home during visit/ Client asked not to lock door"
     }
    ],
    "dormant": false
