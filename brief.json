@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T13:20:06-05:00",
+ "generated": "2026-12-01T14:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7314,6 +7314,16 @@
     "Garrett"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 1",
+     "source": "Karen Grosser private message, 1:36 PM",
+     "office": true,
+     "note": "Karen sent a private message at 1:36 PM saying it \"should be 11-6 on Sunday\" and that she is not 100% sure. She does not say what 11-6 refers to - in context it reads as her own hours on Sunday, which would be the window Chloe needs cover in - and no visit time is confirmed. Office should confirm the Sunday window with her directly rather than assume.",
+     "quote": "I'm not 100% sure. But it should be 11-6 on Sunday thank you"
+    },
     {
      "cat": "health",
      "sev": "high",
