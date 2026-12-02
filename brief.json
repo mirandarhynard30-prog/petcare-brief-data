@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T21:20:06-05:00",
+ "generated": "2026-12-02T09:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -10,6 +10,36 @@
     "Caleb"
    ],
    "items": [
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client message, 8:43 AM",
+     "office": false,
+     "note": "Livvie's Gabapentin has been dispensed into a different bottle and the syringe now needs firm pressure to seat. The client states no change to the dose, and none is recorded here.",
+     "quote": "I forgot to mention they put Livvies Gaba in a different bottle. You have to push really hard to get the syringe in."
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client message, 5:40 AM",
+     "office": false,
+     "note": "A sitter may walk in on maintenance staff today - the client says it is the annual inspection, covering the furnace filter, smoke-detector batteries and toilets. She was not given an arrival time. Worth pairing with Caleb's known reaction to unfamiliar people.",
+     "quote": "maintenance is supposed to come today to do our annual inspection"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client message, 5:40 AM",
+     "office": false,
+     "note": "For the length of the trip the bedroom stays shut and neither pet goes in - the client says Livvie hides in there to avoid her morning medication. She has left a note on the bedroom door asking maintenance to keep the pets out too.",
+     "quote": "we are keeping my bedroom closed while Im gone so Livvie doesnt hide for her morning meds"
+    },
     {
      "cat": "schedule",
      "sev": "high",
@@ -80,26 +110,6 @@
      "quote": "Gabapentin - 0.4ml in syringe, to red line"
     },
     {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 10",
-     "source": "Client private message, 4:10 PM Nov 10",
-     "office": true,
-     "note": "Client asks the office to assign Tiarra to her next two Monday AM visits so Tiarra can practise Livvie's AM medications with the client still at home before her NYC trip. She says only 2 Monday AM visits are left before the trip. Needs a staffing decision from the office; no trip dates were given in this message.",
-     "quote": "If she is available my next 2 Monday AM visits can you please schedule her"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 10",
-     "source": "Client private message, 4:18 PM Nov 10",
-     "office": true,
-     "note": "Follow-up eight minutes later naming the two dates: Monday Nov 16 and Monday Nov 30. She repeats that the point is a couple more supervised runs at Livvie's AM meds with her present before she goes solo while the client is away.",
-     "quote": "The next 2 Monday visits are the 16th and 30th."
-    },
-    {
      "cat": "health",
      "sev": "high",
      "type": "standing",
@@ -118,16 +128,6 @@
      "office": true,
      "note": "Livvie's AM Pet Care Note was edited this morning and the Appetite Stimulant line was REMOVED. The previous version read: wear gloves, rub ointment on the ear, alternate ear each day. The note now lists only Prednisolone and Gabapentin. The email does not say whether the vet discontinued it or whether the line was dropped by accident - office should confirm before the next AM visit.",
      "quote": "Appetite Stimulant -wear gloves, rub ointment on the ear, alternate ear each day"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Sep 22",
-     "source": "Company Notes rewrite by Tiarra Roberts, Sep 22",
-     "office": true,
-     "note": "Sep 22 rewrite: the medication section for Livvie now lists only Prednisolone (AM only, 1 1/2 pills, purple pill cutter, check the tray for a saved half pill). The client-added General Information was cleared in the same edit, and that was where the 0.4 ml Gabapentin instruction lived. Gabapentin no longer appears anywhere in the notes. The email does not say if Gabapentin was stopped or just lost in the rewrite. Office to confirm with Kelly before the next AM visit.",
-     "quote": "1½ Prednisolone pills"
     }
    ],
    "dormant": false
@@ -387,6 +387,16 @@
     "Gordy (Gordon)"
    ],
    "items": [
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client message, 8:06 AM",
+     "office": false,
+     "note": "Owner's account of Gordy coming home from his procedure: they also cleaned his teeth and pulled one that had a cavity. He is on a medicine and a chewable twice a day with food, which the owner says she gives at 7 am and 7 pm and has already prepared - no dose is stated and none is recorded here. No cone, no whining or signs of soreness, still very groggy, and he went for his food and treats on arriving home despite being warned he might not eat.",
+     "quote": "He has medicine an chewable to be given 2 times a day with food. They said 7 am and 7 pm."
+    },
     {
      "cat": "health",
      "sev": "high",
@@ -1903,26 +1913,6 @@
      "office": false,
      "note": "Waste disposal at this home, also new to the brief: used poop bags go in the gray trash can in the garage.",
      "quote": "Poop bags go in gray trash can in garage"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 10",
-     "source": "Tiarra Roberts visit report for Charlene Szunyog",
-     "office": false,
-     "note": "Murphy's #2 on the Nov 10 morning walk was marked a little loose in the consistency field; the sitter judged it not concerning and the narrative says nothing about it. This is the first loose stool recorded for Murphy - the Oct 20 loose stool was Macy's. He did go #2, which breaks the Nov 2 and Nov 3 run of no-#2 reports.",
-     "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 10",
-     "source": "Tiarra Roberts visit report for Charlene Szunyog",
-     "office": false,
-     "note": "On the Nov 10 walk there were workers parked on the side of the street and another dog being walked, and the sitter reports Murphy did not react to either. One good day, not a change to the standing reactivity note. Client was home for this visit and asked that the door not be locked.",
-     "quote": "Murphy did not react to anything"
     }
    ],
    "dormant": false
@@ -2354,6 +2344,16 @@
     {
      "cat": "behavior",
      "sev": "high",
+     "type": "standing",
+     "date": "Dec 2",
+     "source": "Client message, 8:42 AM",
+     "office": false,
+     "note": "Client's standing entry rule, given the morning after Xander's Dec 1 bolt attempt: the cats crowd the door, so block the gap with your foot and open slowly. She names Xander as the fast one.",
+     "quote": "the cats always try to run out so you have to have your foot there and open the door slowly"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
      "type": "recent",
      "date": "Dec 1",
      "source": "Tiarra Roberts left a message for Brandy Harkless.",
@@ -2370,6 +2370,16 @@
      "office": false,
      "note": "Pet Care Note rewritten this morning. The litter rule is reversed: the whole drawer-and-bag changing procedure has been deleted and replaced with leave the robot alone. This answers the sitter question from earlier today about whether to change the Litter-Robot drawer bag every visit - the answer is now no unless told otherwise. White litter bags are in the clear tote next to the robot and black trash bags are under the kitchen sink; litter and wet food cans go in the trash compactor / garage bin near the main entrance.",
      "quote": "Automated litter box in living room near patio door (leave alone unless directed otherwise)"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 2",
+     "source": "Important Notes update by Tiarra Roberts, 8:44 AM",
+     "office": false,
+     "note": "The two-plate feeding rule now says who gets which plate. The fish-and-shrimp plate is Xara's - the client says it is the only flavour she eats - and the other three cats split the other can. Xara picks at hers and the client expects Xander and Lenny to finish what she leaves. The only change from the previous Important Notes is the words FOR XARA on the fish-and-shrimp line.",
+     "quote": "1 can (fish & shrimp - blue can) place on ONE plate FOR XARA"
     },
     {
      "cat": "home",
@@ -2450,26 +2460,6 @@
      "office": false,
      "note": "The 10:19 AM Important Notes rewrite weakened the dry-feeder instruction. It previously told sitters to ensure both automatic feeders were topped off; it now only asks them to check levels, which does not say to fill them.",
      "quote": "2 automatic dry food feeders in living room, check levels"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 25",
-     "source": "Tiarra Roberts contact information update",
-     "office": false,
-     "note": "Standing: keep items in front of the kitchen cabinets - Jaxon, the black cat, slams them if moved.",
-     "quote": "Jaxon (black cat) will slam cabinets if items are moved"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 25",
-     "source": "Tiarra Roberts contact information update",
-     "office": false,
-     "note": "Standing: two plates by the couch - one can of fish and shrimp (blue can) on one, one can of any other flavour on the other. Paper plates near the dry food dispensers at opposite ends; check the two automatic dry feeders; refresh both water bowls.",
-     "quote": "1 can (any other flavor - NOT fish & shrimp) placed on another plate"
     }
    ],
    "dormant": false
@@ -3287,16 +3277,6 @@
      "office": false,
      "note": "Paw wash in the laundry room after coming back inside; the towel for paws hangs on the back of the laundry room door. Orange leash and harness are in the laundry room.",
      "quote": "Use paw wash in laundry room"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 10",
-     "source": "Tiarra Roberts visit report, Nov 10 11:22 AM",
-     "office": false,
-     "note": "Second report to confirm this home has an alarm, after Oct 27. The Nov 10 arrival routine as the sitter describes it: enter through the garage, shoes off in the garage, disarm the alarm, and arm it again on leaving. The code itself is in Time To Pet and is deliberately not recorded here.",
-     "quote": "I took my shoes off in the garage and disarmed the alarm."
     },
     {
      "cat": "home",
@@ -5632,16 +5612,6 @@
      "quote": ""
     },
     {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 10",
-     "source": "Dan Dantimo visit report, Nov 10 11:56 AM",
-     "office": true,
-     "note": "The Nov 10 late-morning report again makes no mention of Weezie/Louise's eye drops - not in the narrative and not in the report form, whose only field for her is whether she went #1. That is the fourth report in a row with no eye-drop record (Oct 20, Oct 23, Nov 9, Nov 10). Either the drops have stopped and the standing note is stale, or they are being missed. Note this visit was done by Dan Dantimo shadowing Elizabeth Sigler.",
-     "quote": ""
-    },
-    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -7140,49 +7110,9 @@
      "office": false,
      "note": "New client, first visit done. Josh Stone's Oct 11 meet-and-greet report answers only one question - that he photographed where things are kept - and ten photos are attached to that report in Time To Pet. Until Ollie's care details are written into her Pet Care Note, that report is the only guide to the house; open it before the first solo visit.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 11",
-     "source": "Pet Care Note written by Shannon Anderson, 4:26pm",
-     "office": false,
-     "note": "Backyard only - walk on the property, not off it. Leash and harness are on the mantle. Still learning his name.",
-     "quote": "Visit: Backyard Only (walk on property)"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 11",
-     "source": "Pet Care Note written by Shannon Anderson, 4:26pm",
-     "office": false,
-     "note": "Midday/afternoon feeding: small handful of dry Royal Canin Small Breed, food kept on the mantle.",
-     "quote": "Put a small handful of dry food in his bowl and put in his crate"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 10",
-     "source": "Visit report, Margaret Bill 1:39 PM",
-     "office": false,
-     "note": "Ollie would not eat from his bowl on this visit but did eat the same food off the floor. One visit only, so not treated as a standing feeding rule.",
-     "quote": "He wouldn't eat it from the bowl, but he ate it from the floor."
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 10",
-     "source": "Margaret Bill visit report, 1:39 PM Nov 10",
-     "office": false,
-     "note": "Ollie's stool on the Nov 10 early-afternoon visit was logged in the consistency field as a little loose, judged not concerning by the sitter. He went #1 in the back yard and #2 in the front. Same visit as the bowl-versus-floor feeding note already on file.",
-     "quote": ""
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Jennifer Wagar",
@@ -7576,69 +7506,9 @@
      "office": false,
      "note": "Merlin got over-excited while the group was being got ready and had a #1 indoors; the sitter removed her sweater and cleaned it up. Merlin was the only dog that did not go #2 on the walk.",
      "quote": "Merlin had a little too much excitement and had a #1 so we removed the sweater"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 10",
-     "source": "Client message 1:43 PM ET Nov 10",
-     "office": false,
-     "note": "Handling tip the client added for Thursday's visit: open Merlin's crate by the SIDE door and she will get herself out and back in, so nobody has to pick her up. The client says Merlin can be a little weird about being lifted. She framed it for Thursday specifically, not as a standing rule.",
-     "quote": "she'll jump out and in of her own accord"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 7",
-     "source": "client pet care notes for Merlin",
-     "office": false,
-     "note": "Merlin: use the black harness, leash does not matter, and do not pet her as soon as you walk in because she is an excited pee-er. Suzaiko uses the blue floral harness.",
-     "quote": "Do not pet as soon as you walk in; she is an excited pee'er."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 6",
-     "source": "Client updated Merlin's Pet Care Note in Time To Pet, Nov 6 8:52 PM",
-     "office": false,
-     "note": "Merlin (referred to as she): use the BLACK harness, any leash is fine. Do not pet her the moment you walk in - she is an excited pee'er. Feeding per the same note: half a cup of Freshpet twice a day, AM and PM, fed in her crate.",
-     "quote": "Use black harness, leash doesn't matter. Do not pet as soon as you walk in; she is an excited pee'er."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 6",
-     "source": "Client updated both Merlin's and Suzaiko's Pet Care Notes in Time To Pet, Nov 6 8:51-8:52 PM",
-     "office": false,
-     "note": "NEW tonight: one pump of fish oil now goes into every meal for Merlin and for Suzaiko - the fish oil is kept in the fridge. This is the only change the client made to either note; everything else in both notes is unchanged. The note does not say whether Ruri gets it, so assume not until confirmed.",
-     "quote": "also 1 pump of fish oil in each meal (in fridge)"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 6",
-     "source": "Client updated pet details - Suzaiko",
-     "office": false,
-     "note": "Suzaiko's care notes: blue floral harness, leash does not matter, fed in her crate.",
-     "quote": "USE BLUE FLORAL HARNESS, LEASH DOESN'T MATTER."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 6",
-     "source": "Client updated pet details - Suzaiko",
-     "office": false,
-     "note": "Feeding updated Nov 6: Suzaiko gets 1/2 cup Freshpet twice a day (AM and PM) plus 1 pump of fish oil in each meal, fish oil kept in the fridge. The fish oil is what is new.",
-     "quote": "ALSO 1 PUMP OF FISH OIL IN EACH MEAL (LOCATED IN FRIDGE)."
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Sean and Kat Berkowitz",
@@ -8586,16 +8456,6 @@
     },
     {
      "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 10",
-     "source": "Client message, Nov 10 1:43 PM",
-     "office": false,
-     "note": "For THURSDAY'S visit the client offers an alternative to lifting Merlin: open Merlin's crate using the side door and she will jump out and back in on her own. Client says Merlin can be a little odd about being picked up. Client scoped this to Thursday, so it is not filed as a standing rule.",
-     "quote": "for Thursday's visit, if you would prefer to open Merlin's crate using the side door, she'll jump out and in of her own accord"
-    },
-    {
-     "cat": "behavior",
      "sev": "low",
      "type": "standing",
      "date": "Nov 17",
@@ -8885,6 +8745,16 @@
      "office": true,
      "note": "Asking by private message whether anyone is available Dec 3-6: 2 walks on the 3rd, 3 on the 4th and 5th, 2 walks on the 6th. Not yet answered or booked as of this run.",
      "quote": "Do you have anyone available to watch my dog from December 3rd - December 6th?"
+    },
+    {
+     "cat": "schedule",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client private message, 8:10 AM",
+     "office": false,
+     "note": "Client checked that her visits for tomorrow, Dec 3, and this weekend are covered. She was answered in Time To Pet and replied Great! Thank you!! two minutes later, so this one is closed.",
+     "quote": "Are we all set for tomorrow and this weekend?"
     }
    ],
    "dormant": false
