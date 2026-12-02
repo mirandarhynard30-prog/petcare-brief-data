@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T19:20:09-05:00",
+ "generated": "2026-12-01T20:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2352,6 +2352,16 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 1",
+     "source": "Tiarra Roberts left a message for Brandy Harkless.",
+     "office": false,
+     "note": "On the 7:48 PM visit Xander tried to bolt out the door as the sitter came in; she picked him up and carried him inside. One sitter's single observation, not an established rule, but worth blocking the door on entry.",
+     "quote": "Xander made a break for it, but I quickly picked him up and entered the apartment, with him in tow"
+    },
+    {
      "cat": "home",
      "sev": "high",
      "type": "standing",
@@ -2370,6 +2380,26 @@
      "office": true,
      "note": "Important Notes rewritten again this morning. All litter instructions were removed - the automated litter box location and the Litter Robot tray-bag location are both gone, as is the line about placing paper plates near the dry feeders at opposite ends. The dry-feeder line now reads bedroom instead of living room, which matches what the client confirmed on Nov 30. Ambiguous: litter was still scooped on today's visit, so a box is clearly in use, but the notes no longer say where the box or the liner bags are. Office should put the litter location back.",
      "quote": "2 automatic dry food feeders in bedroom, check levels"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 1",
+     "source": "Tiarra Roberts updated contact information for Brandy Harkless.",
+     "office": false,
+     "note": "7:20 PM Important Notes update. The only change from the previous version is a new first line telling sitters to remove their shoes when entering; the trash compactor, AM/PM wet food plates, the two bedroom dry feeders and the two water bowls are all unchanged. Separate from the earlier Dec 1 rewrite that removed the litter instructions.",
+     "quote": "Remove shoes when entering"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 1",
+     "source": "Tiarra Roberts left a message for Brandy Harkless.",
+     "office": true,
+     "note": "The 7:48 PM sitter used the last of the paper towels and could not find more after checking the kitchen, bathroom, front closet and bedroom. The home is out of paper towels until someone restocks, so the office should ask the client.",
+     "quote": "I used the last paper towels cleaning up around where I put the wet food down, I could not find more"
     },
     {
      "cat": "home",
@@ -2440,36 +2470,6 @@
      "office": false,
      "note": "Standing: two plates by the couch - one can of fish and shrimp (blue can) on one, one can of any other flavour on the other. Paper plates near the dry food dispensers at opposite ends; check the two automatic dry feeders; refresh both water bowls.",
      "quote": "1 can (any other flavor - NOT fish & shrimp) placed on another plate"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 13",
-     "source": "Note rewrite 10:43am",
-     "office": false,
-     "note": "New supply location added this morning: the canned food and its plates are next to the couch. The earlier save dropped the line saying black trash bags are under the kitchen sink.",
-     "quote": "AM/PM Feeding - canned food/plates located next to couch"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 11",
-     "source": "Client message 11:39pm",
-     "office": false,
-     "note": "Owner says to plate all the cats' food up on the counter so the sitter is not hounded while serving, and warns Xander will jump up on the counter himself.",
-     "quote": "xander will get up on the counter i'm sure you know by now."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 7",
-     "source": "Client message 1:16pm",
-     "office": false,
-     "note": "Owner says Xander gets grumpy when hungry and will nibble at toes and socks. Watch feet around him, especially before meals.",
-     "quote": "Xander gets hangry and nimbles toes and socks sometimes lol"
     }
    ],
    "dormant": false
@@ -5541,6 +5541,16 @@
     "Louise/Weezy"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 1",
+     "source": "Christine Jenison has sent you a new private message.",
+     "office": true,
+     "note": "7:37 PM private message about her own service change request: she asks for the visit to be pushed to tomorrow night and would rather it land closer to 8:00 PM than later, even if that means moving it earlier. Needs the office to confirm a time.",
+     "quote": "If possible, we would like closer to 8:00 than later even if the visit needs to be earlier."
+    },
     {
      "cat": "behavior",
      "sev": "high",
