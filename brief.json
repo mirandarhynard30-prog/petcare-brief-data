@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T15:20:05-05:00",
+ "generated": "2026-12-02T16:20:11-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -39,6 +39,26 @@
      "office": false,
      "note": "For the length of the trip the bedroom stays shut and neither pet goes in - the client says Livvie hides in there to avoid her morning medication. She has left a note on the bedroom door asking maintenance to keep the pets out too.",
      "quote": "we are keeping my bedroom closed while Im gone so Livvie doesnt hide for her morning meds"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client message from Kelly Huntington",
+     "office": false,
+     "note": "Client left for NYC on Dec 2 and is away; visits continue while she is gone.",
+     "quote": "Good morning! Im headed to NYC!!"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 2",
+     "source": "Client message from Kelly Huntington",
+     "office": false,
+     "note": "Livvie's Gaba is now in a different bottle and the syringe has to be pushed hard to get into it.",
+     "quote": "I forgot to mention they put Livvies Gaba in a different bottle"
     },
     {
      "cat": "schedule",
@@ -108,26 +128,6 @@
      "office": false,
      "note": "Medication, per the current Important Notes: AM visit, Livvie only - one and a half Prednisolone tablets (a saved half pill may be in the pill cutter tray). Gabapentin is 0.4ml drawn in the syringe to the red line; the bottle is on the top shelf of the fridge and is shaken well first. These lines were unchanged by this update.",
      "quote": "Gabapentin - 0.4ml in syringe, to red line"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Oct 13",
-     "source": "Care note update",
-     "office": false,
-     "note": "AM only, Livvie: 1 1/2 Prednisolone tablet, check pill cutter tray for a saved half pill. Gabapentin 0.4ml to the red line, bottle top shelf of fridge, shake well.",
-     "quote": "AM: Livvie only - 1 1/2 Prednisolone tablet (check pill cutter tray for saved half pill)"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Sep 28",
-     "source": "Tiarra Roberts updated contact information for Kelly Huntington (Pet Care Note), 10:32am",
-     "office": true,
-     "note": "Livvie's AM Pet Care Note was edited this morning and the Appetite Stimulant line was REMOVED. The previous version read: wear gloves, rub ointment on the ear, alternate ear each day. The note now lists only Prednisolone and Gabapentin. The email does not say whether the vet discontinued it or whether the line was dropped by accident - office should confirm before the next AM visit.",
-     "quote": "Appetite Stimulant -wear gloves, rub ointment on the ear, alternate ear each day"
     }
    ],
    "dormant": false
@@ -660,6 +660,16 @@
      "quote": "I entered through the garage door, garage door is fully closed before leaving"
     },
     {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client message from Terry M",
+     "office": false,
+     "note": "Client is having the backyard camera charged so that setting the alarm should work on the next visit. Nothing needed from the sitter.",
+     "quote": "No worries about the alarm I’ll have Terry charge the backyard camera"
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -668,16 +678,6 @@
      "office": false,
      "note": "Rex's stool was a little loose but not concerning on Nov 24. CJ's was firm and healthy.",
      "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "schedule",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Wendy Marquard visit report, Tue midday",
-     "office": true,
-     "note": "Wendy signed off expecting to see Rex and CJ next week, which implies no visits for this client over the Thanksgiving week. This is the sitter's own remark, not a client request or a confirmed schedule change - worth confirming against the schedule.",
-     "quote": "Have a great Thanksgiving and I will see these cuties next week"
     }
    ],
    "dormant": false
@@ -1583,6 +1583,16 @@
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
+     "date": "Dec 2",
+     "source": "Pet Care Note update by Tiarra Roberts",
+     "office": false,
+     "note": "Hand the leash off inside the garage so the second dog cannot run out.",
+     "quote": "Leash hand-off in garage, to prevent other pup from running out"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
      "date": "Oct 13",
      "source": "Care note update",
      "office": false,
@@ -1618,6 +1628,26 @@
      "office": false,
      "note": "Access Instructions were expanded today. Alongside the existing rule to park in the driveway turn-around and not block the garage, they now record where the leashes are kept: behind the garage entry door. The same entry also contains a garage code, which is deliberately NOT recorded here - it stays in Time To Pet.",
      "quote": "Leashes behind garage entry door"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 2",
+     "source": "Pet Care Note update by Tiarra Roberts",
+     "office": false,
+     "note": "Two dogs live here and only one is walked at a time.",
+     "quote": "2 dogs in home, walked only one at a time"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 2",
+     "source": "Pet Care Note update by Tiarra Roberts",
+     "office": false,
+     "note": "Client wants an ETA message when the sitter is on the way.",
+     "quote": "Send ETA when headed over"
     },
     {
      "cat": "home",
@@ -1668,36 +1698,6 @@
      "office": false,
      "note": "Dec 2 morning walk with Nova: the stool consistency field was answered a little loose but not concerning. Nova otherwise did well, went #1 and #2, and stayed calm passing other dogs. Separate from the Nov 24 loose-stool note, which was Astra.",
      "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Grace Keeler visit report",
-     "office": false,
-     "note": "On the Dec 2 walk through the Spyglass Hill development Nova stayed calm passing other dogs and got excited at a squirrel. One observation from a first walk, not an established rule.",
-     "quote": "She was such a good pup and stayed nice and calm when we crossed paths with some other dogs."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Client message, Nov 23 9:45 AM",
-     "office": false,
-     "note": "Client reports Astra was very excited this morning and she had to chase her around to get the lead on. Expect an excitable greeting at leash time.",
-     "quote": "She got super excited this morning and i had to chase her"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "client message",
-     "office": false,
-     "note": "Jessica wrote that the dog got excited and had to be chased down before the lead could go on. She does not name which pup; the visit that morning was for Astra, so allow extra time at leash-up.",
-     "quote": "She got super excited this morning and i had to chase her around to put her lead on."
     }
    ],
    "dormant": false
@@ -2398,7 +2398,8 @@
     "Xander",
     "Xara",
     "Jaxon",
-    "Lennyx"
+    "Lennyx",
+    "Lenny"
    ],
    "items": [
     {
@@ -2410,6 +2411,16 @@
      "office": false,
      "note": "Client's standing entry rule, given the morning after Xander's Dec 1 bolt attempt: the cats crowd the door, so block the gap with your foot and open slowly. She names Xander as the fast one.",
      "quote": "the cats always try to run out so you have to have your foot there and open the door slowly"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 2",
+     "source": "Client message from Brandy Harkless",
+     "office": false,
+     "note": "The fish and shrimp plate is Xara's every time - it is the only flavor she will eat. The other three cats split the other flavor. Xara picks at hers and Xander and Lenny finish what she leaves.",
+     "quote": "the fish and shrimp plate is supposed to go to xara every time"
     },
     {
      "cat": "behavior",
@@ -2440,6 +2451,16 @@
      "office": false,
      "note": "The two-plate feeding rule now says who gets which plate. The fish-and-shrimp plate is Xara's - the client says it is the only flavour she eats - and the other three cats split the other can. Xara picks at hers and the client expects Xander and Lenny to finish what she leaves. The only change from the previous Important Notes is the words FOR XARA on the fish-and-shrimp line.",
      "quote": "1 can (fish & shrimp - blue can) place on ONE plate FOR XARA"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client message from Brandy Harkless",
+     "office": false,
+     "note": "Client says the home has run out of paper towels.",
+     "quote": "sorry there are no more paper towels"
     },
     {
      "cat": "home",
@@ -2500,26 +2521,6 @@
      "office": false,
      "note": "Litter Robot is out of service while a new liner is on the way; a large manual litter box in the living room is in use instead.",
      "quote": "i have the litter robot put up waiting for a new liner to be delivered."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Client message, Nov 28 8:49 AM",
-     "office": true,
-     "note": "Client asked for Monday to Wednesday next week at short notice. She could not submit at first because she did not know her cats' breeds, then said at 8:59 AM that it worked. Office to confirm the dates are covered.",
-     "quote": "i need monday thru wednesday this coming week sorry for the last min."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 25",
-     "source": "Tiarra Roberts updated contact information for Brandy Harkless",
-     "office": false,
-     "note": "The 10:19 AM Important Notes rewrite weakened the dry-feeder instruction. It previously told sitters to ensure both automatic feeders were topped off; it now only asks them to check levels, which does not say to fill them.",
-     "quote": "2 automatic dry food feeders in living room, check levels"
     }
    ],
    "dormant": false
@@ -3589,6 +3590,16 @@
      "quote": "Please move Muffy’s walk to Monday or Tuesday if possible."
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Visit report from Dan Dantimo",
+     "office": false,
+     "note": "An unfriendly dog was out on the street the sitter first picked, so he turned around and walked a different street instead.",
+     "quote": "we came across an unfriendly dog so we turned around to go down another street"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -3657,16 +3668,6 @@
      "office": false,
      "note": "Client states Muffy is still on prescription food and so cannot have table food. Raised in the context of Thanksgiving, but she describes it as an ongoing restriction. No dose or brand given and none should be assumed - follow Time To Pet.",
      "quote": "Poor Muffy is still on prescription food so she won’t be able to get table food on T-Day"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "Muffy was so excited for her walk that it took two people to get the leash and harness on. Dan reports she was excitable but tame and listens well once she settles.",
-     "quote": "She listens well when she's not overly excited."
     }
    ],
    "dormant": false
