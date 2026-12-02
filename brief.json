@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T16:20:11-05:00",
+ "generated": "2026-12-02T17:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2423,6 +2423,16 @@
      "quote": "the fish and shrimp plate is supposed to go to xara every time"
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 2",
+     "source": "Client message, 4:23 PM",
+     "office": false,
+     "note": "Feeding correction from the client this evening: the SECOND flavor must be divided across THREE plates for the other three cats. She says that for this whole trip it was split between only two plates. Xara's own fish-and-shrimp plate is separate and unchanged.",
+     "quote": "the second flavor needs divided by three to the other cats please"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
@@ -2463,6 +2473,26 @@
      "quote": "sorry there are no more paper towels"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client message, 4:21 PM",
+     "office": false,
+     "note": "What prompted the correction: the client checked this morning's visit and saw only two plates put down instead of three.",
+     "quote": "the other flavor is supposed to be divided into three plates. i only see two plates from this morning"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Tiarra Roberts message to client, 4:24 PM",
+     "office": false,
+     "note": "Sitter Tiarra acknowledged the plate error the same evening and said she will divide the other flavor onto three plates from now on. The client replied that it has always been done that way and something went different this time.",
+     "quote": "from now on I will divide the other flavor onto 3 plates. That was my mistake"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -2491,36 +2521,6 @@
      "office": true,
      "note": "The 7:48 PM sitter used the last of the paper towels and could not find more after checking the kitchen, bathroom, front closet and bedroom. The home is out of paper towels until someone restocks, so the office should ask the client.",
      "quote": "I used the last paper towels cleaning up around where I put the wet food down, I could not find more"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Client message",
-     "office": false,
-     "note": "Client confirmed the dry food dispensers were moved into the bedroom because maintenance was coming. Tiarra had to hunt for them on the Nov 30 evening visit; levels were good once found. Client did not say whether they will move back.",
-     "quote": "the feeders got moved into the bedroom from maintenance coming"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 30",
-     "source": "Client message",
-     "office": false,
-     "note": "Bedroom light: pull the SHORTER chain to switch it on. Client volunteered this when explaining the feeders are now in the bedroom.",
-     "quote": "the bedroom light you’ll have to pull the shorter chain to turn it on"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 29",
-     "source": "Client message via Time To Pet",
-     "office": false,
-     "note": "Litter Robot is out of service while a new liner is on the way; a large manual litter box in the living room is in use instead.",
-     "quote": "i have the litter robot put up waiting for a new liner to be delivered."
     }
    ],
    "dormant": false
