@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:20:08-05:00",
+ "generated": "2026-12-02T18:20:10-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1780,7 +1780,8 @@
    "url": "https://www.timetopet.com/dashboard/client/th3gltTsS3FF",
    "pets": [
     "Buttercup",
-    "Simba"
+    "Simba",
+    "Misty"
    ],
    "items": [
     {
@@ -1854,6 +1855,26 @@
      "quote": "Would like to watch how you give the cat insulin."
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client message, 5:40 PM",
+     "office": false,
+     "note": "Entry approach the client asked for this evening: come in and call the cats softly by name rather than going looking for them. She sent this a minute after saying she had shut the bedroom doors.",
+     "quote": "So just come in & maybe softly call their names."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client message, 5:39 PM",
+     "office": false,
+     "note": "Client shut the bedroom doors, so the cats should be in the family room rather than scattered through the house. Her wording is past tense and does not make clear whether she is home now or was describing how she left things; access details she gave in the same message are deliberately not recorded here and remain in Time To Pet.",
+     "quote": "I closed bedroom doors. They were here in the family room with me."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -1872,6 +1893,16 @@
      "office": true,
      "note": "In a follow-up message the client asked whether the rise is normal, noting he had been as low as 96 at one point. She is waiting on a reply from the office; this is a vet question, not one for a sitter to answer.",
      "quote": "He was doing so good even at one time 96."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client message, 5:41 PM",
+     "office": false,
+     "note": "Client says two of the cats were after a brushing. She does not say it is required, so treat it as a nice-to-do if there is time.",
+     "quote": "Misty & Buttercup were looking to be brushed."
     }
    ],
    "dormant": false
