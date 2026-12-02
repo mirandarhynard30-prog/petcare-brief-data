@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T12:20:06-05:00",
+ "generated": "2026-12-02T13:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -160,6 +160,16 @@
      "office": false,
      "note": "Client says Nova has started pain management for arthritis. Volunteered in reply to the sitter remarking she was surprised Nova had a few seconds of zoomies in the yard that day, so Terri is offering it as the likely explanation. Neither the drug nor the dosing schedule is named, and nothing is asked of the sitter. Arthritis is new information in the brief and may also explain Nova's repeated reluctance to go outside.",
      "quote": "She started pain management for arthritis (another thing for her 😭) so that might be why."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Elizabeth Cuffari visit report, 12:38 PM",
+     "office": false,
+     "note": "Elizabeth C's first solo visit with Nova. Nova ran down to the basement when she arrived, came back up when called, then went to lie down in the bedroom. Elizabeth petted and reassured her, then took her out through the other bedroom door and gave treats as soon as she went potty; after they came in Nova eventually sat on the couch with her. Still shy but warming - patience, calling her by name and treats right after potty are what worked.",
+     "quote": "I think she’s slowly becoming a little more comfortable with me."
     },
     {
      "cat": "health",
@@ -768,6 +778,16 @@
      "office": true,
      "note": "Client cancelled TODAY'S (Wed Nov 11) dog walk by private message at 4:30 AM ET, signed Carol. No reason given, no end date, and nothing about when service resumes. Unanswered as of this run - this is the fifth cancellation in this thread since Oct 23. Needs the visit pulled off today's schedule.",
      "quote": "Miranda, I am sorry, but we need to cancel dog walker again today!!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Client message, 12:39 PM",
+     "office": true,
+     "note": "Carol thanked Margaret at 12:39 PM, which indicates her Nov 30 request for 11:00-11:30 visits for the rest of this week has now been answered by someone. Her message says nothing about times, so what was actually agreed is not confirmed in writing - worth the office closing the loop so the time is on record.",
+     "quote": "Thank you so much Margaret!!!"
     },
     {
      "cat": "schedule",
@@ -1578,6 +1598,16 @@
      "office": false,
      "note": "Client spells out the difference between the two dogs if one gets loose: Nova comes back when called, Astra bolts. She says the dogs have halo collars for this but they were on charge the last time Astra got out. She agrees to a garage hand-off going forward, so sitters should take and return the dogs through the garage rather than the front door.",
      "quote": "nova comes straight back when called, but astra will bolt"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 2",
+     "source": "Tiarra Roberts updated Address - Access Instructions, 12:26 PM",
+     "office": false,
+     "note": "Access Instructions were expanded today. Alongside the existing rule to park in the driveway turn-around and not block the garage, they now record where the leashes are kept: behind the garage entry door. The same entry also contains a garage code, which is deliberately NOT recorded here - it stays in Time To Pet.",
+     "quote": "Leashes behind garage entry door"
     },
     {
      "cat": "home",
@@ -8996,6 +9026,16 @@
     "Chupa"
    ],
    "items": [
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Elizabeth Sigler visit report, 12:38 PM",
+     "office": false,
+     "note": "How access was handled on today's visit, per the report form: the sitter collected the client's key from the apartment front desk and returned it to the desk when leaving. Recorded from one visit, so treat it as how it was done today rather than a confirmed standing rule.",
+     "quote": "Apartment: I got the client's key from the front desk and return it back to them"
+    },
     {
      "cat": "home",
      "sev": "medium",
