@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:20:05-05:00",
+ "generated": "2026-12-02T11:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1618,6 +1618,16 @@
      "office": true,
      "note": "The 4:28 PM rewrite deleted the whole Walk Instructions section, the only line saying where to walk and that one dog goes per visit. Garage leash hand-off, the two-dogs-one-at-a-time line and the harness colours survive. The brief still carries the Spyglass Hill route from Aug 26.",
      "quote": "Walk Astra or Nova each visit, towards the Spyglass Hill housing development"
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Grace Keeler visit report",
+     "office": false,
+     "note": "Dec 2 morning walk with Nova: the stool consistency field was answered a little loose but not concerning. Nova otherwise did well, went #1 and #2, and stayed calm passing other dogs. Separate from the Nov 24 loose-stool note, which was Astra.",
+     "quote": "It was a little loose but not concerning"
     },
     {
      "cat": "behavior",
