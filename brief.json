@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:20:06-05:00",
+ "generated": "2026-12-02T14:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -628,6 +628,16 @@
      "office": true,
      "note": "Standing arrangement the client is proposing: she is approved to work from home one day a week and is trying to make it Wednesday, but it may change and she may have to go in some weeks. She asks that the recurring schedule be left as is and says she will tell the office every Monday whether that Wednesday is remote. She asks directly whether this is acceptable - needs an answer from the office. This supersedes the Oct 13 one-off Friday cancellation pattern.",
      "quote": "So let’s keep the schedule as is and l will ensure I communicate to you every Monday. Is this ok?"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "client message (signed Toni)",
+     "office": false,
+     "note": "Following an alarm issue on a visit, the client says Terry will charge the backyard camera so the alarm should be fine the next time a sitter sets it.",
+     "quote": "I’ll have Terry charge the backyard camera so it should be good for next time you set the alarm."
     },
     {
      "cat": "schedule",
@@ -2272,6 +2282,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 2",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "A new puppy has appeared on the first cul-de-sac. Ripley has worked out it is there and now stops at that property line and whines.",
+     "quote": "she basically stops right near their property line and starts whining"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Nov 30",
      "source": "Monica Hopewell visit report, Nov 30 1:51 PM",
      "office": false,
@@ -2327,16 +2347,6 @@
      "office": false,
      "note": "A heavy package of copy paper was sitting at the front door today. The sitter brought it inside and left it just inside the front door rather than carrying it through to the office.",
      "quote": "I brought in the copy paper through the front door, leaving it inside, next to the front door"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 27",
-     "source": "Tiarra Roberts visit report, Nov 27 6:13 PM",
-     "office": false,
-     "note": "Nov 27 evening visit, for the put-away routine a sitter would otherwise have to guess at: Ripley's dinner is three ingredients mixed together, and afterwards the Nutra Complete and the Farmer's Dog go back in the fridge while the scoop and ziplok bag go back into the lidded pantry container. She ate the whole bowl. Walk was down to the cul-de-sac, #1 twice, back quickly. Entry through the garage, garage door fully closed on leaving.",
-     "quote": "I put the Nutra Complete and Farmer's Dog back into the fridge."
     }
    ],
    "dormant": false
@@ -3647,6 +3657,16 @@
      "office": false,
      "note": "Client states Muffy is still on prescription food and so cannot have table food. Raised in the context of Thanksgiving, but she describes it as an ongoing restriction. No dose or brand given and none should be assumed - follow Time To Pet.",
      "quote": "Poor Muffy is still on prescription food so she won’t be able to get table food on T-Day"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Dan Dantimo visit report",
+     "office": false,
+     "note": "Muffy was so excited for her walk that it took two people to get the leash and harness on. Dan reports she was excitable but tame and listens well once she settles.",
+     "quote": "She listens well when she's not overly excited."
     }
    ],
    "dormant": false
