@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T19:20:07-05:00",
+ "generated": "2026-12-02T20:20:10-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2524,6 +2524,16 @@
      "quote": "from now on I will divide the other flavor onto 3 plates. That was my mistake"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Sitter Tiarra Roberts visit report, Dec 2 7:20 PM",
+     "office": false,
+     "note": "At the Dec 2 evening visit, with the corrected feeding in place, the sitter had to move Xander off Xara's fish-and-shrimp plate three separate times. One visit only, so not yet a standing rule, but expect Xander to go for that plate and plan to stand over it.",
+     "quote": "I moved Xander away from the fish and shrimp plate, three times!"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -2542,16 +2552,6 @@
      "office": false,
      "note": "7:20 PM Important Notes update. The only change from the previous version is a new first line telling sitters to remove their shoes when entering; the trash compactor, AM/PM wet food plates, the two bedroom dry feeders and the two water bowls are all unchanged. Separate from the earlier Dec 1 rewrite that removed the litter instructions.",
      "quote": "Remove shoes when entering"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 1",
-     "source": "Tiarra Roberts left a message for Brandy Harkless.",
-     "office": true,
-     "note": "The 7:48 PM sitter used the last of the paper towels and could not find more after checking the kitchen, bathroom, front closet and bedroom. The home is out of paper towels until someone restocks, so the office should ask the client.",
-     "quote": "I used the last paper towels cleaning up around where I put the wet food down, I could not find more"
     }
    ],
    "dormant": false
@@ -2770,6 +2770,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 2",
+     "source": "Client private message, Dec 2 7:52 PM",
+     "office": true,
+     "note": "Client asks by private message this evening to stop ALL dog walking appointments, because of a family medical emergency. She says she will be in touch about whether it is a permanent end or a pause in service. She does not give a resume date. Needs the office to take Bella's upcoming visits off the schedule and reply to her.",
+     "quote": "I need to stop all dog walking appts. I will be in touch if it is permanent end or a pause is service."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Nov 21",
      "source": "Client private message 10:44 AM",
      "office": true,
@@ -2875,16 +2885,6 @@
      "office": false,
      "note": "Client was home for the Nov 14 morning visit and asked that the door not be locked, so the sitter did not go in or check the home. This is the third visit on record with the same arrangement (Oct 24 and Nov 7 are already in the brief); the client has not stated it as a standing rule.",
      "quote": "Client was home during visit/ Client asked not to lock door"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Kathy Pastor visit report, Nov 28 10:23 AM",
-     "office": false,
-     "note": "Nov 28 morning walk with sitter Kathy Pastor: Bella ate some grass on the walk and went #2 twice, with consistency recorded as firm and healthy. The sitter did not raise it as a concern, so this is one observation and not a pattern.",
-     "quote": "She ate some grass"
     }
    ],
    "dormant": false
