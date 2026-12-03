@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T14:20:08-05:00",
+ "generated": "2026-12-03T18:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -683,6 +683,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 3",
+     "source": "Angela Jozsa private message, Dec 3 6:00 PM",
+     "office": true,
+     "note": "Client (signs as Carol) cancelled TOMORROW'S dog walk - Thu Dec 4 - by private message at 6:00 PM. She gives no reason and no end date, so as written only Dec 4 is affected. Still unread in the notification mailbox at 6:08 PM, so the cancellation may not yet be off the schedule.",
+     "quote": "I am going to need to cancel tomorrow for dog walker!!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Nov 30",
      "source": "Client message",
      "office": true,
@@ -788,16 +798,6 @@
      "office": false,
      "note": "Lucy is in a pen with a gate. She waited quietly for Margaret Bill and started for the gate when she came over, and after the walk she went back into her pen and ate the kibble she was given there. She did not drink any water on this visit. One visit only.",
      "quote": "she went into her pen and ate the kibble that I gave her."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 30",
-     "source": "Angela Jozsa private message, Nov 30 6:41 PM ET",
-     "office": true,
-     "note": "Carol clarifies her own 11:00/11:30 request: she asked back in October for a slightly earlier time, and says every walker since has in fact been coming between 11:00 and 11:30, so that window is already the established pattern and works better for Lucy going forward. She also walks back the complaint about today - Nov 30 was the first day Margaret arrived that late, she raised it with her in the moment, and she says it was no big deal and has not been a problem recently. The office still has not given her an actual yes on the rest of this week, but this message makes it a confirmation of an existing time rather than a new demand.",
-     "quote": "It was just today but going forward it does work better for Lucy."
     }
    ],
    "dormant": false
