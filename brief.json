@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T12:20:06-05:00",
+ "generated": "2026-12-03T13:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3151,6 +3151,16 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 3",
+     "source": "Julie Smith visit report 1:02 PM",
+     "office": false,
+     "note": "On the Dec 3 walk Holly fixed on a man walking towards them and would not move on; the sitter had to work to distract her and keep going. Holly was fine with two women who passed earlier on the same walk. One observation on one walk, not a standing rule.",
+     "quote": "She stood her ground staring, and I had to do all I could to distract her and keep going."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -3169,16 +3179,6 @@
      "office": false,
      "note": "Replying to sitter Shannon Anderson's message that she would arrive around 12:15 for Holly today, the client says she may be out running errands and that Holly will be ready to go. This qualifies the standing note that the client is home for a leash hand-off at the front door - on today's visit she may not be in. Shannon answered 'No problem' at 11:30 AM. The client does not say how the sitter gets in or whether Holly will be waiting inside or in the backyard.",
      "quote": "Ok, I might be out running around. She will be ready to go."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 29",
-     "source": "Shannon Anderson visit report, Nov 29 12:40 PM",
-     "office": true,
-     "note": "The Nov 29 12:15 visit went ahead with the client out. Shannon reports she let herself in without the client present, walked Holly and found no accidents; stool firm and healthy. The standing note has the client home for a leash hand-off at the front door, so the access arrangement for days she is out needs confirming with her. The report's narrative and its structured entry name different points of entry, so which one was used is unclear.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -7307,6 +7307,16 @@
     {
      "cat": "behavior",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 3",
+     "source": "Chrissy George visit report 12:10 PM",
+     "office": false,
+     "note": "On the Dec 3 midday walk Bruno barked at a man walking his dogs well away from them and the sitter had to correct him. Suka walked fine. Consistent with the existing anti-bark collar and delivery-chasing notes, but this is a fresh observation about a trigger at a distance.",
+     "quote": "there was someone walking their dogs. They were way away from us, but Bruno barked at him, so i had to tone him."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
      "type": "standing",
      "date": "Nov 28",
      "source": "Client message, Nov 28 8:24 AM",
@@ -7353,16 +7363,6 @@
      "office": false,
      "note": "Bruno now has a new winter coat - client bought a medium this year, saying small was too small and medium a little big. He also has a couple of different kinds of boots for snow; client says once it starts to snow he gets cold and does not want to walk. She sent a short video in Time To Pet showing how she puts the coat on him. The message does not say at what temperature to use the coat or the boots.",
      "quote": "we got Bruno a new coat because he gets so cold when the weather changes"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 27",
-     "source": "Client message (Jennifer Wagar)",
-     "office": false,
-     "note": "Bruno gets very cold when weather changes; has a new winter coat (medium this year) and boots - once it snows he gets cold and does not want to walk. Client will send a video of how to put the coat on.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -7850,6 +7850,16 @@
      "office": true,
      "note": "Asked for a visit tomorrow (Dec 4) on short notice because her schedule shifted. She submitted the request in Time To Pet and wants to know if it can be accommodated, otherwise she will ask a friend or neighbor. Needs an answer from the office today.",
      "quote": "I just submitted a request for a visit tomorrow. Sorry for the short notice, just got word that my schedule shifted."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 3",
+     "source": "Client message 12:29 PM",
+     "office": false,
+     "note": "Replying to Robin Lewis's report, the client says Brutus has a hard time on the days she is in the office and thinks that is why he was running up to the bedrooms. She adds that the kids are off school soon for winter break but that it is still worth noting. This is the client's own interpretation, not a vet opinion.",
+     "quote": "I suspect he’s having a hard time on these days I’m in the office."
     },
     {
      "cat": "behavior",
