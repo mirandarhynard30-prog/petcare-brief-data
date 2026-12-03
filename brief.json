@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T05:20:05-05:00",
+ "generated": "2026-12-03T06:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -780,6 +780,16 @@
      "quote": "Thank you so much Margaret!!!"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Margaret Bill visit report, Dec 2 11:35 AM",
+     "office": false,
+     "note": "Lucy is in a pen with a gate. She waited quietly for Margaret Bill and started for the gate when she came over, and after the walk she went back into her pen and ate the kibble she was given there. She did not drink any water on this visit. One visit only.",
+     "quote": "she went into her pen and ate the kibble that I gave her."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "standing",
@@ -911,6 +921,16 @@
      "office": true,
      "note": "Afternoon walk: Chloe went #1 but again no #2. This is the second Nov 13 walk in a row with no #2, after the morning walk already logged. 42 degrees, usual route, no accidents in the home. Chloe was asleep in the office on arrival and the client was home during the visit.",
      "quote": "Chloe went number one but no number two."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Harvett Ellington visit report, Dec 2 2:42 PM",
+     "office": false,
+     "note": "On the Dec 2 afternoon visit the client was home and asked that the door not be locked, so that applies to that visit rather than generally. The same report has the bowls cleaned out with fresh water added, and the trash or recycling bins handled.",
+     "quote": "Client was home during visit/ Client asked not to lock door"
     }
    ],
    "dormant": false
@@ -5587,6 +5607,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 2",
+     "source": "Elizabeth Cuffari visit report, Dec 2 8:29 PM",
+     "office": true,
+     "note": "OFFICE: Elizabeth Cuffari filed a visit report for Louise and Frank at 8:29 PM on Dec 2 - the next night, at close to the 8:00 PM the client asked for in her Dec 1 private messages. So her request to push the visit back looks to have been actioned. Nothing in the mail shows the office confirming the new time back to her, so the confirmation may still be owed.",
+     "quote": "I arrived this evening to visit Louise and Frank."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 1",
      "source": "Christine Jenison has sent you a new private message.",
      "office": true,
@@ -7136,6 +7166,26 @@
     {
      "cat": "behavior",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 1",
+     "source": "Margaret Bill visit report, Dec 1 10:42 AM",
+     "office": false,
+     "note": "Ollie was in his crate when Margaret Bill arrived and came out for the visit; he cooperated with the harness going on. His outside time was in the back yard rather than a street walk. Recorded from this one visit - the client has not stated it as the routine.",
+     "quote": "Ollie cooperated with me putting his harness on and taking him outside."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 1",
+     "source": "Chrissy George visit report, Dec 1 12:52 PM",
+     "office": false,
+     "note": "On the Dec 1 afternoon visit Chrissy George brought in the client's mail and left it on the mantle. One visit only - not stated by the client as a standing task.",
+     "quote": "I got your mail and put it on the mantle."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
      "type": "standing",
      "date": "Oct 28",
      "source": "Client message 8:24 AM Oct 28",
@@ -7172,9 +7222,19 @@
      "office": false,
      "note": "New client, first visit done. Josh Stone's Oct 11 meet-and-greet report answers only one question - that he photographed where things are kept - and ten photos are attached to that report in Time To Pet. Until Ollie's care details are written into her Pet Care Note, that report is the only guide to the house; open it before the first solo visit.",
      "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 1",
+     "source": "Margaret Bill visit report, Dec 1 10:42 AM",
+     "office": false,
+     "note": "What drew Ollie's attention in the back yard on this visit: the barking dog next door and the chickens next door. Margaret Bill also steered him away from the area around the wheelbarrow; the report does not say why.",
+     "quote": "I didn't want to keep him over in that area."
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Jennifer Wagar",
@@ -7781,6 +7841,16 @@
     "Brutus"
    ],
    "items": [
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 1",
+     "source": "Robin Lewis visit report, Dec 1 12:42 PM",
+     "office": false,
+     "note": "How Robin Lewis ran the Dec 1 visit with Brutus: out for #1, back in to change his water and let him eat, out again for #2, then play and chewing on his bone, and a kong before he went back in the crate. Recorded from this one visit - the client has not stated it as the routine.",
+     "quote": "Gave him his kong and back in the cage"
+    },
     {
      "cat": "schedule",
      "sev": "medium",
