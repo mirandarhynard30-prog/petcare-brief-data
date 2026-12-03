@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T13:20:06-05:00",
+ "generated": "2026-12-03T14:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8886,7 +8886,9 @@
   {
    "name": "Jessica Tinker",
    "url": "https://www.timetopet.com/dashboard/client/td729nBUNATD",
-   "pets": [],
+   "pets": [
+    "Huck"
+   ],
    "items": [
     {
      "cat": "schedule",
@@ -8897,6 +8899,26 @@
      "office": true,
      "note": "Asking by private message whether anyone is available Dec 3-6: 2 walks on the 3rd, 3 on the 4th and 5th, 2 walks on the 6th. Not yet answered or booked as of this run.",
      "quote": "Do you have anyone available to watch my dog from December 3rd - December 6th?"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 3",
+     "source": "Client message 1:34 PM",
+     "office": false,
+     "note": "Client instruction for Huck: take his diaper off before the walk and leave it on top of the trash. She says it does not need to be put back on when leaving.",
+     "quote": "please take his diaper off before the walk and leave it on top of the trash"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 3",
+     "source": "Client message 1:38 PM",
+     "office": false,
+     "note": "Follow-up clarification from the client the same afternoon, confirming the diaper can be left off entirely rather than re-fitted after the walk.",
+     "quote": "No, you can just leave it off entirely. It’s okay"
     },
     {
      "cat": "schedule",
