@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:20:06-05:00",
+ "generated": "2026-12-03T09:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7841,6 +7841,16 @@
     "Brutus"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 3",
+     "source": "Tracy Martin private message",
+     "office": true,
+     "note": "Asked for a visit tomorrow (Dec 4) on short notice because her schedule shifted. She submitted the request in Time To Pet and wants to know if it can be accommodated, otherwise she will ask a friend or neighbor. Needs an answer from the office today.",
+     "quote": "I just submitted a request for a visit tomorrow. Sorry for the short notice, just got word that my schedule shifted."
+    },
     {
      "cat": "behavior",
      "sev": "medium",
