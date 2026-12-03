@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T22:20:05-05:00",
+ "generated": "2026-12-03T05:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -210,16 +210,6 @@
      "office": false,
      "note": "Client left a bowl of hard food on the counter for Nova (written \"Noves\") and asked that it be moved to her placemat on the floor before the sitter leaves.",
      "quote": "Before you leave, can you put it on her placemat on the floor?"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 11",
-     "source": "Elizabeth Cuffari visit report, Nov 11 (with Shannon Anderson shadowing)",
-     "office": false,
-     "note": "Nova was still shy with Elizabeth C on this afternoon visit but better than her previous one; the report's form answer recorded the pet as anxious. Treats were used. Two sitters were present because Shannon was shadowing.",
-     "quote": "She was still pretty shy but seemed better this time."
     },
     {
      "cat": "behavior",
@@ -661,16 +651,6 @@
     },
     {
      "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 11",
-     "source": "Wendy Marquard visit report, 12:25 PM",
-     "office": false,
-     "note": "This home has a house alarm: the report's alarm question was answered Yes, meaning the sitter set it before leaving. Entry and exit are through the garage door, closed fully on the way out. Taken from the form fields of one report - no code or key detail is recorded here and none should be, it stays in Time To Pet.",
-     "quote": "I entered through the garage door, garage door is fully closed before leaving"
-    },
-    {
-     "cat": "home",
      "sev": "low",
      "type": "recent",
      "date": "Dec 2",
@@ -788,16 +768,6 @@
      "office": true,
      "note": "Sitter arrived to find Lucy's gate standing open and Lucy loose in the yard, running up to greet her. Worth checking the gate on arrival and flagging to the client. Note the client is addressed as 'Carol' by sitters and signs her messages that way, although the account name is Angela Jozsa.",
      "quote": "Lucy's gate was open, and she came running."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 11",
-     "source": "Client private message 4:30 AM ET Nov 11",
-     "office": true,
-     "note": "Client cancelled TODAY'S (Wed Nov 11) dog walk by private message at 4:30 AM ET, signed Carol. No reason given, no end date, and nothing about when service resumes. Unanswered as of this run - this is the fifth cancellation in this thread since Oct 23. Needs the visit pulled off today's schedule.",
-     "quote": "Miranda, I am sorry, but we need to cancel dog walker again today!!"
     },
     {
      "cat": "schedule",
@@ -941,16 +911,6 @@
      "office": true,
      "note": "Afternoon walk: Chloe went #1 but again no #2. This is the second Nov 13 walk in a row with no #2, after the morning walk already logged. 42 degrees, usual route, no accidents in the home. Chloe was asleep in the office on arrival and the client was home during the visit.",
      "quote": "Chloe went number one but no number two."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 11",
-     "source": "Alex Miller visit report, Nov 11 10:31 AM ET",
-     "office": true,
-     "note": "Alex Miller's Nov 11 mid-morning report flags a possible limp: Chloe's back left leg appeared to be used less, as if she was putting less pressure on it. The sitter asks whether whoever comes in the afternoon can give a second opinion so it does not go unnoticed. One sitter, one visit - not confirmed by anyone else, and the client has not responded in the notification mail.",
-     "quote": "Something to note is it almost looked like Chloe had a limp today."
     }
    ],
    "dormant": false
@@ -1817,16 +1777,6 @@
     {
      "cat": "health",
      "sev": "high",
-     "type": "recent",
-     "date": "Nov 11",
-     "source": "Client messages, 5:21-5:23 PM",
-     "office": true,
-     "note": "Open question from the client in the same run of messages: she asks whether this is normal and says the reading had been as low as 96 at one point. She writes 'He was doing so good' while the glucose message names Buttercup, so it is unclear whether she means Buttercup or another animal. The only reply in the mail is Robin Lewis at 5:47 PM, 'So sorry to hear that it changed' - sympathy, not an answer. The question is unanswered.",
-     "quote": "Is this not normal,???"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
      "type": "standing",
      "date": "Nov 11",
      "source": "Client message (text)",
@@ -1893,16 +1843,6 @@
      "office": true,
      "note": "OFFICE: client asks to be reminded on Wednesday. Neither of her two messages says what about, so the subject needs confirming before Wednesday.",
      "quote": "Remind me Wednesday. Been busy cooking & baking bread."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 11",
-     "source": "Client message (text)",
-     "office": true,
-     "note": "In a follow-up message the client asked whether the rise is normal, noting he had been as low as 96 at one point. She is waiting on a reply from the office; this is a vet question, not one for a sitter to answer.",
-     "quote": "He was doing so good even at one time 96."
     },
     {
      "cat": "behavior",
@@ -5654,6 +5594,16 @@
      "quote": "If possible, we would like closer to 8:00 than later even if the visit needs to be earlier."
     },
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 1",
+     "source": "Client private message, Dec 1 7:39 PM",
+     "office": true,
+     "note": "Second private message, two minutes after her request to push the visit back to the following night: she confirms no feeding is needed on that visit because they will feed the pets earlier themselves. Goes with her request for a time closer to 8:00 PM than later. Still needs the office to confirm the new time back to her.",
+     "quote": "Correct. No feeding needed. We will fees them earlier."
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -5721,16 +5671,6 @@
      "source": "Elizabeth Cuffari visit report, Nov 12 12:33 PM ET",
      "office": true,
      "note": "The Nov 12 late-morning report again makes no mention of Weezie/Louise's eye drops - not in the narrative and not in the report form. That is five consecutive reports (Nov 9, 10, 11, 12 plus Oct 23) with no confirmation either way.",
-     "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 11",
-     "source": "Elizabeth Cuffari visit report, Nov 11 11:57 AM",
-     "office": true,
-     "note": "Nov 11 late-morning report again makes no mention of Weezie/Louise's eye drops - fourth report in a row with no confirmation they were given. Report is otherwise routine: both dogs out, #1 only for both, no #2, no accidents, treats given, home secured via garage. The report does not say the drops were skipped, only that they are not mentioned.",
      "quote": ""
     },
     {
@@ -9101,12 +9041,32 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Elizabeth Sigler visit report, Dec 2 12:38 PM",
+     "office": false,
+     "note": "What Chupa's visit covered on Dec 2, written up by Elizabeth Sigler while Shannon Anderson trained her: one spoonful of wet food, litter boxes scooped with before and after pictures, the floor swept around them, his food bowl and spoon washed, and the water fountain checked and found working. Recorded from this one visit - the client has not stated it as the routine.",
+     "quote": "we started by giving him one spoonful of his wet food"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "standing",
      "date": "Dec 1",
      "source": "Client message from Ashley DuBois, Dec 1 5:55 PM",
      "office": false,
      "note": "Client says Chupa's litter box - she writes \"letterbox\" - has been moved and is now inside a cabinet, still in the same bathroom. She says everything else is still the same for Chupa. Applies from the next visit on.",
      "quote": "But his letterbox is now in a cabinet, but still in the bathroom!"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 2",
+     "source": "Elizabeth Sigler visit report, Dec 2 12:38 PM",
+     "office": false,
+     "note": "Chupa met both sitters at the door on Dec 2 and stayed friendly through the visit, with time left over for pets at the end. Shannon Anderson's own note earlier the same day also has him waiting at the door. Two sitters were there because Elizabeth Sigler was being trained on this visit.",
+     "quote": "He greeted us at the door"
     }
    ],
    "dormant": false
