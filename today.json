@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T00:05:09-05:00",
+ "generated": "2026-12-03T08:35:24-05:00",
  "date": "2026-12-03",
  "label": "Dec 3, 2026",
  "clients": [
@@ -36,18 +36,6 @@
      "staff": "Elizabeth Sigler",
      "service": "Cat Visit-20 Minutes",
      "pets": "Chupa"
-    }
-   ]
-  },
-  {
-   "name": "Christi Russo",
-   "visits": [
-    {
-     "time": "12:00 PM",
-     "sort": "1200",
-     "staff": "Dan Dantimo",
-     "service": "Long Range Visit-30 Minute",
-     "pets": "Jaxson"
     }
    ]
   },
@@ -281,5 +269,5 @@
    ]
   }
  ],
- "visitCount": 26
+ "visitCount": 25
 }
