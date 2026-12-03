@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T11:20:08-05:00",
+ "generated": "2026-12-03T12:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -926,11 +926,11 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 2",
-     "source": "Harvett Ellington visit report, Dec 2 2:42 PM",
+     "date": "Dec 3",
+     "source": "Kiara Streety visit report, Dec 3 10:36 AM",
      "office": false,
-     "note": "On the Dec 2 afternoon visit the client was home and asked that the door not be locked, so that applies to that visit rather than generally. The same report has the bowls cleaned out with fresh water added, and the trash or recycling bins handled.",
-     "quote": "Client was home during visit/ Client asked not to lock door"
+     "note": "On the Dec 3 morning visit Kiara entered through the garage because the other doors were locked, and left by the front door, which she found unlocked. She answered Yes to locking all doors and says the garage was closed before she left, so whether the front door ended up secured is not clear from the report. Chloe was not downstairs - she was asleep upstairs and Kiara went up to wake her.",
+     "quote": "I came in through the garage because the doors have been locked mostly"
     }
    ],
    "dormant": false
@@ -2230,6 +2230,16 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 3",
+     "source": "Client message to Kristin, Dec 3 11:43 AM",
+     "office": false,
+     "note": "Client messaged at 11:43 AM that there are contractors at the house today and it is chaotic. He says Ripley is in the front bedroom just past the kitchen, and that he will be back about 2. Note that the brief already carries an Oct 20 standing rule and a Nov 30 report about Ripley coming at the door.",
+     "quote": "chaos w contractors at my house…Ripley is in front bedroom just past kitchen.ill be back about 2"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -2338,16 +2348,6 @@
      "office": false,
      "note": "Ripley was wearing only her collar when the sitter arrived for today's midday visit, and the sitter did not know why. Ripley greeted her in the kitchen and then ran to the mudroom for her leash.",
      "quote": "I noticed Ripley had just her collar on, not sure why"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 13",
-     "source": "Tiarra Roberts visit report, Nov 13 12:34 PM",
-     "office": false,
-     "note": "A heavy package of copy paper was sitting at the front door today. The sitter brought it inside and left it just inside the front door rather than carrying it through to the office.",
-     "quote": "I brought in the copy paper through the front door, leaving it inside, next to the front door"
     }
    ],
    "dormant": false
