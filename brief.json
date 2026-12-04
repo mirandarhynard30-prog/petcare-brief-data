@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T17:20:05-05:00",
+ "generated": "2026-12-04T18:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5248,6 +5248,16 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 4",
+     "source": "Beth Nickel client message",
+     "office": false,
+     "note": "Louie's orange collar is the invisible-fence collar. Lanie has no fence collar and must stay on leash. Leashes are in the garage next to the garage door.",
+     "quote": "Louie’s orange collar is the invisible fence collar. Lanie doesn’t have that collar. She stays on leash."
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "standing",
@@ -5328,6 +5338,26 @@
      "quote": "Louie receives Apoquel for skin allergies"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 4",
+     "source": "Beth Nickel client message",
+     "office": false,
+     "note": "Louie barks when someone comes in; Lanie is somewhat better with strangers.",
+     "quote": "Louie will bark when you come in. Lanie is slightly more accepting of strangers."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 4",
+     "source": "Beth Nickel client message",
+     "office": false,
+     "note": "Feeding (breakfast and dinner): food bags are pre-labeled with each pet's portion, bowls are on the counter, add water to make a gravy, and the dogs eat in the laundry room where their water bowl is. Cut carrots in a baggie in the fridge and cheese slices are allowed as treats. Note: the message calls the pink bowl “Lance’s” in one line and the second dog “Lanie” in another, so which bowl belongs to which dog is unclear.",
+     "quote": "add water to hydrate food and make a little gravy. We put the food in laundry room for them to eat."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -5336,36 +5366,6 @@
      "office": true,
      "note": "Client asks whether a sitter can come about an hour earlier on Sunday, because the pets are usually up by eight and that is what they are used to. She says the other visit times are fine. Unanswered as of this run and it needs a schedule change before the weekend.",
      "quote": "could somebody come a little earlier, maybe an hour earlier on Sunday?"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Client message, Nov 30 10:31 AM",
-     "office": false,
-     "note": "Client confirms the Canada trip is still going ahead this coming weekend and that the weather looks fine. No return date is given in this message.",
-     "quote": "Yes, we are still planning on heading to Canada for a quick trip this weekend."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 25",
-     "source": "Tiarra Roberts updated contact information",
-     "office": false,
-     "note": "The Nov 25 Important Notes edit adds one new opening line to the standing notes for this home: the mailbox is on the street. Everything else in that field was only reworded.",
-     "quote": "Mailbox on street"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 25",
-     "source": "Tiarra Roberts updated contact information",
-     "office": false,
-     "note": "Feeding logistics from the current Important Notes, which the brief was not carrying: the food is already portioned out and kept in the refrigerator, for both the AM and the PM feeding.",
-     "quote": "Food is pre-portioned and located in refrigerator, AM and PM feedings"
     }
    ],
    "dormant": false
@@ -7357,6 +7357,16 @@
     "Garrett"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 4",
+     "source": "Karen Grosser private message",
+     "office": true,
+     "note": "Will not need a walker this coming weekend and says she will cancel it herself in the portal, then enter the rest of her December needs. Next day she needs a walker is 12/12. She wrote “this weekend” without naming dates; the message was sent Friday Dec 4 evening, so confirm which days she means before cancelling anything.",
+     "quote": "I won't be going to work this weekend so I won't need the walker. My next day I will need one is 12/12."
+    },
     {
      "cat": "schedule",
      "sev": "high",
