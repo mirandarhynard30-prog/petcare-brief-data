@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:20:06-05:00",
+ "generated": "2026-12-04T11:20:11-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1854,6 +1854,16 @@
      "office": true,
      "note": "Separate message in the same conversation: the client is cancelling Murphy's visit on the Friday after Thanksgiving, which is Nov 27 this year. She says \"I think I will just cancel\", so treat it as her decision but worth a confirming reply. No other Thanksgiving-week dates are mentioned.",
      "quote": "I think I will just cancel his Friday visit, the day after thanksgiving."
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 4",
+     "source": "Client message + Michelle Carrara",
+     "office": true,
+     "note": "Murphy's Dec 4 walk moved from 11:00 am to 4:00 pm. Charlene questioned walking him in the rain, Michelle offered to come back in the afternoon once the rain was due to stop, and Charlene agreed to 4:00. Michelle confirmed she will come at 4. Schedule in Time To Pet may still show 11:00.",
+     "quote": "Four would be fine, if it works for you!"
     },
     {
      "cat": "behavior",
