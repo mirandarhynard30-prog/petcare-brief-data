@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T12:20:06-05:00",
+ "generated": "2026-12-04T13:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1869,6 +1869,26 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 4",
+     "source": "Client message in Time To Pet",
+     "office": false,
+     "note": "Client questioned taking the dog out in the rain, asking the sitter if she was sure. The message does not say to skip the walk.",
+     "quote": "Michelle, are you sure you want to take him in the rain?"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 4",
+     "source": "Client message in Time To Pet",
+     "office": true,
+     "note": "Client agreed to a time referred to only as \"four\" in reply to the sitter. The email does not say what the time or date refers to, so the agreed visit time needs confirming against the schedule.",
+     "quote": "Four would be fine, if it works for you! Thanks!"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 1",
      "source": "Client message",
      "office": false,
@@ -2260,6 +2280,16 @@
      "quote": "Ripley is in front bedroom again…TY!"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 4",
+     "source": "Client message in Time To Pet",
+     "office": false,
+     "note": "Client wrote that Ripley is in the front bedroom again, so that is where to find her on this visit.",
+     "quote": "Ripley is in front bedroom again…TY!"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -2298,16 +2328,6 @@
      "office": false,
      "note": "Ripley came running out at the door when the sitter arrived and startled her; the sitter says that was a first. The client was home for this visit. One observation, not an established pattern.",
      "quote": "Ripley almost scared me today when she came running out"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Matt Konn private message, Nov 25 8:01 AM ET",
-     "office": false,
-     "note": "Client replied this morning to feed her on the evening visit. His reply does not name the pet and the question he is answering is not in the email; Ripley is the only pet named in his recent visit reports.",
-     "quote": "TY! Yes…pls feed her on evening visit! Ty"
     }
    ],
    "dormant": false
