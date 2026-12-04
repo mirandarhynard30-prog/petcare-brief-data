@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T13:20:05-05:00",
+ "generated": "2026-12-04T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3131,6 +3131,26 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 4",
+     "source": "Julie Smith visit report",
+     "office": true,
+     "note": "Sitter could not find a towel to wipe Holly's wet paws after a rainy walk. Office should ask Lynne where towels are kept and add it to the Pet Care Note.",
+     "quote": "I wanted to wipe off her wet paws, but I did not know where to find a towel"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 4",
+     "source": "Julie Smith visit report",
+     "office": true,
+     "note": "Ambiguous: the sitter wrote that Lynne's car was gone so she knew Lynne was not home and entered an unlocked front door, but the report's home-secured answer says the client was home and asked not to lock. Office should confirm whether the door is to be left unlocked when Lynne is out.",
+     "quote": "Client was home during visit/ Client asked not to lock door"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -3139,26 +3159,6 @@
      "office": false,
      "note": "On the Dec 3 walk Holly fixed on a man walking towards them and would not move on; the sitter had to work to distract her and keep going. Holly was fine with two women who passed earlier on the same walk. One observation on one walk, not a standing rule.",
      "quote": "She stood her ground staring, and I had to do all I could to distract her and keep going."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Client msg Nov 30",
-     "office": false,
-     "note": "Client out at probate court, told Dan to take Holly without her. Visit went ahead. Second day running she was out.",
-     "quote": "Just take her"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 29",
-     "source": "Client message 11:22 AM, replying to Shannon Anderson's 12:15 ETA",
-     "office": false,
-     "note": "Replying to sitter Shannon Anderson's message that she would arrive around 12:15 for Holly today, the client says she may be out running errands and that Holly will be ready to go. This qualifies the standing note that the client is home for a leash hand-off at the front door - on today's visit she may not be in. Shannon answered 'No problem' at 11:30 AM. The client does not say how the sitter gets in or whether Holly will be waiting inside or in the backyard.",
-     "quote": "Ok, I might be out running around. She will be ready to go."
     }
    ],
    "dormant": false
@@ -7820,6 +7820,26 @@
      "office": true,
      "note": "Asked for a visit tomorrow (Dec 4) on short notice because her schedule shifted. She submitted the request in Time To Pet and wants to know if it can be accommodated, otherwise she will ask a friend or neighbor. Needs an answer from the office today.",
      "quote": "I just submitted a request for a visit tomorrow. Sorry for the short notice, just got word that my schedule shifted."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 4",
+     "source": "Robin Lewis visit report",
+     "office": false,
+     "note": "Brutus was back to his normal self this morning after being subdued on an earlier visit - barking, jumping, ate all his food, went #1 and #2, stool firm. Implies he was off recently; the email does not say what was wrong.",
+     "quote": "Brutus was so much happier this morning when I got here barking, jumping doing his old normal self"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 4",
+     "source": "Robin Lewis visit report",
+     "office": true,
+     "note": "Treat bin at the home is empty. Sitter used a bully stick instead. Office should tell Tracy or arrange a restock.",
+     "quote": "Just an FYI you are out of treats in the bin"
     },
     {
      "cat": "behavior",
