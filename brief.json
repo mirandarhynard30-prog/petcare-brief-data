@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:20:05-05:00",
+ "generated": "2026-12-04T10:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -10,6 +10,16 @@
     "Caleb"
    ],
    "items": [
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 4",
+     "source": "Client message, Dec 4 morning",
+     "office": false,
+     "note": "Client said she wishes she could open the door for Livvie but is afraid to take the chance, so the door is not to be opened for her.",
+     "quote": "I wish we could open the door for her but Im afraid to take the chance."
+    },
     {
      "cat": "health",
      "sev": "high",
@@ -118,16 +128,6 @@
      "office": false,
      "note": "Client's own description of Caleb's separation anxiety: he follows her everywhere, and when she leaves he follows her to the door and looks at her as if asking whether she is coming back. She says he still has some issues. She does not name a cause here, and this is separate from her earlier note about how he reacts to a new person.",
      "quote": "Caleb still follows me everywhere and when I do leave he follows me to the door"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 16",
-     "source": "Tiarra Roberts updated Important Notes",
-     "office": false,
-     "note": "Medication, per the current Important Notes: AM visit, Livvie only - one and a half Prednisolone tablets (a saved half pill may be in the pill cutter tray). Gabapentin is 0.4ml drawn in the syringe to the red line; the bottle is on the top shelf of the fridge and is shaken well first. These lines were unchanged by this update.",
-     "quote": "Gabapentin - 0.4ml in syringe, to red line"
     }
    ],
    "dormant": false
@@ -3384,6 +3384,16 @@
      "cat": "home",
      "sev": "low",
      "type": "recent",
+     "date": "Dec 3",
+     "source": "Sitter visit report (Thomas Rakovec), Dec 3",
+     "office": false,
+     "note": "Dec 3 report: Ray was home and had Archie ready to go at the door; the report records that the client asked for the door not to be locked.",
+     "quote": "Ray had a rambunctious Archie ready to go and away we went."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
      "date": "Dec 1",
      "source": "Thomas Rakovec post-visit report, Dec 1 morning",
      "office": false,
@@ -3439,16 +3449,6 @@
      "office": false,
      "note": "Archie went both #1 and #2 on the Nov 16 walk and the report rates the stool firm and healthy. That is the second good #2 logged since the Nov 4 and Nov 6 walks where he did not go.",
      "quote": "We went on a great walk where Arch went #1 and #2."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 16",
-     "source": "Thomas Rakovec visit report, Nov 16",
-     "office": false,
-     "note": "Ray was home again for the Nov 16 walk - both the accident-check and home-security fields read client was home. Same as the Nov 6 and Nov 12 reports. No water refill and no mail or packages this visit.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -5498,6 +5498,16 @@
      "cat": "health",
      "sev": "high",
      "type": "standing",
+     "date": "Dec 4",
+     "source": "Sitter visit report (Chelsea Tompkins), Dec 4 morning",
+     "office": false,
+     "note": "Dec 4 morning report: Chloe's liquid medicine is mixed into a Churu treat and set down in front of her at the top of the stairs rather than handed to her. She did not run away from the sitter this time, which the sitter noted as progress. Medication was marked administered.",
+     "quote": "I got Chloe churo and liquid medicine mix ready."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
      "date": "Nov 8",
      "source": "Client private message, Nov 8 8:18 AM",
      "office": true,
@@ -5515,17 +5525,17 @@
      "quote": "I got Chloe‘s liquid medicine ready and mixed with the churro"
     },
     {
-     "cat": "health",
+     "cat": "behavior",
      "sev": "medium",
-     "type": "recent",
-     "date": "Nov 8",
-     "source": "Chelsea Tompkins visit report, Nov 8 evening visit",
-     "office": true,
-     "note": "Nov 8 evening visit: the sitter found throw up on the upstairs carpet and cleaned it up. Which cat was sick is not stated. The report notes Chloe stayed hidden upstairs under the bed, and the same report answers the accidents question with 'There were no accidents', so the two entries do not agree - treat the vomit as reported in the written note. Food and water were done for both pets and all three litter boxes were scooped; no supplies flagged low.",
-     "quote": "There was throw up on the carpet upstairs I clean up."
+     "type": "standing",
+     "date": "Dec 4",
+     "source": "Sitter visit reports (Chelsea Tompkins), Dec 3 evening and Dec 4 morning",
+     "office": false,
+     "note": "Both cats are shy with the sitter and tend to stay upstairs; Chloe runs to the top of the stairs on arrival. Reported as shy on both the Dec 3 evening and Dec 4 morning visits.",
+     "quote": "I sat down to see if they would come out for me again but they both stay upstairs."
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Christine Jenison",
@@ -7247,6 +7257,16 @@
     {
      "cat": "behavior",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 3",
+     "source": "Sitter visit report (Chrissy George), Dec 3 afternoon",
+     "office": false,
+     "note": "Dec 3 walk report: Bruno barked at a man walking dogs well away from them and had to be corrected. Bruno wears a coat for walks and both dogs go out in harnesses.",
+     "quote": "Bruno barked at him, so i had to tone him."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
      "type": "standing",
      "date": "Nov 28",
      "source": "Client message, Nov 28 8:24 AM",
@@ -7283,16 +7303,6 @@
      "office": false,
      "note": "Bruno has a new coat (medium this year) for cold weather plus a couple of pairs of boots for snow, since he gets cold and does not want to walk. Client says it will be with the leashes by the door and sent a video showing how she puts it on him.",
      "quote": "I wanted to let you know that we got Bruno a new coat because he gets so cold when the weather changes."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 27",
-     "source": "Client message",
-     "office": false,
-     "note": "Bruno now has a new winter coat - client bought a medium this year, saying small was too small and medium a little big. He also has a couple of different kinds of boots for snow; client says once it starts to snow he gets cold and does not want to walk. She sent a short video in Time To Pet showing how she puts the coat on him. The message does not say at what temperature to use the coat or the boots.",
-     "quote": "we got Bruno a new coat because he gets so cold when the weather changes"
     }
    ],
    "dormant": false
@@ -7780,6 +7790,26 @@
      "office": false,
      "note": "Replying to Robin Lewis's report, the client says Brutus has a hard time on the days she is in the office and thinks that is why he was running up to the bedrooms. She adds that the kids are off school soon for winter break but that it is still worth noting. This is the client's own interpretation, not a vet opinion.",
      "quote": "I suspect he’s having a hard time on these days I’m in the office."
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 3",
+     "source": "Client private message, Dec 3 morning",
+     "office": true,
+     "note": "Client messaged the morning of Dec 3 saying she had just submitted a request for a visit the next day (Dec 4) on short notice because her schedule shifted, and asked to be told if it could not be accommodated. She replied \"Thank you!\" about an hour later, so it appears to have been answered.",
+     "quote": "I just submitted a request for a visit tomorrow."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 3",
+     "source": "Client message on sitter's visit report, Dec 3",
+     "office": false,
+     "note": "Client thinks the dog is having a hard time on the days she is in the office, and wonders if that is why he was running up to the bedrooms. She noted the kids will be off school for winter break soon. No quote recorded - the sentence wraps across lines in the email.",
+     "quote": ""
     },
     {
      "cat": "behavior",
@@ -8643,6 +8673,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 3",
+     "source": "Sitter visit report (Margaret Bill), Dec 3 afternoon",
+     "office": false,
+     "note": "Dec 3 walk report: the dog jumped at a squirrel and the sitter redirected him with a treat; he heard dogs barking and did not react. Rita was home and handed over the leash with treats. The report spells the dog's name both \"Luc\" and \"LUKE\".",
+     "quote": "He saw a squirrel and jumped, but then I distracted him with a treat."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Nov 28",
      "source": "Margaret Bill visit report",
      "office": false,
@@ -8658,16 +8698,6 @@
      "office": false,
      "note": "Lola refused to go out on the Nov 27 midday visit - the weather was switching between snow and rain. Luc went out on his own instead and did get his walk and a #1. The sitter hopes both dogs will want to walk tomorrow. One observation on a wet, cold day, not a standing rule.",
      "quote": "When I came in today, Lola did not want to walk.."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 27",
-     "source": "Margaret Bill visit report, Nov 27 11:30 AM",
-     "office": false,
-     "note": "On the Nov 27 walk Luc passed several dogs and a squirrel. The sitter gave him a treat as they passed the dogs and he stayed excited and wanted to greet one of them. By the time they reached the squirrel she had run out of treats and crossed the road with him instead. Consistent with the standing squirrel and dog triggers already on file; worth having enough treats for the whole walk.",
-     "quote": "He was still very excited and wanted to see greet the one dog."
     }
    ],
    "dormant": false
