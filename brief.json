@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:20:06-05:00",
+ "generated": "2026-12-04T16:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -884,14 +884,14 @@
      "quote": "Chloe went number one but no number two."
     },
     {
-     "cat": "home",
+     "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 3",
-     "source": "Kiara Streety visit report, Dec 3 10:36 AM",
+     "date": "Dec 4",
+     "source": "Kiara Streety visit report",
      "office": false,
-     "note": "On the Dec 3 morning visit Kiara entered through the garage because the other doors were locked, and left by the front door, which she found unlocked. She answered Yes to locking all doors and says the garage was closed before she left, so whether the front door ended up secured is not clear from the report. Chloe was not downstairs - she was asleep upstairs and Kiara went up to wake her.",
-     "quote": "I came in through the garage because the doors have been locked mostly"
+     "note": "Chloe resisted her coat and leash in the cold wind on Dec 4, went #1 just outside the door, turned straight back inside and was shaking, which Kiara put down to the cold. Outside time was very short. No #2 logged.",
+     "quote": "She fought to get her coat on and leash"
     }
    ],
    "dormant": false
@@ -2904,6 +2904,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 4",
+     "source": "Kiara Streety visit report",
+     "office": false,
+     "note": "Milo is crated and the two dogs go out one at a time - Kiara took Milo out first, returned him to the crate, then leashed Archer. She wiped both dogs' paws and refilled both water bowls on return.",
+     "quote": "We came back in and put Milo in crate and leashed archer."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Nov 25",
      "source": "Drew Walker visit report, Nov 25",
      "office": false,
@@ -2959,16 +2969,6 @@
      "office": false,
      "note": "Milo was crated on arrival. Sitter let him out, walked the two dogs one at a time - Milo first, then Archer - and put Milo back in the crate in between and before leaving. One sitter's account of this visit, not a confirmed standing rule.",
      "quote": "Came back in put Milo back in crate than it was archer time to leash up!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 16",
-     "source": "Harvett Ellington visit report, Nov 16 late-morning visit",
-     "office": false,
-     "note": "Archer growled at the sitter on arrival this morning until he recognised who she was, then settled. Milo was happy as usual.",
-     "quote": "Archer was growling until he saw who I was."
     }
    ],
    "dormant": false
@@ -7054,6 +7054,16 @@
      "quote": "I will not be home for Boo’s walk today."
     },
     {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 4",
+     "source": "Dan Dantimo visit report",
+     "office": false,
+     "note": "BooBoo has rain gear that goes on before a wet walk; Dan got it together at the Dec 4 visit and she waited happily for it.",
+     "quote": "Boo was super excited waiting for me to get the rain gear together"
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -7072,16 +7082,6 @@
      "office": false,
      "note": "Client says Boo loves scratchies, attention and walking. She also described Boo trying to play with a butterfly near the front porch the day before.",
      "quote": "Boo loves scratchies and attention. Also walking."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 16",
-     "source": "Julie Smith visit report, Nov 16 late-morning walk",
-     "office": false,
-     "note": "Boo barked at another dog that came out of a garage during this morning's walk. The sitter redirected her and they carried on without trouble.",
-     "quote": "she definitely barked when she saw the dog, but I was able to redirect her"
     }
    ],
    "dormant": false
