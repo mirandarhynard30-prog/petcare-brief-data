@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:20:05-05:00",
+ "generated": "2026-12-04T06:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2250,6 +2250,16 @@
      "quote": "Ripley is in front bedroom just past kitchen.ill be back about 2"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 3",
+     "source": "Client message from Matt Konn",
+     "office": false,
+     "note": "Client wrote mid-day Dec 3 that contractors were at the house and Ripley was shut in the front bedroom just past the kitchen; he said he would be back about 2. Written for that day's visit - unclear whether the contractor work or the room confinement continues, so confirm on arrival rather than assume.",
+     "quote": "Ripley is in front bedroom just past kitchen"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -2288,16 +2298,6 @@
      "office": false,
      "note": "Ripley's #2 on the Nov 19 midday visit was recorded as a little loose but not concerning. She went both #1 and #2 on the walk and had a treat and fresh water afterwards.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Kristin Ashick visit report",
-     "office": false,
-     "note": "Gardeners were working at the house when the sitter arrived on Nov 18. She brought plenty of small treats and kept Ripley close going down the driveway. One man kept his head down and hands crossed; the other looked at Ripley and she gave him a warning bark. The gardeners were leaving as they came back and she passed them with no barks.",
-     "quote": "She gave him a warning bark, and then we were on our way."
     }
    ],
    "dormant": false
