@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:20:11-05:00",
+ "generated": "2026-12-04T12:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2253,6 +2253,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 4",
+     "source": "client message 11:50 AM",
+     "office": false,
+     "note": "Client messaged just before noon on Dec 4 that Ripley is in the front bedroom again. He gives no reason this time and does not say whether the door is shut.",
+     "quote": "Ripley is in front bedroom again…TY!"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 3",
      "source": "Matt Konn message",
      "office": false,
@@ -2298,16 +2308,6 @@
      "office": false,
      "note": "Client replied this morning to feed her on the evening visit. His reply does not name the pet and the question he is answering is not in the email; Ripley is the only pet named in his recent visit reports.",
      "quote": "TY! Yes…pls feed her on evening visit! Ty"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Monica Hopewell report, Thu 1:17 PM",
-     "office": false,
-     "note": "Ripley's #2 on the Nov 19 midday visit was recorded as a little loose but not concerning. She went both #1 and #2 on the walk and had a treat and fresh water afterwards.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -6981,6 +6981,16 @@
      "office": false,
      "note": "Boo passed a small amount of DIARRHEA on today's late-morning walk and then struggled to go #2 for the rest of the walk. The report's consistency field reads very loose/diarrhea but pet seems fine otherwise. This follows loose stools logged Oct 26, Nov 2 and Nov 9 - today is the loosest of that run. The client was home during the visit.",
      "quote": "she had a small amount of diarrhea and struggled to do number two the entire walk"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 4",
+     "source": "Dan Dantimo visit report",
+     "office": false,
+     "note": "Boo's #2 on the Dec 4 morning walk was diarrhea. The structured consistency field on the same report records it as very loose/diarrhea with the pet seeming fine otherwise. She moved quickly and wanted out of the rain.",
+     "quote": "It was very loose/ diarrhea but pet seems fine otherwise"
     },
     {
      "cat": "health",
