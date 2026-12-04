@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:20:05-05:00",
+ "generated": "2026-12-04T15:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7,7 +7,8 @@
    "url": "https://www.timetopet.com/dashboard/client/swpxi6kbVLqT",
    "pets": [
     "Livvie",
-    "Caleb"
+    "Caleb",
+    "Little Mr Sir"
    ],
    "items": [
     {
@@ -2290,6 +2291,16 @@
      "quote": "Ripley is in front bedroom again…TY!"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 4",
+     "source": "Client message from Matt Konn",
+     "office": false,
+     "note": "Client messaged that Ripley is shut in the front bedroom again - his wording suggests this is the usual arrangement, so expect Ripley in the front bedroom on arrival.",
+     "quote": "Ripley is in front bedroom again"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -2318,16 +2329,6 @@
      "office": false,
      "note": "A new puppy has appeared on the first cul-de-sac. Ripley has worked out it is there and now stops at that property line and whines.",
      "quote": "she basically stops right near their property line and starts whining"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Monica Hopewell visit report, Nov 30 1:51 PM",
-     "office": false,
-     "note": "Ripley came running out at the door when the sitter arrived and startled her; the sitter says that was a first. The client was home for this visit. One observation, not an established pattern.",
-     "quote": "Ripley almost scared me today when she came running out"
     }
    ],
    "dormant": false
