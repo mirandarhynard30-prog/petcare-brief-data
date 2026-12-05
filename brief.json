@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T15:20:08-05:00",
+ "generated": "2026-12-05T16:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5158,6 +5158,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 5",
+     "source": "Client message, 2:22 PM",
+     "office": true,
+     "note": "Client asked whether the dogs eat at 5:30. She wrote \"Great.\" ten minutes later, so someone answered her inside Time To Pet, but that answer is not in this mailbox and the agreed feeding time is not recorded anywhere visible here. Office should put the time in writing.",
+     "quote": "Thanks, they will eat at 530?"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -5266,16 +5276,6 @@
      "office": true,
      "note": "Client is requesting overnight-span service Dec 5-6 and asks the office to get back to her - this came as a message, nothing is booked in Time To Pet. She wants 2-3 visits each day: Sat she leaves about 9am and asks for 2pm, 6pm and 10pm; Sun 7am and 1-2pm. Pets need to be fed on the visits. She notes the trip (driving to Canada via Buffalo NY) is weather dependent, so the dates may still change.",
      "quote": "Looking for service. December 5-6, overnight. We would like to go out of town 12-5&6 2026. Will need 2-3 visits both days."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Beth Nickel message",
-     "office": true,
-     "note": "Requesting overnight-style coverage Dec 5-6: Sat leaving ~9am, wants visits at 2, 6 and 10; Sun 7am and 1-2pm; pets need feeding at each. Trip is weather dependent (driving to Canada via Buffalo). Asked for a reply - not yet answered as of this run.",
-     "quote": "Looking for service. December 5-6, overnight."
     }
    ],
    "dormant": false
