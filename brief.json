@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:20:05-05:00",
+ "generated": "2026-12-04T21:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5260,6 +5260,26 @@
     {
      "cat": "health",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 4",
+     "source": "Beth Nickel client message, 8:13pm",
+     "office": false,
+     "note": "Beth answered Tiarra's question about Louie's allergy medication: he is still on it, and the family will give it themselves before they leave Saturday morning. Ambiguous how far that covers - she does not say whether it is only the Saturday morning dose or the whole trip, so the sitter should confirm before dosing at any visit.",
+     "quote": "Yes, but we will give before we leave. So no worries!"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 4",
+     "source": "Tiarra Roberts updated contact information for Beth Nickel, 6:28pm",
+     "office": true,
+     "note": "The no-walks rule was DELETED from Important Notes in this edit (present in Previously, absent from the new text). The brief still carries backyard-visits-only from Nov 25, and Beth's own message the same day points out where the leashes are 'if you take them for a walk'. So walks may now be allowed, but nothing says so outright. Office should settle it before tonight's overnight.",
+     "quote": "No walks, backyard visit ONLY"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
      "type": "standing",
      "date": "Nov 25",
      "source": "Tiarra Roberts contact information update",
@@ -5346,26 +5366,6 @@
      "office": false,
      "note": "Louie barks when someone comes in; Lanie is somewhat better with strangers.",
      "quote": "Louie will bark when you come in. Lanie is slightly more accepting of strangers."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 4",
-     "source": "Beth Nickel client message",
-     "office": false,
-     "note": "Feeding (breakfast and dinner): food bags are pre-labeled with each pet's portion, bowls are on the counter, add water to make a gravy, and the dogs eat in the laundry room where their water bowl is. Cut carrots in a baggie in the fridge and cheese slices are allowed as treats. Note: the message calls the pink bowl “Lance’s” in one line and the second dog “Lanie” in another, so which bowl belongs to which dog is unclear.",
-     "quote": "add water to hydrate food and make a little gravy. We put the food in laundry room for them to eat."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Tiarra Roberts message to client, 8:04pm",
-     "office": true,
-     "note": "Tiarra asked Beth whether Louie is still taking his allergy medication after updating the profile notes. No answer from Beth in the record yet, so Louie's current medication status is unconfirmed - do not assume either way.",
-     "quote": "Does Louie still take the allergy medication?"
     }
    ],
    "dormant": false
