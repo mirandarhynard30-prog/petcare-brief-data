@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:20:06-05:00",
+ "generated": "2026-12-04T22:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5281,6 +5281,16 @@
      "cat": "health",
      "sev": "high",
      "type": "standing",
+     "date": "Dec 4",
+     "source": "Tiarra Roberts updated contact information for Beth Nickel (9:21pm)",
+     "office": true,
+     "note": "A second profile edit at 9:21pm deleted only the Apoquel line from Important Notes and changed nothing else. Louie is still on it - Beth confirmed that same evening and said the family would give it before they leave Saturday. Time To Pet now carries no dosing instruction for him, and her message does not say who covers the Saturday evening or Sunday doses of the Dec 5-6 overnight.",
+     "quote": "Louie receives Apoquel for skin allergies, given during AM and PM feedings"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
      "date": "Nov 25",
      "source": "Tiarra Roberts contact information update",
      "office": false,
@@ -5356,16 +5366,6 @@
      "office": false,
      "note": "Louie is on Apoquel for skin allergies. It goes with the morning and evening feedings only and is not given at midday visits. The Sep 11 edit moved this into the medication section and dropped the separate line that said he has skin allergies.",
      "quote": "Louie receives Apoquel for skin allergies"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 4",
-     "source": "Beth Nickel client message",
-     "office": false,
-     "note": "Louie barks when someone comes in; Lanie is somewhat better with strangers.",
-     "quote": "Louie will bark when you come in. Lanie is slightly more accepting of strangers."
     }
    ],
    "dormant": false
