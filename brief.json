@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T07:20:05-05:00",
+ "generated": "2026-12-05T08:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -447,6 +447,16 @@
      "office": false,
      "note": "The off-limits food list is longer than one flavour. As well as the Whitefish Tuna not agreeing with Sampson, the client says he will not eat the liver one or the giblet one, and she deliberately did not leave either out.",
      "quote": "He also does not like the liver one and giblet one."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 5",
+     "source": "Client message from Anna Marie LeMaster in Time To Pet, Dec 5 7:40 AM",
+     "office": false,
+     "note": "Replying to Margaret Bill's Dec 2 message about Gordy's recovery, the client says he is eager for walks but his insides may not be ready. She names no symptom, sets no restriction and asks for nothing, so this is the owner's own read on his gut three days after the dental procedure, not an instruction. It is ambiguous whether she means he is loose right now or only that she expects it. Context already in the brief: the Dec 2 procedure put him on a medicine and a twice-daily chewable, and loose stool was logged Nov 16, Nov 17 and Nov 25.",
+     "quote": "He is so ready for walks! But his insides might not be! Lol"
     },
     {
      "cat": "schedule",
