@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:20:05-05:00",
+ "generated": "2026-12-05T12:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -11,6 +11,16 @@
     "Little Mr Sir"
    ],
    "items": [
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 5",
+     "source": "Tiarra Roberts profile edit, 8:34 AM - full Important Notes text",
+     "office": false,
+     "note": "Standing AM medication, as written in Important Notes. Livvie only: 1 1/2 Prednisolone tablet, with a saved half pill in the pill cutter tray. Gabapentin 0.4ml drawn in the syringe to the red line; the bottle is on the top shelf of the fridge and is shaken well first. Caleb gets neither. This text is unchanged from the previous version of the note - the 8:34 AM edit only altered wording elsewhere - but it is not currently carried anywhere in the brief.",
+     "quote": "AM: Livvie only - 1 1/2 Prednisolone tablet (check pill cutter tray for saved half pill)"
+    },
     {
      "cat": "behavior",
      "sev": "high",
@@ -119,16 +129,6 @@
      "office": true,
      "note": "In the same 7:20 PM message she asks that the new sitter's first visit here be one where she is home, so she can meet her too. An introductory visit on a date when the client is home still needs scheduling.",
      "quote": "I would kinda like to start with a visit when Im home too so I can meet her too if we can."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 29",
-     "source": "Client private message, 7:20 PM",
-     "office": false,
-     "note": "Client's own description of Caleb's separation anxiety: he follows her everywhere, and when she leaves he follows her to the door and looks at her as if asking whether she is coming back. She says he still has some issues. She does not name a cause here, and this is separate from her earlier note about how he reacts to a new person.",
-     "quote": "Caleb still follows me everywhere and when I do leave he follows me to the door"
     }
    ],
    "dormant": false
