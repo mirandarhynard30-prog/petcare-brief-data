@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:20:06-05:00",
+ "generated": "2026-12-04T19:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5383,6 +5383,26 @@
      "cat": "health",
      "sev": "high",
      "type": "standing",
+     "date": "Dec 4",
+     "source": "Tiarra Roberts updated contact information for Denise Spurio",
+     "office": false,
+     "note": "Tiarra retitled the medication section in the Pet Care Note to say the thyroid medication is for Princess the cat ONLY. The dose and method are unchanged (half a pill AM, half PM, crushed into wet food), but the heading now makes clear it is not for Blue. This was the only change in the second of two edits tonight.",
+     "quote": "Medication (Princess ONLY)"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 4",
+     "source": "Tiarra Roberts updated contact information for Denise Spurio",
+     "office": true,
+     "note": "Tonight's rewrite moved Blue and Princess's care detail out of Company Notes and into Important Notes, and trimmed Company Notes to two lines. Several standing rules were dropped and not replaced anywhere in the record: that Blue can reach Princess's medicated wet food and her meal must be watched, that Blue has skin allergies, that Blue is not allowed on furniture, that Blue must sit before receiving food, that bedtime visits should include a walk, that Princess may hide and is not social with new people, and the Equalizer-cleaner instruction for accidents. The medicated-food warning is the one worth restoring first. This is the same pattern as the Sep 26 rewrite already on the brief.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
      "date": "Sep 26",
      "source": "Company Notes as rewritten by Tiarra Roberts, Sep 26 evening",
      "office": false,
@@ -5410,24 +5430,14 @@
      "quote": "Blue can reach Princess's wet food, so monitor meals and make sure Princess has the opportunity to eat her medicated food"
     },
     {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Sep 26",
-     "source": "Company Notes edit by Tiarra Roberts, Sep 26 5:15pm Eastern",
-     "office": true,
-     "note": "The do-not-say-the-word-walk warning for Blue was DELETED from Company Notes in Saturday evening's rewrite and not replaced. It said not to say walk unless actually taking him out, because he gets very excited. The brief still carries the rule from Sep 11; the account no longer does. An earlier edit the same evening also dropped that mowed grass paths lead to the sidewalk.",
-     "quote": ""
-    },
-    {
      "cat": "home",
      "sev": "medium",
-     "type": "recent",
-     "date": "Sep 26",
-     "source": "Company Notes edit by Tiarra Roberts, Sep 26 5:21pm Eastern",
-     "office": true,
-     "note": "The last edit of the evening dropped three more lines from Blue's record: that he may have urine accidents indoors (only the Equalizer-cleaner instruction survives, with no reason given), that his water bowl sits next to his food dish, and that the mailbox is on the street. Poop bags are now folded into the leash line on the front-door bench. Princess went from not consistently social to not social with new people.",
-     "quote": ""
+     "type": "standing",
+     "date": "Dec 4",
+     "source": "Tiarra Roberts updated contact information for Denise Spurio",
+     "office": false,
+     "note": "The rewritten note lists two litterboxes in service, one in the laundry room and one at the bottom of the cat tree. The earlier version described a single box in the laundry room with a spare stored in the cat tree cabinet, so there is now a second box to scoop.",
+     "quote": "2 litterboxes; laundry room and bottom of cat tree"
     },
     {
      "cat": "behavior",
@@ -5440,7 +5450,7 @@
      "quote": "Do not say the word “walk” unless you are actually taking him for a walk, as he gets very excited"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Sharon Maresco",
