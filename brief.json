@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:20:06-05:00",
+ "generated": "2026-12-06T18:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2281,6 +2281,16 @@
      "quote": "TYso much!! Yes…she will need fed! TY!!"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Kristin Ashick visit report, 5:47 PM",
+     "office": false,
+     "note": "Ripley left part of her breakfast. On the late-afternoon visit Kristin emptied the bowl, made dinner and refreshed the water, and Ripley then ate all of it and drank. Appetite worth watching on the next visit, but she ate fully once fed fresh.",
+     "quote": "Ripley did not eat all of her breakfast."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -2299,16 +2309,6 @@
      "office": false,
      "note": "Client wrote that Ripley is in the front bedroom again, so that is where to find her on this visit.",
      "quote": "Ripley is in front bedroom again…TY!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 4",
-     "source": "Client message from Matt Konn",
-     "office": false,
-     "note": "Client messaged that Ripley is shut in the front bedroom again - his wording suggests this is the usual arrangement, so expect Ripley in the front bedroom on arrival.",
-     "quote": "Ripley is in front bedroom again"
     }
    ],
    "dormant": false
@@ -9280,6 +9280,57 @@
      "source": "Time To Pet profile notices 9:22-9:40 AM",
      "office": true,
      "note": "A pet named Lily was added to this account this morning, and the client filled in her own profile details the same morning, including correcting her name from 'Laure' to 'Lauren' - older notification emails for this account still carry the 'Laure' spelling. Her emergency contact details were completed and stay in Time To Pet. These are system notices with no handling, access or health information in them, and the brief still holds nothing at all on this client, so there is no Pet Care Note content for Lily for a sitter arriving.",
+     "quote": ""
+    },
+    {
+     "cat": "schedule",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Client message, 6:01 PM",
+     "office": false,
+     "note": "Shannon messaged at 5:53 PM that she and Elizabeth would arrive around 6 PM, and the client replied at 6:01 PM that she was waiting outside the apartment. So the client met the sitters on site for this visit rather than leaving them to let themselves in.",
+     "quote": "Sounds good! I am standing outside the apartment."
+    }
+   ],
+   "dormant": false
+  },
+  {
+   "name": "Gretchen Faro",
+   "url": "https://www.timetopet.com/dashboard/client/tpkyj7awE70q",
+   "pets": [
+    "Ryker",
+    "Eva"
+   ],
+   "items": [
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Client profile update, 5:38 PM",
+     "office": false,
+     "note": "Access instructions the client entered on her own profile: sign in at the front desk. Visits are at an assisted care facility, so expect a staffed desk rather than direct entry. Quote left out because the notification renders this field in all capitals and the exact casing the client typed could not be confirmed.",
+     "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Client profile update, 5:38 PM",
+     "office": true,
+     "note": "New client. The client states that Erik Helgesen is the pet owner and lives at the assisted care facility, and that she manages the account and is also the emergency contact. So the person on site is not the account holder. Quote left out because the notification renders this field in all capitals and the exact casing could not be confirmed.",
+     "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Pet-added notifications, 5:27 PM and 5:29 PM",
+     "office": true,
+     "note": "Two pets, Ryker and Eva, were added to this new account within two minutes of each other this evening. The notifications carried no care details, so their profiles need filling in and checking in Time To Pet before any first visit.",
      "quote": ""
     }
    ],
