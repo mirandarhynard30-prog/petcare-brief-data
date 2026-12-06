@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T21:20:07-05:00",
+ "generated": "2026-12-05T22:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5524,6 +5524,26 @@
      "office": false,
      "note": "Litter boxes are being scooped at the evening visit rather than the morning one on this stay - Chelsea scooped them on the Dec 4 evening visit and says she will scoop again on the Dec 5 evening visit. One sitter's stated plan for this stay, not a standing rule.",
      "quote": "I scooped the litter boxes last night, so I will scoop them again tonight when I come back."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 5",
+     "source": "Chelsea Tompkins visit report",
+     "office": false,
+     "note": "Both cats kept to themselves on the Dec 5 evening visit. Bella greeted Chelsea at the door; Chloe watched from the top of the stairs. The report's happy-to-see-you field reads 'They were a little shy'.",
+     "quote": "Chloe and Bella really didn’t want to be bothered."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 5",
+     "source": "Chelsea Tompkins visit report",
+     "office": false,
+     "note": "Water sits in three places - Bella's bowl downstairs, the upstairs hall, and the bedroom. There are three litter boxes; Chelsea scooped the bedroom and laundry room ones and swept around them. The report does not say where the third box is.",
+     "quote": "I scooped two of the three litter boxes the bedroom and laundry room."
     }
    ],
    "dormant": false
