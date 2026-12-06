@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:20:06-05:00",
+ "generated": "2026-12-06T11:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -11,6 +11,16 @@
     "Little Mr Sir"
    ],
    "items": [
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Tiarra Roberts AM visit report",
+     "office": false,
+     "note": "Livvie was given her medicine plus liquid gabapentin at the Dec 6 morning visit; the gabapentin and the opened wet food can are kept in the fridge, and the wet food is mixed with hot water. Report describes only this visit, so treat the routine as unconfirmed for other days.",
+     "quote": "I got her medicine 💊 and gabapentin liquid ready, immediately."
+    },
     {
      "cat": "health",
      "sev": "high",
@@ -119,16 +129,6 @@
      "office": true,
      "note": "Follow-up to her 7:05 PM concern about the NYC trip. She asks to hold off introducing the new sitter until she is back, so the pets are not overwhelmed while she is away. She does say she likes that the new sitter lives close by. This needs the trip visits restaffed with someone the pets already know. She still gives no trip dates.",
      "quote": "I would prefer to hold off until Im back before introducing anyone new. I just dont want them overwhelmed."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 29",
-     "source": "Client private message, 7:20 PM",
-     "office": true,
-     "note": "In the same 7:20 PM message she asks that the new sitter's first visit here be one where she is home, so she can meet her too. An introductory visit on a date when the client is home still needs scheduling.",
-     "quote": "I would kinda like to start with a visit when Im home too so I can meet her too if we can."
     }
    ],
    "dormant": false
@@ -2261,6 +2261,16 @@
      "quote": "Yes…she will need fed!"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Matt Konn private message",
+     "office": true,
+     "note": "In a follow-up message Matt confirmed the pet will need to be fed at the requested Dec 6 late-afternoon visit.",
+     "quote": "TYso much!! Yes…she will need fed! TY!!"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -2289,16 +2299,6 @@
      "office": false,
      "note": "Client messaged that Ripley is shut in the front bedroom again - his wording suggests this is the usual arrangement, so expect Ripley in the front bedroom on arrival.",
      "quote": "Ripley is in front bedroom again"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Matt Konn message",
-     "office": false,
-     "note": "Contractors working in the house on Dec 3 - owner described it as chaos. He shut Ripley in the front bedroom just past the kitchen and said he would be back around 2. Message was addressed to Kristin.",
-     "quote": "Ripley is in front bedroom just past kitchen.ill be back about 2"
     }
    ],
    "dormant": false
@@ -5484,6 +5484,16 @@
      "office": false,
      "note": "Both cats are shy with the sitter and tend to stay upstairs; Chloe runs to the top of the stairs on arrival. Reported as shy on both the Dec 3 evening and Dec 4 morning visits.",
      "quote": "I sat down to see if they would come out for me again but they both stay upstairs."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Chelsea Tompkins visit reports",
+     "office": false,
+     "note": "Both cats are standoffish with sitters - Chloe watches from the stairs or the upstairs landing and neither wants handling.",
+     "quote": "Chloe and Bella really didn’t want to be bothered."
     },
     {
      "cat": "home",
