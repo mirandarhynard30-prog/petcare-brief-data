@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:20:06-05:00",
+ "generated": "2026-12-06T08:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8785,6 +8785,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 6",
+     "source": "Shannon Anderson visit report, Dec 6 7:54 AM",
+     "office": false,
+     "note": "First visit after the Dec 5 urine accidents: Shannon's Dec 6 morning report answered the accident field \"There were no accidents\" and describes only a normal walk. Huck went #1 and #2 within three houses. No consistency field was answered on this report and nothing suggests he was sick, which bears on the open question about whether he vomited on Dec 5.",
+     "quote": "Before we even went 3 houses, he went #1 and #2."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 5",
      "source": "Elizabeth Sigler evening visit report, 8:59 PM",
      "office": false,
@@ -8880,16 +8890,6 @@
      "office": false,
      "note": "Elizabeth moved the basket of carpet-cleaning supplies down toward the living room so the two damp spots could keep drying. It is not back in its usual place.",
      "quote": "Because of that, I moved the basket down the way, closer to the living room."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Visit report from Elizabeth Sigler, 9:23 PM",
-     "office": true,
-     "note": "Huck's paws were wet after the rainy evening walk and the sitter dried him with a green and white striped towel hanging near the back door, then asked the client whether that was alright. Nobody has answered yet. Office should confirm with Jessica whether that towel is fine to use, or which towel to use instead, so the next wet-weather visit is not a guess.",
-     "quote": "I dried him off with the striped green and white striped towel hanging up near the back door"
     }
    ],
    "dormant": false
