@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:20:14-05:00",
+ "generated": "2026-12-06T16:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1046,6 +1046,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Client message 11:37 AM",
+     "office": true,
+     "note": "Client thanked Tiarra for the photos and closed with \"See you Sunday night.\" Read plainly that means she is back home tonight (Sunday Dec 6). She does not cancel anything or name an end date, so the office should confirm whether tonight's visit still stands and when her service ends.",
+     "quote": "See you Sunday night."
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -1154,16 +1164,6 @@
      "office": false,
      "note": "For the morning of Nov 20 the client will be out and her cousin's dog Tillie will be shut in the kitchen. Tillie must not be let out - the client describes her as a runner. Friendly, but the client says Tillie will not let her pick her up.",
      "quote": "Please don’t let her out because she is a runner."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 19",
-     "source": "Client message, 9:35 PM Nov 19",
-     "office": false,
-     "note": "Update to the standing NO ICE CUBES rule. The client reports Georgie got a good report on his oral surgery, but says ice cube treats are still on hold and that he can have them soon. She gives no date, so the no-ice-cubes rule stays in force until the office says otherwise.",
-     "quote": "We still need to hold off on ice cube treats, but he can have them soon."
     }
    ],
    "dormant": false
