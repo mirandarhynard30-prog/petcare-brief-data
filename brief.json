@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:20:05-05:00",
+ "generated": "2026-12-06T13:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3050,6 +3050,26 @@
      "office": true,
      "note": "The 10:50am rewrite overwrote Important Notes, and the only thing that field held was Holly's handling rule. The warning that she is hesitant with men and should be ignored until she settles is now nowhere in her record - Company Notes was emptied in the same edit. Re-add it.",
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Shannon Anderson staff message, Dec 6 12:42 PM",
+     "office": false,
+     "note": "Shannon messaged Lynne that there was a high chance of rain at her scheduled time for Holly and asked whether to keep the visit, push it later, or cancel for today.",
+     "quote": "Do you still want me to come, set it for a later time, or cancel today?"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Lynne Reno client message, Dec 6 12:50 PM",
+     "office": false,
+     "note": "Lynne answered the rain question by leaving the decision to the sitter and saying conditions were fine at that point - only drizzling. She did not cancel or ask to move the visit.",
+     "quote": "What do you prefer. It is ok now. Just drizzling a little"
     },
     {
      "cat": "home",
@@ -8932,6 +8952,16 @@
      "quote": "His #2 was a bit mushy this time. It seemed a lot different than when he had gone potty this afternoon."
     },
     {
+     "cat": "schedule",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Shannon Anderson visit report, Dec 6 12:20 PM",
+     "office": false,
+     "note": "Shannon's midday report states this was Huck's last visit of the current trip, which lines up with the Dec 3-6 booking Jessica asked about ending today.",
+     "quote": "I am here for Huck's last visit for this trip."
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -8950,16 +8980,6 @@
      "office": false,
      "note": "Huck's water bowl had been spilled at some point before the midday visit and was low; the sitter cleaned it up and refilled it. One observation, not a known recurring problem - worth a look at the water on arrival.",
      "quote": "His water appeared to have been spilled at some point and it must have gotten quite low in the process."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 5",
-     "source": "Elizabeth Sigler evening visit report, 8:59 PM",
-     "office": false,
-     "note": "Elizabeth moved the basket of carpet-cleaning supplies down toward the living room so the two damp spots could keep drying. It is not back in its usual place.",
-     "quote": "Because of that, I moved the basket down the way, closer to the living room."
     }
    ],
    "dormant": false
