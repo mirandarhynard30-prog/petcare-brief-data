@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T19:20:09-05:00",
+ "generated": "2026-12-05T21:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1378,6 +1378,16 @@
      "office": false,
      "note": "Client explicitly releases the sitter from getting Bismark to walk while his back legs are being treated - if he is extra lazy that is fine. Sitter Harvett Ellington acknowledged and said she would keep an eye on his back leg.",
      "quote": "so if he’s extra lazy that’s okay"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 5",
+     "source": "Harvett Ellington evening visit report, 8:45 PM",
+     "office": false,
+     "note": "Bismark spent the 8:45 PM visit relaxing in the fenced backyard rather than walking. Harvett watched his hind leg for signs of added discomfort and took a video of it for Christina. No #2 on that visit.",
+     "quote": "He chose to relax 😌 in the backyard this evening."
     },
     {
      "cat": "behavior",
@@ -8865,6 +8875,26 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 5",
+     "source": "Elizabeth Sigler evening visit report, 8:59 PM",
+     "office": false,
+     "note": "Indoor urine accidents. Elizabeth found two spots on the carpet at the evening visit and scrubbed and sprayed each twice; she had already cleaned a separate accident of Huck's earlier in the day. The visit-report dropdown for that visit reads “There was a potty accident and the pet got sick,” but her written report mentions only urine, so whether Huck was actually sick is unclear from the email.",
+     "quote": "As I was saying hello to him I noticed the smell of dog pee, so I looked around on the carpet. I found two spots."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 5",
+     "source": "Elizabeth Sigler messages, 8:33 PM and 8:59 PM",
+     "office": true,
+     "note": "The carpet spray is now empty. Elizabeth used the last of it on the evening spots and asked Jessica directly in Time To Pet whether there is more anywhere; no reply in the mailbox yet. The next sitter has nothing to treat an accident with.",
+     "quote": "At that point, I was out of the carpet spray."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 4",
      "source": "Visit report from Elizabeth Sigler, 9:23 PM",
      "office": false,
@@ -8920,6 +8950,16 @@
      "office": false,
      "note": "Huck's water bowl had been spilled at some point before the midday visit and was low; the sitter cleaned it up and refilled it. One observation, not a known recurring problem - worth a look at the water on arrival.",
      "quote": "His water appeared to have been spilled at some point and it must have gotten quite low in the process."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 5",
+     "source": "Elizabeth Sigler evening visit report, 8:59 PM",
+     "office": false,
+     "note": "Elizabeth moved the basket of carpet-cleaning supplies down toward the living room so the two damp spots could keep drying. It is not back in its usual place.",
+     "quote": "Because of that, I moved the basket down the way, closer to the living room."
     },
     {
      "cat": "home",
