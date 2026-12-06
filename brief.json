@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:20:06-05:00",
+ "generated": "2026-12-06T14:20:12-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -782,6 +782,16 @@
      "office": true,
      "note": "Client asked this morning for someone to walk Chloe today between 1:30 and 2:30. She followed up five minutes later with “great thanks!”, so it may already have been answered — confirm the visit is actually on the schedule.",
      "quote": "any chance w could get someone to walk chloe today between 1:30-2:30?"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Harvett Ellington visit report 2:00 PM",
+     "office": true,
+     "note": "Chloe was WALKED again on the Dec 6 midday visit - usual route in the rain, outside time described as brief, she went #1 and #2 and the consistency field was answered firm and healthy. Client was home during the visit, no accidents, bowls cleaned and fresh water added, trash taken out. This was the 1:30-2:30 walk the client asked for this morning, so that open scheduling question is answered, but it is another outdoor walk logged against the walking restriction the brief already carries for her, which the office has still not confirmed as lifted.",
+     "quote": "It was great! We did our usual route and everything went as planned"
     },
     {
      "cat": "health",
@@ -2988,7 +2998,8 @@
    "name": "Lynne Reno",
    "url": "https://www.timetopet.com/dashboard/client/td564czOhImO",
    "pets": [
-    "Holly"
+    "Holly",
+    "Gizmo"
    ],
    "items": [
     {
@@ -3105,11 +3116,11 @@
      "cat": "health",
      "sev": "low",
      "type": "recent",
-     "date": "Dec 5",
-     "source": "Dan Dantimo visit report, Dec 5 ~1:57pm",
+     "date": "Dec 6",
+     "source": "Shannon Anderson visit report 1:43 PM",
      "office": false,
-     "note": "Holly went #2 on the midday walk and the sitter recorded the consistency as a little loose, not concerning. One episode, no other symptoms reported; she walked well and ate nothing noted. Worth watching on the next visit rather than acting on.",
-     "quote": "It was a little loose but not concerning"
+     "note": "The midday walk went ahead after the rain question was settled, but it was cut short by the rain and Holly went #1 only - the report's #2 field was answered 'No #2 today'. She ate the rest of her lunch back home and was otherwise normal, water refreshed, no accidents. One visit with no #2, following a slightly loose #2 on Dec 5; worth noting on the next visit rather than acting on.",
+     "quote": "She only went #1 while on our walk today."
     }
    ],
    "dormant": false
@@ -8213,6 +8224,26 @@
     {
      "cat": "schedule",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Client private message 11:28 AM",
+     "office": true,
+     "note": "Client asks for morning and afternoon visits Monday through Friday. The message opens with 'No', answering a question the notification does not quote, and 'this week' is not tied to dates, so which week she means is unclear - confirm with her. It sits against the standing Nov 29 note that Frank covers evenings and weekends and Petcare Deluxe continues mornings and afternoons only.",
+     "quote": "No this week I need morning and afternoon Monday through Friday."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Client private message 2:04 PM",
+     "office": true,
+     "note": "Follow-up chasing an answer to the morning-and-afternoon weekday request above. No reply from the office appears anywhere in the mailbox as of 2:10 PM, so this is an unanswered coverage question from a client who has previously lined up back-up walkers herself when she did not hear back.",
+     "quote": "Will you be able to cover that? Thanks!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
      "type": "standing",
      "date": "Nov 29",
      "source": "Client private message",
@@ -8309,26 +8340,6 @@
      "office": false,
      "note": "Sassie was given medication on the Sun morning visit - anal gland spray plus two drops of ear meds in each ear. Sitter used harness, leash and treats to get it done and Sassie accepted it without flinching. Reported once, so confirm the schedule in Time To Pet before dosing.",
      "quote": "I used her harness, leash and treats to apply her meds."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Client private message, Nov 21",
-     "office": true,
-     "note": "Client is correcting a date mix-up on the evening shift. She says her earlier note about 11/25 meant the evening BEFORE the 25th, not the 26th. Which calendar date that lands on is not stated outright, so the office should confirm the date with her before booking.",
-     "quote": "Thats the 26. I am referring to the evening before the 25."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Gretchen Gipson visit report, Nov 21 1 PM walk",
-     "office": false,
-     "note": "On the Nov 21 1 PM walk Sassie picked up what looked like a piece of bark in the back wooded area. The sitter tried to divert her and is not sure whether she swallowed it; the sitter does not think it is a concern but flagged it. Worth watching at the evening visit. Re-sent: this was handed off on an earlier run and is still not on the page.",
-     "quote": "She did try to eat what looked like a piece of bark off the ground"
     }
    ],
    "dormant": false
@@ -9249,6 +9260,26 @@
      "source": "Time To Pet profile change",
      "office": false,
      "note": "Added a new pet named Lily to the account this morning. The notification carried no care details, so check Lily's notes in Time To Pet before the visit.",
+     "quote": ""
+    }
+   ],
+   "dormant": false
+  },
+  {
+   "name": "Lauren Ware",
+   "url": "https://www.timetopet.com/dashboard/client/tplcvu3uGHcA",
+   "pets": [
+    "Lily"
+   ],
+   "items": [
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Time To Pet profile notices 9:22-9:40 AM",
+     "office": true,
+     "note": "A pet named Lily was added to this account this morning, and the client filled in her own profile details the same morning, including correcting her name from 'Laure' to 'Lauren' - older notification emails for this account still carry the 'Laure' spelling. Her emergency contact details were completed and stay in Time To Pet. These are system notices with no handling, access or health information in them, and the brief still holds nothing at all on this client, so there is no Pet Care Note content for Lily for a sitter arriving.",
      "quote": ""
     }
    ],
