@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:20:05-05:00",
+ "generated": "2026-12-06T17:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5152,6 +5152,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 6",
+     "source": "Beth Nickel message, 4:41 PM",
+     "office": true,
+     "note": "Beth is home. She writes that the family arrived at 3:10 PM today (Sun Dec 6) and that Tiarra was still there when they pulled up; Tiarra's own 3:24 PM report says the same, that she saw them get back mid-walk. The away service looks finished, so confirm nothing further is still on the schedule for tonight or tomorrow.",
+     "quote": "Tiarra was here when we arrived at 310 -m today."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 5",
      "source": "Client message, 2:22 PM",
      "office": true,
@@ -5247,16 +5257,6 @@
      "office": false,
      "note": "Feeding detail from the client, fuller than the Time To Pet note: bags are labeled with each dog's portion per meal, dinner and breakfast; bowls are on the counter; add water to the food to hydrate it and make a little gravy; they eat in the laundry room, where the water bowl also is. Cut carrots in a baggie in the fridge and cheese slices in the fridge are allowed as snacks. Beth names the pink bowl as belonging to 'Lance' - no pet of that name is listed for this home, so which dog the pink bowl is for is ambiguous as she wrote it.",
      "quote": "add water to hydrate food and make a little gravy"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 4",
-     "source": "Client message from Beth Nickel, 5:32 PM",
-     "office": true,
-     "note": "Unresolved conflict over whether these dogs are walked. Beth's own note tells the sitter where the leashes are if they take the dogs for a walk, while the brief still carries backyard-visits-only from Nov 25 and the no-walks line was deleted from Time To Pet in the Dec 4 6:28 PM rewrite without replacement. A sitter arriving for the overnight cannot tell which applies. Office needs to settle it with Beth and put the answer back in Time To Pet.",
-     "quote": "Leases are next to garage door in garage, if you take them for a walk."
     }
    ],
    "dormant": false
