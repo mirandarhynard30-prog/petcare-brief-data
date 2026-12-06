@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:20:19-05:00",
+ "generated": "2026-12-06T10:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2181,6 +2181,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Matt Konn private message",
+     "office": true,
+     "note": "Asked this morning for a last-minute visit today between 4 and 5pm. Confirm a visit is actually on the schedule before 4.",
+     "quote": "any way to get someone to stop by today btwn 4-5? TY!"
+    },
+    {
      "cat": "home",
      "sev": "high",
      "type": "recent",
@@ -2241,6 +2251,16 @@
      "quote": "Do NOT allow Ripley to pee around flagpole in front yard"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Matt Konn private message (follow-up)",
+     "office": false,
+     "note": "In a later message he confirmed the pet will need to be fed at that requested visit.",
+     "quote": "Yes…she will need fed!"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -2279,26 +2299,6 @@
      "office": false,
      "note": "Contractors working in the house on Dec 3 - owner described it as chaos. He shut Ripley in the front bedroom just past the kitchen and said he would be back around 2. Message was addressed to Kristin.",
      "quote": "Ripley is in front bedroom just past kitchen.ill be back about 2"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Client message from Matt Konn",
-     "office": false,
-     "note": "Client wrote mid-day Dec 3 that contractors were at the house and Ripley was shut in the front bedroom just past the kitchen; he said he would be back about 2. Written for that day's visit - unclear whether the contractor work or the room confinement continues, so confirm on arrival rather than assume.",
-     "quote": "Ripley is in front bedroom just past kitchen"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Monica Hopewell visit report",
-     "office": false,
-     "note": "A new puppy has appeared on the first cul-de-sac. Ripley has worked out it is there and now stops at that property line and whines.",
-     "quote": "she basically stops right near their property line and starts whining"
     }
    ],
    "dormant": false
@@ -9200,6 +9200,26 @@
      "office": false,
      "note": "Chupa met both sitters at the door on Dec 2 and stayed friendly through the visit, with time left over for pets at the end. Shannon Anderson's own note earlier the same day also has him waiting at the door. Two sitters were there because Elizabeth Sigler was being trained on this visit.",
      "quote": "He greeted us at the door"
+    }
+   ],
+   "dormant": false
+  },
+  {
+   "name": "Laure Ware",
+   "url": "https://www.timetopet.com/dashboard/client/tplcvu3uGHcA",
+   "pets": [
+    "Lily"
+   ],
+   "items": [
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Time To Pet profile change",
+     "office": false,
+     "note": "Added a new pet named Lily to the account this morning. The notification carried no care details, so check Lily's notes in Time To Pet before the visit.",
+     "quote": ""
     }
    ],
    "dormant": false
