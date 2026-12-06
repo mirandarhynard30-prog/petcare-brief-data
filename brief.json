@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:20:05-05:00",
+ "generated": "2026-12-06T07:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5120,6 +5120,16 @@
     {
      "cat": "behavior",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 5",
+     "source": "Monica Hopewell visit report, Dec 5 midday",
+     "office": true,
+     "note": "Monica's Dec 5 midday visit kept to the fenced-in back yard and did not walk the dogs. Whether these dogs get walked is still unresolved in the notes, so the office should give today's sitter a plain answer before the visit.",
+     "quote": "We had a great time in the fenced in back yard!"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
      "type": "standing",
      "date": "Dec 4",
      "source": "Beth Nickel client message",
@@ -5206,16 +5216,6 @@
      "office": false,
      "note": "Standing: Louie gets Apoquel for skin allergies at the AM and PM feedings. Food pre-portioned in the refrigerator.",
      "quote": "Louie receives Apoquel for skin allergies, given during AM and PM feedings"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 25",
-     "source": "Tiarra Roberts contact information update",
-     "office": false,
-     "note": "Standing: backyard visits only, no walks. Louie wears an invisible fence collar; Lanie must be on a lunge line outside. Close the gate when finished.",
-     "quote": "Louie has invisible fence collar and Lanie will need to be hooked up on a lunge line when taken out"
     }
    ],
    "dormant": false
@@ -8805,6 +8805,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 5",
+     "source": "Elizabeth Sigler visit report, Dec 5 evening",
+     "office": true,
+     "note": "Ambiguous and worth checking: the accident field on the Dec 5 evening report was answered with the option that says there was a potty accident AND the pet got sick, but Elizabeth's written report describes only two urine spots on the carpet and does not mention vomiting. Office should confirm whether Huck was also sick.",
+     "quote": "There was a potty accident and the pet got sick, and I cleaned it up"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 4",
      "source": "Visit report from Elizabeth Sigler, 9:23 PM",
      "office": false,
@@ -8880,16 +8890,6 @@
      "office": true,
      "note": "Huck's paws were wet after the rainy evening walk and the sitter dried him with a green and white striped towel hanging near the back door, then asked the client whether that was alright. Nobody has answered yet. Office should confirm with Jessica whether that towel is fine to use, or which towel to use instead, so the next wet-weather visit is not a guess.",
      "quote": "I dried him off with the striped green and white striped towel hanging up near the back door"
-    },
-    {
-     "cat": "schedule",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client private message, 8:10 AM",
-     "office": false,
-     "note": "Client checked that her visits for tomorrow, Dec 3, and this weekend are covered. She was answered in Time To Pet and replied Great! Thank you!! two minutes later, so this one is closed.",
-     "quote": "Are we all set for tomorrow and this weekend?"
     }
    ],
    "dormant": false
