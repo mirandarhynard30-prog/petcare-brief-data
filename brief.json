@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:20:08-05:00",
+ "generated": "2026-12-06T09:20:19-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -774,6 +774,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Client private message (Melody Siska)",
+     "office": true,
+     "note": "Client asked this morning for someone to walk Chloe today between 1:30 and 2:30. She followed up five minutes later with “great thanks!”, so it may already have been answered — confirm the visit is actually on the schedule.",
+     "quote": "any chance w could get someone to walk chloe today between 1:30-2:30?"
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -1370,6 +1380,16 @@
      "quote": "his back legs have been bothering him and we’ve been visiting with the vet this week"
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 5",
+     "source": "Client message (Christina Palmieri)",
+     "office": false,
+     "note": "Client says her dog's back legs have been bothering him, so he may not want to walk and being extra lazy is fine. They saw the vet this week and go back again next week. Client did not give the dog's name in the message.",
+     "quote": "He may not want to walk, his back legs have been bothering him"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -1468,16 +1488,6 @@
      "office": false,
      "note": "Nov 21 midday visit: the sitter writes that Bismark had her going for a second and then just wanted to lie out in the sun. Bowl cleaned and refilled, a couple of treats given, mailbox checked and empty, no #2 on this visit. One more observation consistent with the standing note that Bismark will not walk - not a new rule.",
      "quote": "Bismarck had me going for a second."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "standing",
-     "date": "Oct 17",
-     "source": "Christina Palmieri message",
-     "office": false,
-     "note": "Client confirms Bismark regularly stops and lingers at the side of the house on walks, so expect it rather than treating it as new.",
-     "quote": "He stops there for us often too, I’m like dude I’m not just standing here lol."
     }
    ],
    "dormant": false
@@ -5253,6 +5263,16 @@
      "cat": "health",
      "sev": "high",
      "type": "standing",
+     "date": "Dec 4",
+     "source": "Pet Care Note updated by Tiarra Roberts",
+     "office": false,
+     "note": "Note was re-edited to say the thyroid medication is for Princess the cat ONLY — 1/2 pill AM and 1/2 pill PM, crushed and mixed into her wet food. Record each dose on the kitchen notepad and wash hands afterwards.",
+     "quote": "Thyroid medication: 1/2 pill AM and 1/2 pill PM"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
      "date": "Sep 26",
      "source": "Company Notes as rewritten by Tiarra Roberts, Sep 26 evening",
      "office": false,
@@ -5290,6 +5310,26 @@
      "quote": "2 litterboxes; laundry room and bottom of cat tree"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 4",
+     "source": "Pet Care Note updated by Tiarra Roberts",
+     "office": false,
+     "note": "Blue is fed twice a day, about 6AM and 6PM: 3/4 cup dry in the slow feeder, then a five minute wait during which he gets his supplements, then a second 3/4 cup with probiotic on top.",
+     "quote": "In that time give: B12 supplement (toss like treat), 1/2 Vetri, 1/2 Cosequin"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 4",
+     "source": "Pet Care Note updated by Tiarra Roberts",
+     "office": false,
+     "note": "Blue goes out on the lead line in the backyard rather than a street walk. His harness slips over his head and snaps around the abdomen, brown section underneath the belly. Leash and poop bags are on the bench by the front door.",
+     "quote": "Blue can be walked or taken outside using the lead line in the backyard"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -5298,6 +5338,16 @@
      "office": false,
      "note": "Blue gets very worked up at the word walk, so do not use it unless you are actually about to take him out. There are no sidewalks right by the house - use the mowed grass paths out to the sidewalk.",
      "quote": "Do not say the word “walk” unless you are actually taking him for a walk, as he gets very excited"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 4",
+     "source": "Company Note updated by Tiarra Roberts",
+     "office": false,
+     "note": "Used poop bags go in the small container by the front door, left side. Cleaning supplies are in the laundry room above the washer and dryer.",
+     "quote": "Used poop bags go in the small container by the front door, left side"
     }
    ],
    "dormant": false
@@ -5414,6 +5464,16 @@
      "office": false,
      "note": "Chloe gets a liquid medication mixed into a churu treat and served on a plate upstairs. She is usually under the blankets and has to be uncovered to get it to her. Bella gets whatever churu is left over.",
      "quote": "I got Chloe‘s liquid medicine ready and mixed with the churro"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Visit report (Chelsea Tompkins)",
+     "office": false,
+     "note": "On the Dec 6 morning visit the sitter prepared Chloe's medicine mixed into a churu and set the plate on the stairs; Chloe took it there but would not come to the sitter.",
+     "quote": "I got Chloe’s medicine ready and mixed with the churro."
     },
     {
      "cat": "behavior",
