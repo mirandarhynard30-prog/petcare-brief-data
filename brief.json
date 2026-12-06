@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T18:20:05-05:00",
+ "generated": "2026-12-05T19:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1359,6 +1359,26 @@
     "Bismark"
    ],
    "items": [
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 5",
+     "source": "Client message, 6:55pm Dec 5",
+     "office": false,
+     "note": "Client gives a medical reason for Bismark not walking: his back legs have been bothering him. The family has been at the vet this week and goes back again next week. This is the first health explanation in the brief for a pattern recorded since September as age and stubbornness - treat him as sore, not stubborn, and do not push him to walk. No diagnosis, medication or restriction was stated.",
+     "quote": "his back legs have been bothering him and we’ve been visiting with the vet this week"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 5",
+     "source": "Client message, 6:55pm Dec 5",
+     "office": false,
+     "note": "Client explicitly releases the sitter from getting Bismark to walk while his back legs are being treated - if he is extra lazy that is fine. Sitter Harvett Ellington acknowledged and said she would keep an eye on his back leg.",
+     "quote": "so if he’s extra lazy that’s okay"
+    },
     {
      "cat": "behavior",
      "sev": "medium",
