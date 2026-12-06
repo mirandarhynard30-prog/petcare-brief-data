@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:20:06-05:00",
+ "generated": "2026-12-06T12:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -20,6 +20,26 @@
      "office": false,
      "note": "Livvie was given her medicine plus liquid gabapentin at the Dec 6 morning visit; the gabapentin and the opened wet food can are kept in the fridge, and the wet food is mixed with hot water. Report describes only this visit, so treat the routine as unconfirmed for other days.",
      "quote": "I got her medicine 💊 and gabapentin liquid ready, immediately."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Tiarra Roberts AM visit report",
+     "office": false,
+     "note": "Livvie took her medicine and liquid gabapentin at the AM visit without trouble. Both the gabapentin and the opened wet food can were put back in the fridge.",
+     "quote": "I got her medicine and gabapentin liquid ready, immediately. She took it, easily, she's a good girl."
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Client message",
+     "office": false,
+     "note": "Client is home tomorrow morning, so the bedroom door may be left open when the sitter leaves tonight, and the maintenance sign may come down.",
+     "quote": "you may open my bedroom door since I will be home in the morning"
     },
     {
      "cat": "health",
@@ -109,26 +129,6 @@
      "source": "Client private message, 7:05 PM",
      "office": false,
      "note": "Client says Caleb reacts badly to a new person, and that is her main worry about an unfamiliar sitter. She words it as how he generally is with someone new, not as a one-off."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 29",
-     "source": "Client private message, 7:05 PM",
-     "office": false,
-     "note": "There has been a fire at this home, mentioned here for the first time. Client says the upcoming trip is the first time the pets are being left since the fire and expects them to be anxious while she is gone. No date or detail for the fire is given in the message.",
-     "quote": "This is the first time they are being left since the fire and they are probably going to be pretty anxious that Im gone."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 29",
-     "source": "Client private message, 7:20 PM",
-     "office": true,
-     "note": "Follow-up to her 7:05 PM concern about the NYC trip. She asks to hold off introducing the new sitter until she is back, so the pets are not overwhelmed while she is away. She does say she likes that the new sitter lives close by. This needs the trip visits restaffed with someone the pets already know. She still gives no trip dates.",
-     "quote": "I would prefer to hold off until Im back before introducing anyone new. I just dont want them overwhelmed."
     }
    ],
    "dormant": false
@@ -5108,6 +5108,16 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Important Notes updated by Tiarra Roberts",
+     "office": false,
+     "note": "Louie wears an orange invisible-fence collar. Lanie must be hooked to a lunge line if taken out back, and the gate closed afterward.",
+     "quote": "Lanie will need to be hooked up on a lunge line if taken out back. Close gate when finished"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -5216,16 +5226,6 @@
      "office": true,
      "note": "Unresolved conflict over whether these dogs are walked. Beth's own note tells the sitter where the leashes are if they take the dogs for a walk, while the brief still carries backyard-visits-only from Nov 25 and the no-walks line was deleted from Time To Pet in the Dec 4 6:28 PM rewrite without replacement. A sitter arriving for the overnight cannot tell which applies. Office needs to settle it with Beth and put the answer back in Time To Pet.",
      "quote": "Leases are next to garage door in garage, if you take them for a walk."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 25",
-     "source": "Tiarra Roberts contact information update",
-     "office": false,
-     "note": "Standing: Louie gets Apoquel for skin allergies at the AM and PM feedings. Food pre-portioned in the refrigerator.",
-     "quote": "Louie receives Apoquel for skin allergies, given during AM and PM feedings"
     }
    ],
    "dormant": false
