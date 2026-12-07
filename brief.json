@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:20:05-05:00",
+ "generated": "2026-12-06T21:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -9344,6 +9344,16 @@
      "quote": ""
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Shannon Anderson profile edit (Address 2), 7:09 PM",
+     "office": false,
+     "note": "The apartment number that was missing from this account earlier today has now been filled in on the address: APT 307.",
+     "quote": "APT 307"
+    },
+    {
      "cat": "schedule",
      "sev": "low",
      "type": "recent",
@@ -9382,16 +9392,6 @@
      "office": false,
      "note": "The dry food auto feeder is in the living room in front of the couch, on its left side. Lauren keeps a spare bowl of dry food on top of it as a backup in case the feeder malfunctions.",
      "quote": "Lauren keeps a spare bowl of dry food on top of the auto feeder"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 6",
-     "source": "Elizabeth Sigler visit report",
-     "office": false,
-     "note": "The litter box is next to the cat tree and the litter used is pellets. Plastic bags for scooping are kept next to the litter bags, and waste goes to the trash room just across the hall.",
-     "quote": "after scooping litter, poop bags should be taken to the trash room"
     }
    ],
    "dormant": false
