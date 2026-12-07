@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T15:20:05-05:00",
+ "generated": "2026-12-07T17:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2823,6 +2823,16 @@
      "quote": ""
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Harvett Ellington post-visit report, Dec 7 midday",
+     "office": false,
+     "note": "Harvett's Dec 7 midday report says Milo had a soft #2. The structured field for Milo only records that he went #2 - no consistency option was answered - so the soft stool comes from the sitter's written note. Worth watching whether it repeats.",
+     "quote": "Milo had soft number 2 and Archer went twice!!!"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -2891,16 +2901,6 @@
      "office": false,
      "note": "Milo was crated on arrival. Sitter let him out, walked the two dogs one at a time - Milo first, then Archer - and put Milo back in the crate in between and before leaving. One sitter's account of this visit, not a confirmed standing rule.",
      "quote": "Came back in put Milo back in crate than it was archer time to leash up!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Harvett Ellington visit report 1:46 PM",
-     "office": false,
-     "note": "Archer met the sitter at the door barking on this visit and settled once he saw who it was. One visit only, so not a standing rule - but worth expecting on arrival.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -9414,6 +9414,16 @@
      "office": true,
      "note": "Two pets, Ryker and Eva, were added to this new account within two minutes of each other this evening. The notifications carried no care details, so their profiles need filling in and checking in Time To Pet before any first visit.",
      "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Shannon Anderson post-visit report after the Dec 7 meet and greet",
+     "office": false,
+     "note": "The meet and greet happened Dec 7 at 4pm - Shannon and Dan attended. Shannon met Gretchen and the dog she spells Riker (the account lists the pet as Ryker), but did not get to meet Eva, so the team has no handling notes on Eva from this visit. No care details were given in the report.",
+     "quote": "I really wished I could have met Eva."
     }
    ],
    "dormant": false
