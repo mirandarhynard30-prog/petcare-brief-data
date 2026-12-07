@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T10:20:05-05:00",
+ "generated": "2026-12-07T11:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -11,6 +11,16 @@
     "Little Mr Sir"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Kelly Huntington has sent you a new message.",
+     "office": true,
+     "note": "Kelly is back home as of about 10:15am Mon Dec 7 - her train was stuck near Buffalo for over four hours, so she arrived later than planned. Her sit is over; office should check that no further visits remain on the schedule for her.",
+     "quote": "Im home! Had a rough night."
+    },
     {
      "cat": "health",
      "sev": "high",
@@ -120,16 +130,6 @@
      "office": false,
      "note": "Livvie's Gaba is now in a different bottle and the syringe has to be pushed hard to get into it.",
      "quote": "I forgot to mention they put Livvies Gaba in a different bottle"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 29",
-     "source": "Client private message, 7:05 PM",
-     "office": true,
-     "note": "Client saw the schedule for her NYC trip and is not comfortable with the new team member training on a couple of visits and then going solo next Sunday. She asks whether anything else can be done, and says she is fine meeting someone new while she is home or in town. Needs an office answer and probably a staffing change before that trip. She does not give the trip dates in this message.",
-     "quote": "Is there anything else you can do? Im totally fine introducing someone new when Im home or at least in town"
     }
    ],
    "dormant": false
@@ -1385,6 +1385,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "standing",
+     "date": "Dec 7",
+     "source": "Christina Palmieri has sent you a new message.",
+     "office": false,
+     "note": "Client's standing instruction: the bucket under the sink is the household compost bucket - do not empty it, and do not take the trash out. Their collection runs on set days.",
+     "quote": "That bucket under the sink is our compost bucket! No need to clean it out or do the trash"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
      "date": "Dec 6",
      "source": "Client message",
      "office": false,
@@ -1470,16 +1480,6 @@
      "office": false,
      "note": "Client says Bismark will not walk for any sitter any more and puts it down to age and stubbornness. She is not bothered that the visit becomes yard/outside time instead of a walk. Kiara Streety's Sep 25 report matches: she tried to walk him, he refused and sat down.",
      "quote": "I’m sorry he never walks for anyone anymore, idk what it is, other than he’s old and stubborn"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Sep 7",
-     "source": "Client message, Sep 7 12:22pm",
-     "office": false,
-     "note": "Christina's suggested handling when Bismark will not walk: if the sitter is comfortable doing so, take him off the leash and walk toward the gate door to see whether he follows. She adds that otherwise he may just be lazy. This is the first time a technique has been offered rather than just a warning that he refuses.",
-     "quote": "You can try taking him off the leash if you feel comfortable"
     }
    ],
    "dormant": false
@@ -2283,6 +2283,16 @@
      "quote": "Ripley did not eat all of her breakfast."
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Matt Konn has sent you a new private message.",
+     "office": false,
+     "note": "Client asked on the morning of Sat Dec 6 for a same-day visit between 4 and 5pm, calling it very last minute, and confirmed in a follow-up that the pet needed feeding on that visit.",
+     "quote": "Yes…she will need fed!"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -2290,16 +2300,6 @@
      "source": "client message 11:50 AM",
      "office": false,
      "note": "Client messaged just before noon on Dec 4 that Ripley is in the front bedroom again. He gives no reason this time and does not say whether the door is shut.",
-     "quote": "Ripley is in front bedroom again…TY!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Client message in Time To Pet",
-     "office": false,
-     "note": "Client wrote that Ripley is in the front bedroom again, so that is where to find her on this visit.",
      "quote": "Ripley is in front bedroom again…TY!"
     }
    ],
