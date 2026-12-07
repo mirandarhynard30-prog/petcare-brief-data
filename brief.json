@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:20:07-05:00",
+ "generated": "2026-12-06T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -9304,6 +9304,46 @@
      "quote": "Lauren, we need an apartment number if possible"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Shannon Anderson profile edit, Important Notes, 7:09 PM",
+     "office": false,
+     "note": "Important Notes now state the feeding plainly: once daily at the evening visit, one can of dry plus wet food. That settles the ambiguity in Elizabeth Sigler's meet-and-greet notes, which had said one can of dry food during evening visits.",
+     "quote": "Feed 1x daily (evening): 1 can dry + wet food"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Shannon Anderson profile edit, Company Notes, 7:09 PM",
+     "office": false,
+     "note": "Company Notes were filled in for this client for the first time - the Previously block was empty. Arrival details: park in front of the building or on Branch, and there is no house alarm.",
+     "quote": "Park in either in front of building or on Branch"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Shannon Anderson profile edit vs Elizabeth Sigler meet-and-greet notes",
+     "office": true,
+     "note": "Two instructions about the building fob were written today and they do not agree. Shannon's Important Notes say the fob is to be kept for this week's visits; Elizabeth's meet-and-greet notes say it goes back once all scheduled visits are complete. The office should settle which applies this week. The handover details themselves stay in Time To Pet.",
+     "quote": "1 kitty-Lily, will need to keep the fob for this weeks visit"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Shannon Anderson profile edit, Important Notes, 7:09 PM",
+     "office": true,
+     "note": "Shannon's rewrite of Important Notes dropped two lines that the Previously block had: the request to look for another way of getting into the building, and the note that the client prefers evening visits when sitters come after 4pm. Neither is in the new text, so the office should decide whether either still stands.",
+     "quote": ""
+    },
+    {
      "cat": "schedule",
      "sev": "low",
      "type": "recent",
@@ -9352,26 +9392,6 @@
      "office": false,
      "note": "The litter box is next to the cat tree and the litter used is pellets. Plastic bags for scooping are kept next to the litter bags, and waste goes to the trash room just across the hall.",
      "quote": "after scooping litter, poop bags should be taken to the trash room"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 6",
-     "source": "Elizabeth Sigler visit report",
-     "office": false,
-     "note": "Lauren's stick vacuum may be used to sweep the floor around the litter box after scooping. If it is not out it is in the room directly to the right of the living room, and it empties by pressing a button on the right.",
-     "quote": "we can utilize Lauren’s stick vacuum to sweep up the surrounding floor area"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Elizabeth Sigler visit report",
-     "office": false,
-     "note": "Lily was friendly at the meet and greet. The stick toy is one of her favourites, and she showed the sitters a block of cheese she is fond of.",
-     "quote": "the stick toy is one of Lily’s favorite toys"
     }
    ],
    "dormant": false
