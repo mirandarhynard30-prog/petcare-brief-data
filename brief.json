@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:20:06-05:00",
+ "generated": "2026-12-07T07:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -651,6 +651,16 @@
     "Lucy"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Angela Jozsa private message, 8:17 PM Dec 6",
+     "office": true,
+     "note": "Client (signs as Carol) asked by private message at 8:17 PM on Sun Dec 6 to cancel the dog walker for 'tomorrow and Friday'. She gives no calendar dates; read against the Dec 6 send date that is Mon Dec 7 and Fri Dec 11, but confirm both with her before cancelling. Still unread in the mailbox at 7:15 AM Dec 7, and Angela is not on the Dec 7 roster, so the Monday visit may already be off - the Friday cancellation still needs doing.",
+     "quote": "please cancel dog walker this week for tomorrow and Friday ?"
+    },
     {
      "cat": "schedule",
      "sev": "high",
