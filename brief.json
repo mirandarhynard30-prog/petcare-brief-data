@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:20:05-05:00",
+ "generated": "2026-12-06T19:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -40,6 +40,16 @@
      "office": false,
      "note": "Client is home tomorrow morning, so the bedroom door may be left open when the sitter leaves tonight, and the maintenance sign may come down.",
      "quote": "you may open my bedroom door since I will be home in the morning"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Client message 6:42 PM",
+     "office": false,
+     "note": "Client says she is travelling home by Amtrak on the evening of Dec 6. She gives no arrival time in the message; her earlier note that she is home in the morning is already in the brief.",
+     "quote": "Im actually on an Amtrak train."
     },
     {
      "cat": "health",
@@ -120,15 +130,6 @@
      "office": true,
      "note": "Client saw the schedule for her NYC trip and is not comfortable with the new team member training on a couple of visits and then going solo next Sunday. She asks whether anything else can be done, and says she is fine meeting someone new while she is home or in town. Needs an office answer and probably a staffing change before that trip. She does not give the trip dates in this message.",
      "quote": "Is there anything else you can do? Im totally fine introducing someone new when Im home or at least in town"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 29",
-     "source": "Client private message, 7:05 PM",
-     "office": false,
-     "note": "Client says Caleb reacts badly to a new person, and that is her main worry about an unfamiliar sitter. She words it as how he generally is with someone new, not as a one-off."
     }
    ],
    "dormant": false
@@ -9283,6 +9284,26 @@
      "quote": ""
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Elizabeth Sigler visit report",
+     "office": true,
+     "note": "Visits are currently once daily in the evening at 4 PM and Lily gets one can of food at that visit. The report says one can of dry food in the same breath as describing where the wet food is kept, so whether the can is wet or dry is unclear - confirm in Time To Pet before feeding. Elizabeth notes any flavour or variety is fine.",
+     "quote": "Lily is to be fed one can of dry food during evening visits"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Shannon Anderson message 6:29 PM",
+     "office": true,
+     "note": "Shannon asked the client for an apartment number at 6:29 PM because it is not on the account, then said she would update the information shortly. Check the apartment number actually made it into Time To Pet before the next visit.",
+     "quote": "Lauren, we need an apartment number if possible"
+    },
+    {
      "cat": "schedule",
      "sev": "low",
      "type": "recent",
@@ -9291,6 +9312,66 @@
      "office": false,
      "note": "Shannon messaged at 5:53 PM that she and Elizabeth would arrive around 6 PM, and the client replied at 6:01 PM that she was waiting outside the apartment. So the client met the sitters on site for this visit rather than leaving them to let themselves in.",
      "quote": "Sounds good! I am standing outside the apartment."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Elizabeth Sigler visit report",
+     "office": false,
+     "note": "Supply locations: wet food is in the cupboard to the right of the fridge, near eye level. Lily's wet food bowl is behind the couch.",
+     "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Elizabeth Sigler visit report",
+     "office": false,
+     "note": "Lily's water bowl is on the floor to the right of Lauren's desk and is to be refilled only with filtered water from the pitcher kept on the desk.",
+     "quote": "It should be refilled exclusively with filtered water."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Elizabeth Sigler visit report",
+     "office": false,
+     "note": "The dry food auto feeder is in the living room in front of the couch, on its left side. Lauren keeps a spare bowl of dry food on top of it as a backup in case the feeder malfunctions.",
+     "quote": "Lauren keeps a spare bowl of dry food on top of the auto feeder"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Elizabeth Sigler visit report",
+     "office": false,
+     "note": "The litter box is next to the cat tree and the litter used is pellets. Plastic bags for scooping are kept next to the litter bags, and waste goes to the trash room just across the hall.",
+     "quote": "after scooping litter, poop bags should be taken to the trash room"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Elizabeth Sigler visit report",
+     "office": false,
+     "note": "Lauren's stick vacuum may be used to sweep the floor around the litter box after scooping. If it is not out it is in the room directly to the right of the living room, and it empties by pressing a button on the right.",
+     "quote": "we can utilize Lauren’s stick vacuum to sweep up the surrounding floor area"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Elizabeth Sigler visit report",
+     "office": false,
+     "note": "Lily was friendly at the meet and greet. The stick toy is one of her favourites, and she showed the sitters a block of cheese she is fond of.",
+     "quote": "the stick toy is one of Lily’s favorite toys"
     }
    ],
    "dormant": false
