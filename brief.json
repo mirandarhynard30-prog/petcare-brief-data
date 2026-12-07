@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T09:20:05-05:00",
+ "generated": "2026-12-07T10:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -865,14 +865,14 @@
      "quote": "Chloe began to wheeze quite heavily"
     },
     {
-     "cat": "behavior",
+     "cat": "health",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 4",
-     "source": "Kiara Streety visit report",
+     "date": "Dec 7",
+     "source": "Visit report - Jade Popovitz",
      "office": false,
-     "note": "Chloe resisted her coat and leash in the cold wind on Dec 4, went #1 just outside the door, turned straight back inside and was shaking, which Kiara put down to the cold. Outside time was very short. No #2 logged.",
-     "quote": "She fought to get her coat on and leash"
+     "note": "Chloe was wheezing noticeably on this morning's walk. Jade slowed the pace to see if it helped, but Chloe kept wanting to run. It was a cold, very windy walk. Stool firm, ate and drank fine, cats seen. Worth watching on the next walk.",
+     "quote": "Chloe enjoyed our walk although she was wheezing a bit much."
     }
    ],
    "dormant": false
@@ -1968,6 +1968,16 @@
     "Mac"
    ],
    "items": [
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Client private message",
+     "office": false,
+     "note": "For this Wednesday's visit: Frank's truck may still be parked in the driveway, but he is not home. He is renting a car and may drop the truck off for servicing. Do not assume anyone is in the house.",
+     "quote": "Frank's truck may be in the driveway, so please let the ladies know he is not home."
+    },
     {
      "cat": "behavior",
      "sev": "medium",
@@ -9275,6 +9285,26 @@
      "quote": "APT 307"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Important Notes / Company Notes update - Shannon Anderson",
+     "office": false,
+     "note": "Cat visit for Lily, one cat. Feed once daily in the evening: 1 can dry plus wet food (Friskies) - open the can and put it in the bowl. Dry food comes from an auto feeder in the living room, with a backup bowl sitting on top of it in case it malfunctions. Water bowl is in the living room next to the desk; treats are in the cabinet with the wet food. Notes list Lily as social and not a hider.",
+     "quote": "There is a bowl.for the dry food on top of auto feeder in case of malfunction"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Important Notes update - Shannon Anderson",
+     "office": true,
+     "note": "Important Notes say the sitter needs to keep the building fob for this week's visits.",
+     "quote": "will need to keep the fob for this weeks visit"
+    },
+    {
      "cat": "schedule",
      "sev": "low",
      "type": "recent",
@@ -9293,26 +9323,6 @@
      "office": false,
      "note": "Supply locations: wet food is in the cupboard to the right of the fridge, near eye level. Lily's wet food bowl is behind the couch.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 6",
-     "source": "Elizabeth Sigler visit report",
-     "office": false,
-     "note": "Lily's water bowl is on the floor to the right of Lauren's desk and is to be refilled only with filtered water from the pitcher kept on the desk.",
-     "quote": "It should be refilled exclusively with filtered water."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 6",
-     "source": "Elizabeth Sigler visit report",
-     "office": false,
-     "note": "The dry food auto feeder is in the living room in front of the couch, on its left side. Lauren keeps a spare bowl of dry food on top of it as a backup in case the feeder malfunctions.",
-     "quote": "Lauren keeps a spare bowl of dry food on top of the auto feeder"
     }
    ],
    "dormant": false
