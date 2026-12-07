@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:35:06-05:00",
+ "generated": "2026-12-07T10:50:07-05:00",
  "date": "2026-12-07",
  "label": "Dec 7, 2026",
  "clients": [
@@ -85,13 +85,6 @@
      "sort": "1300",
      "staff": "Josh Stone",
      "service": "Dog Visit-45 minute",
-     "pets": "Sassie"
-    },
-    {
-     "time": "7:00 PM",
-     "sort": "1900",
-     "staff": "Josh Stone",
-     "service": "Dog Visit-30 minute",
      "pets": "Sassie"
     }
    ]
@@ -222,8 +215,8 @@
    "name": "Ray Koesel",
    "visits": [
     {
-     "time": "9:30 AM",
-     "sort": "0930",
+     "time": "10:00 AM",
+     "sort": "1000",
      "staff": "Thomas Rakovec",
      "service": "Dog Visit-30 minute",
      "pets": "Archie"
@@ -255,5 +248,5 @@
    ]
   }
  ],
- "visitCount": 23
+ "visitCount": 22
 }
