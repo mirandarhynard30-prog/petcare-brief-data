@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:20:06-05:00",
+ "generated": "2026-12-06T22:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1377,7 +1377,8 @@
    "name": "Christina Palmieri",
    "url": "https://www.timetopet.com/dashboard/client/t22og1KAth8h",
    "pets": [
-    "Bismark"
+    "Bismark",
+    "Bismarck"
    ],
    "items": [
     {
@@ -1399,6 +1400,26 @@
      "office": false,
      "note": "Client says her dog's back legs have been bothering him, so he may not want to walk and being extra lazy is fine. They saw the vet this week and go back again next week. Client did not give the dog's name in the message.",
      "quote": "He may not want to walk, his back legs have been bothering him"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 6",
+     "source": "Client message",
+     "office": false,
+     "note": "Client says the bucket under the kitchen sink is their compost bucket - do not empty or clean it. She also says sitters do not need to handle the trash at all; collection comes on set days.",
+     "quote": "That bucket under the sink is our compost bucket! No need to clean it out or do the trash, they come on specific days"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Harvett Ellington visit report",
+     "office": false,
+     "note": "At the Dec 6 evening visit Bismarck wanted to go outside for a little while and the sitter reported no hind leg shaking, with a video taken. Reads as the sitter checking against hind-leg shaking seen before, but this report only confirms none that visit.",
+     "quote": ""
     },
     {
      "cat": "behavior",
@@ -1479,26 +1500,6 @@
      "office": false,
      "note": "Christina's suggested handling when Bismark will not walk: if the sitter is comfortable doing so, take him off the leash and walk toward the gate door to see whether he follows. She adds that otherwise he may just be lazy. This is the first time a technique has been offered rather than just a warning that he refuses.",
      "quote": "You can try taking him off the leash if you feel comfortable"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 22",
-     "source": "Kiara Streety",
-     "office": false,
-     "note": "Nov 22 late-morning visit: Bismark met the sitter at the steps expecting a walk, but turned back as soon as they got outside the gate, came back in and sat down, so the visit stayed in the fenced back yard. The sitter also described him as looking sad and missing his owner, and kept him company and gave treats. One visit only, so this is not recorded as a standing rule.",
-     "quote": "Well we get outside the gate he immediately turned around like nope and came right back inside the gate and sat down lol."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Visit report, 11:15-11:25 AM arrival, Harvett Ellington",
-     "office": false,
-     "note": "Nov 21 midday visit: the sitter writes that Bismark had her going for a second and then just wanted to lie out in the sun. Bowl cleaned and refilled, a couple of treats given, mailbox checked and empty, no #2 on this visit. One more observation consistent with the standing note that Bismark will not walk - not a new rule.",
-     "quote": "Bismarck had me going for a second."
     }
    ],
    "dormant": false
