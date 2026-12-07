@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T22:20:06-05:00",
+ "generated": "2026-12-07T06:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -590,36 +590,6 @@
      "office": true,
      "note": "The cancellation never reached the sitter - Wendy arrived and did the visit anyway. Client says no harm done (the dogs got an extra walk) but wrote again to confirm the message was received. Office should check why the cancellation did not reach the sitter.",
      "quote": "Wendy had stated she didn’t receive a message that the visit was cancelled."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Terry M private message, Nov 15 3:23 PM",
-     "office": true,
-     "note": "Client sent the household's holiday schedule: no services needed Nov 19-20 or Nov 25-27. This came as a private message, not a cancellation in Time To Pet, so any visits already booked on those five days are still on the schedule and the office has to pull them. The message is signed only 'Terry M'; an earlier message on this account was signed 'Toni', so which household member wrote it is unclear.",
-     "quote": "No need for services on the following days:\nNov. 19-20\nNov. 25-27"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Terry M private message",
-     "office": false,
-     "note": "No services needed Nov 19-20 and Nov 25-27 (client gave two weeks of holiday schedule).",
-     "quote": "No need for services on the following days:"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Terry M private message",
-     "office": true,
-     "note": "Terry sent two weeks of dates with no service needed: Nov 19-20 and Nov 25-27. Miranda replied in the thread and Terry thanked her, but the visits still need to be off the schedule.",
-     "quote": "I wanted to give you our schedule for the next 2 weeks going into the Holiday."
     },
     {
      "cat": "schedule",
@@ -2668,26 +2638,6 @@
      "office": false,
      "note": "One of the cats was sick during the Nov 21 morning visit; the sitter cleaned it up and attached before and after photos. The report does not say which cat. The evening visit the same day reported no accidents.",
      "quote": "The pet got sick and I cleaned it up"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Client message 8:59 AM Nov 15",
-     "office": false,
-     "note": "Client wrote at 8:59 AM on Nov 15 that she left the front door unlocked and asks that it be LEFT unlocked for the afternoon team. This is the opposite of her Nov 14 instruction to lock the front door on the way out, so treat it as applying to Nov 15 only.",
-     "quote": "Gm the front door is unlocked please leave unlocked for afternoon people thanks"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Kiara Streety message 9:34 AM Nov 15",
-     "office": true,
-     "note": "Thirty-five minutes after the client said the front door was unlocked, the 9:30 AM sitter reported finding it locked. No reply from the client appears anywhere in the mail, so it is not clear whether the sitter got in. Office should confirm the visit happened.",
-     "quote": "Good morning Vicki the front door is locked"
     }
    ],
    "dormant": false
@@ -2788,16 +2738,6 @@
      "office": true,
      "note": "Jennifer is asking to book a Thanksgiving walk at roughly 6:00; needs an answer from the office on whether that time can be covered.",
      "quote": "I would like to schedule a Thanksgiving walk."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Visit report, Chelsea Tompkins, Nov 15 9:30 AM",
-     "office": false,
-     "note": "Nov 15 morning walk: Bella went #1 a few times and #2 once, and the sitter logged the stool as a little loose though she judged it not concerning. The walk was shortened because it was raining.",
-     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
@@ -2840,16 +2780,6 @@
      "source": "Client private message",
      "office": true,
      "note": "Client wrote this evening that he has MOVED and gave a new service address in Shaker Heights 44120. The address has to be updated in Time To Pet before the next visit or a sitter will be sent to the old house. The street address is deliberately not recorded here - it is in the 7:25 PM message in Time To Pet. The same message also gave side-door entry details, which stay in Time To Pet.",
-     "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Paulo Garcia private message",
-     "office": true,
-     "note": "Client has moved. New service address is in Shaker Heights 44120 - pull the full new address from Time To Pet before dispatching; confirm the client record is updated.",
      "quote": ""
     },
     {
@@ -4243,16 +4173,6 @@
      "office": false,
      "note": "Client says Jaxson is on an antacid every morning and that she gives him a small snack before bed. She says the vomiting is typically right after he eats a meal or first thing in the morning on an empty stomach. Reported by the client - no dosing or medication detail beyond this was given.",
      "quote": "we do have him on an antacid every morning so I try to give him a little snack before bed"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Client message 3:02 PM Nov 15",
-     "office": true,
-     "note": "Client writes that she will be off Thanksgiving and Black Friday (Nov 26-27). She does not say whether visits on those days should be cancelled, and 'as well' points at earlier days off that are not in this email - check the schedule and confirm with her which visits to drop.",
-     "quote": "i wanted to tell you i will be off Thanksgiving and Black Friday as well!!"
     },
     {
      "cat": "home",
@@ -8357,16 +8277,6 @@
     "Winston"
    ],
    "items": [
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 15",
-     "source": "Client message 11:14 AM Nov 15",
-     "office": true,
-     "note": "Client says she scheduled Wednesday and Thursday of this week (Nov 18-19 by that wording) but it did not register, and that she would try again. Office needs to confirm whether anything actually came through for those two days.",
-     "quote": "I scheduled Wednesday/Thursday this week. Not sure why it didn’t register. I will try again."
-    },
     {
      "cat": "behavior",
      "sev": "high",
