@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:20:05-05:00",
+ "generated": "2026-12-07T18:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1757,6 +1757,26 @@
     "Misty"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Client message via text message, Dec 7 5:30 PM",
+     "office": true,
+     "note": "Client messaged at 5:30 PM asking whether someone was on the way. No visit report for her appears anywhere in the mailbox today, so it is not clear the visit happened. This is the household with the cat on insulin - see the standing insulin notes before replying.",
+     "quote": "Are you on your way,??"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Client message via text message, Dec 7 5:31 PM",
+     "office": true,
+     "note": "One minute after asking whether someone was on the way, the client wrote that Miranda never verified. She does not say what was not verified - most likely the visit itself - so confirm before answering. She sent a third message at 5:48 PM, still waiting. Needs an office reply tonight.",
+     "quote": "Miranda never verified"
+    },
     {
      "cat": "health",
      "sev": "high",
