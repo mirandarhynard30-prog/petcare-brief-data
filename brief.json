@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T14:20:07-05:00",
+ "generated": "2026-12-07T15:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2263,6 +2263,16 @@
      "quote": "Do NOT allow Ripley to pee around flagpole in front yard"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Visit report from Tiarra Roberts",
+     "office": false,
+     "note": "Workers were in the home during the midday visit. Ripley had been shut in the bedroom and opened the door on her own; the sitter asked the worker whether to put her back and he said no.",
+     "quote": "I noticed you had workers here and Ripley was in the bedroom."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -2301,16 +2311,6 @@
      "office": false,
      "note": "Client asked on the morning of Sat Dec 6 for a same-day visit between 4 and 5pm, calling it very last minute, and confirmed in a follow-up that the pet needed feeding on that visit.",
      "quote": "Yes…she will need fed!"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "client message 11:50 AM",
-     "office": false,
-     "note": "Client messaged just before noon on Dec 4 that Ripley is in the front bedroom again. He gives no reason this time and does not say whether the door is shut.",
-     "quote": "Ripley is in front bedroom again…TY!"
     }
    ],
    "dormant": false
