@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:20:05-05:00",
+ "generated": "2026-12-07T12:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -245,6 +245,26 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Margaret Bill visit report",
+     "office": true,
+     "note": "Margaret Bill could not get into the house on the Dec 7 visit - the entry key was not where it should have been - and left without seeing the dogs, sending a photo instead. Her report form separately recorded that the client was home during the visit, which she then said was not accurate, so what actually happened at the door is ambiguous. Confirm access before the next visit.",
+     "quote": "I am sorry that I wasn't able to see my favorite girls today."
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Mary Gilmore message",
+     "office": true,
+     "note": "Mary replied the same afternoon that she will have another key copy made tonight (Dec 7). Confirm with her that the replacement is in place before the next scheduled visit.",
+     "quote": "Ill get another copy made tonight."
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -343,26 +363,6 @@
      "office": true,
      "note": "Margaret Bill answered the client's buckle suggestion late on Nov 17. She says she does not know whether a buckle would work better and that she cannot squeeze the prongs of Rusty's prong collar together, and she is willing to try it if the client wants. Rusty's collar is still unresolved after a week of failures - the office needs to decide what collar she is walked on.",
      "quote": "I don't know the buckle or whether it would work better."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 16",
-     "source": "Margaret Bill visit report, Nov 16 morning walk",
-     "office": false,
-     "note": "Puck went #2 twice on this morning's walk and the sitter wrote that it was fairly soft again. The structured consistency field on the same report says a little loose but not concerning, so the write-up and the field do not fully agree.",
-     "quote": "It was fairly soft again today."
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 16",
-     "source": "Margaret Bill visit report, Nov 16 morning walk",
-     "office": true,
-     "note": "One of the latches on Rusty's collar was crooked and the sitter could not pull it down, so she used the other collar instead. Rusty walked well on it and did not pull much. The collar needs checking or replacing.",
-     "quote": "One of the latches was crooked, and I couldn't pull it down so I used the other collar."
     }
    ],
    "dormant": false
@@ -1583,6 +1583,16 @@
      "quote": "nova comes straight back when called, but astra will bolt"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "On the Dec 7 walk Astra went for garland, the plastic kind in particular, and Monica had to keep redirecting her off it. Worth watching holiday decorations along the route. One visit only so far, not an established pattern.",
+     "quote": "Astra and I did have to have a long conversation about how she is not supposed to eat Garland"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -1651,16 +1661,6 @@
      "office": true,
      "note": "The 4:28 PM rewrite deleted the whole Walk Instructions section, the only line saying where to walk and that one dog goes per visit. Garage leash hand-off, the two-dogs-one-at-a-time line and the harness colours survive. The brief still carries the Spyglass Hill route from Aug 26.",
      "quote": "Walk Astra or Nova each visit, towards the Spyglass Hill housing development"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Grace Keeler visit report",
-     "office": false,
-     "note": "Dec 2 morning walk with Nova: the stool consistency field was answered a little loose but not concerning. Nova otherwise did well, went #1 and #2, and stayed calm passing other dogs. Separate from the Nov 24 loose-stool note, which was Astra.",
-     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
@@ -9205,6 +9205,26 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 7",
+     "source": "Shannon Anderson updated client notes",
+     "office": false,
+     "note": "Care routine filled in on Dec 7 for Lily, the one cat, who is friendly and social: feed once a day in the evening, one can of dry plus wet food, wet food is Friskies, opened and put in the bowl. Auto dry feeder is in the living room and there is a backup bowl sitting on top of it in case it malfunctions. Water bowl in the living room next to the desk, treats in the cabinet with the wet food. One litter box in the living room, scoop into a grocery bag and dispose in the trash room around the corner. Bring the mail in and leave mail in the mailbox. Park in front of the building or on Branch.",
+     "quote": "Feed 1x daily (evening): 1 can dry + wet food"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Shannon Anderson updated client notes",
+     "office": false,
+     "note": "Staff are to hold on to the building fob across this week's visits rather than returning it between them.",
+     "quote": "will need to keep the fob for this weeks visit"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -9303,26 +9323,6 @@
      "office": true,
      "note": "Important Notes say the sitter needs to keep the building fob for this week's visits.",
      "quote": "will need to keep the fob for this weeks visit"
-    },
-    {
-     "cat": "schedule",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Client message, 6:01 PM",
-     "office": false,
-     "note": "Shannon messaged at 5:53 PM that she and Elizabeth would arrive around 6 PM, and the client replied at 6:01 PM that she was waiting outside the apartment. So the client met the sitters on site for this visit rather than leaving them to let themselves in.",
-     "quote": "Sounds good! I am standing outside the apartment."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 6",
-     "source": "Elizabeth Sigler visit report",
-     "office": false,
-     "note": "Supply locations: wet food is in the cupboard to the right of the fridge, near eye level. Lily's wet food bowl is behind the couch.",
-     "quote": ""
     }
    ],
    "dormant": false
