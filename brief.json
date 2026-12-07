@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T12:20:06-05:00",
+ "generated": "2026-12-07T13:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -268,6 +268,26 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 7",
+     "source": "Client private message",
+     "office": true,
+     "note": "After Margaret Bill could not get in this morning, Mary wrote that today's visit is off and that she will still pay for it. Office to decide whether to credit or re-run it.",
+     "quote": "If she cant get in no worries. Ill still pay for the visit obviously"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Client private message",
+     "office": true,
+     "note": "Key access is still unresolved - Mary says building maintenance has no copy of the key and that she will look for the spare after work. Confirm access with her before the next visit is attempted.",
+     "quote": "Maintenance doesnt have a copy of the key"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Nov 24",
      "source": "Margaret Bill visit report, Nov 24 midday",
      "office": true,
@@ -343,26 +363,6 @@
      "office": true,
      "note": "Later follow-up to her earlier collar message: the client asks whether putting a buckle on Rusty's prong collar would help with getting it on, so it would fasten with a buckle instead of wrapping around, through and clipping. This is an open question to the office and has not been answered.",
      "quote": "Margaret, would a buckle on rustys prong collar help with putting it on?"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 17",
-     "source": "Client message 5:52 PM ET",
-     "office": false,
-     "note": "In the same 5:52 PM message the client says she has now fixed the collar that was misaligned. She does not say which collar beyond 'that one', so it is ambiguous whether this is the crooked latch the Nov 16 and Nov 17 sitters could not pull down. No sitter has confirmed the fix yet.",
-     "quote": "I just fixed that one that was misaligned"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 17",
-     "source": "Margaret Bill message 10:20 PM",
-     "office": true,
-     "note": "Margaret Bill answered the client's buckle suggestion late on Nov 17. She says she does not know whether a buckle would work better and that she cannot squeeze the prongs of Rusty's prong collar together, and she is willing to try it if the client wants. Rusty's collar is still unresolved after a week of failures - the office needs to decide what collar she is walked on.",
-     "quote": "I don't know the buckle or whether it would work better."
     }
    ],
    "dormant": false
@@ -660,6 +660,16 @@
      "office": true,
      "note": "Client (signs as Carol) asked by private message at 8:17 PM on Sun Dec 6 to cancel the dog walker for 'tomorrow and Friday'. She gives no calendar dates; read against the Dec 6 send date that is Mon Dec 7 and Fri Dec 11, but confirm both with her before cancelling. Still unread in the mailbox at 7:15 AM Dec 7, and Angela is not on the Dec 7 roster, so the Monday visit may already be off - the Friday cancellation still needs doing.",
      "quote": "please cancel dog walker this week for tomorrow and Friday ?"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 6",
+     "source": "Client private message",
+     "office": true,
+     "note": "Sent Sun Dec 6 evening asking to cancel the dog walker for 'tomorrow' (Mon Dec 7) and Friday. She is not on today's roster, so the Monday cancellation appears to have been applied; the Friday one still needs confirming. The message is signed 'carol' rather than Angela.",
+     "quote": "Can you please cancel dog walker this week for tomorrow and Friday ?"
     },
     {
      "cat": "schedule",
@@ -4253,6 +4263,26 @@
      "office": false,
      "note": "Follow-through on the vomiting concern: on the Nov 20 walk the sitter deliberately kept Jaxson off anything on the ground, kept him on the sidewalk most of the time, and held his treats to two. Jaxson went #1 and #2 and the stool is logged firm and healthy. No vomiting reported this visit.",
      "quote": "I kept his treat limit to two"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Dan Dantimo visit report",
+     "office": false,
+     "note": "Dan flagged that Jaxson gets into things and needs watching on a walk; he was otherwise well behaved, including around two other dogs.",
+     "quote": "You sure got to watch him as he likes to get into stuff"
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Dan Dantimo visit report",
+     "office": false,
+     "note": "Jaxson went #1 on the walk but did not go #2, including after time in the back yard.",
+     "quote": "he did not go number two"
     }
    ],
    "dormant": false
@@ -8421,6 +8451,26 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 7",
+     "source": "Client message",
+     "office": false,
+     "note": "Merlin and Suzaiko may be left out together, but no treats can be left down - the client says they will fight over them.",
+     "quote": "please make sure no treats are down, cuz they will fight if given the chance"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Client message",
+     "office": false,
+     "note": "Client says Merlin and Suzaiko are now free-roaming the apartment, so take care on entry.",
+     "quote": "Merlin and Suzaiko are free-roaming the apartment, so just keep that in mind when entering"
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -8519,16 +8569,6 @@
      "source": "Monica Hopewell visit report, Nov 17 1:50 PM",
      "note": "Maintenance was in the apartment when the sitter arrived for the midday visit - the tub work the client flagged this morning. He told her he was shutting the bathroom door to contain the smell so it would clear faster, so a later sitter may find that door closed.",
      "quote": "he was closing the bathroom door to trap the smell in and it would help dissipate it faster"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "standing",
-     "date": "Nov 17",
-     "office": false,
-     "source": "Client message, Nov 17 1:54 PM",
-     "note": "Client says Suzaiko sniffs and marks rather than playing at parks, and adds that she is spayed. Context for a sitter who sees the marking and wonders.",
-     "quote": "Suzaiko tends to just walk around sniffing and marking at parks"
     }
    ],
    "dormant": false
