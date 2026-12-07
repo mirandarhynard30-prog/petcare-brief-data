@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:20:08-05:00",
+ "generated": "2026-12-07T09:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1040,6 +1040,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 6",
+     "source": "Tiarra Roberts visit report, Dec 6 evening",
+     "office": false,
+     "note": "On the Dec 6 evening visit the sitter helped Mary Ann give Georgie his medicine and eyedrops, then gave him a treat. Mary Ann was home for the visit. The report's medication field is marked Yes. This is one visit report, not a written standing instruction.",
+     "quote": "I helped Mary Ann give Georgie his medicine"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Nov 29",
      "source": "Noella Assi visit report, Nov 29 evening",
      "office": true,
@@ -1135,16 +1145,6 @@
      "office": false,
      "note": "The rest of the current standing notes for this home, also missing from the brief. Send an ETA on the way and address her as Mary Ann, not Mary. Enter through the garage and ring the white doorbell button left of the door inside the garage. If she is out, Georgie is in his pen in the living room and goes back in it after the visit; if she is home he has free roam. Red harness and plaid leash in the laundry room, blue rain coat for wet days. Turn the laundry room light off at the end and shut both doors tightly. Mailbox is on the street. Poop bags go in the garage trash can, spares on the dryer. Two water bowls in the pen, refilled from the pitcher beside it. Headlamp hangs in the laundry room for PM visits.",
      "quote": "If Mary is not home, Georgie will be in pen in living room, return him after visit"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Client message",
-     "office": false,
-     "note": "For the morning of Nov 20 the client will be out and her cousin's dog Tillie will be shut in the kitchen. Tillie must not be let out - the client describes her as a runner. Friendly, but the client says Tillie will not let her pick her up.",
-     "quote": "Please don’t let her out because she is a runner."
     }
    ],
    "dormant": false
