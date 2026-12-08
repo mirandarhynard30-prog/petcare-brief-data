@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T09:20:07-05:00",
+ "generated": "2026-12-08T10:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -621,6 +621,16 @@
     "Lucy"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 8",
+     "source": "Client message, 10:08 AM (client signs as Carol)",
+     "office": true,
+     "note": "Client objects to today's visit time and needs an answer before the sitter arrives. Chrissy George messaged at 10:06 AM that she would arrive around 10:30; the client replied two minutes later that this is far too early, that she is not home from work until about 3:30, and that the agreed arrival window is between 11 and 11:30. She adds that Lucy has only been alone two hours so far. This lines up with her Nov 30 request for 11:00-11:30 visits.",
+     "quote": "The agreement was between 11 and 11:30 for arrival."
+    },
     {
      "cat": "schedule",
      "sev": "high",
