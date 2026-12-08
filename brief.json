@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T19:20:07-05:00",
+ "generated": "2026-12-07T20:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -285,6 +285,16 @@
      "quote": "Maintenance doesnt have a copy of the key"
     },
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Client message",
+     "office": true,
+     "note": "Follow-up to the Dec 7 access failure. The client said she would have a replacement set cut that evening, and in a later message confirmed a new set is in place and that the office is free to change where they are kept. Confirm access is sorted before anyone is sent back.",
+     "quote": "Feel free to move it!"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -353,16 +363,6 @@
      "source": "Client message, Nov 17 1:38 PM",
      "note": "Client says the purple collar is too big for Rusty and she can slip out of it, and that the prong collar still needs a new link. Until the client replaces it, neither collar is reliable - an escape risk on walks. The client says she will get Rusty a better collar but gives no date.",
      "quote": "the purple one is a bit too big and she can slip out of."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 17",
-     "source": "Client message 5:52 PM ET",
-     "office": true,
-     "note": "Later follow-up to her earlier collar message: the client asks whether putting a buckle on Rusty's prong collar would help with getting it on, so it would fasten with a buckle instead of wrapping around, through and clipping. This is an open question to the office and has not been answered.",
-     "quote": "Margaret, would a buckle on rustys prong collar help with putting it on?"
     }
    ],
    "dormant": false
@@ -9480,6 +9480,16 @@
     {
      "cat": "behavior",
      "sev": "medium",
+     "type": "standing",
+     "date": "Dec 7",
+     "source": "Pet Care Note updated by Shannon Anderson",
+     "office": false,
+     "note": "Two cats. Ryker is social and does not hide. Eva is not social and does hide, so allow time to find her.",
+     "quote": "Eva hides in the underside of recliner or closet in bedroom"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
      "type": "recent",
      "date": "Dec 6",
      "source": "Pet-added notifications, 5:27 PM and 5:29 PM",
@@ -9496,6 +9506,16 @@
      "office": false,
      "note": "The meet and greet happened Dec 7 at 4pm - Shannon and Dan attended. Shannon met Gretchen and the dog she spells Riker (the account lists the pet as Ryker), but did not get to meet Eva, so the team has no handling notes on Eva from this visit. No care details were given in the report.",
      "quote": "I really wished I could have met Eva."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Visit report - Shannon Anderson",
+     "office": false,
+     "note": "At the Dec 7 meet and greet Shannon met Ryker but Eva never came out.",
+     "quote": "It was wonderful meeting you and Riker. I really wished I could have met Eva."
     }
    ],
    "dormant": false
