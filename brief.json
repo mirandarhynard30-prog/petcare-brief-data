@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T18:20:09-05:00",
+ "generated": "2026-12-07T19:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1555,6 +1555,16 @@
     {
      "cat": "behavior",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "Astra went for garland on the Dec 7 walk and Monica had to stop her repeatedly. Keep her away from holiday decorations and watch for anything swallowed.",
+     "quote": "she is not supposed to eat Garland especially the plastic kind"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
      "type": "standing",
      "date": "Dec 2",
      "source": "Pet Care Note update by Tiarra Roberts",
@@ -1601,6 +1611,16 @@
      "office": false,
      "note": "On the Dec 7 walk Astra went for garland, the plastic kind in particular, and Monica had to keep redirecting her off it. Worth watching holiday decorations along the route. One visit only so far, not an established pattern.",
      "quote": "Astra and I did have to have a long conversation about how she is not supposed to eat Garland"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "Astra's stool was looser than usual on the Dec 7 morning walk. She was otherwise behaving normally.",
+     "quote": "her number two was a little bit looser but she was acting fine"
     },
     {
      "cat": "home",
@@ -1651,26 +1671,6 @@
      "office": false,
      "note": "On this morning's walk Astra's #2 was logged as very loose/diarrhea, with the sitter noting the pet seemed fine otherwise. The written part of the report describes a normal good walk with a little excitement pulling and no other concerns, so this is the stool consistency field only.",
      "quote": "It was very loose/ diarrhea but pet seems fine otherwise"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 16",
-     "source": "Client private message",
-     "office": true,
-     "note": "Client asks that everyone park in the turn around, and asked Miranda to send a notice to the team about it.",
-     "quote": "I keep forgetting to ask everyone if they can park in the turn around."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 3",
-     "source": "Tiarra Roberts updated contact information for Jessica Shouldis (4:28 PM)",
-     "office": true,
-     "note": "The 4:28 PM rewrite deleted the whole Walk Instructions section, the only line saying where to walk and that one dog goes per visit. Garage leash hand-off, the two-dogs-one-at-a-time line and the harness colours survive. The brief still carries the Spyglass Hill route from Aug 26.",
-     "quote": "Walk Astra or Nova each visit, towards the Spyglass Hill housing development"
     }
    ],
    "dormant": false
@@ -1754,7 +1754,8 @@
    "pets": [
     "Buttercup",
     "Simba",
-    "Misty"
+    "Misty",
+    "Sandy"
    ],
    "items": [
     {
@@ -1826,6 +1827,16 @@
      "office": true,
      "note": "One of the cats at this client is on INSULIN. This is the first mention of insulin anywhere in the notifications for Marcella Singer - no insulin instruction is carried in the brief and no pet is named in the message, so which cat (Buttercup or Simba), the dose and the timing are all unknown from the mail. The exchange is about watching the insulin being given before taking it on. AMBIGUITY: Time To Pet logs both messages as Robin Lewis messaging the client by Text Message only, but the wording reads as if the sitter is asking to come earlier to watch the owner do it; who said which line cannot be settled from the email. Office should confirm the insulin protocol in Time To Pet.",
      "quote": "Would like to watch how you give the cat insulin."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Robin Lewis visit report",
+     "office": false,
+     "note": "Robin Lewis's Dec 7 evening visit refers to something wrong with Sandy's tail. The message does not say what it is or how it happened, so check with the client before assuming.",
+     "quote": "I hope her tail gets better soon."
     },
     {
      "cat": "behavior",
@@ -2009,6 +2020,16 @@
      "quote": "Frank's truck may be in the driveway, so please let the ladies know he is not home."
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Diane Hoard private message",
+     "office": false,
+     "note": "Client thanked the office on Dec 7 for fitting in a last-minute visit for this coming Wednesday. Already arranged on her side; worth confirming it is on the schedule.",
+     "quote": "thanks for accommodating my last minute request for this Wednesday"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -2107,16 +2128,6 @@
      "office": false,
      "note": "Important Notes were empty before this morning and now carry the visit: backyard only no walks, AM/PM 2 scoops dry food, treats and food on the coffee bar by the kitchen, water bowls in dining room and on the deck, and check the front white wooden blinds are open.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Sep 11",
-     "source": "Tiarra Roberts updated contact information for Diane Hoard",
-     "office": false,
-     "note": "Company Notes as rewritten Sep 11: drop-in visits only, fenced backyard only and no walks - let Mac out in the back yard instead. Commands he knows are Bed, Out (drop toy), Come, and Ok (release to go outside).",
-     "quote": "Drop-in visits only, fenced backyard only (no walks)"
     }
    ],
    "dormant": false
@@ -3055,6 +3066,16 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Dan Dantimo visit report",
+     "office": false,
+     "note": "Holly's stool was slightly loose on Dan's Dec 7 late-morning walk, described as not concerning. She was lively and the client was home during the visit.",
+     "quote": ""
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -3103,16 +3124,6 @@
      "office": false,
      "note": "On the Dec 3 walk Holly fixed on a man walking towards them and would not move on; the sitter had to work to distract her and keep going. Holly was fine with two women who passed earlier on the same walk. One observation on one walk, not a standing rule.",
      "quote": "She stood her ground staring, and I had to do all I could to distract her and keep going."
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Shannon Anderson visit report 1:43 PM",
-     "office": false,
-     "note": "The midday walk went ahead after the rain question was settled, but it was cut short by the rain and Holly went #1 only - the report's #2 field was answered 'No #2 today'. She ate the rest of her lunch back home and was otherwise normal, water refreshed, no accidents. One visit with no #2, following a slightly loose #2 on Dec 5; worth noting on the next visit rather than acting on.",
-     "quote": "She only went #1 while on our walk today."
     }
    ],
    "dormant": false
@@ -3365,6 +3376,16 @@
      "quote": "I would not like you to keep Tommy from walking Archie. Archie and I don’t like change."
     },
     {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Thomas Rakovec visit report",
+     "office": false,
+     "note": "Archie went #1 but no #2 on the Dec 7 morning walk. The client put it down to the cold.",
+     "quote": "Arch went #1 but didn't go #2 mostly cause the weather Ray says"
+    },
+    {
      "cat": "home",
      "sev": "low",
      "type": "recent",
@@ -3423,16 +3444,6 @@
      "office": false,
      "note": "Archie urinated but did not pass a stool on the late-morning walk. The sitter flags this as unusual for him and offers the cold weather as a possible reason - that is the sitter's guess, not a diagnosis. Worth watching on the next visit.",
      "quote": "Archie went #1 but Didn't go #2 today which is rare"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 16",
-     "source": "Thomas Rakovec visit report, Nov 16",
-     "office": false,
-     "note": "Archie went both #1 and #2 on the Nov 16 walk and the report rates the stool firm and healthy. That is the second good #2 logged since the Nov 4 and Nov 6 walks where he did not go.",
-     "quote": "We went on a great walk where Arch went #1 and #2."
     }
    ],
    "dormant": false
@@ -8224,6 +8235,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Chrissy George visit report",
+     "office": false,
+     "note": "Chrissy gave Sassie her ear drops on the Dec 7 morning visit. The message does not say whether the drops are due at every visit, so check the care plan in Time To Pet rather than assuming.",
+     "quote": "I refreshed her water and did her ear drops."
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -8332,16 +8353,6 @@
      "office": false,
      "note": "Access for the Monday visit while Mom is out: the client says the door should be unlocked so the sitter can take Sassie out, and that if it is not, the sitter can ask someone to open it. No code or key location was given in the message.",
      "quote": "the door should be unlocked to take Sassie out. If not you can ask someone to open it."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 22",
-     "source": "Gretchen Gipson visit report",
-     "office": false,
-     "note": "Sassie was given medication on the Sun morning visit - anal gland spray plus two drops of ear meds in each ear. Sitter used harness, leash and treats to get it done and Sassie accepted it without flinching. Reported once, so confirm the schedule in Time To Pet before dosing.",
-     "quote": "I used her harness, leash and treats to apply her meds."
     }
    ],
    "dormant": false
@@ -8707,31 +8718,31 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 3",
-     "source": "Sitter visit report (Margaret Bill), Dec 3 afternoon",
-     "office": false,
-     "note": "Dec 3 walk report: the dog jumped at a squirrel and the sitter redirected him with a treat; he heard dogs barking and did not react. Rita was home and handed over the leash with treats. The report spells the dog's name both \"Luc\" and \"LUKE\".",
-     "quote": "He saw a squirrel and jumped, but then I distracted him with a treat."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 28",
+     "date": "Dec 7",
      "source": "Margaret Bill visit report",
      "office": false,
-     "note": "Lola declined her walk again on the Nov 28 midday visit - she took the treats but would not go out, so the sitter walked Luc alone. Same pattern as Nov 27. Not yet recorded as a standing rule, but sitters should expect it and not force her.",
-     "quote": "Lola was only interested in the treats and didn't want to walk so I didn't take her."
+     "note": "Luc would not go out in the cold without his coat on Dec 7; the client's daughter was home and put it on. The report form spells him 'LUKE' while the message spells him 'Luc'.",
+     "quote": "Luc wasn't ready to go outside without his coat today"
     },
     {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Nov 27",
-     "source": "Margaret Bill visit report, Nov 27 11:30 AM",
+     "date": "Dec 7",
+     "source": "Margaret Bill visit report",
      "office": false,
-     "note": "Lola refused to go out on the Nov 27 midday visit - the weather was switching between snow and rain. Luc went out on his own instead and did get his walk and a #1. The sitter hopes both dogs will want to walk tomorrow. One observation on a wet, cold day, not a standing rule.",
-     "quote": "When I came in today, Lola did not want to walk.."
+     "note": "Luc needed redirecting away from a large dog on the Dec 7 walk - Margaret turned him around and gave him a treat. He coped with other dogs he only heard.",
+     "quote": "we saw a big dog and turned around. I distracted him from the dog and gave him his treat."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Margaret Bill visit report",
+     "office": false,
+     "note": "Lola was not walked on Dec 7 - she showed no interest beyond treats and the client's daughter told the sitter to take Luc only.",
+     "quote": "Rita's daughter told me to just take Luc"
     }
    ],
    "dormant": false
@@ -9402,9 +9413,30 @@
    "url": "https://www.timetopet.com/dashboard/client/tpkyj7awE70q",
    "pets": [
     "Ryker",
-    "Eva"
+    "Eva",
+    "Riker"
    ],
    "items": [
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 7",
+     "source": "Shannon Anderson - Pet Care Note update",
+     "office": false,
+     "note": "New client; meet and greet done Dec 7 by Shannon Anderson and Dan. Cat visits. Feed once daily in the evening. Feeding station and water bowl are both in the living room.",
+     "quote": "Split 1 can wet food between both cats, handful dry food in separate bowl"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 7",
+     "source": "Shannon Anderson - Company Notes update",
+     "office": false,
+     "note": "Client is home during visits. Park in the parking lot and sign in at the front desk on the way in. No house alarm. Only one elevator in the building is working, so allow extra time.",
+     "quote": "Client is home: front door (sign in at front desk)"
+    },
     {
      "cat": "home",
      "sev": "high",
@@ -9424,6 +9456,26 @@
      "office": true,
      "note": "New client. The client states that Erik Helgesen is the pet owner and lives at the assisted care facility, and that she manages the account and is also the emergency contact. So the person on site is not the account holder. Quote left out because the notification renders this field in all capitals and the exact casing could not be confirmed.",
      "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 7",
+     "source": "Shannon Anderson - Company Notes update",
+     "office": false,
+     "note": "Riker is social and does not hide. Eva is not social and does hide - under the recliner or in the bedroom closet. Shannon never saw Eva at the meet and greet, so expect her to stay out of sight. Note the pet-added notice spells him 'Ryker' while the care notes spell him 'Riker'.",
+     "quote": "Riker does not hide, eva hides"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 7",
+     "source": "Shannon Anderson - Company Notes update",
+     "office": false,
+     "note": "One litter box, in the bathroom. Scooped litter goes into a grocery bag and then into the garbage bag, and is set outside the door under the table.",
+     "quote": "Scoop litter into grocery bag and then put in garbage bag"
     },
     {
      "cat": "behavior",
