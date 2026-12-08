@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T11:20:07-05:00",
+ "generated": "2026-12-08T12:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -725,21 +725,21 @@
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 8",
+     "source": "Chrissy George messages, Dec 8 10:06 AM and 11:13 AM",
+     "office": false,
+     "note": "The arrival-time question is now settled on the record: Chrissy first offered around 10:30 AM, then revised to around 11:25 AM, and the visit report came in at 11:57 AM. This is the later time Angela accepted at 10:42 AM. Her Dec 6 cancellation also covered Friday, which is still unconfirmed separately.",
+     "quote": "Good morning Carol i will be arriving around 11:25am"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 2",
      "source": "Client message, 12:39 PM",
      "office": true,
      "note": "Carol thanked Margaret at 12:39 PM, which indicates her Nov 30 request for 11:00-11:30 visits for the rest of this week has now been answered by someone. Her message says nothing about times, so what was actually agreed is not confirmed in writing - worth the office closing the loop so the time is on record.",
      "quote": "Thank you so much Margaret!!!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Margaret Bill visit report, Dec 2 11:35 AM",
-     "office": false,
-     "note": "Lucy is in a pen with a gate. She waited quietly for Margaret Bill and started for the gate when she came over, and after the walk she went back into her pen and ate the kibble she was given there. She did not drink any water on this visit. One visit only.",
-     "quote": "she went into her pen and ate the kibble that I gave her."
     }
    ],
    "dormant": false
@@ -7805,6 +7805,16 @@
      "office": false,
      "note": "Client filled in her own profile for the first time on Oct 27 and added a pet named Brutus. Access instructions and two emergency contacts are now on file in Time To Pet; details are deliberately not repeated here. Check the client record in Time To Pet before the visit. No pet care note, species, age or handling detail has been written yet.",
      "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 8",
+     "source": "Robin Lewis visit report, Dec 8 11:20 AM",
+     "office": false,
+     "note": "Robin reports the house is out of dog treats. Note the same report answers the supplies-getting-low question as No, so the two parts of the report disagree; the free-text note is the more specific of the two. Bring treats or expect none on site.",
+     "quote": "Just an FYI you are out of dog treats."
     }
    ],
    "dormant": false
