@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:20:05-05:00",
+ "generated": "2026-12-08T16:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -635,6 +635,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 8",
+     "source": "Angela Jozsa private message, 4:06 PM Mon Dec 8",
+     "office": true,
+     "note": "Client (signs as Carol) asks by private message at 4:06 PM to ADD a visit tomorrow (Tue Dec 9): move the regular visit to about 10:30 and add a 1:30 visit on top of it. She asks directly whether the office can manage it. Unanswered as of this run - needs a reply from the office before tomorrow morning.",
+     "quote": "I am wondering if there’s anyway that we could add a visit on tomorrow."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 6",
      "source": "Angela Jozsa private message, 8:17 PM Dec 6",
      "office": true,
@@ -730,16 +740,6 @@
      "office": false,
      "note": "The arrival-time question is now settled on the record: Chrissy first offered around 10:30 AM, then revised to around 11:25 AM, and the visit report came in at 11:57 AM. This is the later time Angela accepted at 10:42 AM. Her Dec 6 cancellation also covered Friday, which is still unconfirmed separately.",
      "quote": "Good morning Carol i will be arriving around 11:25am"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client message, 12:39 PM",
-     "office": true,
-     "note": "Carol thanked Margaret at 12:39 PM, which indicates her Nov 30 request for 11:00-11:30 visits for the rest of this week has now been answered by someone. Her message says nothing about times, so what was actually agreed is not confirmed in writing - worth the office closing the loop so the time is on record.",
-     "quote": "Thank you so much Margaret!!!"
     }
    ],
    "dormant": false
@@ -865,14 +865,14 @@
      "quote": "Our walk was much longer this afternoon!"
     },
     {
-     "cat": "health",
+     "cat": "home",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 7",
-     "source": "Visit report - Jade Popovitz",
-     "office": false,
-     "note": "Chloe was wheezing noticeably on this morning's walk. Jade slowed the pace to see if it helped, but Chloe kept wanting to run. It was a cold, very windy walk. Stool firm, ate and drank fine, cats seen. Worth watching on the next walk.",
-     "quote": "Chloe enjoyed our walk although she was wheezing a bit much."
+     "date": "Dec 8",
+     "source": "Harvett Ellington visit report, 4:06 PM Mon Dec 8",
+     "office": true,
+     "note": "Supplies flagged low on the Dec 8 afternoon visit: Harvett reports the Dawn is getting low at the home and ticked the supplies-getting-low box Yes. Office should restock or tell the client.",
+     "quote": "Oh, and the Dawn is getting low!!!"
     }
    ],
    "dormant": false
@@ -3049,6 +3049,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 8",
+     "source": "Julie Smith visit report, 2:17 PM Mon Dec 8",
+     "office": true,
+     "note": "Holly's stool was again slightly loose on the Dec 8 early-afternoon walk, recorded as not concerning. This is the second day running - Dan recorded the same on Dec 7. Worth the office keeping an eye on it or mentioning it to Lynne.",
+     "quote": "It was a little loose but not concerning"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 7",
      "source": "Dan Dantimo visit report",
      "office": false,
@@ -3094,16 +3104,6 @@
      "office": true,
      "note": "Ambiguous: the sitter wrote that Lynne's car was gone so she knew Lynne was not home and entered an unlocked front door, but the report's home-secured answer says the client was home and asked not to lock. Office should confirm whether the door is to be left unlocked when Lynne is out.",
      "quote": "Client was home during visit/ Client asked not to lock door"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Julie Smith visit report 1:02 PM",
-     "office": false,
-     "note": "On the Dec 3 walk Holly fixed on a man walking towards them and would not move on; the sitter had to work to distract her and keep going. Holly was fine with two women who passed earlier on the same walk. One observation on one walk, not a standing rule.",
-     "quote": "She stood her ground staring, and I had to do all I could to distract her and keep going."
     }
    ],
    "dormant": false
