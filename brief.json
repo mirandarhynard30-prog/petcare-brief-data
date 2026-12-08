@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:20:05-05:00",
+ "generated": "2026-12-08T11:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -710,6 +710,16 @@
      "office": true,
      "note": "Client (signs as Carol) cancelled TOMORROW'S (Fri Nov 20) service by private message at 1:56 PM, saying her husband will be home. No end date given, so days after Nov 20 are not addressed. This is the same day she asked for and received an extra 2:30 PM walk, so the office needs to confirm which visits are now off.",
      "quote": "Another change. I will need to cancel service for tomorrow! My husband will be home!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 8",
+     "source": "Client message",
+     "office": true,
+     "note": "The arrival-time dispute from this morning appears settled. After Carol objected at 10:08 AM that Chrissy's 10:30 arrival was far too early and that 11-11:30 was the agreement, she replied at 10:42 AM accepting a time she does not name. No email in this mailbox shows what was offered, so the agreed arrival time for today is not on record anywhere the office can see - confirm it against the schedule and the Nov 30 11:00-11:30 request.",
+     "quote": "That works!! Thank you!!"
     },
     {
      "cat": "schedule",
@@ -1968,6 +1978,16 @@
      "office": false,
      "note": "Important Notes now carry the arrival procedure, the hurry-him-along rule and Macy's dog reactivity. The same save deleted the reason for the long walks, so Murphy's weight-loss goal is now recorded nowhere.",
      "quote": "Goal: weight loss -> important to get a nice long walk"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 8",
+     "source": "Contact information updated by Tiarra Roberts",
+     "office": false,
+     "note": "Important Notes edited at 10:59 AM. The only line removed was the one naming Charlene's husband Phil, which the brief has carried since Oct 22; his name now sits in the primary contact field instead, so sitters can still see who they are greeting. Every care instruction is unchanged - send an ETA on the way, park in the driveway, client has Murphy ready, close the garage door and knock on the glass door, focus on walking Murphy and hurry him along if he sniffs, Macy can be dog reactive.",
+     "quote": "CHARLENE & PHIL SZUNYOG"
     },
     {
      "cat": "health",
