@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:20:08-05:00",
+ "generated": "2026-12-08T07:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -9336,6 +9336,16 @@
      "office": true,
      "note": "New client. The client states that Erik Helgesen is the pet owner and lives at the assisted care facility, and that she manages the account and is also the emergency contact. So the person on site is not the account holder. Quote left out because the notification renders this field in all capitals and the exact casing could not be confirmed.",
      "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 8",
+     "source": "Shannon Anderson updated contact information for Gretchen Faro (Dec 8, 6:46 AM)",
+     "office": false,
+     "note": "Important Notes edited again on Dec 8 at 6:46 AM by Shannon Anderson. The only change from the previous wording is that the once-daily evening feed may now be given at any time - the food itself is unchanged (1 can wet food, handful dry food) and the sign-in-at-the-front-desk line is unchanged. So the evening feeding no longer has to wait for a set time.",
+     "quote": "Feed 1x daily (evening): 1 can wet food, handful dry food (can be fed at any time)"
     },
     {
      "cat": "behavior",
