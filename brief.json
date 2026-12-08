@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:20:08-05:00",
+ "generated": "2026-12-08T18:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -248,6 +248,16 @@
      "cat": "home",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 8",
+     "source": "Mary Gilmore message",
+     "office": false,
+     "note": "Resolution of the Dec 7 access failure. Just after midnight on Dec 8 the client wrote that she has put out a new set of keys and that the sitter is free to move where they are kept. The location itself stays in Time To Pet and is not recorded here. Follow-up visits resumed the same day and the client thanked the sitter in the afternoon.",
+     "quote": "Feel free to move it!"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 7",
      "source": "Margaret Bill visit report",
      "office": true,
@@ -353,16 +363,6 @@
      "source": "Margaret Bill visit report, Nov 17 1:33 PM",
      "note": "The sitter could not fix Rusty's collar on this visit, so she walked Rusty on her regular collar instead of the prong. Same collar trouble as Nov 11 and Nov 16.",
      "quote": "I couldn't fix her collar, so I took her out with just her regular collar."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 17",
-     "office": false,
-     "source": "Client message, Nov 17 1:38 PM",
-     "note": "Client says the purple collar is too big for Rusty and she can slip out of it, and that the prong collar still needs a new link. Until the client replaces it, neither collar is reliable - an escape risk on walks. The client says she will get Rusty a better collar but gives no date.",
-     "quote": "the purple one is a bit too big and she can slip out of."
     }
    ],
    "dormant": false
