@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T20:20:06-05:00",
+ "generated": "2026-12-07T21:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1037,6 +1037,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Tiarra Roberts visit report, Dec 7 evening",
+     "office": false,
+     "note": "Georgie's eyedrops and medicine were given at the Dec 7 evening visit, with Mary Ann home and the sitter helping, and a treat after. The report records medication administered. No name or dose is given in the email. Consistent with the standing arrangement at this home.",
+     "quote": "I helped Mary Ann administer eyedrops and medicine"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -1145,16 +1155,6 @@
      "office": false,
      "note": "Trash duty at this home, which the brief has never carried. Roll the bins out to the street on Wednesday and bring them back Thursday. The bins go near the stairs inside the garage because Mary Ann is handicapped. Tiarra Roberts edited this note four times between 12:59 and 1:02 PM on Nov 20; this is the final wording. Next trash Wednesday is Nov 25.",
      "quote": "Put bins near the stairs inside the garage. Mary Ann is handicapped"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 20",
-     "source": "Tiarra Roberts Important and Company Notes edit, Nov 20 1:01 PM",
-     "office": false,
-     "note": "The rest of the current standing notes for this home, also missing from the brief. Send an ETA on the way and address her as Mary Ann, not Mary. Enter through the garage and ring the white doorbell button left of the door inside the garage. If she is out, Georgie is in his pen in the living room and goes back in it after the visit; if she is home he has free roam. Red harness and plaid leash in the laundry room, blue rain coat for wet days. Turn the laundry room light off at the end and shut both doors tightly. Mailbox is on the street. Poop bags go in the garage trash can, spares on the dryer. Two water bowls in the pen, refilled from the pitcher beside it. Headlamp hangs in the laundry room for PM visits.",
-     "quote": "If Mary is not home, Georgie will be in pen in living room, return him after visit"
     }
    ],
    "dormant": false
@@ -3846,6 +3846,16 @@
     "Murphy"
    ],
    "items": [
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Margaret Bill visit report, Dec 7 morning",
+     "office": false,
+     "note": "Murphy now goes out in a coat in cold weather - the sitter put his coat on and hooked his harness before leaving for the Dec 7 morning walk. Single observation, so not recorded as a standing rule, but expect the coat to be needed on cold mornings. He walked his usual route and went #1 and #2, firm and healthy.",
+     "quote": "After I got Murphy's coat on and harness hooked, we went out the door."
+    },
     {
      "cat": "home",
      "sev": "medium",
