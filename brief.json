@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T09:20:08-05:00",
+ "generated": "2026-12-09T10:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -815,6 +815,16 @@
      "quote": "After talking with you in the office, I took her outside for her walk."
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 9",
+     "source": "Alex Miller visit report",
+     "office": false,
+     "note": "On the Dec 9 morning walk Chloe wanted to go back inside after doing her business and the sitter kept her out about 15 more minutes. Same cold-weather pattern as the Dec 7 wheezing and the Nov 26 and Nov 27 reports. Her #2 was firm and healthy on this visit.",
+     "quote": "She wanted to go back to the house after doing her business but I got her to stay outside for a good 15 mins."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -833,16 +843,6 @@
      "office": false,
      "note": "On the Dec 7 morning walk, which was cold and very windy, Chloe was wheezing noticeably. The sitter tried slowing the pace but Chloe kept wanting to run. Worth watching in cold weather; one report only.",
      "quote": "she was wheezing a bit much. I tried to slow down to see if that would help but she kept wanting to run."
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Elizabeth Sigler visit report",
-     "office": false,
-     "note": "On the Dec 7 afternoon visit, a different visit from the morning one, Chloe's #2 was recorded as slightly loose and the sitter did not consider it concerning.",
-     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
