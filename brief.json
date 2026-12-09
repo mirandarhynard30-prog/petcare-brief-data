@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:35:05-05:00",
+ "generated": "2026-12-09T09:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -823,6 +823,26 @@
      "office": true,
      "note": "Supplies flagged low on the Dec 8 afternoon visit: Harvett reports the Dawn is getting low at the home and ticked the supplies-getting-low box Yes. Office should restock or tell the client.",
      "quote": "Oh, and the Dawn is getting low!!!"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Jade Popovitz visit report",
+     "office": false,
+     "note": "On the Dec 7 morning walk, which was cold and very windy, Chloe was wheezing noticeably. The sitter tried slowing the pace but Chloe kept wanting to run. Worth watching in cold weather; one report only.",
+     "quote": "she was wheezing a bit much. I tried to slow down to see if that would help but she kept wanting to run."
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Elizabeth Sigler visit report",
+     "office": false,
+     "note": "On the Dec 7 afternoon visit, a different visit from the morning one, Chloe's #2 was recorded as slightly loose and the sitter did not consider it concerning.",
+     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
