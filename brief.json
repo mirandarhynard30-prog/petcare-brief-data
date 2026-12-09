@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:20:06-05:00",
+ "generated": "2026-12-08T21:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1030,6 +1030,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 8",
+     "source": "Tiarra Roberts visit report",
+     "office": false,
+     "note": "On the Dec 8 evening visit the sitter helped Mary Ann give Georgie his eyedrops and medicine, then gave treats and ice cubes after. The report's medication checkbox was marked yes. The client was home and took part, and the mail does not say whether this happens at every evening visit.",
+     "quote": "I helped Mary Ann with Georgie's eyedrops and medicine"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 7",
      "source": "Tiarra Roberts visit report, Dec 7 evening",
      "office": false,
@@ -1135,16 +1145,6 @@
      "office": true,
      "note": "The orange cooling collar rule was DELETED from Important Notes in the Nov 20 edit (present in Previously, absent from the new text). The brief still carries it as a standing rule dated Nov 8. Office: confirm it is retired, or restore it if the deletion was accidental. Matters before warm weather.",
      "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 20",
-     "source": "Tiarra Roberts Important Notes edit, Nov 20 1:01 PM",
-     "office": false,
-     "note": "Trash duty at this home, which the brief has never carried. Roll the bins out to the street on Wednesday and bring them back Thursday. The bins go near the stairs inside the garage because Mary Ann is handicapped. Tiarra Roberts edited this note four times between 12:59 and 1:02 PM on Nov 20; this is the final wording. Next trash Wednesday is Nov 25.",
-     "quote": "Put bins near the stairs inside the garage. Mary Ann is handicapped"
     }
    ],
    "dormant": false
@@ -5657,6 +5657,16 @@
      "office": true,
      "note": "Client answers the open Thursday question from Oct 6: the house cleaning team comes Thursday Oct 8 and then every other Thursday, and she asks that those Thursdays be marked as days not to come because the cleaners let the dogs out and give them attention. Which Thursdays after Oct 8 fall in the every-other pattern is not spelled out, so the office needs to set the recurrence in the scheduler.",
      "quote": "Our house cleaning team comes tomorrow and then every other Thursday so you can mark those as days not to come"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 8",
+     "source": "Shannon Anderson visit report",
+     "office": false,
+     "note": "On the Dec 8 visit Frank had something stuck to his rear and the sitter cleaned him with the wipes kept in the cabinet. He did not like being cleaned up.",
+     "quote": "Frank had some stuff stuck to his butt so I used the wipes from the cabinet to clean him up."
     }
    ],
    "dormant": false
