@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T15:20:05-05:00",
+ "generated": "2026-12-09T16:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -715,21 +715,21 @@
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 8",
-     "source": "Client message",
+     "date": "Dec 9",
+     "source": "Client message 4:01 PM Dec 9",
      "office": true,
-     "note": "The arrival-time dispute from this morning appears settled. After Carol objected at 10:08 AM that Chrissy's 10:30 arrival was far too early and that 11-11:30 was the agreement, she replied at 10:42 AM accepting a time she does not name. No email in this mailbox shows what was offered, so the agreed arrival time for today is not on record anywhere the office can see - confirm it against the schedule and the Nov 30 11:00-11:30 request.",
-     "quote": "That works!! Thank you!!"
+     "note": "Client (signs as Carol) messaged at 4:01 PM asking how the second visit went today and saying she is on her way home now. She does not say what her being home means for upcoming visits, and the Dec 6 request to cancel 'tomorrow and Friday' is still open with Friday now Dec 11 - someone should reply and confirm which visits are still wanted.",
+     "quote": "hey Margaret! Just checking to see how your second visit went today? I am on my way home now."
     },
     {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
      "date": "Dec 8",
-     "source": "Chrissy George messages, Dec 8 10:06 AM and 11:13 AM",
-     "office": false,
-     "note": "The arrival-time question is now settled on the record: Chrissy first offered around 10:30 AM, then revised to around 11:25 AM, and the visit report came in at 11:57 AM. This is the later time Angela accepted at 10:42 AM. Her Dec 6 cancellation also covered Friday, which is still unconfirmed separately.",
-     "quote": "Good morning Carol i will be arriving around 11:25am"
+     "source": "Client message",
+     "office": true,
+     "note": "The arrival-time dispute from this morning appears settled. After Carol objected at 10:08 AM that Chrissy's 10:30 arrival was far too early and that 11-11:30 was the agreement, she replied at 10:42 AM accepting a time she does not name. No email in this mailbox shows what was offered, so the agreed arrival time for today is not on record anywhere the office can see - confirm it against the schedule and the Nov 30 11:00-11:30 request.",
+     "quote": "That works!! Thank you!!"
     }
    ],
    "dormant": false
