@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T10:20:05-05:00",
+ "generated": "2026-12-09T11:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2854,14 +2854,14 @@
      "quote": "He also went pee inside the house. I did clean it up."
     },
     {
-     "cat": "health",
+     "cat": "home",
      "sev": "low",
      "type": "recent",
-     "date": "Dec 8",
-     "source": "Harvett Ellington visit report",
+     "date": "Dec 9",
+     "source": "Kiara Streety visit report",
      "office": false,
-     "note": "On the Dec 8 visit Archer's #2 was firm and healthy. Milo went #1 but had no #2.",
-     "quote": "No #2 today"
+     "note": "Both water bowls were empty on arrival for the Dec 9 visit and the sitter refilled them during playtime.",
+     "quote": "I refilled both water bowls there was no water in them"
     }
    ],
    "dormant": false
@@ -3306,6 +3306,16 @@
      "quote": "I would not like you to keep Tommy from walking Archie. Archie and I don’t like change."
     },
     {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 9",
+     "source": "Thomas Rakovec visit report",
+     "office": false,
+     "note": "The client was home during the Dec 9 visit and asked that the door not be locked on the way out.",
+     "quote": "Client was home during visit/ Client asked not to lock door"
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -3364,16 +3374,6 @@
      "office": true,
      "note": "The sitter closes his report saying he wished Ray a happy Thanksgiving week and would see them Monday, which reads as though there are no visits between today and Monday. Ray has not said this himself anywhere in the mail, so the office should confirm the Thanksgiving-week schedule rather than rely on the sign-off.",
      "quote": "Said hope happy thanks giving week and see you guys Mon"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Thomas Rakovec visit report",
-     "office": false,
-     "note": "Archie urinated but did not pass a stool on the late-morning walk. The sitter flags this as unusual for him and offers the cold weather as a possible reason - that is the sitter's guess, not a diagnosis. Worth watching on the next visit.",
-     "quote": "Archie went #1 but Didn't go #2 today which is rare"
     }
    ],
    "dormant": false
@@ -8518,6 +8518,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 9",
+     "source": "Margaret Bill visit report",
+     "office": false,
+     "note": "On the Dec 9 walk Luke met a big dog and jumped repeatedly trying to get to it. The sitter held him close and turned back to the house rather than carrying on.",
+     "quote": "I held him close and he jumped and jumped again."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 7",
      "source": "Margaret Bill visit report",
      "office": false,
@@ -8533,16 +8543,6 @@
      "office": false,
      "note": "Luc needed redirecting away from a large dog on the Dec 7 walk - Margaret turned him around and gave him a treat. He coped with other dogs he only heard.",
      "quote": "we saw a big dog and turned around. I distracted him from the dog and gave him his treat."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "Lola was not walked on Dec 7 - she showed no interest beyond treats and the client's daughter told the sitter to take Luc only.",
-     "quote": "Rita's daughter told me to just take Luc"
     }
    ],
    "dormant": false
