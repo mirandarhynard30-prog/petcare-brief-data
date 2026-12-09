@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:20:06-05:00",
+ "generated": "2026-12-09T17:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -346,6 +346,16 @@
     },
     {
      "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 9",
+     "source": "Shannon Anderson message",
+     "office": false,
+     "note": "Shannon Anderson added at 4:09 PM on Dec 9 that both dogs were so excited to see her that they were pushing to get out of their crates. This is about the arrival moment only - her earlier Dec 9 report described both dogs as quiet and well behaved on the walks themselves. Worth knowing for whoever crates and uncrates them.",
+     "quote": "They were both so excited that they were trying to break out of their crates"
+    },
+    {
+     "cat": "behavior",
      "sev": "low",
      "type": "recent",
      "date": "Dec 9",
@@ -353,16 +363,6 @@
      "office": false,
      "note": "On Dec 9 the sitter tookn Rusty and Puck out one at a time rather than together and both were quiet and well behaved throughout. One sitter's experience on one visit, not an established rule.",
      "quote": "Both did absolutely wonderful when I was taking one at a time"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 8",
-     "source": "Chrissy George visit report",
-     "office": false,
-     "note": "On Dec 8 the two dogs were walked one at a time, each crated while the other went out. One report only, so this is how that sitter worked rather than a recorded rule.",
-     "quote": "I brought Rusty back inside and put her in her crate. I then got puck out"
     }
    ],
    "dormant": false
@@ -9188,6 +9188,26 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 9",
+     "source": "Elizabeth Sigler visit report",
+     "office": false,
+     "note": "Lily's cat litter is running low. Elizabeth Sigler wrote it into her 4:18 PM Dec 9 visit report and offered to add fresh litter to the box if there is spare in the apartment. Note that the report's own supplies-getting-low question was ticked No, so the written line is the reliable part.",
+     "quote": "I just wanted to mention that her little is getting a little low"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 9",
+     "source": "client message",
+     "office": false,
+     "note": "Where the spare cat litter is kept, per the client's own 4:20 PM Dec 9 reply: to the left of her pink and blue chair, possibly under blankets.",
+     "quote": "There is some more litter to the left side of my pink and blue chair"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "standing",
      "date": "Dec 7",
      "source": "Shannon Anderson updated client notes",
@@ -9284,26 +9304,6 @@
      "office": false,
      "note": "The apartment number that was missing from this account earlier today has now been filled in on the address: APT 307.",
      "quote": "APT 307"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 6",
-     "source": "Important Notes / Company Notes update - Shannon Anderson",
-     "office": false,
-     "note": "Cat visit for Lily, one cat. Feed once daily in the evening: 1 can dry plus wet food (Friskies) - open the can and put it in the bowl. Dry food comes from an auto feeder in the living room, with a backup bowl sitting on top of it in case it malfunctions. Water bowl is in the living room next to the desk; treats are in the cabinet with the wet food. Notes list Lily as social and not a hider.",
-     "quote": "There is a bowl.for the dry food on top of auto feeder in case of malfunction"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Important Notes update - Shannon Anderson",
-     "office": true,
-     "note": "Important Notes say the sitter needs to keep the building fob for this week's visits.",
-     "quote": "will need to keep the fob for this weeks visit"
     }
    ],
    "dormant": false
