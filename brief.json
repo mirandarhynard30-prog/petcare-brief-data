@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:20:05-05:00",
+ "generated": "2026-12-09T15:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -748,6 +748,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 9",
+     "source": "Harvett Ellington visit report, 2:34 PM",
+     "office": true,
+     "note": "Chloe was WALKED again on the Dec 9 early-afternoon visit by Harvett Ellington - a second outdoor walk logged for Dec 9, after the morning walk. Harvett notes it was a lot warmer today and the walk was short but effective. Chloe went #1 and the consistency field was answered No #2 today. Client was home during the visit and asked not to lock the door.",
+     "quote": "Chloe had a short but effective walk."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 7",
      "source": "Elizabeth Sigler left a message for Melody Siska (2:51 PM report)",
      "office": false,
@@ -848,21 +858,11 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 8",
-     "source": "Harvett Ellington visit report, 4:06 PM Mon Dec 8",
+     "date": "Dec 9",
+     "source": "Harvett Ellington visit report, 2:34 PM",
      "office": true,
-     "note": "Supplies flagged low on the Dec 8 afternoon visit: Harvett reports the Dawn is getting low at the home and ticked the supplies-getting-low box Yes. Office should restock or tell the client.",
-     "quote": "Oh, and the Dawn is getting low!!!"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Jade Popovitz visit report",
-     "office": false,
-     "note": "On the Dec 7 morning walk, which was cold and very windy, Chloe was wheezing noticeably. The sitter tried slowing the pace but Chloe kept wanting to run. Worth watching in cold weather; one report only.",
-     "quote": "she was wheezing a bit much. I tried to slow down to see if that would help but she kept wanting to run."
+     "note": "Supplies-getting-low was ticked Yes again on the Dec 9 early-afternoon report, but Harvett wrote no detail about which supply - her prose covers only the walk, taking out the trash, cleaning the bowls and fresh water. Which item is low is not stated in the email.",
+     "quote": ""
     }
    ],
    "dormant": false
