@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:20:06-05:00",
+ "generated": "2026-12-09T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7200,6 +7200,16 @@
      "quote": "Suka was starting to get a very stiff leg"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 9",
+     "source": "Jennifer Wagar client message, Dec 9 1:38 PM",
+     "office": false,
+     "note": "Client answered the stiffness question herself: she DID give Suka her gabapentin this morning and she thinks the leg is just stiffer in the cold. This replies to today's midday report that Suka's leg stiffened and the route was cut short, and it follows the Nov 24 note about the gabapentin running low. Message logged 1:38 PM. No action asked of the sitter.",
+     "quote": "I did give Suka her gabapentin this morning, but I think it’s just more stiff with the cold anyways."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -7248,16 +7258,6 @@
      "office": false,
      "note": "On the Nov 28 midday visit Bruno was a little hesitant with sitter Kristin Aldridge, who says this was only her second time meeting the dogs; she says he warmed up during the visit. Both dogs greeted her at the door and listened well outside despite UPS, kids on bikes, other dogs and squirrels. One sitter's observation, not a standing rule.",
      "quote": "This is my second time meeting them, so Bruno was a little hesitant"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 28",
-     "source": "Client message via Time To Pet",
-     "office": false,
-     "note": "Bruno has a new coat (medium this year) for cold weather plus a couple of pairs of boots for snow, since he gets cold and does not want to walk. Client says it will be with the leashes by the door and sent a video showing how she puts it on him.",
-     "quote": "I wanted to let you know that we got Bruno a new coat because he gets so cold when the weather changes."
     }
    ],
    "dormant": false
