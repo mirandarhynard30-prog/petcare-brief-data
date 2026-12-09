@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:20:08-05:00",
+ "generated": "2026-12-08T19:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8433,6 +8433,16 @@
     },
     {
      "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 7",
+     "source": "Tiarra Roberts contact information update",
+     "office": false,
+     "note": "A line was added to Important Notes on Dec 7: Merlin and Suzaiko free-roam the apartment, so take care going in and out of the door.",
+     "quote": "Careful when entering/exiting, Merlin & Suzaiko free-roam"
+    },
+    {
+     "cat": "behavior",
      "sev": "medium",
      "type": "recent",
      "date": "Dec 7",
@@ -8460,6 +8470,26 @@
      "office": false,
      "note": "Important Notes rewritten this afternoon add two new standing Ruri rules: put Ruri back into her crate, and add water to the bowl in her cage. The existing 'DO NOT PET' leash rule for Ruri is unchanged.",
      "quote": "Put Ruri back into crate"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 7",
+     "source": "Tiarra Roberts contact information update",
+     "office": true,
+     "note": "The Dec 7 Important Notes rewrite dropped a line that had been there before, telling sitters to leave for the walk through the sliding glass door. Nothing replaced it, so the exit route for walks is now unstated. Worth confirming the removal was intended.",
+     "quote": "Leave for walk through sliding glass door"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 7",
+     "source": "Tiarra Roberts contact information update",
+     "office": false,
+     "note": "In the Dec 7 edit the crate-feeding instruction moved out of Important Notes into Company Notes. The wording is unchanged but it now sits where a sitter may not look first.",
+     "quote": "Put dogs in crates for feeding. 1/2 cup Fresh Pet (fridge) twice daily and 2 scoops dry food (container, dining room corner)"
     },
     {
      "cat": "schedule",
@@ -8500,36 +8530,6 @@
      "office": false,
      "note": "Ruri pulls on her walk; Monica suggested walking down to the park with a gated fence so she can run around freely. The report spells the third dog's name both \"suziaco\" and \"Suzaiko\", so the spelling is unclear.",
      "quote": "Baby Ruri does pull on her walk so Monica suggested to walk down the park that had a gate in fence"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 19",
-     "source": "Monica Hopewell visit report, Nov 19 2:08 PM",
-     "office": false,
-     "note": "There are two dog parks at this building and only one of them is usable. Monica tried the second one on Nov 19 after spotting it on the drive up and found it has no gate at all, so she walked the dogs back to the same park used the day before. Relevant to the client's standing permission to use the building's dog park instead of walking all three dogs together.",
-     "quote": "it didn't have a gate at all so we went to the same one as yesterday"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 17",
-     "source": "Client message 9:06 AM Nov 17",
-     "office": false,
-     "note": "Maintenance is expected at the home at some point today to fix the bath tub. The client says that if they are there when the sitter arrives, just go about the visit as usual. She does not say what time they are coming.",
-     "quote": "maintenence is supposed to stop in at some point today to fix my bath tub"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 17",
-     "source": "Client message 9:06 AM Nov 17",
-     "office": false,
-     "note": "For TODAY only the client says to skip the harnesses - clip the little dogs on their collars instead. She does not extend this past today, so treat it as a one-day change and not a new standing rule.",
-     "quote": "don't worry about the harnesses today. You can just hook the littles on their collars and they should be fine"
     }
    ],
    "dormant": false
@@ -9385,6 +9385,16 @@
      "source": "Shannon Anderson updated contact information for Gretchen Faro (Dec 8, 6:46 AM)",
      "office": false,
      "note": "Important Notes edited again on Dec 8 at 6:46 AM by Shannon Anderson. The only change from the previous wording is that the once-daily evening feed may now be given at any time - the food itself is unchanged (1 can wet food, handful dry food) and the sign-in-at-the-front-desk line is unchanged. So the evening feeding no longer has to wait for a set time.",
+     "quote": "Feed 1x daily (evening): 1 can wet food, handful dry food (can be fed at any time)"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 8",
+     "source": "Shannon Anderson contact information update",
+     "office": false,
+     "note": "Important Notes were edited on Dec 8 to add that the once-daily evening feeding can be given at any time. The food itself is unchanged - 1 can wet plus a handful of dry.",
      "quote": "Feed 1x daily (evening): 1 can wet food, handful dry food (can be fed at any time)"
     },
     {
