@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T06:20:07-05:00",
+ "generated": "2026-12-10T09:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2262,6 +2262,16 @@
      "office": false,
      "note": "Client asked on the morning of Sat Dec 6 for a same-day visit between 4 and 5pm, calling it very last minute, and confirmed in a follow-up that the pet needed feeding on that visit.",
      "quote": "Yes…she will need fed!"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 9",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "On the shorter cul-de-sac route Ripley was rolling on the ground and tracking a skunk smell. She only went #1 on this visit.",
+     "quote": "was definitely following the skunk smell"
     }
    ],
    "dormant": false
@@ -8220,6 +8230,16 @@
      "quote": "He will have a donut on his head and I will give him his pain killer in the morning."
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 9",
+     "source": "Client message from Melanie Pinkerton",
+     "office": false,
+     "note": "Grande was neutered the day before this message and will be wearing a cone (owner calls it a donut). Owner says she gives him his pain medication in the morning herself. Owner says he is being adopted on Saturday.",
+     "quote": "He has almost all of his shots and just got neutered yesterday."
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -8308,16 +8328,6 @@
      "office": false,
      "note": "Client says there has been a lot of interest in the puppies and she does not expect them to be in the home much longer, so the number of dogs on a visit is likely to drop over the coming weeks. She did not give any dates.",
      "quote": "We have had a ton of interest in the puppies being adopted"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 19",
-     "source": "Elizabeth Cuffari visit report, Nov 19 2:17 PM",
-     "office": false,
-     "note": "The client's verbal-correction instruction has now been tried in the field and worked. Winston went for the puppies again on the Nov 19 afternoon visit and Elizabeth used the correction the client described on Nov 18; she reports it worked well. Second visit in a row with the humping, so treat the client's correction as the handling to use rather than a one-off.",
-     "quote": "Winston tried to hump the puppies again, and I did what you suggested."
     }
    ],
    "dormant": false
@@ -9089,6 +9099,16 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 9",
+     "source": "Elizabeth Sigler visit report",
+     "office": true,
+     "note": "Lily's cat litter is running low. Elizabeth offered to top off the box if there is extra somewhere and said she would look for it on her next visit. Client replied about cleaning supplies but did not say where spare litter is kept.",
+     "quote": "her little is getting a little low"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "standing",
      "date": "Dec 7",
      "source": "Shannon Anderson updated client notes",
@@ -9175,16 +9195,6 @@
      "office": true,
      "note": "Shannon's rewrite of Important Notes dropped two lines that the Previously block had: the request to look for another way of getting into the building, and the note that the client prefers evening visits when sitters come after 4pm. Neither is in the new text, so the office should decide whether either still stands.",
      "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 6",
-     "source": "Shannon Anderson profile edit (Address 2), 7:09 PM",
-     "office": false,
-     "note": "The apartment number that was missing from this account earlier today has now been filled in on the address: APT 307.",
-     "quote": "APT 307"
     }
    ],
    "dormant": false
