@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T20:20:07-05:00",
+ "generated": "2026-12-10T05:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -182,36 +182,6 @@
      "office": false,
      "note": "Client confirms the slow, calm, patient approach is the right one for this pet, and was pleased she came when called both times and went outside straight away. She says the photos showed the pet cautious but not scared. The client does not name which pet she means in this message.",
      "quote": "you taking it slow and being calm and patient is the way to go with her"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Client message, Nov 18 7:15 AM ET",
-     "office": false,
-     "note": "Client left a bowl of dry food on the counter and asks the sitter to put it down on the pet's placemat on the floor before leaving. She spells the name 'Noves' in this message; the brief otherwise carries this pet as Nova, so the spelling is the client's, not a second animal. Written for today's visit, not stated as a standing instruction.",
-     "quote": "I put a bowl of hard food on the counter for Noves."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Client message",
-     "office": false,
-     "note": "Client left a bowl of hard food on the counter for Noves and asked the sitter to put it on her placemat on the floor before leaving.",
-     "quote": "I put a bowl of hard food on the counter for Noves."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Client message",
-     "office": false,
-     "note": "Client left a bowl of hard food on the counter for Nova (written \"Noves\") and asked that it be moved to her placemat on the floor before the sitter leaves.",
-     "quote": "Before you leave, can you put it on her placemat on the floor?"
     },
     {
      "cat": "behavior",
@@ -625,6 +595,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 9",
+     "source": "Client private messages, 10:58 PM and 10:59 PM Dec 9",
+     "office": false,
+     "note": "Closes the open 4:04 PM Dec 9 request. Late on Dec 9 the client (signs as Carol) asked to confirm a visit at ten and a visit at 1 for Thu Dec 10, then replied 'That will work. Thank you!!', so today's two visits are settled at 10 AM and 1 PM - note the second is 1 PM, not the 'about two' she first asked for. She asked the question herself, so the exact times were apparently proposed in a reply that is not in this mailbox.",
+     "quote": "So do you mean a visit at ten and a visit at 1?"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 8",
      "source": "Client message, 10:08 AM (client signs as Carol)",
      "office": true,
@@ -720,16 +700,6 @@
      "office": true,
      "note": "Client (signs as Carol) cancelled TOMORROW'S (Fri Nov 20) service by private message at 1:56 PM, saying her husband will be home. No end date given, so days after Nov 20 are not addressed. This is the same day she asked for and received an extra 2:30 PM walk, so the office needs to confirm which visits are now off.",
      "quote": "Another change. I will need to cancel service for tomorrow! My husband will be home!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Client message 4:01 PM Dec 9",
-     "office": true,
-     "note": "Client (signs as Carol) messaged at 4:01 PM asking how the second visit went today and saying she is on her way home now. She does not say what her being home means for upcoming visits, and the Dec 6 request to cancel 'tomorrow and Friday' is still open with Friday now Dec 11 - someone should reply and confirm which visits are still wanted.",
-     "quote": "hey Margaret! Just checking to see how your second visit went today? I am on my way home now."
     }
    ],
    "dormant": false
@@ -2050,16 +2020,6 @@
      "quote": "he refused so I swapped it for a jerky treat from his kitchen stash and he refused that one too"
     },
     {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Monica Hopewell visit report, Nov 18 morning",
-     "office": false,
-     "note": "Mac did not come to the door on the Nov 18 morning visit - he was lounging - but then had zoomies in the back yard, finished his breakfast and went both #1 and #2, with the consistency field answered firm and healthy. A better picture than the Nov 17 visit where he was whiny throughout and went #1 only.",
-     "quote": "He didn't greet me at the front door when I came in today, he was just lounging."
-    },
-    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -2143,7 +2103,7 @@
      "quote": "Daffodil was barking which startled Oliver who was napping on the couch with the white blanket"
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Derek Heussner",
@@ -2232,26 +2192,6 @@
      "office": true,
      "note": "Follow-up private message 25 minutes after the first: the client clarifies he wants the same set of multiple visits he had booked for Saturday to run on Friday instead. He still names no dates and no times. Needs an answer from the office before the week's schedule is built.",
      "quote": "Multiple visits on Friday like we had scheduled for Saturday"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Client private message, 10:30 AM",
-     "office": true,
-     "note": "Client asks by private message to move both the Nov 26 and Nov 27 visits onto Saturday Nov 28, and suggests 11-12 and then 4-5 that day. This is a request in a message, not a booking in the system, and nothing in the mail shows an answer yet. Needs a reply from the office.",
-     "quote": "Miranda - can I move the 26th & 27th visits to Both being on Saturday the 28th?"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Client private message",
-     "office": true,
-     "note": "Client asked to move both the Nov 26 and Nov 27 visits onto Saturday Nov 28, suggesting 11-12 and 4-5, and closed with 'Let me know' - no answer seen in the mail as of this run.",
-     "quote": "can I move the 26th & 27th visits to Both being on Saturday the 28th?"
     },
     {
      "cat": "behavior",
@@ -3224,16 +3164,6 @@
      "office": false,
      "note": "Oakley started eating grass as soon as he got outside and stopped once out of the cul-de-sac. He then pushed to go home, so Ashley headed back early in case he was not feeling well. She checked the basement and found nothing, and he ate and drank once inside. She flagged the grass eating to the client in case it repeats.",
      "quote": "Once we got outside he immediately started to eat grass"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Ashley Corall visit report",
-     "office": false,
-     "note": "Oakley went #2 three times on the walk and the last one was loose; sitter reported he otherwise seemed completely fine. Worth watching on the next visit.",
-     "quote": "he did go #2 (3 times) on his last one it was loose but he seems totally fine"
     },
     {
      "cat": "home",
@@ -7160,16 +7090,6 @@
      "quote": "She has been dragging it more. I ordered more gabapentin."
     },
     {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Client message, 10:15 AM",
-     "office": false,
-     "note": "Client says she is home today and had not realised a visit was scheduled, and she wants the visit to go ahead anyway. The visit is ON - expect the client to be in the house, which she says is not normally the case.",
-     "quote": "I must not have checked my schedule very well because I am home today."
-    },
-    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -8725,69 +8645,9 @@
      "office": false,
      "note": "Bailey hides from most people and likes to supervise. Client says if she is feisty with you, you are friends.",
      "quote": "She will hide from most people. She also does like to supervise!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 18",
-     "source": "Client message",
-     "office": false,
-     "note": "Bailey will plant herself where she wants you to go, but she does not bite or scratch - client calls it 'All meow and no bite'. She is fussy, not aggressive.",
-     "quote": "she can often stand where she wants you to go but she won't bite you or scratch you"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 15",
-     "source": "Client message, Nov 15 10:19 AM",
-     "office": false,
-     "note": "Answering a question from the office, the client confirms the wet-food portion is the same morning and evening. She writes 'she' and does not name the pet, so check Time To Pet for which animal this applies to if there is more than one.",
-     "quote": "She should get the same amount of wet food in the morning and evening."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 15",
-     "source": "Client message 2:23 PM Nov 15",
-     "office": false,
-     "note": "Litter/waste drawer: the client asks that reset be selected whenever the bag in the drawer is changed. She does not name the appliance in this message.",
-     "quote": "It is usually best to select reset if you change the bag in the drawer."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 15",
-     "source": "Client message 2:50 PM Nov 15",
-     "office": false,
-     "note": "Separate follow-up message about the same drawer: check the indicator light after closing it and hit reset if the light is not green, to confirm the unit is working.",
-     "quote": "If the light isn't green once you close the drawer, hit the reset button to ensure it is working."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 15",
-     "source": "Allysa Ware message",
-     "office": false,
-     "note": "Same amount of wet food morning and evening. Allysa wrote 'She', so which pet this covers is not stated in the message.",
-     "quote": "She should get the same amount of wet food in the morning and evening."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 15",
-     "source": "Allysa Ware message",
-     "office": false,
-     "note": "Bluey is fed once a day.",
-     "quote": "Bluey gets fed once a day."
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Jessica Tinker",
