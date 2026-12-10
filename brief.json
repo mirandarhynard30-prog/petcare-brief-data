@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T12:20:10-05:00",
+ "generated": "2026-12-10T13:20:15-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4226,24 +4226,24 @@
      "quote": "I kept his treat limit to two"
     },
     {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "Dan flagged that Jaxson gets into things and needs watching on a walk; he was otherwise well behaved, including around two other dogs.",
-     "quote": "You sure got to watch him as he likes to get into stuff"
-    },
-    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
-     "date": "Dec 7",
+     "date": "Dec 10",
      "source": "Dan Dantimo visit report",
      "office": false,
-     "note": "Jaxson went #1 on the walk but did not go #2, including after time in the back yard.",
-     "quote": "he did not go number two"
+     "note": "Jaxson's #2 on the Dec 10 midday walk was logged as a little loose but not concerning.",
+     "quote": "It was a little loose but not concerning"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 10",
+     "source": "Dan Dantimo visit report",
+     "office": false,
+     "note": "Very excitable and sniffy on Dec 10. The sitter kept him to sniffing only at the one corner yard, and turned the walk around when they came across a man with two German shepherds.",
+     "quote": "He was in a sniffing mood and very excitable today"
     }
    ],
    "dormant": false
