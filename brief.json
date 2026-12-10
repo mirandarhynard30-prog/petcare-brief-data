@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T05:20:06-05:00",
+ "generated": "2026-12-10T06:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1177,9 +1177,19 @@
      "office": false,
      "note": "Evee's feeding windows were widened in her Pet Care Note: morning 6-10am, lunch 12-3pm, dinner 5-7pm (previously 6-9am, 11-1pm, 5/6pm). Pumpkin changed from 1/3 can to 2 spoons per serving, mixed with a splash of water. Treats stay above the fridge and must not be left out.",
      "quote": "Pure pumpkin 2 spoons per serving in fridge"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Yasmeen Abrams profile update - Other/General Information, added by client, 6:06 AM Dec 10",
+     "office": false,
+     "note": "The client wrote her own feeding instruction into her profile this morning. Evee gets wet food, kept on top of the fridge, at breakfast, lunch and dinner, with rice from the fridge, and dry food as well. Her fallback rule: if the dry food runs out, feed just the wet and rice, and if there is no rice either, feed just the wet. She gives no clock times in this update, so the feeding windows already on her Pet Care Note still govern when.",
+     "quote": "EVEE GETS WET FOOD ON TOP OF FRIDGE AT BREAKFAST LUNCH & DINNER W RICE IN FRIDGE AND DRY FOOD AS WELL"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Regina Mathews",
