@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:20:06-05:00",
+ "generated": "2026-12-10T11:20:42-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -9397,6 +9397,26 @@
      "source": "Time To Pet account notification, 7:07 PM Dec 9",
      "office": true,
      "note": "A pet named Piper was added to this account at 7:07 PM on Dec 9. The notification carries no breed, age or care details, and there is nothing else on this client in the brief yet.",
+     "quote": ""
+    }
+   ],
+   "dormant": false
+  },
+  {
+   "name": "MJ Neel",
+   "url": "https://www.timetopet.com/dashboard/client/tpqgz9kobReL",
+   "pets": [
+    "Lucy"
+   ],
+   "items": [
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "New client. Meet and Greet done Dec 10 with Tiarra Roberts and Monica Hopewell. Monica's report answers Yes to having photographed where things are located and attaching the pictures, so open that Dec 10 report in Time To Pet before a first visit. No handling, access or care detail came through in the notification itself.",
      "quote": ""
     }
    ],
