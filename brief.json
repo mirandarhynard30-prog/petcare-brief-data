@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:20:05-05:00",
+ "generated": "2026-12-09T20:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -615,6 +615,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 9",
+     "source": "Client private message, 4:04 PM Dec 9",
+     "office": true,
+     "note": "Client (signs as Carol) asked at 4:04 PM on Dec 9 to repeat today's pattern tomorrow, Thu Dec 10: a first visit about 10 and a second about 2. This is a request in a message, not a booking, and no reply to it appears in the mailbox. It follows her 4:01 PM message the same afternoon.",
+     "quote": "A first visit about 10 second visit about two if that is possible"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 8",
      "source": "Client message, 10:08 AM (client signs as Carol)",
      "office": true,
@@ -720,16 +730,6 @@
      "office": true,
      "note": "Client (signs as Carol) messaged at 4:01 PM asking how the second visit went today and saying she is on her way home now. She does not say what her being home means for upcoming visits, and the Dec 6 request to cancel 'tomorrow and Friday' is still open with Friday now Dec 11 - someone should reply and confirm which visits are still wanted.",
      "quote": "hey Margaret! Just checking to see how your second visit went today? I am on my way home now."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 8",
-     "source": "Client message",
-     "office": true,
-     "note": "The arrival-time dispute from this morning appears settled. After Carol objected at 10:08 AM that Chrissy's 10:30 arrival was far too early and that 11-11:30 was the agreement, she replied at 10:42 AM accepting a time she does not name. No email in this mailbox shows what was offered, so the agreed arrival time for today is not on record anywhere the office can see - confirm it against the schedule and the Nov 30 11:00-11:30 request.",
-     "quote": "That works!! Thank you!!"
     }
    ],
    "dormant": false
@@ -8265,9 +8265,30 @@
     "Willa",
     "Hansel",
     "Gretel",
-    "Winston"
+    "Winston",
+    "Grande"
    ],
    "items": [
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 9",
+     "source": "Client private message, 8:02 PM Dec 9",
+     "office": false,
+     "note": "Written for whoever visits tomorrow (Thu Dec 10): there is a different puppy in the home, Grande, and he must NOT be let outside. He is trained on wee wee pads and will use those. Wynston and Willa can go outside. Grande is being adopted on Saturday, so this applies only until then.",
+     "quote": "Please tell them not to let him outside."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 9",
+     "source": "Client private message, 8:02 PM Dec 9",
+     "office": false,
+     "note": "Grande was neutered the day before (Dec 8) and will be wearing a cone - the client calls it a donut on his head. She says she gives him his pain killer in the morning herself; she does not ask the sitter to give any medication. She says he has almost all of his shots.",
+     "quote": "He will have a donut on his head and I will give him his pain killer in the morning."
+    },
     {
      "cat": "behavior",
      "sev": "high",
@@ -8332,6 +8353,26 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 9",
+     "source": "Client private message, 8:02 PM Dec 9",
+     "office": false,
+     "note": "Hansel and Gretel have been adopted out and are no longer in the home, so the standing puppy-pen instructions written in November no longer refer to any pet here. The client spells the adult dog Wynston; earlier sitter reports in this brief spell him Winston.",
+     "quote": "Hansel and Gretel have been adopted and no longer with us."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 9",
+     "source": "Client private message, 8:02 PM Dec 9",
+     "office": false,
+     "note": "Wynston has had stomach issues and the client has adjusted his diet a little. She does not say what the change is. She is leaving vet-approved treats on the bar.",
+     "quote": "Wynston had some stomach issues so we have had to adjust his diet a little bit."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Nov 19",
      "source": "Client message 2:28 PM",
      "office": false,
@@ -8347,36 +8388,6 @@
      "office": false,
      "note": "The client's verbal-correction instruction has now been tried in the field and worked. Winston went for the puppies again on the Nov 19 afternoon visit and Elizabeth used the correction the client described on Nov 18; she reports it worked well. Second visit in a row with the humping, so treat the client's correction as the handling to use rather than a one-off.",
      "quote": "Winston tried to hump the puppies again, and I did what you suggested."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Client message",
-     "office": false,
-     "note": "Client warned workers may be in the backyard taking the awning down; when the sitter asked whether to avoid the backyard altogether, the client replied yes if the workers are there.",
-     "quote": "There might be workers in the backyard taking the awning down."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Elizabeth Cuffari visit report, 2:22 PM",
-     "office": false,
-     "note": "Winston was trying to hump the puppies on this visit. The sitter raised it with the client in the report and described it as normal dog behaviour. This is one observation on one visit, not an established pattern.",
-     "quote": "he was trying to hump the puppies, which is pretty normal dog behavior"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Elizabeth Cuffari visit report, 2:22 PM",
-     "office": false,
-     "note": "All four dogs played together indoors on this visit after outside time. The sitter reports the two adults do well with the puppies but their patience runs out after a while.",
-     "quote": "Willa and Winston are good with them, but they get annoyed after a while."
     }
    ],
    "dormant": false
@@ -9487,6 +9498,26 @@
      "office": false,
      "note": "This client wants an ETA message when the sitter is on the way.",
      "quote": "Send ETA when on the way"
+    }
+   ],
+   "dormant": false
+  },
+  {
+   "name": "Carla Cremers",
+   "url": "https://www.timetopet.com/dashboard/client/tpswp43e547R",
+   "pets": [
+    "Piper"
+   ],
+   "items": [
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 9",
+     "source": "Time To Pet account notification, 7:07 PM Dec 9",
+     "office": true,
+     "note": "A pet named Piper was added to this account at 7:07 PM on Dec 9. The notification carries no breed, age or care details, and there is nothing else on this client in the brief yet.",
+     "quote": ""
     }
    ],
    "dormant": false
