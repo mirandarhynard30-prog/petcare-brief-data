@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T15:20:09-05:00",
+ "generated": "2026-12-10T16:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -9120,6 +9120,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 10",
+     "source": "Visit report from Elizabeth Sigler, Dec 10 4:01pm",
+     "office": false,
+     "note": "The mailbox will not shut. The sitter reports she tried everything she could think of and it is still standing open a little. Otherwise a routine visit - Lily ate, water refilled, litter scooped, playtime, no accidents, no supplies low.",
+     "quote": "I tried everything I could think of and I couldn’t get your mailbox closed, so it’s sticking out a little bit."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 9",
      "source": "Elizabeth Sigler visit report",
      "office": false,
@@ -9225,16 +9235,6 @@
      "office": true,
      "note": "Two instructions about the building fob were written today and they do not agree. Shannon's Important Notes say the fob is to be kept for this week's visits; Elizabeth's meet-and-greet notes say it goes back once all scheduled visits are complete. The office should settle which applies this week. The handover details themselves stay in Time To Pet.",
      "quote": "1 kitty-Lily, will need to keep the fob for this weeks visit"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Shannon Anderson profile edit, Important Notes, 7:09 PM",
-     "office": true,
-     "note": "Shannon's rewrite of Important Notes dropped two lines that the Previously block had: the request to look for another way of getting into the building, and the note that the client prefers evening visits when sitters come after 4pm. Neither is in the new text, so the office should decide whether either still stands.",
-     "quote": ""
     }
    ],
    "dormant": false
