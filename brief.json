@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T13:20:15-05:00",
+ "generated": "2026-12-10T14:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5599,6 +5599,16 @@
      "quote": "Our house cleaning team comes tomorrow and then every other Thursday so you can mark those as days not to come"
     },
     {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 10",
+     "source": "Elizabeth Cuffari visit report",
+     "office": false,
+     "note": "Frank's #2 on the Dec 10 afternoon visit was logged on the form as a little loose but not concerning. Louise went #1 only. Worth a second look if it repeats.",
+     "quote": ""
+    },
+    {
      "cat": "behavior",
      "sev": "low",
      "type": "recent",
@@ -8310,6 +8320,16 @@
      "quote": ""
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 10",
+     "source": "Melanie Pinkerton (client message)",
+     "office": true,
+     "note": "Client wrote that her work territory is being expanded and she will need more service going forward. No dates or visit counts given and no booking attached - office needs to follow up on how many visits and which days.",
+     "quote": "so I will need you more."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -8328,16 +8348,6 @@
      "office": false,
      "note": "Wynston has had stomach issues and the client has adjusted his diet a little. She does not say what the change is. She is leaving vet-approved treats on the bar.",
      "quote": "Wynston had some stomach issues so we have had to adjust his diet a little bit."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Client message 2:28 PM",
-     "office": false,
-     "note": "Client says there has been a lot of interest in the puppies and she does not expect them to be in the home much longer, so the number of dogs on a visit is likely to drop over the coming weeks. She did not give any dates.",
-     "quote": "We have had a ton of interest in the puppies being adopted"
     }
    ],
    "dormant": false
