@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T14:20:06-05:00",
+ "generated": "2026-12-10T15:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7140,6 +7140,16 @@
      "quote": "Excape Risk Keep screen door shut. Bruno will chase fed ex trucks and other dogs"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Client private message, 2:58 PM",
+     "office": false,
+     "note": "No mail collection at this home - it is an apartment mailbox the team has no key for. Bringing in delivered packages is appreciated and should continue.",
+     "quote": "My mailbox is an apartment mailbox and you need the key to get it so there is no need to get mine."
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -9055,6 +9065,16 @@
      "office": false,
      "note": "Client says Chupa's litter box - she writes \"letterbox\" - has been moved and is now inside a cabinet, still in the same bathroom. She says everything else is still the same for Chupa. Applies from the next visit on.",
      "quote": "But his letterbox is now in a cabinet, but still in the bathroom!"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Client private message, 2:43 PM",
+     "office": false,
+     "note": "No mail collection at this home - the client collects her own mail, and she notes the set of keys the team holds does not include a mail key.",
+     "quote": "No issue with getting our mail personally, but the pet keys don’t have a mail key"
     },
     {
      "cat": "behavior",
