@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:20:05-05:00",
+ "generated": "2026-12-10T17:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6928,6 +6928,16 @@
      "quote": "if front door is closed I am not home"
     },
     {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Client private message 2:44 PM Dec 10",
+     "office": false,
+     "note": "Answer to the mail/package offer: no mail collection at this home. The mailbox is locked and the client collects her own mail.",
+     "quote": "No need for my mail to be picked up. The mailbox is locked. I am very capable of retrieving my mail."
+    },
+    {
      "cat": "behavior",
      "sev": "low",
      "type": "recent",
@@ -7755,6 +7765,16 @@
      "office": false,
      "note": "Brutus's stool was logged as a little loose but not concerning on the Dec 10 morning visit. He was otherwise active and ate and drank normally.",
      "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Client message 2:44 PM Dec 10",
+     "office": false,
+     "note": "Standing treat permission from the client: Brutus's bones and jerky-type treats are on the shelf in the garage behind his dog food container, and sitters may give him any of them.",
+     "quote": "there are various bones and jerky type treats on the shelf in the garage behind his dog food container"
     },
     {
      "cat": "home",
