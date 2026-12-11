@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T06:20:05-05:00",
+ "generated": "2026-12-11T07:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2214,6 +2214,16 @@
      "quote": "Yes…she will need fed!"
     },
     {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 10",
+     "source": "Visit report - Kristin Ashick",
+     "office": false,
+     "note": "Client was home for the walk and asked that the door not be locked.",
+     "quote": "Client was home during visit/ Client asked not to lock door"
+    },
+    {
      "cat": "behavior",
      "sev": "low",
      "type": "recent",
@@ -2338,6 +2348,16 @@
      "quote": "my mail and packages get delivered to my P.o. Box not my apt. thanks anyways"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Client private msg",
+     "office": false,
+     "note": "Nothing to collect - mail and packages go to a P.O. box, not the apartment.",
+     "quote": "my mail and packages get delivered to my P.o. Box not my apt."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -2386,16 +2406,6 @@
      "office": false,
      "note": "At the Dec 2 evening visit, with the corrected feeding in place, the sitter had to move Xander off Xara's fish-and-shrimp plate three separate times. One visit only, so not yet a standing rule, but expect Xander to go for that plate and plan to stand over it.",
      "quote": "I moved Xander away from the fish and shrimp plate, three times!"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 1",
-     "source": "Tiarra Roberts updated contact information",
-     "office": true,
-     "note": "Important Notes rewritten again this morning. All litter instructions were removed - the automated litter box location and the Litter Robot tray-bag location are both gone, as is the line about placing paper plates near the dry feeders at opposite ends. The dry-feeder line now reads bedroom instead of living room, which matches what the client confirmed on Nov 30. Ambiguous: litter was still scooped on today's visit, so a box is clearly in use, but the notes no longer say where the box or the liner bags are. Office should put the litter location back.",
-     "quote": "2 automatic dry food feeders in bedroom, check levels"
     }
    ],
    "dormant": false
@@ -4074,6 +4084,16 @@
      "office": false,
      "note": "Client confirms the alarm may be armed on arrival and expects the sitter to disarm it on entry. The code is in Time To Pet and is deliberately not recorded here. Message was addressed to one sitter by name, so a sitter who has not been given the code needs to get it from the office before the visit.",
      "quote": "Yes if the alarm is on just disarm it"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 10",
+     "source": "Visit report - Dan Dantimo",
+     "office": false,
+     "note": "Sitter turned the walk around rather than pass a man with two German shepherds. Not stated whether Jaxson is reactive.",
+     "quote": "We came across a guy with two German shepherds so we turned around to head back."
     },
     {
      "cat": "health",
@@ -7080,6 +7100,16 @@
      "quote": "My mailbox is an apartment mailbox and you need the key to get it so there is no need to get mine."
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Client private msg",
+     "office": false,
+     "note": "No mail pickup - apartment mailbox needs her own key. Packages brought in are appreciated.",
+     "quote": "there is no need to get mine. I do appreciate every time they bring in a package."
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -7138,16 +7168,6 @@
      "office": false,
      "note": "Client says Bruno has a new coat this year, size medium, because he gets cold when the weather changes, plus boots for snow. Coat will be kept with the leashes by the door. She sent a video of how she puts it on.",
      "quote": "we got Bruno a new coat because he gets so cold when the weather changes"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Kristin Aldridge visit report",
-     "office": false,
-     "note": "On the Nov 28 midday visit Bruno was a little hesitant with sitter Kristin Aldridge, who says this was only her second time meeting the dogs; she says he warmed up during the visit. Both dogs greeted her at the door and listened well outside despite UPS, kids on bikes, other dogs and squirrels. One sitter's observation, not a standing rule.",
-     "quote": "This is my second time meeting them, so Bruno was a little hesitant"
     }
    ],
    "dormant": false
@@ -8539,31 +8559,31 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 10",
+     "source": "Visit report - Margaret Bill",
+     "office": false,
+     "note": "Lola tired before finishing the block and was brought home first; Luc then walked on at a fast pace.",
+     "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 10",
+     "source": "Visit report - Margaret Bill",
+     "office": false,
+     "note": "Sitter noted Luc did not react to the one dog passed. Wording hints he sometimes does, but the report does not say so.",
+     "quote": "Luc did not react to the dog today."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 9",
      "source": "Margaret Bill visit report",
      "office": false,
      "note": "On the Dec 9 walk Luke met a big dog and jumped repeatedly trying to get to it. The sitter held him close and turned back to the house rather than carrying on.",
      "quote": "I held him close and he jumped and jumped again."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "Luc would not go out in the cold without his coat on Dec 7; the client's daughter was home and put it on. The report form spells him 'LUKE' while the message spells him 'Luc'.",
-     "quote": "Luc wasn't ready to go outside without his coat today"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "Luc needed redirecting away from a large dog on the Dec 7 walk - Margaret turned him around and gave him a treat. He coped with other dogs he only heard.",
-     "quote": "we saw a big dog and turned around. I distracted him from the dog and gave him his treat."
     }
    ],
    "dormant": false
