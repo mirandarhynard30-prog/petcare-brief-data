@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T07:20:05-05:00",
+ "generated": "2026-12-11T08:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3239,6 +3239,16 @@
      "cat": "home",
      "sev": "low",
      "type": "recent",
+     "date": "Dec 10",
+     "source": "Visit report - Thomas Rakovec",
+     "office": false,
+     "note": "Client was home for Archie's walk, so the sitter did not go in to check the house and left the door unlocked at the client's request.",
+     "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
      "date": "Dec 9",
      "source": "Thomas Rakovec visit report",
      "office": false,
@@ -3294,16 +3304,6 @@
      "office": false,
      "note": "On the Nov 30 morning visit Ray was home and asked that the door not be locked when leaving. Recorded from one visit's structured field, so treat it as what happened that day rather than a standing rule.",
      "quote": "Client was home during visit/ Client asked not to lock door"
-    },
-    {
-     "cat": "schedule",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Thomas Rakovec left a message for Ray Koesel",
-     "office": true,
-     "note": "The sitter closes his report saying he wished Ray a happy Thanksgiving week and would see them Monday, which reads as though there are no visits between today and Monday. Ray has not said this himself anywhere in the mail, so the office should confirm the Thanksgiving-week schedule rather than rely on the sign-off.",
-     "quote": "Said hope happy thanks giving week and see you guys Mon"
     }
    ],
    "dormant": false
@@ -8996,6 +8996,16 @@
     "Chupa"
    ],
    "items": [
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Client private msg",
+     "office": false,
+     "note": "No mail pickup possible - the pet keys do not include a mail key. Client gets her own mail and is fine with that.",
+     "quote": "the pet keys don’t have a mail key, so the team won’t be able to get it for us!"
+    },
     {
      "cat": "home",
      "sev": "medium",
