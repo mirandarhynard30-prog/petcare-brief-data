@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:20:06-05:00",
+ "generated": "2026-12-10T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5609,6 +5609,16 @@
      "quote": ""
     },
     {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 10",
+     "source": "Elizabeth Cuffari afternoon visit report",
+     "office": false,
+     "note": "Frank's stool on the afternoon visit was recorded as \"a little loose but not concerning\". Louise went number one only.",
+     "quote": ""
+    },
+    {
      "cat": "behavior",
      "sev": "low",
      "type": "recent",
@@ -7777,14 +7787,14 @@
      "quote": "there are various bones and jerky type treats on the shelf in the garage behind his dog food container"
     },
     {
-     "cat": "home",
+     "cat": "health",
      "sev": "low",
      "type": "recent",
-     "date": "Dec 8",
-     "source": "Robin Lewis visit report, Dec 8 11:20 AM",
+     "date": "Dec 10",
+     "source": "Robin Lewis morning visit report",
      "office": false,
-     "note": "Robin reports the house is out of dog treats. Note the same report answers the supplies-getting-low question as No, so the two parts of the report disagree; the free-text note is the more specific of the two. Bring treats or expect none on site.",
-     "quote": "Just an FYI you are out of dog treats."
+     "note": "Brutus's stool on the morning visit was recorded as \"a little loose but not concerning\". He was otherwise active and ate normally.",
+     "quote": ""
     }
    ],
    "dormant": false
@@ -8362,22 +8372,22 @@
     {
      "cat": "behavior",
      "sev": "medium",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Client private message, 8:02 PM Dec 9",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Client message in Time To Pet",
      "office": false,
-     "note": "Hansel and Gretel have been adopted out and are no longer in the home, so the standing puppy-pen instructions written in November no longer refer to any pet here. The client spells the adult dog Wynston; earlier sitter reports in this brief spell him Winston.",
-     "quote": "Hansel and Gretel have been adopted and no longer with us."
+     "note": "No more foster animals expected for about a year - Wynston and Willa are the only pets in the house again.",
+     "quote": "There won’t be anymore fosters probably for another year. Wynston and Willa will be on their own again."
     },
     {
-     "cat": "health",
+     "cat": "schedule",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 9",
-     "source": "Client private message, 8:02 PM Dec 9",
-     "office": false,
-     "note": "Wynston has had stomach issues and the client has adjusted his diet a little. She does not say what the change is. She is leaving vet-approved treats on the bar.",
-     "quote": "Wynston had some stomach issues so we have had to adjust his diet a little bit."
+     "date": "Dec 10",
+     "source": "Client message in Time To Pet",
+     "office": true,
+     "note": "Says she has been given more territory for work and expects to need more visits than she does now. No specific days or dates given yet.",
+     "quote": "I was just told that I will get more territory for work so I will need you more."
     }
    ],
    "dormant": false
