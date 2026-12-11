@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:20:08-05:00",
+ "generated": "2026-12-11T05:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -293,16 +293,6 @@
      "office": true,
      "note": "Client says she has cancelled the Wednesday, Thursday and Friday visits herself and still needs Monday, Tuesday and Saturday. She names weekdays only - no dates and no week - so which week she means is not stated, though it reads as Thanksgiving week. Office should confirm the week and check that the three cancellations actually went through in Time To Pet.",
      "quote": "I cancelled the visits for weds/thurs/fri. I need visits monday, tues, and sat!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Gretchen Gipson visit report, Nov 19 12:37 PM",
-     "office": true,
-     "note": "First report in over a week where Rusty's collar worked: Gretchen leashed Rusty on her prong collar for the Nov 19 afternoon walk and reports a great walk with lots of sniffs and no trouble getting it on. That is the same prong collar the Nov 17 notes said still needed a new link and that Margaret Bill could not squeeze together, so the office's open collar decision now has one successful walk behind it. The sitter does not say whether anything about the collar was changed.",
-     "quote": "We leashed up Rusty Hill for a walk with her prong collar"
     },
     {
      "cat": "home",
@@ -680,26 +670,6 @@
      "office": false,
      "note": "The Important Notes were rewritten and the pen routine now has an explicit order: keep the leash on when finished, use it to guide Lucy back to her pen, and only then take the collar off, then tell her to go in her pen and give a treat. The previous version of the note said the collar and leash came off BEFORE she was put in the pen, so the order has been reversed. A sitter working from the old wording would do this backwards. This matches the client's Nov 19 message that she feels safer with the collar off.",
      "quote": "Keep leash on when done, use it to guide her back to her pen then take the collar off"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Client private message 10:43 AM",
-     "office": false,
-     "note": "Client (signs as Carol) asked by private message this morning for an EXTRA walk for Lucy today at about 2:30, saying it was last minute and that she would be out all evening. Eleven minutes later she wrote back 'That's perfect!! Thank you so much!', so something was offered and agreed. The message itself does not say who is covering it.",
-     "quote": "I am wondering if there’s anyway we could squeeze another walk in today at about 2:30?"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Client private message 1:56 PM",
-     "office": true,
-     "note": "Client (signs as Carol) cancelled TOMORROW'S (Fri Nov 20) service by private message at 1:56 PM, saying her husband will be home. No end date given, so days after Nov 20 are not addressed. This is the same day she asked for and received an extra 2:30 PM walk, so the office needs to confirm which visits are now off.",
-     "quote": "Another change. I will need to cancel service for tomorrow! My husband will be home!"
     }
    ],
    "dormant": false
@@ -990,6 +960,26 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 10",
+     "source": "Tiarra Roberts visit report",
+     "office": true,
+     "note": "Georgie was given ice cubes again on the Dec 10 evening visit. That runs against the no-ice-cubes point from his dental work, which the brief already flagged as unresolved after the Nov 29 visit and which the client last addressed on Nov 19 saying ice cube treats were still on hold. The office needs to confirm whether the restriction is lifted and tell the sitters either way.",
+     "quote": "I gave the good boy a treat and some ice cubes."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 10",
+     "source": "Tiarra Roberts visit report",
+     "office": false,
+     "note": "At the Dec 10 evening visit the sitter helped Mary Ann give Georgie his eyedrops and medicine, and the report's medication field is marked Yes. Mary Ann was home and took part. The email names no medication and no dose. Same pattern as the Dec 6, Dec 7 and Dec 8 evening visits.",
+     "quote": "I helped Mary Ann with his eyedrops and medicine"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 8",
      "source": "Tiarra Roberts visit report",
      "office": false,
@@ -1085,26 +1075,6 @@
      "office": false,
      "note": "Georgie's eyedrops and medicine were given at the Tue evening visit, with Mary Ann present and the sitter assisting. The report records medication administered but does not name the medication or a schedule.",
      "quote": "I helped Mary Ann with Georgie's eyedrops and medicine"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 20",
-     "source": "Nov 20 evening visit report from Tiarra Roberts",
-     "office": false,
-     "note": "On the Nov 20 evening visit the client was home and gave Georgie his eyedrops herself while the sitter held him. This is the clearest statement yet on the division of labour the Nov 15 item left open - on this visit the owner administered and the sitter only restrained. It describes one visit with the client present; it does not say what a sitter should do on a visit when she is out.",
-     "quote": "I helped Mary Ann with Georgie's eyedrops, holding him while she administered them."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 20",
-     "source": "Important Notes updated by Tiarra Roberts 12:59 PM",
-     "office": true,
-     "note": "The orange cooling collar rule was DELETED from Important Notes in the Nov 20 edit (present in Previously, absent from the new text). The brief still carries it as a standing rule dated Nov 8. Office: confirm it is retired, or restore it if the deletion was accidental. Matters before warm weather.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -1849,26 +1819,6 @@
     "Macy"
    ],
    "items": [
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Client private message, 3:27 PM, with a follow-up at 3:31 PM",
-     "office": true,
-     "note": "Client asks to move Murphy's Dec 16 visit and offers Mon Dec 15 or Dec 17. In a follow-up message four minutes later she writes only \"The 15th\", so Dec 15 is the date she picked. She asked to be advised, and nothing in the mail shows the office has answered or moved the visit yet.",
-     "quote": "I need to change Murphy’s visit on 12/16. Monday the 15th, or the 17th would be fine. Please advise!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Client private message, 3:30 PM",
-     "office": true,
-     "note": "Separate message in the same conversation: the client is cancelling Murphy's visit on the Friday after Thanksgiving, which is Nov 27 this year. She says \"I think I will just cancel\", so treat it as her decision but worth a confirming reply. No other Thanksgiving-week dates are mentioned.",
-     "quote": "I think I will just cancel his Friday visit, the day after thanksgiving."
-    },
     {
      "cat": "schedule",
      "sev": "medium",
@@ -2746,16 +2696,6 @@
     {
      "cat": "home",
      "sev": "high",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Alex Miller visit report 11:47 AM",
-     "office": false,
-     "note": "At the new Shaker Heights home the side door was found UNLOCKED on arrival for the late-morning visit. The sitter flagged it to the client in his report and says he locked the door on his way out. Worth checking the doors on arrival until it is clear how it happened.",
-     "quote": "When I got here the side door was unlocked just so you are aware."
-    },
-    {
-     "cat": "home",
-     "sev": "high",
      "type": "standing",
      "date": "Nov 16",
      "source": "Client private message",
@@ -2832,26 +2772,6 @@
      "office": false,
      "note": "Nov 24 sitter walked the two dogs one at a time, crating Milo while she leashed Archer and again before leaving.",
      "quote": "Came back in and put him in the crate while I leashed Archer up"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Alex Miller visit report 11:47 AM",
-     "office": false,
-     "note": "Let out of his crate, Milo was very high energy and went for a napkin left on the couch; the sitter had to chase him down and take it off him before the walk. Loose paper within reach is a swallowing risk with him.",
-     "quote": "he tried to eat a napkin left on the couch"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Alex Miller visit report 11:47 AM",
-     "office": false,
-     "note": "Milo urinated indoors during the visit and the sitter cleaned it up. Ambiguous: the report's accident field is the combined option 'There was a potty accident and the pet got sick, and I cleaned it up', but the sitter's written report mentions only urine, so it is not clear whether Milo was also sick. Worth confirming before treating it as vomiting.",
-     "quote": "He also went pee inside the house. I did clean it up."
     },
     {
      "cat": "home",
@@ -4135,16 +4055,6 @@
     "Guinness"
    ],
    "items": [
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Client message, Thu 5:19 PM",
-     "office": true,
-     "note": "Client reports Jaxson threw up on the rug in front of the front door and says this is the fourth time in a week. She is asking whether sitters have noticed anything out of the ordinary. She says he is still eating and drinking normally. Needs an office reply.",
-     "quote": "This is 4 times in a week. Was wondering if you see any thing out of the ordinary?"
-    },
     {
      "cat": "health",
      "sev": "high",
@@ -5567,26 +5477,6 @@
      "office": true,
      "note": "The same round of edits appended a line to the eye-drop instruction for Louise/Weezy making the drops explicitly optional if she will not take them. The brief already records seven consecutive reports that never mention the drops at all; this edit changes whether that silence is a problem. The office should decide which it wants.",
      "quote": "If not, that's okay, too"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Elizabeth Sigler visit report",
-     "office": true,
-     "note": "The garage door was standing open when the sitter arrived and she decided to leave it open on departure for the cleaners and the landscapers. The report's home-security field reads that the client was home during the visit and asked that the door not be locked. The office may want to confirm whether leaving the garage open is acceptable, since it was the sitter's own call rather than a documented instruction.",
-     "quote": "I figured I should leave the garage door open for the cleaners and the landscapers."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 19",
-     "source": "Elizabeth Sigler visit report",
-     "office": true,
-     "note": "A visit went ahead on Thursday Nov 19 with the cleaner on site. The record already carries the client's Oct 7 request that the house-cleaning Thursdays - Oct 8 and every other Thursday after it - be marked as days not to come, and counting forward from Oct 8 makes Nov 19 one of those Thursdays. Nothing in the mail says the arrangement changed, so this is an inference, not a stated conflict. Worth the office confirming whether Nov 19 should have been a visit day and checking the remaining every-other-Thursday dates.",
-     "quote": ""
     },
     {
      "cat": "behavior",
