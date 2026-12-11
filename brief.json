@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:20:10-05:00",
+ "generated": "2026-12-11T13:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -491,6 +491,16 @@
     "CJ"
    ],
    "items": [
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Wendy Marquard visit report",
+     "office": true,
+     "note": "Sitter could not get the alarm to set when leaving the Dec 11 visit. Doors were locked and the garage door was closed. Office needs to confirm with the client whether the alarm is faulty or the arming instructions have changed.",
+     "quote": "I tried to set the alarm but it wasn't working?"
+    },
     {
      "cat": "schedule",
      "sev": "high",
@@ -4176,6 +4186,16 @@
      "quote": "I kept his treat limit to two"
     },
     {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Dan Dantimo visit report",
+     "office": false,
+     "note": "Jaxson is drawn to the corner-house lawn on the walk route; the sitter kept him off what looked like goose droppings.",
+     "quote": "something about the corner house lawn he is intrigued by but I kept him away as it looked like goose droppings"
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -4184,16 +4204,6 @@
      "office": false,
      "note": "Jaxson's #2 on the Dec 10 midday walk was logged as a little loose but not concerning.",
      "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "Very excitable and sniffy on Dec 10. The sitter kept him to sniffing only at the one corner yard, and turned the walk around when they came across a man with two German shepherds.",
-     "quote": "He was in a sniffing mood and very excitable today"
     }
    ],
    "dormant": false
@@ -9291,6 +9301,16 @@
     {
      "cat": "behavior",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Shannon Anderson visit report",
+     "office": false,
+     "note": "On the Dec 11 visit Eva stayed hidden (closet, then under the recliner) and the sitter moved slowly to avoid startling her into running. Ryker also hid in a corner until he recognised the sitter. Sitter knocked before entering.",
+     "quote": "I moved very slowly so I didn't startle her and cause her to run"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
      "type": "standing",
      "date": "Dec 8",
      "source": "Shannon Anderson updated contact information for Gretchen Faro (Dec 8, 6:46 AM)",
@@ -9357,16 +9377,6 @@
      "office": false,
      "note": "Standing access note: the client is home and entry is through the front door, signing in at the front desk. Unchanged by the Dec 8 edit.",
      "quote": "Client is home: front door (sign in at front desk)"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Shannon Anderson post-visit report after the Dec 7 meet and greet",
-     "office": false,
-     "note": "The meet and greet happened Dec 7 at 4pm - Shannon and Dan attended. Shannon met Gretchen and the dog she spells Riker (the account lists the pet as Ryker), but did not get to meet Eva, so the team has no handling notes on Eva from this visit. No care details were given in the report.",
-     "quote": "I really wished I could have met Eva."
     }
    ],
    "dormant": false
@@ -9408,6 +9418,16 @@
      "office": false,
      "note": "Arrival routine: park in the driveway, client will have Murphy ready, close the garage door behind you and knock on the glass door.",
      "quote": "Client will have him ready, close garage door and knock on glass door"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "On the Dec 11 walk Murphy repeatedly went for neighbours' garbage and had to be pulled away. One walk only, not an established pattern. He went #1 only on this walk.",
+     "quote": "he was a stinker and I had to pull him away from multiple people's garbage"
     },
     {
      "cat": "home",
