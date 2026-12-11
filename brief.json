@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:20:06-05:00",
+ "generated": "2026-12-10T22:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3667,6 +3667,16 @@
      "quote": "please double check that the door is locked before you leave after walking her. I noticed it was left unlocked today"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Megan Nickoli private message",
+     "office": false,
+     "note": "Opting out of the mail-pickup service - her mailbox is inside the clubhouse, which has controlled access and needs a fob. No mail to collect.",
+     "quote": "my mailbox is within the clubhouse that has controlled access and requires a fob to access"
+    },
+    {
      "cat": "schedule",
      "sev": "low",
      "type": "recent",
@@ -6897,6 +6907,16 @@
     "BooBoo"
    ],
    "items": [
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Joan (Lynn) Stemmer private message",
+     "office": false,
+     "note": "Declined mail pickup - her mailbox is locked and she retrieves her own mail.",
+     "quote": "No need for my mail to be picked up. The mailbox is locked."
+    },
     {
      "cat": "health",
      "sev": "medium",
