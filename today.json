@@ -1,24 +1,17 @@
 {
- "generated": "2026-12-10T13:50:10-05:00",
- "date": "2026-12-10",
- "label": "Dec 10, 2026",
+ "generated": "2026-12-11T00:05:08-05:00",
+ "date": "2026-12-11",
+ "label": "Dec 11, 2026",
  "clients": [
   {
-   "name": "Angela Jozsa",
+   "name": "Charlene & Phil Szunyog",
    "visits": [
     {
-     "time": "10:00 AM",
-     "sort": "1000",
-     "staff": "Margaret Bill",
+     "time": "12:00 PM",
+     "sort": "1200",
+     "staff": "Monica Hopewell",
      "service": "Dog Visit-30 minute",
-     "pets": "Lucy"
-    },
-    {
-     "time": "1:00 PM",
-     "sort": "1300",
-     "staff": "Josh Stone",
-     "service": "Dog Visit-30 minute",
-     "pets": "Lucy"
+     "pets": "Murphy"
     }
    ]
   },
@@ -26,8 +19,8 @@
    "name": "Christi Russo",
    "visits": [
     {
-     "time": "12:00 PM",
-     "sort": "1200",
+     "time": "11:45 AM",
+     "sort": "1145",
      "staff": "Dan Dantimo",
      "service": "Long Range Visit-30 Minute",
      "pets": "Jaxson"
@@ -35,26 +28,50 @@
    ]
   },
   {
-   "name": "Christine Jenison",
+   "name": "Gretchen Faro",
    "visits": [
     {
-     "time": "1:15 PM",
-     "sort": "1315",
-     "staff": "Elizabeth Cuffari",
-     "service": "Dog Visit-30 minute",
-     "pets": "Frank, Weezie or Louise"
+     "time": "12:00 PM",
+     "sort": "1200",
+     "staff": "Shannon  Anderson",
+     "service": "Cat Visit-20 Minutes",
+     "pets": "Ryker, Eva"
     }
    ]
   },
   {
-   "name": "Diane Hoard",
+   "name": "Heather & Jason Stary",
    "visits": [
     {
-     "time": "11:30 AM",
-     "sort": "1130",
+     "time": "7:00 PM",
+     "sort": "1900",
+     "staff": "Tiarra Roberts",
+     "service": "Cat Visit-20 Minutes",
+     "pets": "Bailey, Riley"
+    }
+   ]
+  },
+  {
+   "name": "Jessica Shouldis",
+   "visits": [
+    {
+     "time": "10:00 AM",
+     "sort": "1000",
      "staff": "Monica Hopewell",
      "service": "Dog Visit-45 minute",
-     "pets": "Mac"
+     "pets": "Astra"
+    }
+   ]
+  },
+  {
+   "name": "Joan (Lynn) Stemmer",
+   "visits": [
+    {
+     "time": "10:30 AM",
+     "sort": "1030",
+     "staff": "Dan Dantimo",
+     "service": "Dog Visit-30 minute",
+     "pets": "BooBoo"
     }
    ]
   },
@@ -62,15 +79,15 @@
    "name": "Joan- Gina Sullivan (Manages Account)",
    "visits": [
     {
-     "time": "10:00 AM",
-     "sort": "1000",
-     "staff": "Chrissy George",
+     "time": "9:30 AM",
+     "sort": "0930",
+     "staff": "Josh Stone",
      "service": "Dog Visit-45 minute",
      "pets": "Sassie"
     },
     {
-     "time": "2:00 PM",
-     "sort": "1400",
+     "time": "1:45 PM",
+     "sort": "1345",
      "staff": "Josh Stone",
      "service": "Dog Visit-45 minute",
      "pets": "Sassie"
@@ -78,14 +95,14 @@
    ]
   },
   {
-   "name": "Lauren Ware",
+   "name": "Kelly Huntington",
    "visits": [
     {
-     "time": "3:15 PM",
-     "sort": "1515",
-     "staff": "Elizabeth Sigler",
-     "service": "Cat Visit-20 Minutes",
-     "pets": "Lily"
+     "time": "8:00 PM",
+     "sort": "2000",
+     "staff": "Shannon  Anderson",
+     "service": "Cat Visit-30 Minutes",
+     "pets": "Caleb, Livvie"
     }
    ]
   },
@@ -93,8 +110,8 @@
    "name": "Lynne  Reno",
    "visits": [
     {
-     "time": "12:00 PM",
-     "sort": "1200",
+     "time": "1:45 PM",
+     "sort": "1345",
      "staff": "Julie Smith",
      "service": "Dog Visit-30 minute",
      "pets": "Holly"
@@ -105,10 +122,10 @@
    "name": "Mary Ann Mckeever",
    "visits": [
     {
-     "time": "9:00 AM",
-     "sort": "0900",
-     "staff": "Tiarra Roberts",
-     "service": "Reassigned Visit-30 minute",
+     "time": "11:00 AM",
+     "sort": "1100",
+     "staff": "Monica Hopewell",
+     "service": "Dog Visit-30 minute",
      "pets": "Georgie"
     },
     {
@@ -124,8 +141,8 @@
    "name": "Mary Gilmore",
    "visits": [
     {
-     "time": "11:00 AM",
-     "sort": "1100",
+     "time": "11:15 AM",
+     "sort": "1115",
      "staff": "Margaret Bill",
      "service": "Dog Visit-45 minute",
      "pets": "Puck, Rusty"
@@ -145,64 +162,21 @@
    ]
   },
   {
-   "name": "Megan Nickoli",
-   "visits": [
-    {
-     "time": "11:00 AM",
-     "sort": "1100",
-     "staff": "Chrissy George",
-     "service": "Dog Visit-30 minute",
-     "pets": "Aayla"
-    }
-   ]
-  },
-  {
-   "name": "Melanie Pinkerton",
-   "visits": [
-    {
-     "time": "1:00 PM",
-     "sort": "1300",
-     "staff": "Shannon  Anderson",
-     "service": "Dog Visit-30 minute",
-     "pets": "Wynston, Willa"
-    }
-   ]
-  },
-  {
    "name": "Melody Siska",
    "visits": [
     {
-     "time": "10:00 AM",
-     "sort": "1000",
-     "staff": "Elizabeth Sigler",
+     "time": "9:45 AM",
+     "sort": "0945",
+     "staff": "Jade Popovitz",
      "service": "Dog Visit-30 minute",
      "pets": "chloe"
     },
     {
-     "time": "2:15 PM",
-     "sort": "1415",
-     "staff": "Elizabeth Sigler",
+     "time": "2:00 PM",
+     "sort": "1400",
+     "staff": "Harvett Ellington",
      "service": "Dog Visit-30 minute",
      "pets": "chloe"
-    }
-   ]
-  },
-  {
-   "name": "MJ Neel",
-   "visits": [
-    {
-     "time": "10:00 AM",
-     "sort": "1000",
-     "staff": "Tiarra Roberts",
-     "service": "New Client Consultation",
-     "pets": "All"
-    },
-    {
-     "time": "10:00 AM",
-     "sort": "1000",
-     "staff": "Monica Hopewell",
-     "service": "Client Consultation with a Team Member",
-     "pets": "All"
     }
    ]
   },
@@ -210,8 +184,8 @@
    "name": "Paulo Garcia",
    "visits": [
     {
-     "time": "1:45 PM",
-     "sort": "1345",
+     "time": "11:45 AM",
+     "sort": "1145",
      "staff": "Harvett Ellington",
      "service": "Dog Visit-45 minute",
      "pets": "Archer, Milo"
@@ -234,26 +208,26 @@
    "name": "Rita Lightfoot",
    "visits": [
     {
-     "time": "12:15 PM",
-     "sort": "1215",
+     "time": "10:15 AM",
+     "sort": "1015",
      "staff": "Margaret Bill",
-     "service": "Reassigned Visit-30 minute",
+     "service": "Dog Visit-30 minute",
      "pets": "Luke, Lola"
     }
    ]
   },
   {
-   "name": "Tracy Martin",
+   "name": "Terry M",
    "visits": [
     {
-     "time": "11:00 AM",
-     "sort": "1100",
-     "staff": "Robin Lewis",
+     "time": "12:00 PM",
+     "sort": "1200",
+     "staff": "Wendy Marquard",
      "service": "Dog Visit-30 minute",
-     "pets": "Brutus"
+     "pets": "CJ, Rex"
     }
    ]
   }
  ],
- "visitCount": 23
+ "visitCount": 20
 }
