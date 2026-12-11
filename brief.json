@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:20:05-05:00",
+ "generated": "2026-12-11T09:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2167,6 +2167,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 10",
+     "source": "Kristin Ashick visit report",
+     "office": false,
+     "note": "Client was home for the Dec 10 visit, so the sitter did not go in or check the house, and was asked not to lock the door.",
+     "quote": "Client was home (didn't go in/check)"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 7",
      "source": "Visit report from Tiarra Roberts",
      "office": false,
@@ -2222,16 +2232,6 @@
      "office": false,
      "note": "Client was home for the walk and asked that the door not be locked.",
      "quote": "Client was home during visit/ Client asked not to lock door"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Monica Hopewell visit report",
-     "office": false,
-     "note": "On the shorter cul-de-sac route Ripley was rolling on the ground and tracking a skunk smell. She only went #1 on this visit.",
-     "quote": "was definitely following the skunk smell"
     }
    ],
    "dormant": false
