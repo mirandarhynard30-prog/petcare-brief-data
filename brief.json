@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:20:05-05:00",
+ "generated": "2026-12-11T11:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8569,6 +8569,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 11",
+     "source": "Margaret Bill visit report",
+     "office": false,
+     "note": "Sitter arrived for the Dec 11 late-morning walk expecting to take both dogs out, but only Luc wanted to go; Lola stayed in. Luc walked a different route straight up the street toward 59, moved very quickly on his own, went #1 and #2 with the consistency logged as firm and healthy, and jumped when he saw a squirrel on the way back but settled. Client was home during the visit.",
+     "quote": "I came in expecting to take both Lola and Luc out. However, only Luc wanted to go out"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 10",
      "source": "Visit report - Margaret Bill",
      "office": false,
@@ -8584,16 +8594,6 @@
      "office": false,
      "note": "Sitter noted Luc did not react to the one dog passed. Wording hints he sometimes does, but the report does not say so.",
      "quote": "Luc did not react to the dog today."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "On the Dec 9 walk Luke met a big dog and jumped repeatedly trying to get to it. The sitter held him close and turned back to the house rather than carrying on.",
-     "quote": "I held him close and he jumped and jumped again."
     }
    ],
    "dormant": false
@@ -9437,6 +9437,34 @@
      "source": "Monica Hopewell visit report",
      "office": false,
      "note": "New client. Meet and Greet done Dec 10 with Tiarra Roberts and Monica Hopewell. Monica's report answers Yes to having photographed where things are located and attaching the pictures, so open that Dec 10 report in Time To Pet before a first visit. No handling, access or care detail came through in the notification itself.",
+     "quote": ""
+    }
+   ],
+   "dormant": false
+  },
+  {
+   "name": "Sara Elaqad",
+   "url": "https://www.timetopet.com/dashboard/client/t24u2bybEBcq",
+   "pets": [],
+   "items": [
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Sara Elaqad updated her own profile details",
+     "office": false,
+     "note": "Front door has to be pulled toward you while locking or unlocking so the deadbolt lines up. The remaining access detail stays in Time To Pet - read it there before the visit.",
+     "quote": "The front door will need to be pulled toward you when locking/unlocking for the deadbolt to lineup property"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 10",
+     "source": "Sara Elaqad updated her own profile details",
+     "office": true,
+     "note": "Client edited her own Address - Access Instructions on Dec 10. The notification shows a single block of text under both the \"Updated to:\" and \"Previously:\" headings, so it is not clear from the email which version is now current - worth confirming against her profile in Time To Pet.",
      "quote": ""
     }
    ],
