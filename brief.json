@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T17:20:06-05:00",
+ "generated": "2026-12-11T18:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2802,6 +2802,16 @@
      "office": false,
      "note": "Nov 24 sitter walked the two dogs one at a time, crating Milo while she leashed Archer and again before leaving.",
      "quote": "Came back in and put him in the crate while I leashed Archer up"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Harvett Ellington visit report",
+     "office": false,
+     "note": "Milo skipped #2 on the midday visit because he was focused on the squirrels; both dogs went #1 and Archer's #2 was normal.",
+     "quote": "Milo didn't go number two because he wanted to chase the squirrels."
     },
     {
      "cat": "home",
@@ -7301,6 +7311,26 @@
      "office": false,
      "note": "Client edited the garage access instructions on Dec 11 and added a step for closing up: hold ENTER to close the garage when leaving. Entry codes are in Time To Pet and are deliberately not recorded here.",
      "quote": "Garage: Hold ENTER to close when leaving"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Client message",
+     "office": false,
+     "note": "Client asked the evening sitter to disconnect the cord from the back of the alarm clock in the bedroom on the right side of the hallway and toss the cord behind the dresser. Tiarra Roberts acknowledged the request.",
+     "quote": "Please unplug this alarm clock and throw the cord behind the dresser."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 11",
+     "source": "Client message",
+     "office": false,
+     "note": "Client says Riley chews cords - keep cords unplugged and out of reach.",
+     "quote": "Riley is a cord chewer."
     },
     {
      "cat": "home",
