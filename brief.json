@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T11:20:09-05:00",
+ "generated": "2026-12-11T12:20:10-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -313,6 +313,16 @@
      "office": false,
      "note": "Shannon Anderson added at 4:09 PM on Dec 9 that both dogs were so excited to see her that they were pushing to get out of their crates. This is about the arrival moment only - her earlier Dec 9 report described both dogs as quiet and well behaved on the walks themselves. Worth knowing for whoever crates and uncrates them.",
      "quote": "They were both so excited that they were trying to break out of their crates"
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Visit report - Margaret Bill",
+     "office": false,
+     "note": "Puck's stool was slightly loose on the Dec 11 morning walk; Rusty's was normal. Sitter noted it as not concerning.",
+     "quote": "It was a little loose but not concerning"
     },
     {
      "cat": "health",
@@ -8579,11 +8589,11 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 10",
+     "date": "Dec 11",
      "source": "Visit report - Margaret Bill",
      "office": false,
-     "note": "Lola tired before finishing the block and was brought home first; Luc then walked on at a fast pace.",
-     "quote": ""
+     "note": "Luc jumped when he saw a squirrel on the way back but settled afterwards. Sitter notes he walks very quickly when out with her alone.",
+     "quote": "he saw a squirrel and jumpedo but it was okay"
     },
     {
      "cat": "behavior",
@@ -8592,8 +8602,8 @@
      "date": "Dec 10",
      "source": "Visit report - Margaret Bill",
      "office": false,
-     "note": "Sitter noted Luc did not react to the one dog passed. Wording hints he sometimes does, but the report does not say so.",
-     "quote": "Luc did not react to the dog today."
+     "note": "Lola tired before finishing the block and was brought home first; Luc then walked on at a fast pace.",
+     "quote": ""
     }
    ],
    "dormant": false
@@ -9055,6 +9065,16 @@
      "office": false,
      "note": "No mail collection at this home - the client collects her own mail, and she notes the set of keys the team holds does not include a mail key.",
      "quote": "No issue with getting our mail personally, but the pet keys don’t have a mail key"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Client private message",
+     "office": false,
+     "note": "No mail collection needed - the team has no way to access her mailbox, so she collects her own mail.",
+     "quote": "No issue with getting our mail personally"
     },
     {
      "cat": "behavior",
