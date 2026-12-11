@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:20:05-05:00",
+ "generated": "2026-12-11T10:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7276,6 +7276,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "standing",
+     "date": "Dec 11",
+     "source": "Client updated their own access instructions, Dec 11",
+     "office": false,
+     "note": "Client edited the garage access instructions on Dec 11 and added a step for closing up: hold ENTER to close the garage when leaving. Entry codes are in Time To Pet and are deliberately not recorded here.",
+     "quote": "Garage: Hold ENTER to close when leaving"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
      "date": "Nov 12",
      "source": "Tiarra Roberts contact-information update, 9:47-9:50 AM ET",
      "office": false,
@@ -7323,7 +7333,7 @@
      "quote": "Sprinkle Arm & Hammer Double Duty deoderizer and MIX WITH LITTER after scooping"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Megan O'Dell",
