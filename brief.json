@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:20:06-05:00",
+ "generated": "2026-12-11T17:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -805,6 +805,16 @@
      "quote": "After talking with you in the office, I took her outside for her walk."
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Harvett Ellington visit report",
+     "office": false,
+     "note": "Harvett's Dec 11 report says Chloe ran in circles in the street after her walk and backyard time. The report does not say whether she was leashed, and the client was home during the visit.",
+     "quote": ""
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -813,16 +823,6 @@
      "office": false,
      "note": "On the Dec 9 morning walk Chloe wanted to go back inside after doing her business and the sitter kept her out about 15 more minutes. Same cold-weather pattern as the Dec 7 wheezing and the Nov 26 and Nov 27 reports. Her #2 was firm and healthy on this visit.",
      "quote": "She wanted to go back to the house after doing her business but I got her to stay outside for a good 15 mins."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Harvett Ellington visit report, 2:34 PM",
-     "office": true,
-     "note": "Supplies-getting-low was ticked Yes again on the Dec 9 early-afternoon report, but Harvett wrote no detail about which supply - her prose covers only the walk, taking out the trash, cleaning the bowls and fresh water. Which item is low is not stated in the email.",
-     "quote": ""
     }
    ],
    "dormant": false
