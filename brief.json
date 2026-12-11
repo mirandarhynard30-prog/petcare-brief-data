@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T14:20:06-05:00",
+ "generated": "2026-12-11T15:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -328,11 +328,11 @@
      "cat": "health",
      "sev": "low",
      "type": "recent",
-     "date": "Dec 10",
-     "source": "Visit report from Margaret Bill",
+     "date": "Dec 11",
+     "source": "Margaret Bill visit report",
      "office": false,
-     "note": "Puck went #2 a couple of times and part of it was soft; sitter reported she did not seem sick. Rusty's stool was firm and normal.",
-     "quote": "some of it was fairly soft but she didn't seem sick"
+     "note": "Both dogs were left with kongs but neither ate them while the sitter was present. The sitter wondered if the gray, drizzly weather was a factor - that part is her guess, not established.",
+     "quote": "Although both dogs had their kongs, neither were eating them while I was there."
     }
    ],
    "dormant": false
@@ -2244,14 +2244,14 @@
      "quote": "Yes…she will need fed!"
     },
     {
-     "cat": "home",
+     "cat": "behavior",
      "sev": "low",
      "type": "recent",
-     "date": "Dec 10",
-     "source": "Visit report - Kristin Ashick",
+     "date": "Dec 11",
+     "source": "Kristin Ashick visit report",
      "office": false,
-     "note": "Client was home for the walk and asked that the door not be locked.",
-     "quote": "Client was home during visit/ Client asked not to lock door"
+     "note": "Contractors have been working at the home. The sitter reported Ripley handles them well.",
+     "quote": "I'm really impressed with how Ripley does with all the contractors."
     }
    ],
    "dormant": false
@@ -2946,6 +2946,16 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Client message via text message",
+     "office": false,
+     "note": "Client said she had a 2:00 car appointment and would be out of the house, and asked that the visit go ahead as normal.",
+     "quote": "I have a car appointment at 2:00 so I'll be gone. Proceed as usual."
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -2994,16 +3004,6 @@
      "office": true,
      "note": "Sitter could not find a towel to wipe Holly's wet paws after a rainy walk. Office should ask Lynne where towels are kept and add it to the Pet Care Note.",
      "quote": "I wanted to wipe off her wet paws, but I did not know where to find a towel"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Julie Smith visit report",
-     "office": true,
-     "note": "Ambiguous: the sitter wrote that Lynne's car was gone so she knew Lynne was not home and entered an unlocked front door, but the report's home-secured answer says the client was home and asked not to lock. Office should confirm whether the door is to be left unlocked when Lynne is out.",
-     "quote": "Client was home during visit/ Client asked not to lock door"
     }
    ],
    "dormant": false
