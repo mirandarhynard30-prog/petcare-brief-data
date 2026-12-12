@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T08:20:06-05:00",
+ "generated": "2026-12-12T09:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7283,6 +7283,26 @@
      "quote": "I was improvising because I didn't see another bowl lol"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Client message",
+     "office": false,
+     "note": "Client says the cat vomiting started recently and they do not know which cat or why. Expect to find vomit; clean it up and report what you find and where.",
+     "quote": "Also thanks for cleaning up the cat puke. That just started recently and we're not sure who is doing it or why"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts visit report",
+     "office": false,
+     "note": "On the Dec 12 morning visit Tiarra found vomit downstairs in the basement and cleaned it up; before and after pictures were attached to the report.",
+     "quote": "First I headed downstairs, there was a puke, I cleaned it up."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -7341,26 +7361,6 @@
      "office": false,
      "note": "Shoes come off before entering this home. Added to the Pet Care Note this morning.",
      "quote": "Remove shoes before entering"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 12",
-     "source": "Important Notes updated by Tiarra Roberts",
-     "office": false,
-     "note": "AM: split 1 can of wet food between the left-most bowl and the separate right bowl (right side of dining table), plus 1 scoop of dry into the right-hand double bowl. PM: split 1 pouch of wet food between the same bowls, plus 1 scoop of dry.",
-     "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 12",
-     "source": "Pet Care Note updated by Tiarra Roberts",
-     "office": false,
-     "note": "Feeding is now AM and PM (the note previously said AM visit only). AM: split 1 can of wet food between the left-most bowl and the separate right bowl by the dining table, plus 1 scoop of dry into the right-hand double bowl. PM: same split with 1 pouch, plus 1 scoop of dry.",
-     "quote": "PM: Split 1 pouch of wet food between same bowls."
     }
    ],
    "dormant": false
