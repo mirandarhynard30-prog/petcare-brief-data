@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T05:20:05-05:00",
+ "generated": "2026-12-12T06:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -295,6 +295,16 @@
      "quote": "I cancelled the visits for weds/thurs/fri. I need visits monday, tues, and sat!"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 10",
+     "source": "Margaret Bill visit report, Dec 10 11:45 AM ET",
+     "office": false,
+     "note": "On the Dec 10 morning walk Puck went #2 a couple of times and some of it was fairly soft; the sitter reported she did not seem sick. The report form logged it as a little loose but not concerning. Rusty's was logged firm and healthy.",
+     "quote": "some of it was fairly soft but she didn't seem sick"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -323,16 +333,6 @@
      "office": false,
      "note": "Puck's stool was slightly loose on the Dec 11 morning walk; Rusty's was normal. Sitter noted it as not concerning.",
      "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "Both dogs were left with kongs but neither ate them while the sitter was present. The sitter wondered if the gray, drizzly weather was a factor - that part is her guess, not established.",
-     "quote": "Although both dogs had their kongs, neither were eating them while I was there."
     }
    ],
    "dormant": false
