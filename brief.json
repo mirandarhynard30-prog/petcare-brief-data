@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:20:05-05:00",
+ "generated": "2026-12-11T21:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -815,14 +815,14 @@
      "quote": ""
     },
     {
-     "cat": "health",
+     "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 9",
-     "source": "Alex Miller visit report",
-     "office": false,
-     "note": "On the Dec 9 morning walk Chloe wanted to go back inside after doing her business and the sitter kept her out about 15 more minutes. Same cold-weather pattern as the Dec 7 wheezing and the Nov 26 and Nov 27 reports. Her #2 was firm and healthy on this visit.",
-     "quote": "She wanted to go back to the house after doing her business but I got her to stay outside for a good 15 mins."
+     "date": "Dec 11",
+     "source": "Harvett Ellington visit report, Dec 11 afternoon",
+     "office": true,
+     "note": "At the Dec 11 afternoon visit Chloe was taken for a walk, then the backyard, and then ran in circles in the street. The report does not say whether she was leashed or who was with her; the client was home during the visit. Worth the office checking how street time is being handled.",
+     "quote": ""
     }
    ],
    "dormant": false
@@ -980,6 +980,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 11",
+     "source": "Tiarra Roberts visit report, Dec 11 evening",
+     "office": false,
+     "note": "At the Dec 11 evening visit the sitter helped Mary Ann give Georgie his eyedrops and medicine, then gave him a treat. Mary Ann was home for the visit. No medication name or dose is given in the email.",
+     "quote": "I helped Mary Ann with his eyedrops and medicine"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 10",
      "source": "Tiarra Roberts visit report",
      "office": true,
@@ -1085,16 +1095,6 @@
      "office": false,
      "note": "Georgie recently had teeth pulled, so he was given a treat but no ice cubes on the Nov 25 evening visit. Treat the no-ice-cubes point as dental recovery, not a permanent rule, unless the office confirms otherwise.",
      "quote": "he also got a treat but not ice cubes because he had some tooth"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Tiarra Roberts visit report, Tue evening",
-     "office": false,
-     "note": "Georgie's eyedrops and medicine were given at the Tue evening visit, with Mary Ann present and the sitter assisting. The report records medication administered but does not name the medication or a schedule.",
-     "quote": "I helped Mary Ann with Georgie's eyedrops and medicine"
     }
    ],
    "dormant": false
@@ -2184,6 +2184,26 @@
      "quote": "Do NOT allow Ripley to pee around flagpole in front yard"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Kristin Ashick visit report, Dec 11 afternoon",
+     "office": false,
+     "note": "Ripley cut the Dec 11 afternoon walk short - after going #2 she wanted to head back, so they did not go as far as usual; the return pace was calmer with a lot of sniffing.",
+     "quote": "she wanted to go back so we didn't go as far today"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Kristin Ashick visit report, Dec 11 afternoon",
+     "office": false,
+     "note": "Heavy car traffic on the route on Dec 11 - the sitter watched traffic the whole walk and Ripley sat for passing cars.",
+     "quote": "Ripley sat for them."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -2232,26 +2252,6 @@
      "office": false,
      "note": "Ripley left part of her breakfast. On the late-afternoon visit Kristin emptied the bowl, made dinner and refreshed the water, and Ripley then ate all of it and drank. Appetite worth watching on the next visit, but she ate fully once fed fresh.",
      "quote": "Ripley did not eat all of her breakfast."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Matt Konn has sent you a new private message.",
-     "office": false,
-     "note": "Client asked on the morning of Sat Dec 6 for a same-day visit between 4 and 5pm, calling it very last minute, and confirmed in a follow-up that the pet needed feeding on that visit.",
-     "quote": "Yes…she will need fed!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Kristin Ashick visit report",
-     "office": false,
-     "note": "Contractors have been working at the home. The sitter reported Ripley handles them well.",
-     "quote": "I'm really impressed with how Ripley does with all the contractors."
     }
    ],
    "dormant": false
