@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T06:20:05-05:00",
+ "generated": "2026-12-12T07:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3607,6 +3607,16 @@
      "quote": "I will be opting out of the mail service"
     },
     {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Client private message",
+     "office": false,
+     "note": "Opted out of the mail service - her mailbox sits inside a clubhouse with controlled, fob-only access.",
+     "quote": "so I will be opting out of the mail service"
+    },
+    {
      "cat": "schedule",
      "sev": "low",
      "type": "recent",
@@ -6836,6 +6846,16 @@
      "office": false,
      "note": "Answer to the mail/package offer: no mail collection at this home. The mailbox is locked and the client collects her own mail.",
      "quote": "No need for my mail to be picked up. The mailbox is locked. I am very capable of retrieving my mail."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Client private message",
+     "office": false,
+     "note": "Declined mail pickup - her mailbox is locked and she collects her own mail.",
+     "quote": "No need for my mail to be picked up."
     },
     {
      "cat": "behavior",
