@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T07:20:05-05:00",
+ "generated": "2026-12-12T08:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7246,11 +7246,41 @@
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
+     "date": "Dec 12",
+     "source": "Client message via Time To Pet",
+     "office": false,
+     "note": "Feeding clarification from the client that corrects how the bowls are used: the wet food goes into the porcelain bowls, and those sit inside the rubber holders. Dry food is just one heaping bowl at the \"DRY\" sign and the cats share it. She apologised for the confusion. This supersedes the earlier bowl description in the Nov 12 note.",
+     "quote": "The wet food goes into the porcelain bowls then that sits in the rubber holders."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Client message via Time To Pet",
+     "office": false,
+     "note": "A minute after the clarification the client summed the setup up as two wet bowls and one dry bowl, at both the morning and the evening feeding.",
+     "quote": "So that's two wet bowls and one dry bowl morning and night"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
      "date": "Nov 12",
      "source": "Tiarra Roberts contact-information update, 9:47-9:50 AM ET",
      "office": false,
      "note": "New first line of the Pet Care Note: the cats are an escape risk and sitters should be careful around exterior doors. Nothing in the previous version of the note mentioned escape risk at all.",
      "quote": "Escape risk; be aware around exterior doors"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts message to client",
+     "office": false,
+     "note": "What prompted the clarification: the sitter had improvised the bowl setup earlier on Dec 12 because she could not find a second bowl. She acknowledged the correction and said she was heading back over shortly.",
+     "quote": "I was improvising because I didn't see another bowl lol"
     },
     {
      "cat": "home",
@@ -7331,36 +7361,6 @@
      "office": false,
      "note": "Feeding is now AM and PM (the note previously said AM visit only). AM: split 1 can of wet food between the left-most bowl and the separate right bowl by the dining table, plus 1 scoop of dry into the right-hand double bowl. PM: same split with 1 pouch, plus 1 scoop of dry.",
      "quote": "PM: Split 1 pouch of wet food between same bowls."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Tiarra Roberts visit report, Dec 11 evening",
-     "office": false,
-     "note": "The robot vacuum was found stranded on Dec 11 and the sitter put it back on its home base. Worth a look on later visits.",
-     "quote": "I noticed the automatic vacuum was stranded"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "standing",
-     "date": "Nov 12",
-     "source": "Tiarra Roberts contact-information update, 9:47-9:50 AM ET",
-     "office": false,
-     "note": "Where to look for the cats if they are not visible: the office trundle-bed drawer, under the bedroom bed, and the basement.",
-     "quote": "Hiding spots: Office (drawer of trundle bed), Bedroom (under bed), Basement"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Nov 12",
-     "source": "Pet Care Note updated by Tiarra Roberts",
-     "office": false,
-     "note": "Two litter boxes in the basement, grocery bags hanging to the right of the table. Trash bin is inside the garage near the interior door. 2-3 Greenies left on the floor.",
-     "quote": "Sprinkle Arm & Hammer Double Duty deoderizer and MIX WITH LITTER after scooping"
     }
    ],
    "dormant": false
