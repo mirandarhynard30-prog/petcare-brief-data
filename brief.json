@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:20:05-05:00",
+ "generated": "2026-12-12T14:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -9319,6 +9319,26 @@
      "quote": ""
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Shannon Anderson visit report",
+     "office": false,
+     "note": "Erik is low on trash bags. Shannon bagged the scooped litter and set it under the little shelf outside his door, but the household supply is running out.",
+     "quote": "Erik is low on actual trash bags."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Shannon Anderson visit report",
+     "office": true,
+     "note": "Erik mentioned wanting treats for the cats; Shannon asked whether he likes the lickable vet-style treats and offered to bring some on her next visit. No answer yet - office needs to confirm whether we supply them and how that is handled.",
+     "quote": "He also mentioned getting some treats for the kitties"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -9377,26 +9397,6 @@
      "office": false,
      "note": "Two cats. Ryker is social and does not hide. Eva is not social and does hide, so allow time to find her.",
      "quote": "Eva hides in the underside of recliner or closet in bedroom"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Pet-added notifications, 5:27 PM and 5:29 PM",
-     "office": true,
-     "note": "Two pets, Ryker and Eva, were added to this new account within two minutes of each other this evening. The notifications carried no care details, so their profiles need filling in and checking in Time To Pet before any first visit.",
-     "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Shannon Anderson visit report, Dec 11 midday",
-     "office": false,
-     "note": "Waste disposal on Dec 11: the scooped litter went into a trash bag left outside the door, and litter kicked out of the box was swept up.",
-     "quote": "I did put the scooped litter bag inside a trash bag and set it outside his door"
     }
    ],
    "dormant": false
