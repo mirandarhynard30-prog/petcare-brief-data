@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T22:20:06-05:00",
+ "generated": "2026-12-12T05:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1177,6 +1177,16 @@
      "office": false,
      "note": "The client wrote her own feeding instruction into her profile this morning. Evee gets wet food, kept on top of the fridge, at breakfast, lunch and dinner, with rice from the fridge, and dry food as well. Her fallback rule: if the dry food runs out, feed just the wet and rice, and if there is no rice either, feed just the wet. She gives no clock times in this update, so the feeding windows already on her Pet Care Note still govern when.",
      "quote": "EVEE GETS WET FOOD ON TOP OF FRIDGE AT BREAKFAST LUNCH & DINNER W RICE IN FRIDGE AND DRY FOOD AS WELL"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 10",
+     "source": "Yasmeen Abrams profile update, Dec 10",
+     "office": false,
+     "note": "Client added a standing feeding instruction on Dec 10: Evee gets wet food from on top of the fridge at breakfast, lunch and dinner, with rice from the fridge and dry food as well. If the dry food runs out, feed wet and rice, or wet alone if there is no rice.",
+     "quote": "EVEE GETS WET FOOD ON TOP OF FRIDGE AT BREAKFAST LUNCH & DINNER W RICE IN FRIDGE AND DRY FOOD AS WELL"
     }
    ],
    "dormant": false
@@ -1420,26 +1430,6 @@
      "office": false,
      "note": "Owner says Bismark is low because Patrick, who normally gives him table food and treats, is out of town. She is trying to cheer him up and says it is hard. Extra company and attention on visits is welcome.",
      "quote": "Patrick is out of town, his primary table food and treat giver."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 20",
-     "source": "Elizabeth Sigler visit report, Nov 20",
-     "office": false,
-     "note": "Bismark walked on this visit, which cuts against the standing note that he will not walk for any sitter. Elizabeth Sigler led him past the gate with no trouble, they went up the road a little past the neighbour's fence, he stopped to pee, then he turned himself around and wanted the backyard, so the rest of the visit was yard time. He paused at the top of the steps on arrival before coming down to greet her. One visit only, so treat it as worth trying the walk rather than as a change to the standing rule.",
-     "quote": "Then when we got outside I was easily able to lead him past the gate!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 20",
-     "source": "Elizabeth Sigler visit report, Nov 20 11:54 AM",
-     "office": false,
-     "note": "Nov 20 visit: Bismark paused at the top of the steps before greeting, led past the gate without trouble, then cut the walk short and chose the backyard. One sitter, one visit - not a standing rule.",
-     "quote": "he turned right back around and clearly wanted to go to the backyard"
     }
    ],
    "dormant": false
@@ -2111,16 +2101,6 @@
      "office": false,
      "note": "A package was on the front porch at the evening visit; the sitter brought it in and left it on the kitchen table.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 20",
-     "source": "Noella Assi visit report",
-     "office": false,
-     "note": "On the Nov 20 evening visit Ginger went #1 on the first outing only, then had her dinner and fresh water, and went #2 on a second outing afterwards. One visit by one sitter, not established as a standing routine.",
-     "quote": "She went number one only on the first outing so we went back inside"
     }
    ],
    "dormant": false
@@ -3537,26 +3517,6 @@
      "quote": "she told me she just gave Freddy fresh food and water"
     },
     {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 20",
-     "source": "Jade Popovitz visit report, Nov 20 midday",
-     "office": false,
-     "note": "First mention of this in the mail: Freddy's whiskers looked itchy to the sitter and he kept rubbing them against the doors and the desk through the visit. One sitter, one visit - no other skin or appetite trouble reported, and food and water had just been changed.",
-     "quote": "He's got very itchy whiskers and kept rubbing them on the doors and desk"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 20",
-     "source": "Jade Popovitz visit report, Nov 20 midday",
-     "office": false,
-     "note": "Matches the standing note that Freddy's spot is the closet: he was hiding there on arrival again and came out on his own once the sitter started the litter change. Full litter change done and swept; he had not kicked much litter out of the box this time.",
-     "quote": "He was hiding in the closet again but once I started on his litter he came right out"
-    },
-    {
      "cat": "home",
      "sev": "low",
      "type": "standing",
@@ -3637,6 +3597,16 @@
      "quote": "my mailbox is within the clubhouse that has controlled access and requires a fob to access"
     },
     {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 11",
+     "source": "Megan Nickoli private message, Dec 11",
+     "office": false,
+     "note": "Client is opting out of the mail pickup service because her mailbox sits inside a controlled-access clubhouse. Nothing to collect on her visits.",
+     "quote": "I will be opting out of the mail service"
+    },
+    {
      "cat": "schedule",
      "sev": "low",
      "type": "recent",
@@ -3675,16 +3645,6 @@
      "office": false,
      "note": "Nov 21 midday visit, logged 12:39 PM: a stroll around the complex plus time in the dog yard, where Aayla did zoomies and played fetch. She greeted neighbors and other dogs at a distance without trouble, and went #1 and #2, firm and healthy.",
      "quote": "Aayla was able to say hello to some neighbors and other dogs from a safe distance"
-    },
-    {
-     "cat": "schedule",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 20",
-     "source": "Client private message 1:44 PM",
-     "office": false,
-     "note": "Client wrote this at 1:44 PM, about three hours after her 10:27 AM complaint that visits were starting as early as 9:45 instead of the booked 11am-1pm window. The thanks implies the office answered her, so the two Nov 20 office items on her arrival window are probably closed - but no reply is visible in the notification mail, so treat as likely rather than confirmed.",
-     "quote": "Thank you, I appreciate you!"
     }
    ],
    "dormant": false
@@ -4164,36 +4124,6 @@
      "office": false,
      "note": "On the Nov 24 walk Jaxson repeatedly went for trash left on the ground after trash collection; the sitter had to watch him closely and discourage him the whole way around the block.",
      "quote": "trying to pick up any trash the trash guys left on the ground"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 20",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "On the Nov 20 walk Dan Dantimo deliberately kept Jaxson on the sidewalk to stop him picking things up off the ground, and held his treats to two. One sitter's handling on one visit, not a stated rule from the client.",
-     "quote": "I was definitely keeping a close eye on him today to make sure he didn't eat anything from the outside"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 20",
-     "source": "Dan Dantimo visit report, Nov 20 12:11 PM",
-     "office": false,
-     "note": "First stool reading since the client reported on Nov 19 that Jaxson had thrown up for the fourth time in a week. The Nov 20 walk's structured consistency field was answered firm and healthy and Jaxson went both #1 and #2. This speaks only to the stool - the report says nothing about vomiting either way, and the client's Nov 19 question is still open.",
-     "quote": "It was firm and healthy"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 20",
-     "source": "Dan Dantimo visit report, Nov 20 midday",
-     "office": false,
-     "note": "Follow-through on the vomiting concern: on the Nov 20 walk the sitter deliberately kept Jaxson off anything on the ground, kept him on the sidewalk most of the time, and held his treats to two. Jaxson went #1 and #2 and the stool is logged firm and healthy. No vomiting reported this visit.",
-     "quote": "I kept his treat limit to two"
     },
     {
      "cat": "behavior",
