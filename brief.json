@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T15:20:06-05:00",
+ "generated": "2026-12-12T16:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7225,11 +7225,31 @@
      "cat": "home",
      "sev": "medium",
      "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts updated contact information for Karen Grosser - Other/Important Notes, Dec 12",
+     "office": false,
+     "note": "Water bowl setup in Important Notes was rewritten today. It now reads three bowls: kitchen island counter, in front of the portable dishwasher, and in the crate. The previous version listed a fountain on the kitchen bar counter and a bowl in the crate. Still fill from the filtered water inside the fridge and close the fridge door firmly.",
+     "quote": "3 water bowls: kitchen island counter, in front of portable dishwasher and in crate"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
      "date": "Nov 28",
      "source": "Client message from Karen Grosser, Nov 28",
      "office": false,
      "note": "The large bowls of water standing around the apartment are deliberate - the client puts them out to add humidity to the air and stop static sparks at the light switches. They are not spills and not pet bowls. Leave them where they are.",
      "quote": "I place large bowls of water around the apartment to add humidity back into the air"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts updated contact information for Karen Grosser - Other/Company Notes, Dec 12",
+     "office": false,
+     "note": "The cat dry food instruction was moved out of Important Notes and into Company Notes today. The wording is unchanged, so check Company Notes for it rather than Important Notes.",
+     "quote": "Fill cat dry food bowl (kitchen bar counter) from grey air-tight container next to portable dishwasher"
     },
     {
      "cat": "home",
