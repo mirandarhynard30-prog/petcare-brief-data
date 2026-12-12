@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T12:20:05-05:00",
+ "generated": "2026-12-12T13:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2886,6 +2886,16 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Shannon Anderson visit report, Dec 12",
+     "office": true,
+     "note": "The Dec 12 midday report contradicts itself on whether the client was there. Shannon's written message says she arrived a little before 12 and the client was not home, but the report's HOW WAS THE HOME SECURED BEFORE LEAVING field is set to \"Client was home during visit\". Office should confirm with Lynne how she wants the home secured on days she is out, and have the report field corrected.",
+     "quote": ""
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -2946,6 +2956,16 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Shannon Anderson visit report, Dec 12",
+     "office": false,
+     "note": "On the Dec 12 midday walk Holly handled passing dogs well on a verbal cue - she looked and kept walking when the sitter said \"leave it\". One sitter's observation on one walk, not yet a confirmed standing rule. Route was to the stop sign and over to Mallard Cir, which the sitter says Holly likes.",
+     "quote": "she would look and continue walking when I would say \"leave it\""
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -2984,26 +3004,6 @@
      "office": false,
      "note": "Shannon messaged Lynne that there was a high chance of rain at her scheduled time for Holly and asked whether to keep the visit, push it later, or cancel for today.",
      "quote": "Do you still want me to come, set it for a later time, or cancel today?"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Lynne Reno client message, Dec 6 12:50 PM",
-     "office": false,
-     "note": "Lynne answered the rain question by leaving the decision to the sitter and saying conditions were fine at that point - only drizzling. She did not cancel or ask to move the visit.",
-     "quote": "What do you prefer. It is ok now. Just drizzling a little"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 4",
-     "source": "Julie Smith visit report",
-     "office": true,
-     "note": "Sitter could not find a towel to wipe Holly's wet paws after a rainy walk. Office should ask Lynne where towels are kept and add it to the Pet Care Note.",
-     "quote": "I wanted to wipe off her wet paws, but I did not know where to find a towel"
     }
    ],
    "dormant": false
@@ -7090,6 +7090,16 @@
      "quote": "Bruno should be there maybe he got locked in a room."
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Josh Stone visit report, Dec 12",
+     "office": false,
+     "note": "Cold tolerance on the Dec 12 midday visit: it was chilly with a breeze and Bruno began shivering even with his coat on, so the sitter shortened the walk. Both dogs went #1 twice and neither went #2. Suka ate her dry food and both got treats.",
+     "quote": "we did a shorter walk because Bruno was starting to shiver, even with his coat on"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -7148,16 +7158,6 @@
      "office": false,
      "note": "Dec 3 walk report: Bruno barked at a man walking dogs well away from them and had to be corrected. Bruno wears a coat for walks and both dogs go out in harnesses.",
      "quote": "Bruno barked at him, so i had to tone him."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 28",
-     "source": "Client message, Nov 28 8:24 AM",
-     "office": false,
-     "note": "Asked by the sitter, the client says Suka has no coat and handles cold well; the coat and boots are Bruno's. Call the client if the cold is a problem.",
-     "quote": "No, Suka does not have a coat. She usually does pretty well in the cold."
     }
    ],
    "dormant": false
@@ -9489,6 +9489,16 @@
     "Piper"
    ],
    "items": [
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Margaret Bill visit report, Dec 12",
+     "office": false,
+     "note": "New Client Consultation completed around 12:25 PM on Dec 12 by Margaret Bill. She answered Yes to the report question about photographing where things are located, so the Dec 12 report in Time To Pet carries her location photos - that is where to look for supplies and setup. She also wrote that she is looking forward to caring for Piper next weekend.",
+     "quote": "I HAVE TAKEN PICTURES OF WHERE THINGS ARE LOCATED AND ATTACHED THEM TO THIS REPORT:"
+    },
     {
      "cat": "behavior",
      "sev": "low",
