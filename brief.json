@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T21:20:05-05:00",
+ "generated": "2026-12-11T22:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7335,6 +7335,26 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Heather & Jason Stary messages / Tiarra Roberts report, Dec 11 evening",
+     "office": false,
+     "note": "On Dec 11 the client asked the sitter to disconnect the alarm clock cord in the bedroom on the right side of the hallway and toss the cord behind the dresser. Tiarra confirmed and did it at the evening visit.",
+     "quote": "disconnect the cord from the back of the alarm and toss the cord behind the dresser"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Tiarra Roberts visit report, Dec 11 evening",
+     "office": false,
+     "note": "At the Dec 11 evening visit Bailey backed off at the door while Riley came up for food; Bailey warmed up over the visit after Greenies Salmon treats. Single visit, not stated as a standing pattern.",
+     "quote": "Bailey retreated while Riley probably wanted food"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "standing",
      "date": "Nov 12",
      "source": "Tiarra Roberts contact-information update, 9:47-9:50 AM ET",
@@ -7361,6 +7381,16 @@
      "office": false,
      "note": "Feeding is now AM and PM (the note previously said AM visit only). AM: split 1 can of wet food between the left-most bowl and the separate right bowl by the dining table, plus 1 scoop of dry into the right-hand double bowl. PM: same split with 1 pouch, plus 1 scoop of dry.",
      "quote": "PM: Split 1 pouch of wet food between same bowls."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Tiarra Roberts visit report, Dec 11 evening",
+     "office": false,
+     "note": "The robot vacuum was found stranded on Dec 11 and the sitter put it back on its home base. Worth a look on later visits.",
+     "quote": "I noticed the automatic vacuum was stranded"
     },
     {
      "cat": "behavior",
@@ -9401,12 +9431,12 @@
     {
      "cat": "home",
      "sev": "low",
-     "type": "standing",
-     "date": "Dec 8",
-     "source": "Shannon Anderson contact information update",
+     "type": "recent",
+     "date": "Dec 11",
+     "source": "Shannon Anderson visit report, Dec 11 midday",
      "office": false,
-     "note": "Standing access note: the client is home and entry is through the front door, signing in at the front desk. Unchanged by the Dec 8 edit.",
-     "quote": "Client is home: front door (sign in at front desk)"
+     "note": "Waste disposal on Dec 11: the scooped litter went into a trash bag left outside the door, and litter kicked out of the box was swept up.",
+     "quote": "I did put the scooped litter bag inside a trash bag and set it outside his door"
     }
    ],
    "dormant": false
