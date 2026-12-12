@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:20:05-05:00",
+ "generated": "2026-12-12T12:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7080,6 +7080,16 @@
      "quote": "Excape Risk Keep screen door shut. Bruno will chase fed ex trucks and other dogs"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Client message to Josh Stone, Dec 12 around noon",
+     "office": false,
+     "note": "Bruno did not come to the door on the Dec 12 midday visit. The client's first thought was that he may have been shut into a room upstairs - she named her daughter's room, second door on the left - and said calling him would locate him. He turned out to be asleep and was fine. Worth remembering as the first thing to check if Bruno does not appear, since the client says he normally runs to greet everyone.",
+     "quote": "Bruno should be there maybe he got locked in a room."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -7148,16 +7158,6 @@
      "office": false,
      "note": "Asked by the sitter, the client says Suka has no coat and handles cold well; the coat and boots are Bruno's. Call the client if the cold is a problem.",
      "quote": "No, Suka does not have a coat. She usually does pretty well in the cold."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 28",
-     "source": "Client message",
-     "office": false,
-     "note": "Client says Bruno has a new coat this year, size medium, because he gets cold when the weather changes, plus boots for snow. Coat will be kept with the leashes by the door. She sent a video of how she puts it on.",
-     "quote": "we got Bruno a new coat because he gets so cold when the weather changes"
     }
    ],
    "dormant": false
@@ -7283,6 +7283,16 @@
      "quote": "Porcelain bowls sit inside rubber bowls; 2 wet food bowls and 1 dry food"
     },
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts updated Access Instructions, Dec 12 11:29am",
+     "office": true,
+     "note": "The garage closing step has now been deleted from the access instructions altogether. It was added by the client on Dec 11 telling sitters to hold the button to close the garage on the way out, was reworded at 10:58am today, and at 11:29am the line was removed entirely. There is now no documented instruction anywhere for closing the garage. The office should confirm the correct close-up procedure and get it written back in, especially before tonight's shadow visit. No codes recorded here - those stay in Time To Pet.",
+     "quote": ""
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -7361,16 +7371,6 @@
      "office": false,
      "note": "Client asked the evening sitter to disconnect the cord from the back of the alarm clock in the bedroom on the right side of the hallway and toss the cord behind the dresser. Tiarra Roberts acknowledged the request.",
      "quote": "Please unplug this alarm clock and throw the cord behind the dresser."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 11",
-     "source": "Client message",
-     "office": false,
-     "note": "Client says Riley chews cords - keep cords unplugged and out of reach.",
-     "quote": "Riley is a cord chewer."
     }
    ],
    "dormant": false
@@ -9509,6 +9509,46 @@
     "Lucy"
    ],
    "items": [
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts updated Important Notes, Dec 12 11:27am",
+     "office": false,
+     "note": "First real Pet Care Note for this new client, replacing the intake paragraph. Leading safety point: Lucy is an escape risk, so be careful coming in and going out.",
+     "quote": "Careful when entering/exiting, escape risk"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts updated Important Notes, Dec 12 11:27am",
+     "office": false,
+     "note": "Containment rule from the same note: if MJ is home Lucy has free roam, but if MJ is out she goes back in her bedroom crate at the end of the visit, covered with the blanket and the lights off.",
+     "quote": "Crate in bedroom; if MJ is not home, put Lucy back and cover with blanket & lights off"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts updated Important Notes, Dec 12 11:27am",
+     "office": false,
+     "note": "Walking gear locations added to the note: harness and leash are kept in two different places.",
+     "quote": "Yellow harness under TV, leash hanging at front door"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts updated Company Notes, Dec 12 11:27am",
+     "office": false,
+     "note": "New Company Notes for this client cover waste disposal and where the spare bags are. Parking is in the apartment lot. Water is one bowl in the living-room play pen; treats are in the white bowl on the kitchen island.",
+     "quote": "Dispose of #2 bags at stations around complex or dumpster"
+    },
     {
      "cat": "home",
      "sev": "low",
