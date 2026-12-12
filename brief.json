@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:20:05-05:00",
+ "generated": "2026-12-12T10:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1939,6 +1939,16 @@
     "Mac"
    ],
    "items": [
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 10",
+     "source": "Visit report - Monica Hopewell",
+     "office": false,
+     "note": "Dec 10 midday backyard visit: Mac went #1 only, no #2 logged. That is the second day in a row with no #2 (the Dec 9 visit was the same), which follows his Nov 21 treat refusals. The sitter raised no concern and he was otherwise bright - he skipped the muddy zoomies and spent a long stretch on the deck - but the run of days is worth watching.",
+     "quote": "He only went number one today."
+    },
     {
      "cat": "home",
      "sev": "medium",
