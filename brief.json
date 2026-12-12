@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:20:05-05:00",
+ "generated": "2026-12-12T11:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7276,6 +7276,16 @@
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts updated Important Notes, Dec 12 10:58am",
+     "office": false,
+     "note": "The bowl layout the client clarified by message earlier today has now been written into Important Notes as a standing line, so it is in the client's own profile and not only in a message. The AM and PM feeding lines were also reworded to say the dry scoop goes into the right-hand bowl of the double bowl stand. Amounts are unchanged: AM one can of wet split between the left-most bowl and the separate right bowl, PM one pouch split between the same bowls, one scoop of dry each time.",
+     "quote": "Porcelain bowls sit inside rubber bowls; 2 wet food bowls and 1 dry food"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
      "date": "Nov 12",
      "source": "Tiarra Roberts contact-information update, 9:47-9:50 AM ET",
      "office": false,
@@ -7316,6 +7326,26 @@
      "cat": "home",
      "sev": "medium",
      "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts updated Important Notes, Dec 12 10:58am",
+     "office": false,
+     "note": "New first line added to Important Notes telling sitters the mailbox is on the street. Nothing in the previous version said where the mailbox was.",
+     "quote": "Mailbox on street"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts updated the access instructions, Dec 12 10:58am",
+     "office": true,
+     "note": "The garage closing step was reworded in the same round of edits. It previously told sitters to hold the button to close the garage when leaving; it now reads only that the button closes it. Ambiguous whether a press-and-hold is still required or whether the hold was dropped on purpose - worth confirming with Tiarra before tonight's shadow visit, since the brief has been carrying the hold version since Dec 11. No codes recorded here; they stay in Time To Pet.",
+     "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
      "date": "Dec 11",
      "source": "Client updated their own access instructions, Dec 11",
      "office": false,
@@ -7341,36 +7371,6 @@
      "office": false,
      "note": "Client says Riley chews cords - keep cords unplugged and out of reach.",
      "quote": "Riley is a cord chewer."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Heather & Jason Stary messages / Tiarra Roberts report, Dec 11 evening",
-     "office": false,
-     "note": "On Dec 11 the client asked the sitter to disconnect the alarm clock cord in the bedroom on the right side of the hallway and toss the cord behind the dresser. Tiarra confirmed and did it at the evening visit.",
-     "quote": "disconnect the cord from the back of the alarm and toss the cord behind the dresser"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Tiarra Roberts visit report, Dec 11 evening",
-     "office": false,
-     "note": "At the Dec 11 evening visit Bailey backed off at the door while Riley came up for food; Bailey warmed up over the visit after Greenies Salmon treats. Single visit, not stated as a standing pattern.",
-     "quote": "Bailey retreated while Riley probably wanted food"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 12",
-     "source": "Tiarra Roberts contact-information update, 9:47-9:50 AM ET",
-     "office": false,
-     "note": "Shoes come off before entering this home. Added to the Pet Care Note this morning.",
-     "quote": "Remove shoes before entering"
     }
    ],
    "dormant": false
