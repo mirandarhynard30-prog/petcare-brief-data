@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:20:06-05:00",
+ "generated": "2026-12-12T22:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -987,6 +987,46 @@
      "quote": ""
     },
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Important Notes edited by Tiarra Roberts, Dec 12 11:33 AM",
+     "office": false,
+     "note": "Walking gear has CHANGED in the Important Notes. It previously read red harness and plaid leash; it now reads blue winter jacket and plaid leash, both kept in the laundry room, with a blue rain coat for rainy days.",
+     "quote": "Blue winter jacket and plaid leash in laundry room. Blue rain coat for rainy days"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Important Notes edited by Tiarra Roberts, Dec 12 11:33 AM",
+     "office": false,
+     "note": "Containment rule that depends on whether the client is home. If Mary Ann is home Georgie has free roam; if she is out he goes in the pen in the living room and must be returned to it at the end of the visit.",
+     "quote": "If Mary Ann is not home, Georgie will be in pen (living room), return after visit"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Important Notes edited by Tiarra Roberts, Dec 12 11:33 AM",
+     "office": false,
+     "note": "Entry routine: come in through the garage and ring the white doorbell button inside the garage, to the left of the door, before going in. The mailbox is on the street.",
+     "quote": "Enter through garage, ring white doorbell button before entering (left of door inside garage)"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Client message to Tiarra Roberts, Dec 12 8:36 PM",
+     "office": false,
+     "note": "Bringing the mail in matters at this home. The mailbox is on the street; the client wrote to thank the sitter for bringing it in and said she relies on the service. Treat checking the mail as part of every visit. Her stated reason is personal and is recorded only in Time To Pet.",
+     "quote": ""
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -1055,46 +1095,6 @@
      "office": false,
      "note": "On the Dec 6 evening visit the sitter helped Mary Ann give Georgie his medicine and eyedrops, then gave him a treat. Mary Ann was home for the visit. The report's medication field is marked Yes. This is one visit report, not a written standing instruction.",
      "quote": "I helped Mary Ann give Georgie his medicine"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 29",
-     "source": "Noella Assi visit report, Nov 29 evening",
-     "office": true,
-     "note": "Georgie was given a single ice cube at the Nov 29 evening visit. This runs against the standing no-ice-cubes rule from his dental work, which the client last addressed on Nov 19 saying ice cube treats were still on hold. The office needs to confirm whether the rule is now lifted and tell the sitters either way.",
-     "quote": "he also got a single ice cube and some soft treats"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Tiarra Roberts evening visit report, Nov 28 8:30 PM",
-     "office": false,
-     "note": "Georgie's eyedrops and medicine were given at the Nov 28 evening visit with the sitter helping and Mary Ann at home, and the report records medication administered. The email names no medication or dose. Same pattern as the Nov 24, Nov 26 and Nov 27 evening visits.",
-     "quote": "I helped with his eyedrops and medicine"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 27",
-     "source": "Tiarra Roberts evening visit report",
-     "office": false,
-     "note": "At the evening visit the sitter helps Mary Ann give Georgie his eyedrops and medicine; report records medication administered. No name or dose given in the email.",
-     "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 26",
-     "source": "Noella Assi left a message for Mary Ann Mckeever",
-     "office": true,
-     "note": "On the Nov 26 evening visit the sitter gave Georgie both his medication and his eye drops after the walk. The report does not say the client was present. This is the fourth different account in two weeks of who administers the drops - Nov 15 left it unclear, Nov 20 had the owner giving them while the sitter held him, Nov 24 had the owner present with the sitter assisting, and here the sitter appears to do both alone. Neither the medication nor the drops are named anywhere. Office: settle who gives them and write it into the note.",
-     "quote": "When he got back inside he got his medication and his eye drops."
     }
    ],
    "dormant": false
