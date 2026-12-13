@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T20:20:06-05:00",
+ "generated": "2026-12-12T21:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7343,6 +7343,26 @@
      "quote": "That puking upstairs seems excessive"
     },
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Client message 8:14 PM",
+     "office": false,
+     "note": "Standing instruction added by the client tonight: whatever lights you turn on during a visit, turn them off again before you leave. She named the basement and kitchen lights as the ones left on.",
+     "quote": "When you leave please turn any lights off that you turned on."
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Client message 8:18 PM",
+     "office": true,
+     "note": "Unresolved at the end of the mail. Yasmeen replied that the basement light was turned off and Tiarra turned off the kitchen light; four minutes later the client answered that both are on right now and attached pictures. Tiarra then said she may have forgotten the kitchen light on. Nothing in the thread confirms the lights were ever actually turned off.",
+     "quote": "I'm not sure what you mean? They're both on right now (see pictures)"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -7381,26 +7401,6 @@
      "office": false,
      "note": "Client says the cat vomiting started recently and they do not know which cat or why. Expect to find vomit; clean it up and report what you find and where.",
      "quote": "Also thanks for cleaning up the cat puke. That just started recently and we're not sure who is doing it or why"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 12",
-     "source": "Tiarra Roberts visit report",
-     "office": false,
-     "note": "On the Dec 12 morning visit Tiarra found vomit downstairs in the basement and cleaned it up; before and after pictures were attached to the report.",
-     "quote": "First I headed downstairs, there was a puke, I cleaned it up."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Tiarra Roberts updated Important Notes, Dec 12 10:58am",
-     "office": false,
-     "note": "New first line added to Important Notes telling sitters the mailbox is on the street. Nothing in the previous version said where the mailbox was.",
-     "quote": "Mailbox on street"
     }
    ],
    "dormant": false
