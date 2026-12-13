@@ -1,32 +1,8 @@
 {
- "generated": "2026-12-12T20:20:28-05:00",
- "date": "2026-12-12",
- "label": "Dec 12, 2026",
+ "generated": "2026-12-13T00:05:06-05:00",
+ "date": "2026-12-13",
+ "label": "Dec 13, 2026",
  "clients": [
-  {
-   "name": "Carla Cremers",
-   "visits": [
-    {
-     "time": "12:30 PM",
-     "sort": "1230",
-     "staff": "Margaret Bill",
-     "service": "New Client Consultation",
-     "pets": "Piper"
-    }
-   ]
-  },
-  {
-   "name": "Gretchen Faro",
-   "visits": [
-    {
-     "time": "1:00 PM",
-     "sort": "1300",
-     "staff": "Shannon  Anderson",
-     "service": "Cat Visit-20 Minutes",
-     "pets": "All"
-    }
-   ]
-  },
   {
    "name": "Heather & Jason Stary",
    "visits": [
@@ -36,20 +12,6 @@
      "staff": "Tiarra Roberts",
      "service": "Cat Visit-20 Minutes",
      "pets": "Bailey, Riley"
-    },
-    {
-     "time": "7:00 PM",
-     "sort": "1900",
-     "staff": "Tiarra Roberts",
-     "service": "Trainer Visit-20 minute",
-     "pets": "Bailey, Riley"
-    },
-    {
-     "time": "7:00 PM",
-     "sort": "1900",
-     "staff": "Yasmeen Abrams",
-     "service": "Shadow Visit with Staff Member-20 minute",
-     "pets": "Bailey, Riley"
     }
    ]
   },
@@ -57,23 +19,30 @@
    "name": "Jennifer Wagar",
    "visits": [
     {
-     "time": "12:15 PM",
-     "sort": "1215",
-     "staff": "Josh Stone",
+     "time": "11:00 AM",
+     "sort": "1100",
+     "staff": "Chrissy George",
      "service": "Dog Visit-30 minute",
      "pets": "Bruno, Suka"
     }
    ]
   },
   {
-   "name": "Karen  Grosser",
+   "name": "Kelly Huntington",
    "visits": [
     {
-     "time": "3:20 PM",
-     "sort": "1520",
-     "staff": "Tiarra Roberts",
-     "service": "Dog Visit-30 minute",
-     "pets": "Chloe"
+     "time": "8:00 PM",
+     "sort": "2000",
+     "staff": "Shannon  Anderson",
+     "service": "Trainer Visit-30minute",
+     "pets": "Caleb, Livvie"
+    },
+    {
+     "time": "8:00 PM",
+     "sort": "2000",
+     "staff": "Grace Keeler",
+     "service": "Shadow Visit with Staff Member-30 minute",
+     "pets": "Caleb, Livvie"
     }
    ]
   },
@@ -81,8 +50,8 @@
    "name": "Lynne  Reno",
    "visits": [
     {
-     "time": "12:00 PM",
-     "sort": "1200",
+     "time": "1:00 PM",
+     "sort": "1300",
      "staff": "Shannon  Anderson",
      "service": "Long Range Visit-30 Minute",
      "pets": "Holly"
@@ -93,8 +62,8 @@
    "name": "Mary Ann Mckeever",
    "visits": [
     {
-     "time": "7:40 PM",
-     "sort": "1940",
+     "time": "8:00 PM",
+     "sort": "2000",
      "staff": "Tiarra Roberts",
      "service": "Dog Visit-20 minute",
      "pets": "Georgie"
@@ -102,5 +71,5 @@
    ]
   }
  ],
- "visitCount": 9
+ "visitCount": 6
 }
