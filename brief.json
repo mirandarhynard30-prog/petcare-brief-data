@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:20:05-05:00",
+ "generated": "2026-12-13T17:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -40,6 +40,36 @@
      "office": false,
      "note": "One-off instruction for tonight only: Kelly tells Shannon she may open the bedroom door for the cats before leaving. The brief otherwise carries a standing rule that the bedroom stays shut, so this applies to tonight's visit as written and does not cancel the standing rule.",
      "quote": "Shannon you may go ahead and open my bedroom door for them before you leave"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Client private message, Dec 13 1:23pm",
+     "office": true,
+     "note": "Kelly asks the office to keep her posted on the week of the 29th if the sitter is available. She says any morning that week works and she has no other visits booked that week, so any AM Monday to Friday is fine. This is a request still waiting on an answer from the office.",
+     "quote": "Any morning that week should be good."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Client private message, Dec 13 3:30pm",
+     "office": true,
+     "note": "Narrowing the week of the 29th that she asked about earlier: Kelly says she forgot Thursday and Friday that week are holidays, so Monday to Wednesday. Her message reads 'So M-W'.",
+     "quote": "BTW I forgot Thurs and Fri are holidays that week"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 13",
+     "source": "Client message to Grace Keeler, Dec 13 1:33pm",
+     "office": false,
+     "note": "How Caleb greets a sitter he does not know yet, written for Grace as she joins this household: expect him to be a little hissy and to hide under the dining room table at first. The client says he comes around once he has seen the sitter a few times.",
+     "quote": "Caleb will probably be a little “hissy” and hide under the dining room table at first"
     },
     {
      "cat": "schedule",
@@ -100,36 +130,6 @@
      "office": false,
      "note": "Standing AM medication, as written in Important Notes. Livvie only: 1 1/2 Prednisolone tablet, with a saved half pill in the pill cutter tray. Gabapentin 0.4ml drawn in the syringe to the red line; the bottle is on the top shelf of the fridge and is shaken well first. Caleb gets neither. This text is unchanged from the previous version of the note - the 8:34 AM edit only altered wording elsewhere - but it is not currently carried anywhere in the brief.",
      "quote": "AM: Livvie only - 1 1/2 Prednisolone tablet (check pill cutter tray for saved half pill)"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 4",
-     "source": "Client message, Dec 4 morning",
-     "office": false,
-     "note": "Client said she wishes she could open the door for Livvie but is afraid to take the chance, so the door is not to be opened for her.",
-     "quote": "I wish we could open the door for her but Im afraid to take the chance."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client message, 8:43 AM",
-     "office": false,
-     "note": "Livvie's Gabapentin has been dispensed into a different bottle and the syringe now needs firm pressure to seat. The client states no change to the dose, and none is recorded here.",
-     "quote": "I forgot to mention they put Livvies Gaba in a different bottle. You have to push really hard to get the syringe in."
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client message, 5:40 AM",
-     "office": false,
-     "note": "A sitter may walk in on maintenance staff today - the client says it is the annual inspection, covering the furnace filter, smoke-detector batteries and toilets. She was not given an arrival time. Worth pairing with Caleb's known reaction to unfamiliar people.",
-     "quote": "maintenance is supposed to come today to do our annual inspection"
     }
    ],
    "dormant": false
@@ -2926,6 +2926,16 @@
      "quote": "And of course I will help with Holly's treatment for you."
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Shannon Anderson visit report, Dec 13 1:30pm",
+     "office": false,
+     "note": "Holly's flea prevention was applied at the Dec 13 midday visit. Shannon had her sit for it and reports she did very well, which closes the client's request earlier the same day for help putting it on. Holly also went #1 and #2 on the walk, firm and healthy, and the client was home during the visit.",
+     "quote": "Once back home, I made her sit so I could do the flea treatment."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -2964,16 +2974,6 @@
      "office": true,
      "note": "Holly's stool was again slightly loose on the Dec 8 early-afternoon walk, recorded as not concerning. This is the second day running - Dan recorded the same on Dec 7. Worth the office keeping an eye on it or mentioning it to Lynne.",
      "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "Holly's stool was slightly loose on Dan's Dec 7 late-morning walk, described as not concerning. She was lively and the client was home during the visit.",
-     "quote": ""
     }
    ],
    "dormant": false
