@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:20:05-05:00",
+ "generated": "2026-12-12T19:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2966,6 +2966,16 @@
      "quote": "she would look and continue walking when I would say \"leave it\""
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Client message, Dec 12 1:16 PM",
+     "office": true,
+     "note": "Lynne replied at 1:16 PM that she missed the sitter, which supports the sitter's written account that the client was not home at the Dec 12 midday visit. The brief flags that visit's report as contradicting itself on whether she was there; this is the client's own answer.",
+     "quote": "Sorry I missed you. Thanks."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -2994,16 +3004,6 @@
      "office": false,
      "note": "Holly's stool was slightly loose on Dan's Dec 7 late-morning walk, described as not concerning. She was lively and the client was home during the visit.",
      "quote": ""
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Shannon Anderson staff message, Dec 6 12:42 PM",
-     "office": false,
-     "note": "Shannon messaged Lynne that there was a high chance of rain at her scheduled time for Holly and asked whether to keep the visit, push it later, or cancel for today.",
-     "quote": "Do you still want me to come, set it for a later time, or cancel today?"
     }
    ],
    "dormant": false
@@ -9362,6 +9362,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 12",
+     "source": "Shannon Anderson visit report, Dec 12 1:10 PM",
+     "office": false,
+     "note": "On the Dec 12 visit Eva came out of the closet while the food was being got ready and ate beside Ryker at the water bowl. That is one visit, not a change to the standing note that she hides and can take time to find.",
+     "quote": "She even ate right next to Ryker beside the water bowl."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 11",
      "source": "Shannon Anderson visit report",
      "office": false,
@@ -9407,16 +9417,6 @@
      "office": false,
      "note": "One litter box, in the bathroom. Scooped litter goes into a grocery bag and then into the garbage bag, and is set outside the door under the table.",
      "quote": "Scoop litter into grocery bag and then put in garbage bag"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 7",
-     "source": "Pet Care Note updated by Shannon Anderson",
-     "office": false,
-     "note": "Two cats. Ryker is social and does not hide. Eva is not social and does hide, so allow time to find her.",
-     "quote": "Eva hides in the underside of recliner or closet in bedroom"
     }
    ],
    "dormant": false
@@ -9568,6 +9568,16 @@
      "office": false,
      "note": "Feeding instruction from the new Company Notes. Kibble comes from the container.",
      "quote": "Feed 2x daily (morning, evening): 2/3 cup.of kibble from container"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Margaret Bill post-visit message, Dec 12 1:04 PM",
+     "office": true,
+     "note": "Closing out today's meet and greet, Margaret Bill writes that she is looking forward to caring for Piper next weekend. This is the sitter's statement rather than a request from the client, and no dates are given, so confirm next weekend's visits are actually on the schedule for this new client.",
+     "quote": "I am looking forward to caring for u⁹Piper next weekend."
     },
     {
      "cat": "behavior",
