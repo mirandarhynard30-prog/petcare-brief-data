@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:20:05-05:00",
+ "generated": "2026-12-12T20:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -980,6 +980,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts visit report 7:54 PM",
+     "office": false,
+     "note": "Dec 12 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine and gave him a treat afterwards. No medication name or dose in the email. Mary Ann was home. No ice cubes were given on this visit, unlike Dec 10.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 11",
      "source": "Tiarra Roberts visit report, Dec 11 evening",
      "office": false,
@@ -1085,16 +1095,6 @@
      "office": true,
      "note": "On the Nov 26 evening visit the sitter gave Georgie both his medication and his eye drops after the walk. The report does not say the client was present. This is the fourth different account in two weeks of who administers the drops - Nov 15 left it unclear, Nov 20 had the owner giving them while the sitter held him, Nov 24 had the owner present with the sitter assisting, and here the sitter appears to do both alone. Neither the medication nor the drops are named anywhere. Office: settle who gives them and write it into the note.",
      "quote": "When he got back inside he got his medication and his eye drops."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Noella Assi visit report",
-     "office": false,
-     "note": "Georgie recently had teeth pulled, so he was given a treat but no ice cubes on the Nov 25 evening visit. Treat the no-ice-cubes point as dental recovery, not a permanent rule, unless the office confirms otherwise.",
-     "quote": "he also got a treat but not ice cubes because he had some tooth"
     }
    ],
    "dormant": false
@@ -7254,6 +7254,16 @@
     {
      "cat": "home",
      "sev": "low",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Company Notes edited by Tiarra Roberts 3:54 PM",
+     "office": true,
+     "note": "The treats line was deleted from Company Notes in today's 3:54 PM edit. It previously recorded where the treats were kept, so there is now no documented treat location for this client anywhere in the notes. Worth restoring if the treats are still there.",
+     "quote": "Treats on microwave, in clear air-tight container"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
      "type": "recent",
      "date": "Nov 28",
      "source": "Client message from Karen Grosser, Nov 28",
@@ -7311,6 +7321,26 @@
      "office": true,
      "note": "The garage closing step has now been deleted from the access instructions altogether. It was added by the client on Dec 11 telling sitters to hold the button to close the garage on the way out, was reworded at 10:58am today, and at 11:29am the line was removed entirely. There is now no documented instruction anywhere for closing the garage. The office should confirm the correct close-up procedure and get it written back in, especially before tonight's shadow visit. No codes recorded here - those stay in Time To Pet.",
      "quote": ""
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Client message 8:08 PM",
+     "office": true,
+     "note": "Client says they are coming home tomorrow, Sunday Dec 13. They do not cancel or change anything in the message, so the office needs to confirm which of the remaining booked visits are still wanted after they are back.",
+     "quote": "With us coming home tomorrow we'll see how they do when we get back"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Client message 7:42 PM",
+     "office": true,
+     "note": "Client calls the upstairs puking excessive and reads it as stress from being away with new people in the house. This is the second vomit location reported on Dec 12 - the morning report had vomit in the basement - so it is now more than one find in a day.",
+     "quote": "That puking upstairs seems excessive"
     },
     {
      "cat": "behavior",
@@ -7371,26 +7401,6 @@
      "office": false,
      "note": "New first line added to Important Notes telling sitters the mailbox is on the street. Nothing in the previous version said where the mailbox was.",
      "quote": "Mailbox on street"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Tiarra Roberts updated the access instructions, Dec 12 10:58am",
-     "office": true,
-     "note": "The garage closing step was reworded in the same round of edits. It previously told sitters to hold the button to close the garage when leaving; it now reads only that the button closes it. Ambiguous whether a press-and-hold is still required or whether the hold was dropped on purpose - worth confirming with Tiarra before tonight's shadow visit, since the brief has been carrying the hold version since Dec 11. No codes recorded here; they stay in Time To Pet.",
-     "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 11",
-     "source": "Client updated their own access instructions, Dec 11",
-     "office": false,
-     "note": "Client edited the garage access instructions on Dec 11 and added a step for closing up: hold ENTER to close the garage when leaving. Entry codes are in Time To Pet and are deliberately not recorded here.",
-     "quote": "Garage: Hold ENTER to close when leaving"
     }
    ],
    "dormant": false
