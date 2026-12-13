@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T05:20:08-05:00",
+ "generated": "2026-12-13T07:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2013,14 +2013,54 @@
    ],
    "items": [
     {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Shannon Anderson visit report",
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 13",
+     "source": "Kristin Brewer private message",
      "office": false,
-     "note": "Oliver wears a belly band indoors - sitter took it off for his walk and put it back on before leaving.",
-     "quote": "I put Oliver's belly band back on and made sure the front door was locked upon departure."
+     "note": "Daffodil's balance has worsened - her back legs lose coordination and control on slick surfaces. The owners have added more carpeting to help her footing.",
+     "quote": "increased unsteadiness in her balance and her back legs losing coordination/control on slick surfaces"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 13",
+     "source": "Kristin Brewer private message",
+     "office": false,
+     "note": "Handling warning: when the owners picked Daffodil up or steadied her back legs she snapped at them twice and bit a hand once (no skin broken). Expect the same reaction to being lifted.",
+     "quote": "she has twice snapped at us and on another occasion, bit my hand (no injury/didn’t break skin)"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 13",
+     "source": "Kristin Brewer private message",
+     "office": false,
+     "note": "Vet-recommended plan for Daffodil: a harness to lift her if her back legs go out, ongoing pain medication, and an antibiotic for a minor eye infection. The harness is brand new and she is still adjusting to it. The email does not say who administers the medication on visit days.",
+     "quote": "Our vet recommended using a harness to help lift her if her back legs go out, ongoing pain medication"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Kristin Brewer private message",
+     "office": true,
+     "note": "Office follow-up: the owners disclosed Daffodil's condition and expect it to keep declining, want to continue service for both dogs, and invited questions. Nobody has replied yet. Worth confirming what sitters should and should not do when her legs go out before the next visit.",
+     "quote": "We would like to continue using your service for both dogs, however, wanted to be transparent about Daffodil’s condition"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 13",
+     "source": "Kristin Brewer private message",
+     "office": false,
+     "note": "Vet's assessment at an appointment the week of Dec 7: likely a combination of aging with muscle weakness, a presumed degree of hearing loss, related pain or discomfort, and potentially something neurological. Loss of peripheral vision in one eye was also noted.",
+     "quote": "a combination of aging (muscle weakness, presumed degree of hearing loss), some related pain/discomfort, and potentially something neurological"
     },
     {
      "cat": "home",
@@ -2031,19 +2071,9 @@
      "office": false,
      "note": "A sitter confirmed she will watch for lawn-chemical warning signs; the client's original caution is not in this thread.",
      "quote": "I will be aware of the yard chemical signs."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 18",
-     "source": "Shannon Anderson visit report",
-     "office": false,
-     "note": "Daffodil was in her crate on arrival and her barking startled Oliver, who was asleep on the couch. Oliver also cut his walk short and headed home at the mention of treats.",
-     "quote": "Daffodil was barking which startled Oliver who was napping on the couch with the white blanket"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Derek Heussner",
