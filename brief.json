@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:20:05-05:00",
+ "generated": "2026-12-13T15:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -20,6 +20,26 @@
      "office": true,
      "note": "Kelly does not want an extra visit added this week beyond the one already on Tuesday, and is unsure which dates the office meant. She asks whether Mon the 28th and Wed the 30th were intended, in which case either of those mornings is fine. Needs a reply confirming which dates.",
      "quote": "If you mean tomorrow and this Wed the 16 I dont really want to add another visit this week"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Kelly Huntington message, Dec 13 1:33 PM",
+     "office": true,
+     "note": "Kelly says she will not be home for tonight's visit or for Tuesday, and adds that she will not be able to reply to messages while she is away and will catch up when she leaves. So do not expect an answer from her on either of those visits. She does not say where she is or give a return time.",
+     "quote": "I will not be home for tonight’s visit or Tuesday but I look forward to meeting you soon!"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Kelly Huntington message, Dec 13 1:33 PM",
+     "office": false,
+     "note": "One-off instruction for tonight only: Kelly tells Shannon she may open the bedroom door for the cats before leaving. The brief otherwise carries a standing rule that the bedroom stays shut, so this applies to tonight's visit as written and does not cancel the standing rule.",
+     "quote": "Shannon you may go ahead and open my bedroom door for them before you leave"
     },
     {
      "cat": "schedule",
@@ -110,26 +130,6 @@
      "office": false,
      "note": "A sitter may walk in on maintenance staff today - the client says it is the annual inspection, covering the furnace filter, smoke-detector batteries and toilets. She was not given an arrival time. Worth pairing with Caleb's known reaction to unfamiliar people.",
      "quote": "maintenance is supposed to come today to do our annual inspection"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client message, 5:40 AM",
-     "office": false,
-     "note": "For the length of the trip the bedroom stays shut and neither pet goes in - the client says Livvie hides in there to avoid her morning medication. She has left a note on the bedroom door asking maintenance to keep the pets out too.",
-     "quote": "we are keeping my bedroom closed while Im gone so Livvie doesnt hide for her morning meds"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client message from Kelly Huntington",
-     "office": false,
-     "note": "Client left for NYC on Dec 2 and is away; visits continue while she is gone.",
-     "quote": "Good morning! Im headed to NYC!!"
     }
    ],
    "dormant": false
@@ -2061,6 +2061,36 @@
      "office": true,
      "note": "Office follow-up: the owners disclosed Daffodil's condition and expect it to keep declining, want to continue service for both dogs, and invited questions. Nobody has replied yet. Worth confirming what sitters should and should not do when her legs go out before the next visit.",
      "quote": "We would like to continue using your service for both dogs, however, wanted to be transparent about Daffodil’s condition"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Kristin Brewer private message, Dec 13 1:27 PM",
+     "office": true,
+     "note": "Follow-up to this morning's Daffodil disclosure: the owners ask to cancel their pending request for this Wednesday and to revisit service in the new year, once they know how Daffodil does with the new sling. The office needs to cancel that pending Wednesday request - the client has not cancelled it herself.",
+     "quote": "let’s cancel our pending request for this Wednesday, and circle back in the new year"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 13",
+     "source": "Kristin Brewer private message, Dec 13 1:27 PM",
+     "office": false,
+     "note": "The support device for Daffodil is a Gingerlead - a padded sling that goes under her belly. The owners state it does not stay on the whole time and no leash attachment is used. They have not had to use it yet (no slips), and have been practising putting it under her and praising her so she gets used to it. This replaces the generic 'harness' wording in the earlier note.",
+     "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 13",
+     "source": "Kristin Brewer private message, Dec 13 1:27 PM",
+     "office": false,
+     "note": "Owners narrow the snapping/biting warning: the temperament change happened only while they were physically assisting Daffodil, not at other times. Treat hands-on lifting or steadying as the trigger.",
+     "quote": "The brief moments we observed a temperament change were when physically assisting Daffodil."
     },
     {
      "cat": "health",
