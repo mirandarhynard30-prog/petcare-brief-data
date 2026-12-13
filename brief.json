@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T07:20:07-05:00",
+ "generated": "2026-12-13T09:35:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2844,6 +2844,16 @@
      "office": true,
      "note": "The 10:50am rewrite overwrote Important Notes, and the only thing that field held was Holly's handling rule. The warning that she is hesitant with men and should be ignored until she settles is now nowhere in her record - Company Notes was emptied in the same edit. Re-add it.",
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Client message via Time To Pet, Dec 13",
+     "office": true,
+     "note": "Lynne asks for help putting Holly's flea prevention on, saying a sitter did it well last time, and says Holly is scared of the smell. No date given for when it needs doing, so the office should confirm who does it and when.",
+     "quote": "I need help getting the flea prevention on Holly. You did it so well last time."
     },
     {
      "cat": "behavior",
@@ -9169,6 +9179,16 @@
      "quote": ""
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Client private message via Time To Pet, Dec 13",
+     "office": true,
+     "note": "Client confirms she wants only one visit per day and says she had entered it the way she did thinking it gave the sitter a wider arrival window. She does not say which dates are affected, so the office needs to check which days were booked with extra visits.",
+     "quote": "Sorry - yes. Just one visit per day! My mistake was thinking I was giving the sitter a bigger time window those days."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -9237,16 +9257,6 @@
      "office": false,
      "note": "Riker is social and does not hide. Eva is not social and does hide - under the recliner or in the bedroom closet. Shannon never saw Eva at the meet and greet, so expect her to stay out of sight. Note the pet-added notice spells him 'Ryker' while the care notes spell him 'Riker'.",
      "quote": "Riker does not hide, eva hides"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 7",
-     "source": "Shannon Anderson - Company Notes update",
-     "office": false,
-     "note": "One litter box, in the bathroom. Scooped litter goes into a grocery bag and then into the garbage bag, and is set outside the door under the table.",
-     "quote": "Scoop litter into grocery bag and then put in garbage bag"
     }
    ],
    "dormant": false
