@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:20:05-05:00",
+ "generated": "2026-12-13T05:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -283,16 +283,6 @@
      "office": true,
      "note": "Possible conflict with the Nov 21 cancellation. The Nov 24 sitter signed off to the client saying she would see her tomorrow, which is Wed Nov 25, but on Nov 21 the client said she had cancelled the Wednesday, Thursday and Friday visits and only needed Monday, Tuesday and Saturday. Nothing in the mail resolves which is right - the office should confirm whether a Nov 25 visit is on.",
      "quote": "Have a nice day, Mary and I'll see you tomorrow!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Client private message, 4:59 PM",
-     "office": true,
-     "note": "Client says she has cancelled the Wednesday, Thursday and Friday visits herself and still needs Monday, Tuesday and Saturday. She names weekdays only - no dates and no week - so which week she means is not stated, though it reads as Thanksgiving week. Office should confirm the week and check that the three cancellations actually went through in Time To Pet.",
-     "quote": "I cancelled the visits for weds/thurs/fri. I need visits monday, tues, and sat!"
     },
     {
      "cat": "health",
@@ -670,16 +660,6 @@
      "office": true,
      "note": "Client asks for visits around 11:00 or 11:30 for the rest of this week: she leaves before 7 AM and Dan is away all week, so Lucy is alone from about 7:30 AM. Needs an answer and a schedule change. Client signs her messages Carol.",
      "quote": "So I’m thinking around 11 or 11:30 is a great time if you can do that the rest of the week."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Client private message, 5:07 PM",
-     "office": true,
-     "note": "Carol writes by private message that the family's schedule for next week is now settled and the only day they need a sitter for Lucy is Tuesday. She apologises for the delay in answering. No calendar date is given in the message, and she does not say what to do with any other days already booked that week - the office needs to set the week to Tuesday only and confirm back.",
-     "quote": "The only day we will need somebody for Lucy is Tuesday."
     },
     {
      "cat": "behavior",
@@ -1980,26 +1960,6 @@
      "quote": "Backyard visits ONLY, no walks"
     },
     {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Monica Hopewell left a message for Diane Hoard",
-     "office": false,
-     "note": "Nov 21 midday visit: Mac met the sitter at the door and seemed keen to go out at first, but did not want to stay outside the way he normally does despite the sunny weather, so most of the visit was spent indoors. He went #1 only, no #2. He also refused the treat offered at the end and then refused a jerky treat from his kitchen stash as well. Two refusals in one visit is new; the brief's recent entries for Mac cover whining on Nov 17 and lounging on Nov 18, and nothing about turning down food.",
-     "quote": "he didn't seem to want to stay out like normal so we spent quite a bit of time inside"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Monica Hopewell visit report",
-     "office": false,
-     "note": "Mac refused his usual treat and then refused a jerky treat from his kitchen stash as well. He also did not want to stay outside as he normally does and only went number one. Worth watching his appetite on the next visit.",
-     "quote": "he refused so I swapped it for a jerky treat from his kitchen stash and he refused that one too"
-    },
-    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -2101,16 +2061,6 @@
      "office": true,
      "note": "Client messaged Sunday 5:37 PM that they are nearly back home. The message does not say whether any remaining visits should stand or be cancelled - confirm before the next scheduled visit.",
      "quote": "Thank you so much, we are almost home!"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Noella Assi evening visit report",
-     "office": false,
-     "note": "A package was on the front porch at the evening visit; the sitter brought it in and left it on the kitchen table.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -2569,36 +2519,6 @@
      "office": true,
      "note": "Correction to the animal count: the client says there are only 4 outside cats, not 6 - two were lost a while ago. She says she told Miranda at the time and it never got changed on the account. This is a standing correction to the care note, not a one-off, and it is still outstanding, so the office needs to fix the record. Sitters should not go looking for cats that are no longer there.",
      "quote": "there is only 4 outside cats we lost 2 of them"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Harvett Ellington visit report 10:29 AM",
-     "office": false,
-     "note": "A pet was sick during the Nov 21 morning visit and the sitter cleaned it up, with before and after pictures attached. The report does not name which animal, so that is unconfirmed.",
-     "quote": "The pet got sick and I cleaned it up (before and after pictures included)"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Client message, Nov 21 9:22 AM",
-     "office": true,
-     "note": "Client asked at 9:22 AM what the new arrival time is, which implies she has been told the visit time is changing. Nothing in the mail shows an answer going back to her, and the brief carries her Nov 21 visit but not this question. She needs a time confirmed from the office. Read alongside her Nov 14-15 messages about being there to let the sitter in, which depend on knowing when to expect someone.",
-     "quote": "Gm what is your new arrival time ?"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Harvett Ellington morning visit report",
-     "office": false,
-     "note": "One of the cats was sick during the Nov 21 morning visit; the sitter cleaned it up and attached before and after photos. The report does not say which cat. The evening visit the same day reported no accidents.",
-     "quote": "The pet got sick and I cleaned it up"
     }
    ],
    "dormant": false
@@ -2619,16 +2539,6 @@
      "office": true,
      "note": "Client asks by private message this evening to stop ALL dog walking appointments, because of a family medical emergency. She says she will be in touch about whether it is a permanent end or a pause in service. She does not give a resume date. Needs the office to take Bella's upcoming visits off the schedule and reply to her.",
      "quote": "I need to stop all dog walking appts. I will be in touch if it is permanent end or a pause is service."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Client private message 10:44 AM",
-     "office": true,
-     "note": "Client asks by private message to schedule a Thanksgiving walk at around 6:00. She does not say AM or PM, so the time needs confirming with her. No reply appears in the thread as of this run.",
-     "quote": "I would like to schedule a Thanksgiving walk. Am I able to for 6:00 ish?"
     },
     {
      "cat": "health",
@@ -2669,36 +2579,6 @@
      "office": true,
      "note": "Nov 22 morning walk: Bella went #1 a number of times and #2 once, and the structured consistency field on the report reads very loose / diarrhea with the pet seeming fine otherwise. The sitter's own written note was only 'Number 1 a bunch of times Number2 once', so the diarrhea is recorded in the structured field rather than in her message. The brief already carries loose-stool reports for Bella on Nov 14, Nov 15 and Nov 21, so this is the fourth in nine days and the first logged as diarrhea rather than a little loose. Worth the office raising the pattern with the client.",
      "quote": "It was very loose/ diarrhea but pet seems fine otherwise"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Kathy Pastor visit report",
-     "office": false,
-     "note": "Nov 21 morning walk: Bella had a very loose #2 in the sitter's written note and ate some grass. The structured consistency field on the same report answers 'a little loose but not concerning', which is softer than the written description. The brief already carries loose-stool reports for Bella on Nov 14 and Nov 15, so this is the third in a week.",
-     "quote": "Several number one. A very loose number two. Bella ate some grass."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Kathy Pastor left a message for Jennifer Peganoff",
-     "office": false,
-     "note": "The client was home again for the Nov 21 morning visit and again asked that the door not be locked, so the sitter did not go in or check the home. That is the fourth visit on record with this arrangement, after Nov 7 and the two noted on Nov 14. The same report mentions workers were in the garage during the visit and Bella did not bark at them.",
-     "quote": "She did not bark at the workers that were in the garage."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Client private message",
-     "office": true,
-     "note": "Jennifer is asking to book a Thanksgiving walk at roughly 6:00; needs an answer from the office on whether that time can be covered.",
-     "quote": "I would like to schedule a Thanksgiving walk."
     }
    ],
    "dormant": false
@@ -2894,26 +2774,6 @@
      "office": true,
      "note": "The Dec 12 midday report contradicts itself on whether the client was there. Shannon's written message says she arrived a little before 12 and the client was not home, but the report's HOW WAS THE HOME SECURED BEFORE LEAVING field is set to \"Client was home during visit\". Office should confirm with Lynne how she wants the home secured on days she is out, and have the report field corrected.",
      "quote": ""
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Client message, Nov 21",
-     "office": true,
-     "note": "Client gives the go-ahead to schedule her walks straight through the Thanksgiving holiday if staff can be found. Needs the office to staff it and confirm back to her.",
-     "quote": "Miranda, you can schedule my walkers through the holiday if you can find them."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Client message",
-     "office": true,
-     "note": "Lynne replied to the office giving the go-ahead to schedule her walks through the Thanksgiving holiday if staff can be found. Needs the office to book coverage.",
-     "quote": "you can schedule my walkers through the holiday if you can find them"
     },
     {
      "cat": "home",
@@ -3655,16 +3515,6 @@
      "office": false,
      "note": "Aayla was high energy - toy play indoors, then a loop of the complex and time in the complex dog park. Friendly with a stranger through the fence. Came in thirsty and wanted belly rubs.",
      "quote": "She was very energetic today."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 21",
-     "source": "Gretchen Gipson visit report, Nov 21 midday",
-     "office": false,
-     "note": "Nov 21 midday visit, logged 12:39 PM: a stroll around the complex plus time in the dog yard, where Aayla did zoomies and played fetch. She greeted neighbors and other dogs at a distance without trouble, and went #1 and #2, firm and healthy.",
-     "quote": "Aayla was able to say hello to some neighbors and other dogs from a safe distance"
     }
    ],
    "dormant": false
@@ -6068,69 +5918,9 @@
      "office": false,
      "note": "Odie will be muzzled when you arrive. Take the muzzle off at the end of the visit and crate him without it.",
      "quote": "Muzzle will be on Odie, please take off at end of visit and put him in crate WITHOUT muzzle"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 8",
-     "source": "Tiarra Roberts updated contact information, Nov 8 10:26 AM",
-     "office": true,
-     "note": "The muzzle contradiction open since Sep 22 looks resolved by this 10:26 AM edit. Company Notes were rewritten and no longer contain any muzzle instruction, so the Pet Care Note carries the only rule: muzzle on arrival, take it off at the visit, crate him WITHOUT it when you leave. Nothing anywhere now says to put it back on. Office should confirm with Ashley that crating Odie un-muzzled is intended, since the old note said the opposite.",
-     "quote": "Muzzle will be on Odie, please take off at visit and put him in his crate WITHOUT muzzle, when you leave"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 8",
-     "source": "Tiarra Roberts updated contact information, Nov 8 10:26 AM",
-     "office": false,
-     "note": "Griswold's leash-only rule is back in the Pet Care Note after being deleted from it Sep 26. Odie and Zeno can go in the backyard; Griswold must be leashed, leash on the table by the front door. The older qualifier about not walking far is no longer in either note.",
-     "quote": "MUST be taken out on leash (on table, by front door)"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 8",
-     "source": "Pet Care Note update by Tiarra Roberts",
-     "office": false,
-     "note": "Zeno is food aggressive. Give Zeno his treat first, send him to the crate in the bedroom and shut the door while he eats, then treat the other dogs and let Zeno out once they have finished. Each dog gets one treat.",
-     "quote": "Zeno is food aggressive"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 8",
-     "source": "Pet Care Note update by Tiarra Roberts",
-     "office": false,
-     "note": "Zeno must not have the milk bone treats on the kitchen counter - he only gets the treats in the container with the white lid.",
-     "quote": "ZENO DOES NOT GET THE MILK BONE TREATS - only treats in the container with white lid for Zeno"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Sep 22",
-     "source": "Pet Care Note and Company Notes, edited by Tiarra Roberts Sep 22",
-     "office": true,
-     "note": "The two notes CONTRADICT each other on Odie's muzzle at the end of the visit. Both say take the muzzle off at the start. The Pet Care Note says crate him WITHOUT the muzzle when you leave. The Company Notes say put the muzzle back on before leaving, and pick up his water bowl because he cannot drink with it on. Office to confirm which one is right.",
-     "quote": "put him in his crate WITHOUT muzzle on when you leave."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Sep 22",
-     "source": "Company Notes, Sep 22",
-     "office": false,
-     "note": "Zeno is food/treat aggressive. Give Zeno his treat first, send him to his crate in the bedroom, and shut the door while he eats. Then give the other dogs their treats and let Zeno out after they finish. Zeno only gets treats from the container with the white lid, never milk bones.",
-     "quote": "Give Zeno his treat FIRST"
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Julia Rosenthal",
@@ -9588,6 +9378,16 @@
      "office": true,
      "note": "Closing out today's meet and greet, Margaret Bill writes that she is looking forward to caring for Piper next weekend. This is the sitter's statement rather than a request from the client, and no dates are given, so confirm next weekend's visits are actually on the schedule for this new client.",
      "quote": "I am looking forward to caring for u⁹Piper next weekend."
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Important Notes, updated by Margaret Bill Dec 12 3:09 PM",
+     "office": true,
+     "note": "The Important Notes name the actual booking the brief so far records only as \"next weekend\": an evening visit on the 19th, arriving between 4 and 7 PM, for a potty break and feeding. This text also stood in the previous version of the note, so it is not a change made on Dec 12 - it has simply never been carried in the brief. The note gives no month; in context the 19th is Saturday Dec 19. Office should confirm the visit is actually on the schedule and that the 4-7 PM window is what was agreed.",
+     "quote": "WILL BE USING US ON THE 19TH FOR AN EVENING VISIT ARRIVING BETWEEN 4-7PM FOR POTTY BREAK AND FEEDING"
     },
     {
      "cat": "behavior",
