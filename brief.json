@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:20:05-05:00",
+ "generated": "2026-12-13T13:20:13-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -11,6 +11,16 @@
     "Little Mr Sir"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Kelly Huntington private message, Dec 13",
+     "office": true,
+     "note": "Kelly does not want an extra visit added this week beyond the one already on Tuesday, and is unsure which dates the office meant. She asks whether Mon the 28th and Wed the 30th were intended, in which case either of those mornings is fine. Needs a reply confirming which dates.",
+     "quote": "If you mean tomorrow and this Wed the 16 I dont really want to add another visit this week"
+    },
     {
      "cat": "schedule",
      "sev": "high",
@@ -120,16 +130,6 @@
      "office": false,
      "note": "Client left for NYC on Dec 2 and is away; visits continue while she is gone.",
      "quote": "Good morning! Im headed to NYC!!"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 2",
-     "source": "Client message from Kelly Huntington",
-     "office": false,
-     "note": "Livvie's Gaba is now in a different bottle and the syringe has to be pushed hard to get into it.",
-     "quote": "I forgot to mention they put Livvies Gaba in a different bottle"
     }
    ],
    "dormant": false
@@ -339,16 +339,26 @@
    "items": [
     {
      "cat": "schedule",
-     "sev": "high",
+     "sev": "medium",
      "type": "recent",
-     "date": "Oct 25",
-     "source": "Client message",
+     "date": "Dec 13",
+     "source": "Liz Wainio private message, Dec 13",
      "office": true,
-     "note": "Client asks to cancel all currently scheduled visits for now, and would like weekly visits with Tommy to resume once her work schedule is settled. Needs an office reply.",
-     "quote": "I imagine we should cancel all of our scheduled visits for now."
+     "note": "Liz says next week goes back to Monday through Friday and that she has entered the visit requests herself; no meals required on those visits. The submitted requests still need processing in the office.",
+     "quote": "It will be back to Monday through Friday. No meals required."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 13",
+     "source": "Liz Wainio private message, Dec 13",
+     "office": false,
+     "note": "Walks are for Berry and Stella only, weather permitting.",
+     "quote": "And just Berry and Stella for walks weather permitting."
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Anna Marie LeMaster",
@@ -2854,6 +2864,16 @@
      "office": true,
      "note": "Lynne asks for help putting Holly's flea prevention on, saying a sitter did it well last time, and says Holly is scared of the smell. No date given for when it needs doing, so the office should confirm who does it and when.",
      "quote": "I need help getting the flea prevention on Holly. You did it so well last time."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Shannon Anderson message to Lynne Reno, Dec 13",
+     "office": false,
+     "note": "Shannon told Lynne she will help with Holly's treatment on her roughly 1pm visit today. The message names no specific treatment, so which one is meant is not stated in the email.",
+     "quote": "And of course I will help with Holly's treatment for you."
     },
     {
      "cat": "behavior",
