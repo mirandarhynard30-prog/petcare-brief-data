@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:20:05-05:00",
+ "generated": "2026-12-13T16:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -492,6 +492,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Terry M private message",
+     "office": true,
+     "note": "Client cancelled tomorrow's visit (Mon Dec 14) herself on the schedule - their garage door broke late Saturday night and Terry is arranging a repair person for Monday, so he will be home. She says he may also be home Tuesday if the repair cannot be scheduled for Monday, and that they will try to give advance notice if Tuesday needs cancelling too. Tuesday is NOT cancelled as of this message - watch for a follow-up.",
+     "quote": "I cancelled tomorrows visit on the schedule, but wanted to let you know that our garage door broke late last night"
+    },
+    {
      "cat": "home",
      "sev": "high",
      "type": "recent",
@@ -540,6 +550,16 @@
      "office": true,
      "note": "Standing arrangement the client is proposing: she is approved to work from home one day a week and is trying to make it Wednesday, but it may change and she may have to go in some weeks. She asks that the recurring schedule be left as is and says she will tell the office every Monday whether that Wednesday is remote. She asks directly whether this is acceptable - needs an answer from the office. This supersedes the Oct 13 one-off Friday cancellation pattern.",
      "quote": "So let’s keep the schedule as is and l will ensure I communicate to you every Monday. Is this ok?"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Terry M private message",
+     "office": false,
+     "note": "The garage door at this home is broken as of late Dec 12 and a repair is being arranged. The client's car is shut in the garage and the household is down to one car. The email does not say how this affects entry or the alarm routine, so do not assume the usual garage step works until the office confirms.",
+     "quote": "Meanwhile we are down to one car because mine is trapped in the garage"
     },
     {
      "cat": "home",
@@ -9319,6 +9339,26 @@
     "Macy"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Charlene & Phil Szunyog message",
+     "office": true,
+     "note": "Charlene asks for Murphy's Tuesday morning walk to be put back on. Her reason is garbled in the message - it reads 'His grooming and changed' - so what changed is not actually stated. No dates are given, only the weekday.",
+     "quote": "Can Murphy get his Tuesday morning walk back?"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Charlene & Phil Szunyog message",
+     "office": true,
+     "note": "Follow-up message three minutes later giving the week she wants: cancel Thursday, walk Tuesday and Friday. No dates or month given, so in context this reads as the week of Dec 14. Office needs to make these schedule changes - the client has not done them in the portal.",
+     "quote": "Cancel Thursday and walk on Tuesday and Friday."
+    },
     {
      "cat": "behavior",
      "sev": "high",
