@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T09:35:06-05:00",
+ "generated": "2026-12-13T10:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6930,6 +6930,16 @@
      "quote": "we did a shorter walk because Bruno was starting to shiver, even with his coat on"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Dec 12 client message",
+     "office": false,
+     "note": "Bruno did not come to greet the sitter on Dec 12. The client's first thought was that he had been shut in a room, and she named her daughter's room, the second door on the left upstairs, as the likely one, saying calling him should get a response. He turned out to have been asleep. Worth knowing where to look, but this was the client's guess on one occasion, not a standing rule.",
+     "quote": "Maybe my daughter’s room it’s the second door on the left upstairs."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -6978,16 +6988,6 @@
      "office": false,
      "note": "On the Dec 3 midday walk Bruno barked at a man walking his dogs well away from them and the sitter had to correct him. Suka walked fine. Consistent with the existing anti-bark collar and delivery-chasing notes, but this is a fresh observation about a trigger at a distance.",
      "quote": "there was someone walking their dogs. They were way away from us, but Bruno barked at him, so i had to tone him."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Sitter visit report (Chrissy George), Dec 3 afternoon",
-     "office": false,
-     "note": "Dec 3 walk report: Bruno barked at a man walking dogs well away from them and had to be corrected. Bruno wears a coat for walks and both dogs go out in harnesses.",
-     "quote": "Bruno barked at him, so i had to tone him."
     }
    ],
    "dormant": false
@@ -7113,6 +7113,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Dec 13 morning visit report, Tiarra Roberts",
+     "office": true,
+     "note": "The Dec 13 morning visit report closes by welcoming the clients home, so the sitter treated it as the last visit of the sit. Any visits still booked for this household after Dec 13 should be checked and cleared.",
+     "quote": "Welcome home! We adored the kitties"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -7196,41 +7206,31 @@
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
-     "date": "Dec 11",
-     "source": "Client message, Dec 11 5:39 PM",
+     "date": "Dec 12",
+     "source": "Dec 12 evening visit report, Yasmeen Abrams",
      "office": false,
-     "note": "The reason behind the Dec 11 alarm-clock request, which the brief carries without the why: Riley chews cords. Keep cords out of reach and tucked away rather than left loose on the floor.",
-     "quote": "Riley is a cord chewer"
+     "note": "Daytime feeding uses the can, not the pouch. The sitter writes she was made aware of this on the Dec 12 evening visit but does not say by whom, so the office should confirm it before it is treated as settled.",
+     "quote": "was also made aware for daytime we give can NOT pouch."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 12",
+     "source": "Dec 12 evening visit report, Yasmeen Abrams",
+     "office": true,
+     "note": "Two sick-up messes were found on the Dec 12 evening visit, one leading into the basement and one by the ship model, and both were cleaned. The sitter describes it as smeared rather than pooled, reads it as not alarming on its own, and still suggests the owners follow up with a vet to be safe. This is the third day running with cat vomiting at this house.",
+     "quote": "it was like the cats stepped in it and smeared it but it wasn’t enough to be to concern"
     },
     {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
-     "date": "Nov 12",
-     "source": "Tiarra Roberts contact-information update, 9:47-9:50 AM ET",
+     "date": "Dec 11",
+     "source": "Client message, Dec 11 5:39 PM",
      "office": false,
-     "note": "New first line of the Pet Care Note: the cats are an escape risk and sitters should be careful around exterior doors. Nothing in the previous version of the note mentioned escape risk at all.",
-     "quote": "Escape risk; be aware around exterior doors"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 12",
-     "source": "Tiarra Roberts message to client",
-     "office": false,
-     "note": "What prompted the clarification: the sitter had improvised the bowl setup earlier on Dec 12 because she could not find a second bowl. She acknowledged the correction and said she was heading back over shortly.",
-     "quote": "I was improvising because I didn't see another bowl lol"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 12",
-     "source": "Client message",
-     "office": false,
-     "note": "Client says the cat vomiting started recently and they do not know which cat or why. Expect to find vomit; clean it up and report what you find and where.",
-     "quote": "Also thanks for cleaning up the cat puke. That just started recently and we're not sure who is doing it or why"
+     "note": "The reason behind the Dec 11 alarm-clock request, which the brief carries without the why: Riley chews cords. Keep cords out of reach and tucked away rather than left loose on the floor.",
+     "quote": "Riley is a cord chewer"
     }
    ],
    "dormant": false
