@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:21:04-05:00",
+ "generated": "2026-12-14T10:35:08-05:00",
  "date": "2026-12-14",
  "label": "Dec 14, 2026",
  "clients": [
@@ -24,18 +24,6 @@
      "staff": "Josh Stone",
      "service": "Dog Visit-30 minute",
      "pets": "Bruno, Suka"
-    }
-   ]
-  },
-  {
-   "name": "Jessica Shouldis",
-   "visits": [
-    {
-     "time": "10:00 AM",
-     "sort": "1000",
-     "staff": "Grace Keeler",
-     "service": "Dog Visit-45 minute",
-     "pets": "Astra, Astra"
     }
    ]
   },
@@ -229,5 +217,5 @@
    ]
   }
  ],
- "visitCount": 20
+ "visitCount": 19
 }
