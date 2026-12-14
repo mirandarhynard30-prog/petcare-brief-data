@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T05:51:07-05:00",
+ "generated": "2026-12-14T06:21:16-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -611,6 +611,16 @@
     "Lucy"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Angela Jozsa private message, 5:54 AM Dec 14",
+     "office": true,
+     "note": "Client (signs as Carol) wrote at 5:54 AM today to cancel today's visit at short notice - she is home and not feeling well, and says her husband will also be there, so no services are needed today. Angela is on today's roster, so this still needs pulling off the schedule and the sitter told. She writes 'cancel Walker today' with a capital W; read against her earlier messages that is the dog walk rather than a pet named Walker, but it is not stated outright. She gives no end date, so as written only today is affected.",
+     "quote": "I am sorry to do this last minute but we will need to cancel Walker today."
+    },
     {
      "cat": "schedule",
      "sev": "high",
