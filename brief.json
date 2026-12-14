@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:20:12-05:00",
+ "generated": "2026-12-14T17:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2927,6 +2927,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Client message 4:35 PM Dec 14",
+     "office": true,
+     "note": "At 4:35 PM Lynne wrote that she has a dental appointment at 1:00 tomorrow (Tue Dec 15). In a separate message at 3:51 PM the sitter said he is there tomorrow at 1:00, so as things stand the visit and her appointment are at the same hour and she would not be home. Her standing instruction is that she is home and Holly is handed off on leash at the front door, so the office should confirm the arrival time with her before tomorrow's routes go out. Her message does not say whether she wants the visit moved.",
+     "quote": "I have a dental appointment at 1:00 so let's hope it is a better day than today."
+    },
+    {
      "cat": "home",
      "sev": "high",
      "type": "recent",
@@ -3035,16 +3045,6 @@
      "office": false,
      "note": "Shannon told Lynne she will help with Holly's treatment on her roughly 1pm visit today. The message names no specific treatment, so which one is meant is not stated in the email.",
      "quote": "And of course I will help with Holly's treatment for you."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 13",
-     "source": "Shannon Anderson visit report, Dec 13 1:30pm",
-     "office": false,
-     "note": "Holly's flea prevention was applied at the Dec 13 midday visit. Shannon had her sit for it and reports she did very well, which closes the client's request earlier the same day for help putting it on. Holly also went #1 and #2 on the walk, firm and healthy, and the client was home during the visit.",
-     "quote": "Once back home, I made her sit so I could do the flea treatment."
     }
    ],
    "dormant": false
