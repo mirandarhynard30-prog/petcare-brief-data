@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:21:00-05:00",
+ "generated": "2026-12-14T10:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -608,7 +608,8 @@
    "name": "Angela Jozsa",
    "url": "https://www.timetopet.com/dashboard/client/suik98UMWrqY",
    "pets": [
-    "Lucy"
+    "Lucy",
+    "Walker"
    ],
    "items": [
     {
@@ -620,6 +621,16 @@
      "office": true,
      "note": "Client (signs as Carol) wrote at 5:54 AM today to cancel today's visit at short notice - she is home and not feeling well, and says her husband will also be there, so no services are needed today. Angela is on today's roster, so this still needs pulling off the schedule and the sitter told. She writes 'cancel Walker today' with a capital W; read against her earlier messages that is the dog walk rather than a pet named Walker, but it is not stated outright. She gives no end date, so as written only today is affected.",
      "quote": "I am sorry to do this last minute but we will need to cancel Walker today."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Angela Jozsa private message",
+     "office": true,
+     "note": "Cancelled today's visit for Walker: client is home unwell and her husband will also be there, so no service is needed today. The message is signed Carol although the account name is Angela Jozsa, so who sent it is unclear.",
+     "quote": "we will need to cancel Walker today"
     },
     {
      "cat": "schedule",
@@ -2104,6 +2115,16 @@
     },
     {
      "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 13",
+     "source": "Kristin Brewer private message",
+     "office": false,
+     "note": "The support sling is a Gingerlead. It is not left on the whole time and no leash attachment is used. It has not been needed yet, no slips so far, and the owners are practising putting it under her with praise so she gets used to it.",
+     "quote": "a padded sling that goes under her belly to support her"
+    },
+    {
+     "cat": "health",
      "sev": "medium",
      "type": "standing",
      "date": "Dec 13",
@@ -2916,6 +2937,16 @@
      "quote": "Once back home, I made her sit so I could do the flea treatment."
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Lynne Reno client message",
+     "office": false,
+     "note": "Lynne asked for help applying Holly's flea prevention, saying the sitter did it well last time.",
+     "quote": "I need help getting the flea prevention on Holly."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -2944,16 +2975,6 @@
      "office": false,
      "note": "Client said she had a 2:00 car appointment and would be out of the house, and asked that the visit go ahead as normal.",
      "quote": "I have a car appointment at 2:00 so I'll be gone. Proceed as usual."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 8",
-     "source": "Julie Smith visit report, 2:17 PM Mon Dec 8",
-     "office": true,
-     "note": "Holly's stool was again slightly loose on the Dec 8 early-afternoon walk, recorded as not concerning. This is the second day running - Dan recorded the same on Dec 7. Worth the office keeping an eye on it or mentioning it to Lynne.",
-     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
@@ -5410,6 +5431,16 @@
     },
     {
      "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Shannon Anderson message to client",
+     "office": true,
+     "note": "With rain forecast all day, Shannon asked Christine whether there is a towel for drying Frank and Weezie after their walk or whether to let them air dry. No answer in the mailbox yet.",
+     "quote": "is there a towel to fry Frank and Weezie off with"
+    },
+    {
+     "cat": "home",
      "sev": "low",
      "type": "recent",
      "date": "Dec 14",
@@ -7015,6 +7046,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 14",
+     "source": "Karen Grosser private message",
+     "office": true,
+     "note": "Karen is pausing service, effective now, and says she will reach out in the new year if she can resume. Needs the standing schedule cleared and a reply.",
+     "quote": "I'm going to have to pause this service."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 4",
      "source": "Karen Grosser private message",
      "office": true,
@@ -7072,6 +7113,16 @@
      "quote": "3 water bowls: kitchen island counter, in front of portable dishwasher and in crate"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts contact info update",
+     "office": false,
+     "note": "Important Notes: Chloe goes back in her crate after the walk, recalled by snapping fingers. Purple leash hangs next to the front door, extra poop bags on top of the fridge. Leave the automatic litterbox alone.",
+     "quote": "Chloe will be in crate, put her back inside, after walk, by snapping fingers"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -7104,12 +7155,12 @@
     {
      "cat": "home",
      "sev": "low",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Client message from Karen Grosser, Nov 28",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts contact info update",
      "office": false,
-     "note": "The client's new coat hanger came off the wall on the morning of Nov 28, so the coats are piled on the table. The treats had been covered by the coats, so she moved the treats to a newly cleared area.",
-     "quote": "my new coat hanger fell off the wall this morning so I just threw all the coats on the table"
+     "note": "Water setup changed to 3 bowls: kitchen island counter, in front of the portable dishwasher, and in the crate. Cat dry food moved to Company Notes and is refilled from the grey air-tight container next to the portable dishwasher. Wet food only if directed. Hoover stick vacuum only.",
+     "quote": "use FILTERED WATER from inside fridge. Close fridge door FIRMLY"
     }
    ],
    "dormant": false
@@ -9149,6 +9200,16 @@
      "quote": "Sorry - yes. Just one visit per day! My mistake was thinking I was giving the sitter a bigger time window those days."
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 13",
+     "source": "Gretchen Faro private message",
+     "office": false,
+     "note": "Gretchen confirms she wants one visit per day on the days in question. The duplicate-looking requests were her attempt to give the sitter a wider arrival window, now resolved.",
+     "quote": "Just one visit per day!"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -9207,16 +9268,6 @@
      "office": false,
      "note": "Important Notes were edited on Dec 8 to add that the once-daily evening feeding can be given at any time. The food itself is unchanged - 1 can wet plus a handful of dry.",
      "quote": "Feed 1x daily (evening): 1 can wet food, handful dry food (can be fed at any time)"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 7",
-     "source": "Shannon Anderson - Company Notes update",
-     "office": false,
-     "note": "Riker is social and does not hide. Eva is not social and does hide - under the recliner or in the bedroom closet. Shannon never saw Eva at the meet and greet, so expect her to stay out of sight. Note the pet-added notice spells him 'Ryker' while the care notes spell him 'Riker'.",
-     "quote": "Riker does not hide, eva hides"
     }
    ],
    "dormant": false
@@ -9326,7 +9377,8 @@
    "name": "Carla Cremers",
    "url": "https://www.timetopet.com/dashboard/client/tpswp43e547R",
    "pets": [
-    "Piper"
+    "Piper",
+    "Pipper"
    ],
    "items": [
     {
@@ -9410,6 +9462,16 @@
      "quote": "WILL BE USING US ON THE 19TH FOR AN EVENING VISIT ARRIVING BETWEEN 4-7PM FOR POTTY BREAK AND FEEDING"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Margaret Bill contact info update",
+     "office": false,
+     "note": "Feed 2x daily, morning and evening, 2/3 cup of kibble from the container. The client record notes an evening visit on the 19th arriving between 4 and 7pm for a potty break and feeding.",
+     "quote": "Feed 2x daily (morning, evening): 2/3 cup.of kibble from container"
+    },
+    {
      "cat": "behavior",
      "sev": "low",
      "type": "recent",
@@ -9468,6 +9530,16 @@
      "office": false,
      "note": "New Company Notes for this client cover waste disposal and where the spare bags are. Parking is in the apartment lot. Water is one bowl in the living-room play pen; treats are in the white bowl on the kitchen island.",
      "quote": "Dispose of #2 bags at stations around complex or dumpster"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 12",
+     "source": "Tiarra Roberts contact info update",
+     "office": false,
+     "note": "Yellow harness is under the TV, leash hangs at the front door. One water bowl in the living-room play pen, treats in the white bowl on the kitchen island. Waste bags go in the stations around the complex or the dumpster, extras under the TV. Park in the apartment parking lot.",
+     "quote": ""
     },
     {
      "cat": "home",
