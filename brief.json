@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:20:05-05:00",
+ "generated": "2026-12-14T11:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -836,6 +836,16 @@
      "quote": "After talking with you in the office, I took her outside for her walk."
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Jade Popovitz's 10:15 AM Dec 14 visit report",
+     "office": false,
+     "note": "Chloe was up and about at the Dec 14 morning visit - awake, following her owner around the house and ready for her walk. It was raining and cold so the walk was quick. She went #1, and #2 twice, with the consistency field recorded as firm and healthy. The sitter replaced the doggy bags and refreshed her water.",
+     "quote": "It was great to see Chloe up and about today."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -843,16 +853,6 @@
      "source": "Harvett Ellington visit report",
      "office": false,
      "note": "Harvett's Dec 11 report says Chloe ran in circles in the street after her walk and backyard time. The report does not say whether she was leashed, and the client was home during the visit.",
-     "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Harvett Ellington visit report, Dec 11 afternoon",
-     "office": true,
-     "note": "At the Dec 11 afternoon visit Chloe was taken for a walk, then the backyard, and then ran in circles in the street. The report does not say whether she was leashed or who was with her; the client was home during the visit. Worth the office checking how street time is being handled.",
      "quote": ""
     }
    ],
@@ -2907,6 +2907,16 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Client message, 9:33 AM Dec 14",
+     "office": false,
+     "note": "Client has left a Christmas card for the sitters on the table by the front door and asks that it be taken. She says there are also more new compression socks with zippers on the same table for Dan to take if he wants them.",
+     "quote": "On same table. Please just take them."
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -2965,16 +2975,6 @@
      "office": true,
      "note": "Lynne replied at 1:16 PM that she missed the sitter, which supports the sitter's written account that the client was not home at the Dec 12 midday visit. The brief flags that visit's report as contradicting itself on whether she was there; this is the client's own answer.",
      "quote": "Sorry I missed you. Thanks."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Client message via text message",
-     "office": false,
-     "note": "Client said she had a 2:00 car appointment and would be out of the house, and asked that the visit go ahead as normal.",
-     "quote": "I have a car appointment at 2:00 so I'll be gone. Proceed as usual."
     }
    ],
    "dormant": false
@@ -3638,6 +3638,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Margaret Bill's 10:30 AM Dec 14 visit report to the client",
+     "office": true,
+     "note": "The sitter told Julie she had let Miranda know about the walk and that it will be rescheduled for another day. The message does not say which walk or which day, so the replacement date still needs setting.",
+     "quote": "I let miranda know about your walk. And we will reschedule it for another day."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -3656,6 +3666,16 @@
      "office": false,
      "note": "Julie is normally home for the walk and asks that the door not be locked. Recorded the same way on both the Aug 17 and Aug 24 visit reports, so sitters have not needed to enter or secure the house.",
      "quote": "Client was home during visit/ Client asked not to lock door"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Margaret Bill's 10:30 AM Dec 14 visit report",
+     "office": false,
+     "note": "Murphy does not like the rain. On the Dec 14 mid-morning walk the sitter said she would shorten the walk a little because of it, but not by much. One visit in the rain, not a standing rule.",
+     "quote": "I'm sorry that Murphy doesn't like the rain."
     }
    ],
    "dormant": false
@@ -4530,6 +4550,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Client private message to the office, 10:09 AM Dec 14",
+     "office": true,
+     "note": "Client booked two appointments for Tuesday and Wednesday this week but says she had her dates wrong - she needs Thursday and Friday instead and asks the office to change it. A service order request for Dec 15-16 was placed two minutes later, which matches the wrong dates rather than the days she is asking for, so the booking and the request do not agree. Unanswered as of this run.",
+     "quote": "I booked two appointments for Tues & Weds, but I had my dates wrong…I need help on Thurs & Fri this week!"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -4538,26 +4568,6 @@
      "office": false,
      "note": "New feeding instructions added to the Pet Care Note: each dog gets 1/2 cup of kibble at both the AM and PM visit. If they have not eaten the AM food, top it rather than fully replacing it - the note says cheese or other meat is fine and that they are particular eaters. Food bowls are in the pantry near the food and treats; the water bowl and feeding spot are on the floor near the kitchen entryway.",
      "quote": "Each dog gets 1/2 cup of kibble both AM and PM"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Oct 16",
-     "source": "Ashley Corall message to client 12:32 PM",
-     "office": true,
-     "note": "The sitter asked the client at 12:32 PM whether she should feed the dogs as well. The standing feeding rule already on file is half a cup of kibble per dog at both the AM and PM visit, so the sitter does not appear to have that instruction. No client answer to the question appears in the mail.",
-     "quote": "Would you like me to feed them as well?"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Oct 16",
-     "source": "Ashley Corall visit report 12:46 PM",
-     "office": false,
-     "note": "Oct 16 midday visit: both dogs went #1, Rosie also went #2 and the sitter called it a little loose; the report's consistency field for Rosie reads 'It was a little loose but not concerning'. Frankie had no #2, logged as 'No #2 today'. First loose-stool reading for Rosie in the mail. The walk was cut short and kept close to home because of rain, so no trip to the lake.",
-     "quote": "only Rosie went #2 which seemed a little loose"
     },
     {
      "cat": "home",
@@ -4590,7 +4600,7 @@
      "quote": "Send an ETA just in case Karen's friend is there resting."
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Jen Moyse",
@@ -6717,6 +6727,16 @@
      "office": false,
      "note": "Client gives a standing way to tell whether she is home: a closed front door means she is out.",
      "quote": "if front door is closed I am not home"
+    },
+    {
+     "cat": "schedule",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Client message to the sitter, 9:58 AM Dec 14",
+     "office": false,
+     "note": "Client messaged the sitter at 9:58 AM to say she is not home for the Dec 14 visit. The sitter replied that he had figured as much and would arrive by 10:30-10:40. Consistent with her standing signal that a closed front door means she is out.",
+     "quote": "Dan I am not home."
     },
     {
      "cat": "home",
