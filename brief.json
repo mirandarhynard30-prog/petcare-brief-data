@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:20:09-05:00",
+ "generated": "2026-12-14T09:21:00-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7945,6 +7945,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Joan- Gina Sullivan private message, 8:20 AM Dec 14",
+     "office": true,
+     "note": "Client asked at 8:20 AM today whether both mornings and afternoons can be covered this week. This is a request in a message, not a booking, and no reply to it appears in the mailbox. It repeats the same ask she made on Dec 6 for morning and afternoon Monday through Friday, but she does not restate which days she means, so the span needs confirming with her.",
+     "quote": "Are you able to do mornings and afternoons this week?"
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -8053,16 +8063,6 @@
      "office": true,
      "note": "Client relays that her mother visits her father on Mondays around 1, so Mom will not be there for Sassie's Monday visit. The client states this as a recurring Monday pattern rather than a one-off.",
      "quote": "Also Mom visits my Dad on Mondays around 1."
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 23",
-     "source": "Client private message, late morning",
-     "office": false,
-     "note": "Access for the Monday visit while Mom is out: the client says the door should be unlocked so the sitter can take Sassie out, and that if it is not, the sitter can ask someone to open it. No code or key location was given in the message.",
-     "quote": "the door should be unlocked to take Sassie out. If not you can ask someone to open it."
     }
    ],
    "dormant": false
