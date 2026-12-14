@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T06:21:16-05:00",
+ "generated": "2026-12-14T07:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5407,6 +5407,16 @@
      "office": true,
      "note": "Client answers the open Thursday question from Oct 6: the house cleaning team comes Thursday Oct 8 and then every other Thursday, and she asks that those Thursdays be marked as days not to come because the cleaners let the dogs out and give them attention. Which Thursdays after Oct 8 fall in the every-other pattern is not spelled out, so the office needs to set the recurrence in the scheduler.",
      "quote": "Our house cleaning team comes tomorrow and then every other Thursday so you can mark those as days not to come"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Shannon Anderson visit message, 6:48 AM Dec 14",
+     "office": false,
+     "note": "Rain all day today. Shannon asked the client at 6:48 AM whether a towel is available to dry Frank and Weezie off after the walk, or whether they should air dry. The client had not answered as of this run, so it is not known whether a towel is kept out for this.",
+     "quote": "is there a towel to fry Frank and Weezie off with or would you like me to just let them air dry?"
     },
     {
      "cat": "health",
