@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T12:20:14-05:00",
+ "generated": "2026-12-14T13:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2803,6 +2803,16 @@
      "office": false,
      "note": "Nov 24 sitter walked the two dogs one at a time, crating Milo while she leashed Archer and again before leaving.",
      "quote": "Came back in and put him in the crate while I leashed Archer up"
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Kiara Streety visit report, Dec 14 midday",
+     "office": false,
+     "note": "Milo went #1 several times on the Dec 14 midday walk but no #2; Archer went #1 and #2 and the consistency field reads firm and healthy. This is the third report since Nov 25 noting Milo skipping #2, so it may be worth mentioning to the client. It was raining all day and both dogs got wet.",
+     "quote": "he only did number 1 mutiple times! No number 2."
     },
     {
      "cat": "behavior",
@@ -6971,6 +6981,16 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Josh Stone visit report, Dec 14 midday",
+     "office": true,
+     "note": "Suka went at Bruno just as the sitter was leaving the Dec 14 midday visit. Josh says Bruno is okay and that it was a first; he guessed she may have thought Bruno had food, but the cause is not known. Worth flagging to the client and watching on the next visits - the existing notes cover Bruno's reactivity to delivery trucks and other dogs, not friction between the two resident dogs.",
+     "quote": "Suka went at Bruno right before I was leaving. Not sure why, maybe she thought he had food"
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -7079,16 +7099,6 @@
      "office": false,
      "note": "Client answered the stiffness question herself: she DID give Suka her gabapentin this morning and she thinks the leg is just stiffer in the cold. This replies to today's midday report that Suka's leg stiffened and the route was cut short, and it follows the Nov 24 note about the gabapentin running low. Message logged 1:38 PM. No action asked of the sitter.",
      "quote": "I did give Suka her gabapentin this morning, but I think it’s just more stiff with the cold anyways."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Chrissy George visit report 12:10 PM",
-     "office": false,
-     "note": "On the Dec 3 midday walk Bruno barked at a man walking his dogs well away from them and the sitter had to correct him. Suka walked fine. Consistent with the existing anti-bark collar and delivery-chasing notes, but this is a fresh observation about a trigger at a distance.",
-     "quote": "there was someone walking their dogs. They were way away from us, but Bruno barked at him, so i had to tone him."
     }
    ],
    "dormant": false
