@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T21:20:05-05:00",
+ "generated": "2026-12-13T22:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -82,6 +82,16 @@
      "quote": "I have to work 9-3 on Christmas Eve and NYE."
     },
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 13",
+     "source": "Kelly Huntington client message, 1:45 PM Dec 13",
+     "office": false,
+     "note": "Kelly's own reading of why Caleb watches a sitter: she frames it as a \"protector\" thing rather than fear. In the same message she adds that he is also very protective of Livvie. Useful framing for a sitter new to this household, alongside the hissy-and-hides greeting already in the brief.",
+     "quote": "Its actually more of a “protector” thing with him too. Hes watching you! LOL"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -120,16 +130,6 @@
      "office": false,
      "note": "Client is home tomorrow morning, so the bedroom door may be left open when the sitter leaves tonight, and the maintenance sign may come down.",
      "quote": "you may open my bedroom door since I will be home in the morning"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Client message 6:42 PM",
-     "office": false,
-     "note": "Client says she is travelling home by Amtrak on the evening of Dec 6. She gives no arrival time in the message; her earlier note that she is home in the morning is already in the brief.",
-     "quote": "Im actually on an Amtrak train."
     }
    ],
    "dormant": false
