@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T11:20:05-05:00",
+ "generated": "2026-12-14T12:20:14-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -285,6 +285,16 @@
      "quote": "Have a nice day, Mary and I'll see you tomorrow!"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Margaret Bill visit report, 11:37 AM",
+     "office": false,
+     "note": "On the Dec 14 rainy walk both dogs repeatedly tried to drink standing water outside. The sitter stopped Puck drinking from puddles; Rusty kept going for the outside water and then drank a lot once back inside. Neither dog minded the rain itself and both went #1 and #2, firm and healthy.",
+     "quote": "she kept trying to drink the water outside"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -338,6 +348,26 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Thomas Rakovec visit report, 11:59 AM",
+     "office": false,
+     "note": "Emma was given her eye drops on the Dec 14 visit and the report's medication field for Emma is answered Yes. The email does not state the dosing schedule or whether every visit includes the drops, so check the Pet Care Note before administering.",
+     "quote": "gave Emma her eye drops"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Thomas Rakovec visit report, 11:59 AM",
+     "office": false,
+     "note": "Berry wears a diaper and it was changed on the Dec 14 visit. The email does not say how often it needs changing.",
+     "quote": "changed B diaper"
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -346,6 +376,16 @@
      "office": true,
      "note": "Liz says next week goes back to Monday through Friday and that she has entered the visit requests herself; no meals required on those visits. The submitted requests still need processing in the office.",
      "quote": "It will be back to Monday through Friday. No meals required."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Thomas Rakovec visit report, 11:59 AM",
+     "office": false,
+     "note": "In heavy rain on Dec 14 only Stella would go outside, where she went #1 and #2 and was dried off afterwards. Berry and the others refused to go out at all, so there were no walks and the visit was spent indoors. Pee pads were all fine.",
+     "quote": "The other pups wanted nothing to do with the rain."
     },
     {
      "cat": "behavior",
@@ -2920,6 +2960,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 14",
+     "source": "Dan Dantimo visit report, 11:58 AM",
+     "office": false,
+     "note": "Holly would not stay out in the rain on the Dec 14 late-morning visit. She turned for home after a house or two, then sat down in the back yard, and did not go potty at all during the visit. Rain was forecast all day, so the next visit may find the same. The report logs no accidents in the home.",
+     "quote": "She did not go potty."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 13",
      "source": "Client message via Time To Pet, Dec 13",
      "office": true,
@@ -2965,16 +3015,6 @@
      "office": false,
      "note": "On the Dec 12 midday walk Holly handled passing dogs well on a verbal cue - she looked and kept walking when the sitter said \"leave it\". One sitter's observation on one walk, not yet a confirmed standing rule. Route was to the stop sign and over to Mallard Cir, which the sitter says Holly likes.",
      "quote": "she would look and continue walking when I would say \"leave it\""
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 12",
-     "source": "Client message, Dec 12 1:16 PM",
-     "office": true,
-     "note": "Lynne replied at 1:16 PM that she missed the sitter, which supports the sitter's written account that the client was not home at the Dec 12 midday visit. The brief flags that visit's report as contradicting itself on whether she was there; this is the client's own answer.",
-     "quote": "Sorry I missed you. Thanks."
     }
    ],
    "dormant": false
@@ -5451,6 +5491,16 @@
     },
     {
      "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 14",
+     "source": "Client message, 11:56 AM",
+     "office": false,
+     "note": "Christine answered the sitter's rainy-day towel question: beach towels are kept in the sitting room cupboards. Use those for drying the dogs rather than letting them air dry.",
+     "quote": "There are some beach towels in the sitting room cupboards."
+    },
+    {
+     "cat": "home",
      "sev": "low",
      "type": "recent",
      "date": "Dec 14",
@@ -5478,16 +5528,6 @@
      "office": false,
      "note": "Frank's stool on the afternoon visit was recorded as \"a little loose but not concerning\". Louise went number one only.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 8",
-     "source": "Shannon Anderson visit report",
-     "office": false,
-     "note": "On the Dec 8 visit Frank had something stuck to his rear and the sitter cleaned him with the wipes kept in the cabinet. He did not like being cleaned up.",
-     "quote": "Frank had some stuff stuck to his butt so I used the wipes from the cabinet to clean him up."
     }
    ],
    "dormant": false
