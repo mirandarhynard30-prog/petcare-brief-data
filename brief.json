@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:20:05-05:00",
+ "generated": "2026-12-13T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -75,6 +75,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 13",
+     "source": "Client private message 3:42 PM Dec 13",
+     "office": true,
+     "note": "Further narrowing of the week of the 29th she has been asking the office about. Kelly says Thursday mornings do not work because she is working 9-3 on Christmas Eve and New Year's Eve on her workplace's holiday schedule. Note this sits a little oddly against her message twelve minutes earlier calling Thursday and Friday that week holidays, so the office should take Thursday AM as unavailable but confirm Friday when it replies. Still waiting on an answer.",
+     "quote": "I have to work 9-3 on Christmas Eve and NYE."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 7",
      "source": "Kelly Huntington has sent you a new message.",
      "office": true,
@@ -120,16 +130,6 @@
      "office": false,
      "note": "Client says she is travelling home by Amtrak on the evening of Dec 6. She gives no arrival time in the message; her earlier note that she is home in the morning is already in the brief.",
      "quote": "Im actually on an Amtrak train."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 5",
-     "source": "Tiarra Roberts profile edit, 8:34 AM - full Important Notes text",
-     "office": false,
-     "note": "Standing AM medication, as written in Important Notes. Livvie only: 1 1/2 Prednisolone tablet, with a saved half pill in the pill cutter tray. Gabapentin 0.4ml drawn in the syringe to the red line; the bottle is on the top shelf of the fridge and is shaken well first. Caleb gets neither. This text is unchanged from the previous version of the note - the 8:34 AM edit only altered wording elsewhere - but it is not currently carried anywhere in the brief.",
-     "quote": "AM: Livvie only - 1 1/2 Prednisolone tablet (check pill cutter tray for saved half pill)"
     }
    ],
    "dormant": false
