@@ -1,20 +1,8 @@
 {
- "generated": "2026-12-14T00:08:59-05:00",
+ "generated": "2026-12-14T09:21:04-05:00",
  "date": "2026-12-14",
  "label": "Dec 14, 2026",
  "clients": [
-  {
-   "name": "Angela Jozsa",
-   "visits": [
-    {
-     "time": "11:00 AM",
-     "sort": "1100",
-     "staff": "Margaret Bill",
-     "service": "Dog Visit-30 minute",
-     "pets": "Lucy"
-    }
-   ]
-  },
   {
    "name": "Christine Jenison",
    "visits": [
@@ -153,8 +141,8 @@
    "name": "Mary Gilmore",
    "visits": [
     {
-     "time": "11:45 AM",
-     "sort": "1145",
+     "time": "11:00 AM",
+     "sort": "1100",
      "staff": "Margaret Bill",
      "service": "Dog Visit-45 minute",
      "pets": "Puck, Rusty"
@@ -232,8 +220,8 @@
    "name": "Rita Lightfoot",
    "visits": [
     {
-     "time": "12:45 PM",
-     "sort": "1245",
+     "time": "12:00 PM",
+     "sort": "1200",
      "staff": "Margaret Bill",
      "service": "Dog Visit-30 minute",
      "pets": "Luke, Lola"
@@ -241,5 +229,5 @@
    ]
   }
  ],
- "visitCount": 21
+ "visitCount": 20
 }
