@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:20:05-05:00",
+ "generated": "2026-12-13T21:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -990,6 +990,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 13",
+     "source": "Tiarra Roberts evening visit report, Dec 13 8:27 PM",
+     "office": true,
+     "note": "Georgie was given ice cubes again on the Dec 13 evening visit. This is the second time since the brief flagged the no-ice-cubes point from his dental work as unresolved, and Dec 12 had explicitly recorded none given. The office still needs to confirm whether that restriction is lifted and tell the sitters either way. Eyedrops and medicine were also given at this visit with Mary Ann home and helping, as on the preceding evenings; no medication name or dose appears in the email.",
+     "quote": "Giving him treats and ice cubes 🧊, afterwards."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 12",
      "source": "Tiarra Roberts visit report 7:54 PM",
      "office": false,
@@ -1095,16 +1105,6 @@
      "office": true,
      "note": "Client thanked Tiarra for the photos and closed with \"See you Sunday night.\" Read plainly that means she is back home tonight (Sunday Dec 6). She does not cancel anything or name an end date, so the office should confirm whether tonight's visit still stands and when her service ends.",
      "quote": "See you Sunday night."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Tiarra Roberts visit report, Dec 6 evening",
-     "office": false,
-     "note": "On the Dec 6 evening visit the sitter helped Mary Ann give Georgie his medicine and eyedrops, then gave him a treat. Mary Ann was home for the visit. The report's medication field is marked Yes. This is one visit report, not a written standing instruction.",
-     "quote": "I helped Mary Ann give Georgie his medicine"
     }
    ],
    "dormant": false
