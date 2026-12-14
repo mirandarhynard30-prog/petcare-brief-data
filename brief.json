@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:20:05-05:00",
+ "generated": "2026-12-14T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -671,6 +671,16 @@
      "office": true,
      "note": "Cancelled today's visit for Walker: client is home unwell and her husband will also be there, so no service is needed today. The message is signed Carol although the account name is Angela Jozsa, so who sent it is unclear.",
      "quote": "we will need to cancel Walker today"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Client private message, 1:49 PM",
+     "office": true,
+     "note": "Follow-up to this morning's cancellation: at 1:49 PM the client (signs as Carol) added that she also needs Friday cancelled, and that everything else stays the same. She names no calendar date; Friday of this week is Dec 18. Friday's visit still needs pulling off the schedule.",
+     "quote": "Thanks Miranda! I will also need to cancel Friday! Other than that everything stays the same!"
     },
     {
      "cat": "schedule",
