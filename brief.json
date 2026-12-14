@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:20:05-05:00",
+ "generated": "2026-12-14T16:20:12-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2997,6 +2997,26 @@
      "quote": "She did not go potty."
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 14",
+     "source": "Client private message, Dec 14 3:45 PM",
+     "office": false,
+     "note": "Holly now has a yellow rain slicker for wet and cold days. The client says Holly dislikes the hood, so the client removes it; the slicker fastens with Velcro under the belly and around the neck. A yellow towel is left on the clothes tree for wiping her down afterwards.",
+     "quote": "She doesn't like the hood so I will take it off. It fastens with Velcro under the belly and around the neck."
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Client message, Dec 14 12:46 PM",
+     "office": true,
+     "note": "Lynne wrote at 12:46 PM that it was pouring, that Holly would not walk in it, and that the visit needs cancelling if the rain does not stop. Dan's midday visit had already happened by then (report sent 11:58 AM), so which visit she meant is not stated in the email - most likely a later or next visit. Office should confirm nothing was left on the schedule that she expected to be cancelled.",
+     "quote": "It is pouring here. She won’t walk in this. We need to cancel if it doesn’t stop"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -3025,26 +3045,6 @@
      "office": false,
      "note": "Holly's flea prevention was applied at the Dec 13 midday visit. Shannon had her sit for it and reports she did very well, which closes the client's request earlier the same day for help putting it on. Holly also went #1 and #2 on the walk, firm and healthy, and the client was home during the visit.",
      "quote": "Once back home, I made her sit so I could do the flea treatment."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 13",
-     "source": "Lynne Reno client message",
-     "office": false,
-     "note": "Lynne asked for help applying Holly's flea prevention, saying the sitter did it well last time.",
-     "quote": "I need help getting the flea prevention on Holly."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 12",
-     "source": "Shannon Anderson visit report, Dec 12",
-     "office": false,
-     "note": "On the Dec 12 midday walk Holly handled passing dogs well on a verbal cue - she looked and kept walking when the sitter said \"leave it\". One sitter's observation on one walk, not yet a confirmed standing rule. Route was to the stop sign and over to Mallard Cir, which the sitter says Holly likes.",
-     "quote": "she would look and continue walking when I would say \"leave it\""
     }
    ],
    "dormant": false
