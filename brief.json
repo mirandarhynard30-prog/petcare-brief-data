@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T13:20:06-05:00",
+ "generated": "2026-12-15T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2295,6 +2295,26 @@
      "quote": "Do NOT allow Ripley to pee around flagpole in front yard"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Kristin Ashick visit report, 1:54 PM",
+     "office": false,
+     "note": "On today's 1:00 PM visit Ripley went #1 and #2. The sitter recorded the stool consistency as a little loose but said it was not concerning. No other health signs reported.",
+     "quote": "It was a little loose but not concerning"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Kristin Ashick visit report, 1:54 PM",
+     "office": false,
+     "note": "A work crew was at the house again on today's 1:00 PM visit. Ripley stared at the men in the garage on the way out but was fine with them. Fits the earlier contractor notes for this address.",
+     "quote": "she stared at some of the guys in the garage, but did fine"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -2353,16 +2373,6 @@
      "office": false,
      "note": "In a later message he confirmed the pet will need to be fed at that requested visit.",
      "quote": "Yes…she will need fed!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Matt Konn private message",
-     "office": true,
-     "note": "In a follow-up message Matt confirmed the pet will need to be fed at the requested Dec 6 late-afternoon visit.",
-     "quote": "TYso much!! Yes…she will need fed! TY!!"
     }
    ],
    "dormant": false
@@ -9542,6 +9552,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Client private message, 1:41 PM",
+     "office": true,
+     "note": "Client replied at 1:41 PM to confirm that the time offered for tomorrow's visit (Wed Dec 16) works for her. The notification does not quote the time itself, so confirm which time is actually on the schedule before relying on this.",
+     "quote": "Thank you, Miranda. The time tomorrow is perfect."
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -9560,6 +9580,16 @@
      "office": true,
      "note": "This new client filled in more of her own profile on Dec 15. She added a general-information access note and a primary emergency contact, her son, with a phone number. Both the access note and the contact details are in Time To Pet and are deliberately not repeated here. Office should check the access note reads the way the client intends.",
      "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Client private message, 1:41 PM",
+     "office": false,
+     "note": "For tomorrow's visit the client confirms Lucy is to be put back in her bedroom crate at the end, which matches the standing containment rule already in her record. She calls the sitters 'the girls'.",
+     "quote": "The girls know that Lucy will be in her crate in my bedroom"
     },
     {
      "cat": "behavior",
