@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:20:05-05:00",
+ "generated": "2026-12-15T15:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6590,6 +6590,36 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Client private message, Dec 15 2:10 PM",
+     "office": false,
+     "note": "Client wrote at 2:10 PM that the family is away this week. She flies out the morning of Wed Dec 16 and is back the morning of Fri Dec 18, and asks to be messaged if anything comes up during the visits. The message does not say which visits are booked, so check the schedule for the exact days.",
+     "quote": "Im headed to the airport tomorrow morning and will be back on Friday morning."
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 15",
+     "source": "Client private message, Dec 15 2:10 PM",
+     "office": true,
+     "note": "Access: the client says they will stop rotating the door code and keep it the same for every pet-sitter visit, because rotating it was too much for sitters to keep up with. The code itself is in Time To Pet and is deliberately not recorded here. Office should confirm the code on file in Time To Pet matches the one the client is now keeping.",
+     "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 15",
+     "source": "Client private message, Dec 15 2:10 PM",
+     "office": false,
+     "note": "Trash and recycling, restated by the client as a reminder: out Wednesday evening, back in Thursday evening.",
+     "quote": "trash and recycling should be pulled out Wednesday evening and put back Thursday evening"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -6622,6 +6652,16 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Client private message, Dec 15 2:10 PM",
+     "office": false,
+     "note": "Christmas lights for this trip: the outdoor ones are on a timer and need nothing done. Exterior lights are turned on and off as normal. The interior Christmas lights are optional - the sitter may switch them on if they like, but must turn them off before leaving.",
+     "quote": "the outdoor ones are on a timer and no need to do anything"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "standing",
      "date": "Oct 14",
      "source": "Tiarra Roberts updated contact information, 10:35am",
@@ -6650,7 +6690,7 @@
      "quote": "Pile Temptation treats (pantry) on downstairs bedroom dresser for Pippa in AM visit."
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Michael & Kelly Smith",
@@ -8184,6 +8224,16 @@
      "office": true,
      "note": "Client relays that her mother visits her father on Mondays around 1, so Mom will not be there for Sassie's Monday visit. The client states this as a recurring Monday pattern rather than a one-off.",
      "quote": "Also Mom visits my Dad on Mondays around 1."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Josh Stone visit report, Dec 15 2:51 PM",
+     "office": true,
+     "note": "Josh Stone's 2:51 PM report for today's later visit records a full walk, dinner and fresh water, #1 and #2 with firm consistency, and no supplies low - but it does not mention Sassie's ear drops, which the standing note says are given at the morning and the evening visit. It is not clear from the report whether this counted as the evening visit, so confirm with the sitter whether the drops were given today.",
+     "quote": "When we returned she had her dinner and I refreshed her water."
     }
    ],
    "dormant": false
