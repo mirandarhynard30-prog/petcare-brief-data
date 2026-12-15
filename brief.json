@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:20:07-05:00",
+ "generated": "2026-12-14T22:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1564,6 +1564,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Client private message, 9:19 PM Dec 14",
+     "office": true,
+     "note": "At 9:19 PM Jessica wrote that she forgot she has a doctor's appointment tomorrow (Tue Dec 15) at the same time as the walk, and asked whether the walk can be moved later. The message names no walk time and no replacement time, and no reply has come back through the mailbox. Needs an answer from the office before tomorrow's route goes out.",
+     "quote": "Hey, I'm sorry, i forgot i have a doctors appointment tomorrow at the same time as the walk."
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
@@ -1672,16 +1682,6 @@
      "office": false,
      "note": "The parking rule was moved out of Important Notes into Access Instructions and put in capitals, so it now reads as the emphasised access rule: park in the driveway turn-around and do not block the garage.",
      "quote": "PARK IN DRIVEWAY TURN-AROUND. DO NOT BLOCK GARAGE"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Kristin Ashick visit report",
-     "office": false,
-     "note": "On this morning's walk Astra's #2 was logged as very loose/diarrhea, with the sitter noting the pet seemed fine otherwise. The written part of the report describes a normal good walk with a little excitement pulling and no other concerns, so this is the stool consistency field only.",
-     "quote": "It was very loose/ diarrhea but pet seems fine otherwise"
     }
    ],
    "dormant": false
