@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:21:18-05:00",
+ "generated": "2026-12-15T13:50:07-05:00",
  "date": "2026-12-15",
  "label": "Dec 15, 2026",
  "clients": [
@@ -105,8 +105,8 @@
    "name": "Lynne  Reno",
    "visits": [
     {
-     "time": "1:00 PM",
-     "sort": "1300",
+     "time": "1:15 PM",
+     "sort": "1315",
      "staff": "Dan Dantimo",
      "service": "Long Range Visit-30 Minute",
      "pets": "Holly"
@@ -148,8 +148,8 @@
    "name": "Matt Konn",
    "visits": [
     {
-     "time": "1:45 PM",
-     "sort": "1345",
+     "time": "1:00 PM",
+     "sort": "1300",
      "staff": "Kristin Ashick",
      "service": "Dog Visit-30 minute",
      "pets": "Ripley"
@@ -167,30 +167,11 @@
      "pets": "chloe"
     },
     {
-     "time": "2:00 PM",
-     "sort": "1400",
+     "time": "2:30 PM",
+     "sort": "1430",
      "staff": "Harvett Ellington",
      "service": "Dog Visit-30 minute",
      "pets": "chloe"
-    }
-   ]
-  },
-  {
-   "name": "MJ Neel",
-   "visits": [
-    {
-     "time": "1:00 PM",
-     "sort": "1300",
-     "staff": "Monica Hopewell",
-     "service": "Trainer Visit-20 minute",
-     "pets": "All"
-    },
-    {
-     "time": "1:00 PM",
-     "sort": "1300",
-     "staff": "Kristin Ashick",
-     "service": "Shadow Visit with Staff Member-20 minute",
-     "pets": "All"
     }
    ]
   },
@@ -255,5 +236,5 @@
    ]
   }
  ],
- "visitCount": 23
+ "visitCount": 21
 }
