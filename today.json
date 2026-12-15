@@ -1,8 +1,56 @@
 {
- "generated": "2026-12-14T14:05:09-05:00",
- "date": "2026-12-14",
- "label": "Dec 14, 2026",
+ "generated": "2026-12-15T00:05:06-05:00",
+ "date": "2026-12-15",
+ "label": "Dec 15, 2026",
  "clients": [
+  {
+   "name": "Angela Jozsa",
+   "visits": [
+    {
+     "time": "11:00 AM",
+     "sort": "1100",
+     "staff": "Chrissy George",
+     "service": "Dog Visit-30 minute",
+     "pets": "Lucy, Lucy, Lucy"
+    }
+   ]
+  },
+  {
+   "name": "Anna Caraboolad",
+   "visits": [
+    {
+     "time": "11:45 AM",
+     "sort": "1145",
+     "staff": "Tiarra Roberts",
+     "service": "Dog Visit-30 minute",
+     "pets": "Oakley"
+    }
+   ]
+  },
+  {
+   "name": "Charlene & Phil Szunyog",
+   "visits": [
+    {
+     "time": "11:00 AM",
+     "sort": "1100",
+     "staff": "Tiarra Roberts",
+     "service": "Dog Visit-30 minute",
+     "pets": "Murphy, Macy"
+    }
+   ]
+  },
+  {
+   "name": "Christi Russo",
+   "visits": [
+    {
+     "time": "12:00 PM",
+     "sort": "1200",
+     "staff": "Dan Dantimo",
+     "service": "Long Range Visit-30 Minute",
+     "pets": "Jaxson"
+    }
+   ]
+  },
   {
    "name": "Christine Jenison",
    "visits": [
@@ -16,26 +64,14 @@
    ]
   },
   {
-   "name": "Jennifer Wagar",
+   "name": "Jessica Shouldis",
    "visits": [
     {
-     "time": "11:45 AM",
-     "sort": "1145",
-     "staff": "Josh Stone",
-     "service": "Dog Visit-30 minute",
-     "pets": "Bruno, Suka"
-    }
-   ]
-  },
-  {
-   "name": "Joan (Lynn) Stemmer",
-   "visits": [
-    {
-     "time": "10:30 AM",
-     "sort": "1030",
-     "staff": "Dan Dantimo",
-     "service": "Long Range Visit-30 Minute",
-     "pets": "BooBoo"
+     "time": "11:00 AM",
+     "sort": "1100",
+     "staff": "Grace Keeler",
+     "service": "Dog Visit-45 minute",
+     "pets": "Astra, Astra"
     }
    ]
   },
@@ -43,15 +79,15 @@
    "name": "Joan- Gina Sullivan (Manages Account)",
    "visits": [
     {
-     "time": "9:20 AM",
-     "sort": "0920",
+     "time": "9:45 AM",
+     "sort": "0945",
      "staff": "Chrissy George",
      "service": "Dog Visit-45 minute",
      "pets": "Sassie"
     },
     {
-     "time": "1:15 PM",
-     "sort": "1315",
+     "time": "2:15 PM",
+     "sort": "1415",
      "staff": "Josh Stone",
      "service": "Dog Visit-45 minute",
      "pets": "Sassie"
@@ -59,14 +95,21 @@
    ]
   },
   {
-   "name": "Julie Valerio",
+   "name": "Kelly Huntington",
    "visits": [
     {
-     "time": "10:15 AM",
-     "sort": "1015",
-     "staff": "Margaret Bill",
-     "service": "Dog Visit-30 minute",
-     "pets": "Murphy"
+     "time": "8:15 PM",
+     "sort": "2015",
+     "staff": "Shannon  Anderson",
+     "service": "Trainer Visit-30minute",
+     "pets": "Caleb, Livvie"
+    },
+    {
+     "time": "8:15 PM",
+     "sort": "2015",
+     "staff": "Grace Keeler",
+     "service": "Shadow Visit with Staff Member-30 minute",
+     "pets": "Caleb, Livvie"
     }
    ]
   },
@@ -86,8 +129,8 @@
    "name": "Lynne  Reno",
    "visits": [
     {
-     "time": "11:30 AM",
-     "sort": "1130",
+     "time": "1:00 PM",
+     "sort": "1300",
      "staff": "Dan Dantimo",
      "service": "Long Range Visit-30 Minute",
      "pets": "Holly"
@@ -95,26 +138,14 @@
    ]
   },
   {
-   "name": "Marcella Singer",
-   "visits": [
-    {
-     "time": "6:00 PM",
-     "sort": "1800",
-     "staff": "Robin Lewis",
-     "service": "Cat Visit-30 Minutes",
-     "pets": "Buttercup, Sandy, Simba, Misty"
-    }
-   ]
-  },
-  {
    "name": "Mary Ann Mckeever",
    "visits": [
     {
-     "time": "11:00 AM",
-     "sort": "1100",
-     "staff": "Grace Keeler",
+     "time": "10:15 AM",
+     "sort": "1015",
+     "staff": "Tiarra Roberts",
      "service": "Dog Visit-30 minute",
-     "pets": "Georgie, Georgie"
+     "pets": "Georgie"
     },
     {
      "time": "8:00 PM",
@@ -141,23 +172,11 @@
    "name": "Matt Konn",
    "visits": [
     {
-     "time": "1:30 PM",
-     "sort": "1330",
-     "staff": "Monica Hopewell",
+     "time": "1:45 PM",
+     "sort": "1345",
+     "staff": "Kristin Ashick",
      "service": "Dog Visit-30 minute",
-     "pets": "Ripley, Ripley, Ripley"
-    }
-   ]
-  },
-  {
-   "name": "Megan Nickoli",
-   "visits": [
-    {
-     "time": "12:30 PM",
-     "sort": "1230",
-     "staff": "Josh Stone",
-     "service": "Dog Visit-30 minute",
-     "pets": "Aayla"
+     "pets": "Ripley"
     }
    ]
   },
@@ -165,11 +184,11 @@
    "name": "Melody Siska",
    "visits": [
     {
-     "time": "10:00 AM",
-     "sort": "1000",
-     "staff": "Jade Popovitz",
+     "time": "9:45 AM",
+     "sort": "0945",
+     "staff": "Harvett Ellington",
      "service": "Dog Visit-30 minute",
-     "pets": "chloe, chloe"
+     "pets": "chloe"
     },
     {
      "time": "2:00 PM",
@@ -181,14 +200,33 @@
    ]
   },
   {
+   "name": "MJ Neel",
+   "visits": [
+    {
+     "time": "1:00 PM",
+     "sort": "1300",
+     "staff": "Monica Hopewell",
+     "service": "Trainer Visit-20 minute",
+     "pets": "All"
+    },
+    {
+     "time": "1:00 PM",
+     "sort": "1300",
+     "staff": "Kristin Ashick",
+     "service": "Shadow Visit with Staff Member-20 minute",
+     "pets": "All"
+    }
+   ]
+  },
+  {
    "name": "Paulo Garcia",
    "visits": [
     {
-     "time": "12:15 PM",
-     "sort": "1215",
-     "staff": "Kiara Streety",
+     "time": "12:00 PM",
+     "sort": "1200",
+     "staff": "Harvett Ellington",
      "service": "Dog Visit-45 minute",
-     "pets": "Archer, Milo, Archer"
+     "pets": "Archer, Milo"
     }
    ]
   },
@@ -208,14 +246,26 @@
    "name": "Rita Lightfoot",
    "visits": [
     {
-     "time": "12:00 PM",
-     "sort": "1200",
-     "staff": "Margaret Bill",
+     "time": "11:45 AM",
+     "sort": "1145",
+     "staff": "Chrissy George",
      "service": "Dog Visit-30 minute",
      "pets": "Luke, Lola"
     }
    ]
+  },
+  {
+   "name": "Tracy Martin",
+   "visits": [
+    {
+     "time": "11:00 AM",
+     "sort": "1100",
+     "staff": "Robin Lewis",
+     "service": "Dog Visit-30 minute",
+     "pets": "Brutus"
+    }
+   ]
   }
  ],
- "visitCount": 19
+ "visitCount": 24
 }
