@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T09:20:06-05:00",
+ "generated": "2026-12-15T10:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -535,6 +535,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 15",
+     "source": "Client private message, 9:45 AM",
+     "office": true,
+     "note": "Client wrote at 9:45 AM that the garage door is fixed and today's visit (Tue Dec 15) is going ahead after all - this reverses the doubt from yesterday's message about the repairman. In the same message she says she will be working from home tomorrow (Wed Dec 16) so no visit is needed that day; a portal cancellation for Wed Dec 16 12:00-12:30 PM followed ten minutes later. Check today's visit is still on the schedule and that Wednesday is off it.",
+     "quote": "We are good for visit today garage door is fixed."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 14",
      "source": "Client private message 2:17 PM (signed Toni)",
      "office": true,
@@ -640,16 +650,6 @@
      "office": false,
      "note": "Client is having the backyard camera charged so that setting the alarm should work on the next visit. Nothing needed from the sitter.",
      "quote": "No worries about the alarm I’ll have Terry charge the backyard camera"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Wendy Marquard visit report, Tue midday",
-     "office": false,
-     "note": "Rex's stool was a little loose but not concerning on Nov 24. CJ's was firm and healthy.",
-     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
@@ -1567,6 +1567,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 15",
+     "source": "Client private message, 9:09 AM",
+     "office": true,
+     "note": "Client confirmed the rescheduled walk for today at 9:09 AM, so her overnight request to move the walk later is settled. The time she had proposed was \"2\" with no AM or PM given, and the office reply is not in the notification mail, so the exact agreed time is not recorded here - confirm the schedule carries the right time before the sitter is dispatched.",
+     "quote": "Great, we'll see her then!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 14",
      "source": "Client private message, 9:19 PM Dec 14",
      "office": true,
@@ -1672,16 +1682,6 @@
      "office": false,
      "note": "Two dogs live here and only one is walked at a time.",
      "quote": "2 dogs in home, walked only one at a time"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 2",
-     "source": "Pet Care Note update by Tiarra Roberts",
-     "office": false,
-     "note": "Client wants an ETA message when the sitter is on the way.",
-     "quote": "Send ETA when headed over"
     }
    ],
    "dormant": false
