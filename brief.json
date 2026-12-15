@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T12:20:06-05:00",
+ "generated": "2026-12-15T13:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -358,6 +358,16 @@
      "quote": "gave Emma her eye drops"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Thomas Rakovec visit report 12:13 PM Dec 15",
+     "office": false,
+     "note": "Emma had her eye drops on the Dec 15 midday visit and the report's medication field is answered Yes.",
+     "quote": "I gave Emma her eye drops"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -376,6 +386,16 @@
      "office": true,
      "note": "Liz says next week goes back to Monday through Friday and that she has entered the visit requests herself; no meals required on those visits. The submitted requests still need processing in the office.",
      "quote": "It will be back to Monday through Friday. No meals required."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Thomas Rakovec visit report 12:13 PM Dec 15",
+     "office": false,
+     "note": "A pee pad had been used for both #1 and #2 on the Dec 15 visit. The sitter cleaned it up and replaced the pad. He put it down to Emma, but says so as his own guess rather than something he saw.",
+     "quote": "The p pad was used #1 #2 and I fig it was Emma and cleaned it up and replaced it"
     },
     {
      "cat": "behavior",
@@ -555,6 +575,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 15",
+     "source": "Client message 12:44 PM Dec 15",
+     "office": true,
+     "note": "Client says the Dec 15 schedule mix-up was her own mistake and that she is glad the visit went ahead. Monica Hopewell did today's midday visit. The Dec 15 confusion can be treated as settled.",
+     "quote": "Sorry for the mix up in the schedule today. That was totally my fault"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 14",
      "source": "Client private message 2:17 PM (signed Toni)",
      "office": true,
@@ -632,24 +662,14 @@
      "quote": "I will be in the basement working. I will not come up from my office"
     },
     {
-     "cat": "home",
+     "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 13",
-     "source": "Terry M private message",
+     "date": "Dec 15",
+     "source": "Monica Hopewell visit report 12:36 PM Dec 15",
      "office": false,
-     "note": "The garage door at this home is broken as of late Dec 12 and a repair is being arranged. The client's car is shut in the garage and the household is down to one car. The email does not say how this affects entry or the alarm routine, so do not assume the usual garage step works until the office confirms.",
-     "quote": "Meanwhile we are down to one car because mine is trapped in the garage"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "client message (signed Toni)",
-     "office": false,
-     "note": "Following an alarm issue on a visit, the client says Terry will charge the backyard camera so the alarm should be fine the next time a sitter sets it.",
-     "quote": "I’ll have Terry charge the backyard camera so it should be good for next time you set the alarm."
+     "note": "CJ got into a basket of plastic bags kept next to his crate and chewed some. The sitter moved the basket out of his reach and took the chewed pieces out of the crate.",
+     "quote": "he had gotten into them so I just moved it a little bit further so he couldn't grab anymore"
     }
    ],
    "dormant": false
@@ -2238,6 +2258,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 15",
+     "source": "Kristin Ashick message 12:52 PM Dec 15",
+     "office": true,
+     "note": "Today's visit was moved up to 1:00 PM after another client cancelled. Kristin Ashick told the client she was on her way and would arrive right around 1 PM. Confirm the schedule carries the new time and Kristin as the assigned sitter.",
+     "quote": "Miranda moved up Ripley's appointment to 1 o'clock"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 6",
      "source": "Matt Konn private message",
      "office": true,
@@ -2920,6 +2950,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 15",
+     "source": "Client message 12:46 PM Dec 15",
+     "office": false,
+     "note": "Client is at her dental appointment during today's visit and tells the sitter to go ahead without her. This answers the long-open question of whether anyone would be home to hand Holly over at the front door today - nobody will be. She also wrote separately that Dan is on his way.",
+     "quote": "I'm at dentist. Just do your thing!!!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 14",
      "source": "Client message 4:35 PM Dec 14",
      "office": true,
@@ -3025,16 +3065,6 @@
      "office": true,
      "note": "Lynne asks for help putting Holly's flea prevention on, saying a sitter did it well last time, and says Holly is scared of the smell. No date given for when it needs doing, so the office should confirm who does it and when.",
      "quote": "I need help getting the flea prevention on Holly. You did it so well last time."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 13",
-     "source": "Shannon Anderson message to Lynne Reno, Dec 13",
-     "office": false,
-     "note": "Shannon told Lynne she will help with Holly's treatment on her roughly 1pm visit today. The message names no specific treatment, so which one is meant is not stated in the email.",
-     "quote": "And of course I will help with Holly's treatment for you."
     }
    ],
    "dormant": false
@@ -5500,6 +5530,16 @@
      "quote": "Our house cleaning team comes tomorrow and then every other Thursday so you can mark those as days not to come"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Shannon Anderson visit report 12:30 PM Dec 15",
+     "office": false,
+     "note": "Both dogs again did not want to go out in the cold and wet on the Dec 15 midday visit. Shannon used treats and two separate attempts: Weezie followed the treats out on the first try and went #1, and on the second try both went out.",
+     "quote": "Frank looked at me like I was crazy. I even used some treats."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -5538,16 +5578,6 @@
      "office": false,
      "note": "Both dogs refused to go outside in the rain on the Dec 14 midday visit. The sitter tried three separate times across the visit and both walked away from the door each time, so they stayed inside. Reported as weather-related, not a change in either dog.",
      "quote": "I did try on 3 different occasions during the visit to get them outside and all 3 times they refused."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Christine Jenison, client message, Dec 15 8:29 AM",
-     "office": false,
-     "note": "Following up on the rainy-day towel question, Christine says she has left towels out ready for today's visit, so they do not need fetching from the sitting room cupboards. She does not say where in the house she left them.",
-     "quote": "I left some towels out in case…."
     }
    ],
    "dormant": false
@@ -7628,6 +7658,26 @@
      "quote": "I just submitted a request for a visit tomorrow. Sorry for the short notice, just got word that my schedule shifted."
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Robin Lewis visit report 11:27 AM Dec 15",
+     "office": false,
+     "note": "Robin Lewis asked the client to leave a towel out for wiping Brutus's paws. On the Dec 15 morning visit he came in wet and ran upstairs before his paws could be wiped, leaving mud and dirt on a blanket.",
+     "quote": "if you could please leave me a towel or something to wipe his paws off when he comes in"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Client message 12:25 PM Dec 15",
+     "office": false,
+     "note": "Client answered the towel request the same day and will put out one or two towels for wiping Brutus off. She said the mud was to be expected.",
+     "quote": "Yes I will put a towel or 2 out to use to wipe him off."
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -7698,6 +7748,16 @@
      "quote": ""
     },
     {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Robin Lewis visit report 11:27 AM Dec 15",
+     "office": false,
+     "note": "Treat note from the Dec 15 visit only: Brutus took the bacon-strip style treats but turned down the peanut butter cookie ones. One observation, not established as a standing preference.",
+     "quote": "he liked the bacon strip looking ones but not the peanut butter cookies ones"
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -7705,26 +7765,6 @@
      "source": "Visit report from Robin Lewis",
      "office": false,
      "note": "Brutus's stool was logged as a little loose but not concerning on the Dec 10 morning visit. He was otherwise active and ate and drank normally.",
-     "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 10",
-     "source": "Client message 2:44 PM Dec 10",
-     "office": false,
-     "note": "Standing treat permission from the client: Brutus's bones and jerky-type treats are on the shelf in the garage behind his dog food container, and sitters may give him any of them.",
-     "quote": "there are various bones and jerky type treats on the shelf in the garage behind his dog food container"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Robin Lewis morning visit report",
-     "office": false,
-     "note": "Brutus's stool on the morning visit was recorded as \"a little loose but not concerning\". He was otherwise active and ate normally.",
      "quote": ""
     }
    ],
@@ -9510,6 +9550,16 @@
      "office": false,
      "note": "First real Pet Care Note for this new client, replacing the intake paragraph. Leading safety point: Lucy is an escape risk, so be careful coming in and going out.",
      "quote": "Careful when entering/exiting, escape risk"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 15",
+     "source": "Client profile update 12:19 PM Dec 15",
+     "office": true,
+     "note": "This new client filled in more of her own profile on Dec 15. She added a general-information access note and a primary emergency contact, her son, with a phone number. Both the access note and the contact details are in Time To Pet and are deliberately not repeated here. Office should check the access note reads the way the client intends.",
+     "quote": ""
     },
     {
      "cat": "behavior",
