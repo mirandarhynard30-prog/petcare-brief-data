@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:20:07-05:00",
+ "generated": "2026-12-15T18:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -9389,6 +9389,16 @@
      "office": true,
      "note": "Client is moving today's walk to tomorrow because of the rain. The sitter had already sent an arrival ETA of 10:59 AM two minutes earlier, so today's visit needs pulling and tomorrow's adding straight away. Client did not say which day tomorrow replaces in their Tuesday/Friday pattern.",
      "quote": "We’re changing to tomorrow because of rain!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Client message 5:34 PM",
+     "office": true,
+     "note": "Answering the office on the holiday schedule: the week of Dec 21 she wants walks only on the 21st and the 23rd, and the week of New Year's only the Tuesday walk, which she says can be moved to Monday if that helps. Needs the standing walks pulled for the other days in both weeks and a reply confirming what is booked.",
+     "quote": "Re: Holiday schedule, only the 21st and 23rd. The week of New Year’s, we will only do the Tuesday walk."
     },
     {
      "cat": "schedule",
