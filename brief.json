@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T15:20:05-05:00",
+ "generated": "2026-12-15T16:20:10-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -297,6 +297,16 @@
     {
      "cat": "behavior",
      "sev": "medium",
+     "type": "standing",
+     "date": "Dec 15",
+     "source": "Mary Gilmore client message, 3:22 PM",
+     "office": false,
+     "note": "The CLIENT has now confirmed in her own words that Rusty habitually mouths objects, replying to the sitter's report of pulling plastic out of her mouth today. This makes the mouthing a standing trait to watch on every walk, not just the one-off Dec 15 observation.",
+     "quote": "yes rusty sure loves to out things in her mouth!!"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
      "type": "recent",
      "date": "Dec 14",
      "source": "Margaret Bill visit report, 11:37 AM",
@@ -323,16 +333,6 @@
      "office": false,
      "note": "A man was walking slowly around the front of the house as the sitter came out on Dec 9. She waited for him to move on before finishing up, which is why the visit ran longer than usual.",
      "quote": "There was a guy slowly walking around the front as I came out."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Shannon Anderson message",
-     "office": false,
-     "note": "Shannon Anderson added at 4:09 PM on Dec 9 that both dogs were so excited to see her that they were pushing to get out of their crates. This is about the arrival moment only - her earlier Dec 9 report described both dogs as quiet and well behaved on the walks themselves. Worth knowing for whoever crates and uncrates them.",
-     "quote": "They were both so excited that they were trying to break out of their crates"
     }
    ],
    "dormant": false
@@ -819,6 +819,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 15",
+     "source": "Harvett Ellington visit report, 3:39 PM",
+     "office": true,
+     "note": "Chloe was WALKED again on the Dec 15 afternoon visit - the second outing of today, after this morning's walk, continuing the two-walk pattern the brief has tracked since late November. She went #1 twice and there was no #2 today. The report records the client was home during the visit and asked that the door not be locked. Snow on the ground; the sitter describes her as more interested in exploring than walking.",
+     "quote": "Chloe made the number one twice. She was more into exploring than anything."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 14",
      "source": "Harvett Ellington visit report 2:54 PM",
      "office": true,
@@ -924,16 +934,6 @@
      "office": true,
      "note": "Second walk of Nov 25, so Nov 25 was a two-walk day as well. Elizabeth Sigler's 2:47 PM report says she took Chloe out for the walk after talking with the client in the office, on a route she describes as almost the same as the previous day's and pretty long. Chloe was energetic the whole way with extra bursts near home, went #1 and #2, firm and healthy; the client was home during the visit. The report does NOT say whether the walking restriction was raised, confirmed or lifted in that conversation, so whether it still stands is unresolved - the sitter's wording only says the two of them spoke before she went out.",
      "quote": "After talking with you in the office, I took her outside for her walk."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Harvett Ellington visit report 10:18 AM",
-     "office": false,
-     "note": "Chloe's stool was soft on this morning's walk - the sitter described it as ice cream texture. One observation only, not a pattern in this run's mail.",
-     "quote": "did numbers one and two (ice cream, smooth soft texture)"
     }
    ],
    "dormant": false
