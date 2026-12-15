@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:20:05-05:00",
+ "generated": "2026-12-14T21:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1071,6 +1071,26 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 14",
+     "source": "Tiarra Roberts visit report, Dec 14 evening visit",
+     "office": true,
+     "note": "Georgie was given treats and ice cubes again on the Dec 14 evening visit. This is the third time the brief has recorded ice cubes since the no-ice-cubes point from his dental work was first flagged, after Dec 10 and Dec 13, and it is still not confirmed either way. The office needs to settle whether the restriction is lifted and tell the sitters.",
+     "quote": "I gave Georgie some treats and ice cubes afterwards."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Tiarra Roberts visit report, Dec 14 evening visit",
+     "office": false,
+     "note": "Dec 14 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine, and the report's medication field is marked Yes. Mary Ann was home and took part. The email names no medication and no dose.",
+     "quote": "I helped Mary Ann with his eyedrops and medicine"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 13",
      "source": "Tiarra Roberts evening visit report, Dec 13 8:27 PM",
      "office": true,
@@ -1166,26 +1186,6 @@
      "office": false,
      "note": "On the Dec 8 evening visit the sitter helped Mary Ann give Georgie his eyedrops and medicine, then gave treats and ice cubes after. The report's medication checkbox was marked yes. The client was home and took part, and the mail does not say whether this happens at every evening visit.",
      "quote": "I helped Mary Ann with Georgie's eyedrops and medicine"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Tiarra Roberts visit report, Dec 7 evening",
-     "office": false,
-     "note": "Georgie's eyedrops and medicine were given at the Dec 7 evening visit, with Mary Ann home and the sitter helping, and a treat after. The report records medication administered. No name or dose is given in the email. Consistent with the standing arrangement at this home.",
-     "quote": "I helped Mary Ann administer eyedrops and medicine"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Client message 11:37 AM",
-     "office": true,
-     "note": "Client thanked Tiarra for the photos and closed with \"See you Sunday night.\" Read plainly that means she is back home tonight (Sunday Dec 6). She does not cancel anything or name an end date, so the office should confirm whether tonight's visit still stands and when her service ends.",
-     "quote": "See you Sunday night."
     }
    ],
    "dormant": false
