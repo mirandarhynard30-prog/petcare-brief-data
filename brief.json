@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T10:20:07-05:00",
+ "generated": "2026-12-15T11:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -545,6 +545,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 15",
+     "source": "Terry M private message 10:56 AM",
+     "office": true,
+     "note": "Tuesday Dec 15 visit is ON - garage door fixed. Client first wrote that Wendy was needed today, then asked that Monica be sent per Toni's request. Client says Tuesday had been cancelled yesterday, so confirm it is back on the schedule. Wednesday Dec 16 is not needed - client is working from home and says she cancelled it in the app herself.",
+     "quote": "We will need Wendy today. Tomorrow we will not… I will be working from home tomorrow."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 14",
      "source": "Client private message 2:17 PM (signed Toni)",
      "office": true,
@@ -615,6 +625,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 15",
+     "office": false,
+     "source": "Terry M private message 10:56 AM",
+     "note": "Client is home today working in the basement and will not come up, so the visit runs as normal except that the sitter does not need to arm or disarm the alarm.",
+     "quote": "I will be in the basement working. I will not come up from my office"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 13",
      "source": "Terry M private message",
      "office": false,
@@ -630,26 +650,6 @@
      "office": false,
      "note": "Following an alarm issue on a visit, the client says Terry will charge the backyard camera so the alarm should be fine the next time a sitter sets it.",
      "quote": "I’ll have Terry charge the backyard camera so it should be good for next time you set the alarm."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Client private message, Nov 30 12:56 PM",
-     "office": true,
-     "note": "OFFICE: following this morning's missed cancellation, the client says she has not cancelled through the portal before and offers to learn it if that is the preferred method. She is waiting on an answer.",
-     "quote": "I can try to figure it out if that is your preferred method."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client message from Terry M",
-     "office": false,
-     "note": "Client is having the backyard camera charged so that setting the alarm should work on the next visit. Nothing needed from the sitter.",
-     "quote": "No worries about the alarm I’ll have Terry charge the backyard camera"
     }
    ],
    "dormant": false
@@ -909,11 +909,11 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 14",
-     "source": "Jade Popovitz's 10:15 AM Dec 14 visit report",
+     "date": "Dec 15",
+     "source": "Harvett Ellington visit report 10:18 AM",
      "office": false,
-     "note": "Chloe was up and about at the Dec 14 morning visit - awake, following her owner around the house and ready for her walk. It was raining and cold so the walk was quick. She went #1, and #2 twice, with the consistency field recorded as firm and healthy. The sitter replaced the doggy bags and refreshed her water.",
-     "quote": "It was great to see Chloe up and about today."
+     "note": "Chloe's stool was soft on this morning's walk - the sitter described it as ice cream texture. One observation only, not a pattern in this run's mail.",
+     "quote": "did numbers one and two (ice cream, smooth soft texture)"
     }
    ],
    "dormant": false
@@ -9270,6 +9270,16 @@
     "Macy"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "client message 10:49 AM",
+     "office": true,
+     "note": "Client is moving today's walk to tomorrow because of the rain. The sitter had already sent an arrival ETA of 10:59 AM two minutes earlier, so today's visit needs pulling and tomorrow's adding straight away. Client did not say which day tomorrow replaces in their Tuesday/Friday pattern.",
+     "quote": "We’re changing to tomorrow because of rain!"
+    },
     {
      "cat": "schedule",
      "sev": "high",
