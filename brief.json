@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T07:20:06-05:00",
+ "generated": "2026-12-15T08:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3287,6 +3287,16 @@
      "quote": "I would not like you to keep Tommy from walking Archie. Archie and I don’t like change."
     },
     {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Thomas Rakovec visit report, 10:08 AM Dec 14",
+     "office": false,
+     "note": "Archie went #1 a few times but no #2 on the Dec 14 morning walk, and the walk was kept short because the rain was heavy. The structured field reads No #2 today. This is the third no-#2 walk the brief carries for him since Nov 30, alongside Dec 7 which the client put down to the cold. Ray was home and asked that the door not be locked, which matches his standing note.",
+     "quote": "Archie went #1 a few times but didn't #2."
+    },
+    {
      "cat": "home",
      "sev": "low",
      "type": "recent",
@@ -3345,16 +3355,6 @@
      "office": false,
      "note": "Nov 30 morning walk: Archie went #1 several times but did not go #2 at all, even though the sitter stayed out longer to give him the chance. The structured consistency field reads No #2 today. One missed #2, not a pattern on this report alone.",
      "quote": "We had a great walk where he went #1 several times but did NOT #2."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Thomas Rakovec visit report, Nov 30 morning",
-     "office": false,
-     "note": "On the Nov 30 morning visit Ray was home and asked that the door not be locked when leaving. Recorded from one visit's structured field, so treat it as what happened that day rather than a standing rule.",
-     "quote": "Client was home during visit/ Client asked not to lock door"
     }
    ],
    "dormant": false
@@ -8410,6 +8410,16 @@
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 14",
+     "source": "Margaret Bill visit report, 12:37 PM Dec 14",
+     "office": true,
+     "note": "The Dec 14 midday walk again went to the LEFT out of the house. This is the third report since Nov 25 of the route going left, which is the direction the standing warning covers - a neighbour keeps a loose, aggressive Newfoundland that way. The sitter does not mention the warning or any encounter, so it reads as the route being walked without awareness of it. The warning is not reaching the sitters and needs saying to the team directly.",
+     "quote": "We went out the door to the left to the right and then to the left."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
      "date": "Nov 28",
      "source": "Margaret Bill visit report",
      "office": true,
@@ -8500,31 +8510,21 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 11",
-     "source": "Margaret Bill visit report",
+     "date": "Dec 14",
+     "source": "Margaret Bill visit report, 12:37 PM Dec 14",
      "office": false,
-     "note": "Sitter arrived for the Dec 11 late-morning walk expecting to take both dogs out, but only Luc wanted to go; Lola stayed in. Luc walked a different route straight up the street toward 59, moved very quickly on his own, went #1 and #2 with the consistency logged as firm and healthy, and jumped when he saw a squirrel on the way back but settled. Client was home during the visit.",
-     "quote": "I came in expecting to take both Lola and Luc out. However, only Luc wanted to go out"
+     "note": "Both dogs went out together on the Dec 14 walk, which the sitter flags as out of the ordinary. The client got Lola ready while the sitter got Luke. They settled into step with each other and neither minded the rain. One walk, not an established pattern - the Dec 11 report has only Luke wanting to go.",
+     "quote": "For some reason, both dogs wanted to walk today."
     },
     {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 11",
-     "source": "Visit report - Margaret Bill",
+     "date": "Dec 14",
+     "source": "Margaret Bill visit report, 12:37 PM Dec 14",
      "office": false,
-     "note": "Luc jumped when he saw a squirrel on the way back but settled afterwards. Sitter notes he walks very quickly when out with her alone.",
-     "quote": "he saw a squirrel and jumpedo but it was okay"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "On the Dec 11 walk Luc jumped when he saw a squirrel on the way back; sitter reported it was okay. She also noted he walks very quickly when out with her alone. Name is written Luc in the report text and Luke in the report form header - unclear which spelling is correct.",
-     "quote": "On the way back, he saw a squirrel and jumpedo but it was okay."
+     "note": "Lola has a habit of signalling when she wants to turn back, and on Dec 14 she did not do it. The sitter raises it as a change from the usual rather than a concern, and reports Lola went #1 numerous times and #2 with the consistency answered firm and healthy. Nothing in the report suggests she was unwell.",
+     "quote": "Lola usually lets me know when she wants to go back, but she didn't do that today."
     }
    ],
    "dormant": false
