@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:20:05-05:00",
+ "generated": "2026-12-15T07:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2755,6 +2755,16 @@
      "quote": ""
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Kiara Streety visit report for Paulo Garcia, Dec 14 12:46 PM",
+     "office": false,
+     "note": "How the Dec 14 visit was run with the two dogs: Milo was walked first, then put back in his crate while Archer was leashed for his own walk. Archer met the sitter at the door and Milo was let out while treats were given and leashes sorted. One sitter's approach on one visit rather than a stated house rule. Rainy day - she wiped both dogs' paws coming back in to keep the floors clean.",
+     "quote": ""
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -5501,6 +5511,26 @@
     },
     {
      "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Shannon Anderson visit report for Christine Jenison, Dec 14 12:25 PM",
+     "office": true,
+     "note": "On the Dec 14 midday visit Shannon reported a door not fully closed as she was shutting the garage before going inside. The message does not say which door or whether she closed it; the report's own security question says she entered through the garage and the garage door was fully closed before leaving. Worth confirming with her.",
+     "quote": "As I was closing the garage before entering the home, I noticed the door was not closed all the way."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Shannon Anderson visit report for Christine Jenison, Dec 14 12:25 PM",
+     "office": false,
+     "note": "Both dogs refused to go outside in the rain on the Dec 14 midday visit. The sitter tried three separate times across the visit and both walked away from the door each time, so they stayed inside. Reported as weather-related, not a change in either dog.",
+     "quote": "I did try on 3 different occasions during the visit to get them outside and all 3 times they refused."
+    },
+    {
+     "cat": "home",
      "sev": "low",
      "type": "recent",
      "date": "Dec 14",
@@ -5508,26 +5538,6 @@
      "office": false,
      "note": "Rain all day today. Shannon asked the client at 6:48 AM whether a towel is available to dry Frank and Weezie off after the walk, or whether they should air dry. The client had not answered as of this run, so it is not known whether a towel is kept out for this.",
      "quote": "is there a towel to fry Frank and Weezie off with or would you like me to just let them air dry?"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Elizabeth Cuffari visit report",
-     "office": false,
-     "note": "Frank's #2 on the Dec 10 afternoon visit was logged on the form as a little loose but not concerning. Louise went #1 only. Worth a second look if it repeats.",
-     "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Elizabeth Cuffari afternoon visit report",
-     "office": false,
-     "note": "Frank's stool on the afternoon visit was recorded as \"a little loose but not concerning\". Louise went number one only.",
-     "quote": ""
     }
    ],
    "dormant": false
