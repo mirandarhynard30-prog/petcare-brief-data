@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:20:05-05:00",
+ "generated": "2026-12-15T05:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1574,6 +1574,16 @@
      "quote": "Hey, I'm sorry, i forgot i have a doctors appointment tomorrow at the same time as the walk."
     },
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 14",
+     "source": "Client private message, Dec 14 11:26 PM",
+     "office": true,
+     "note": "Follow-up to her 9:19 PM message about the doctor's appointment clashing with the walk: at 11:26 PM she proposes a replacement time of 2. She writes only the figure 2 and does not say AM or PM, though a later walk than a midday one implies 2:00 PM. Nothing has gone back to her through this mailbox, so the new time is proposed, not agreed.",
+     "quote": "Would 2 be alright?"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
@@ -1672,16 +1682,6 @@
      "office": false,
      "note": "Client wants an ETA message when the sitter is on the way.",
      "quote": "Send ETA when headed over"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 26",
-     "source": "Access Instructions updated by Tiarra Roberts",
-     "office": false,
-     "note": "The parking rule was moved out of Important Notes into Access Instructions and put in capitals, so it now reads as the emphasised access rule: park in the driveway turn-around and do not block the garage.",
-     "quote": "PARK IN DRIVEWAY TURN-AROUND. DO NOT BLOCK GARAGE"
     }
    ],
    "dormant": false
@@ -2253,26 +2253,6 @@
      "office": false,
      "note": "Client messaged at 11:43 AM that there are contractors at the house today and it is chaotic. He says Ripley is in the front bedroom just past the kitchen, and that he will be back about 2. Note that the brief already carries an Oct 20 standing rule and a Nov 30 report about Ripley coming at the door.",
      "quote": "chaos w contractors at my house…Ripley is in front bedroom just past kitchen.ill be back about 2"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Client private message, 2:08 PM",
-     "office": true,
-     "note": "Client asks by private message at 2:08 PM to drop the Saturday visits and do them on Friday instead. He does not give calendar dates, so which Saturday and Friday he means is not stated in the message - read alongside his Nov 18 request to move the Nov 26 and Nov 27 visits onto Saturday Nov 28, which this appears to amend. UNANSWERED as of 3:10 PM.",
-     "quote": "Can we stop Saturday and do on Friday instead?"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Client private message, 2:33 PM",
-     "office": true,
-     "note": "Follow-up private message 25 minutes after the first: the client clarifies he wants the same set of multiple visits he had booked for Saturday to run on Friday instead. He still names no dates and no times. Needs an answer from the office before the week's schedule is built.",
-     "quote": "Multiple visits on Friday like we had scheduled for Saturday"
     },
     {
      "cat": "behavior",
@@ -3449,26 +3429,6 @@
     {
      "cat": "home",
      "sev": "medium",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Julie Smith visit report, 11:52 AM",
-     "office": true,
-     "note": "Julie could not find anywhere to put the waste bag - she checked the garage and the patio and found no garbage can - so she left the bag on the porch and photographed it. Sitters need to be told where waste goes at this house.",
-     "quote": "could not find the place to throw away the poop bag. So I left it on the porch."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Julie Smith visit report, 11:52 AM",
-     "office": false,
-     "note": "Julie reports Muffy pulls with excitement but that the harness stops her choking herself, and that she pulled less by the end of the walk after working on heel with treats. This disagrees with the Nov 13 report, which said Muffy walked better without the harness; the two reports are from different sitters and neither states which arrangement is the current one.",
-     "quote": "the harness definitely makes a difference so she’s not choking herself"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
      "type": "standing",
      "date": "Nov 23",
      "source": "Client private message",
@@ -4638,6 +4598,16 @@
      "office": false,
      "note": "New feeding instructions added to the Pet Care Note: each dog gets 1/2 cup of kibble at both the AM and PM visit. If they have not eaten the AM food, top it rather than fully replacing it - the note says cheese or other meat is fine and that they are particular eaters. Food bowls are in the pantry near the food and treats; the water bowl and feeding spot are on the floor near the kitchen entryway.",
      "quote": "Each dog gets 1/2 cup of kibble both AM and PM"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Client private message, Dec 15 1:18 AM",
+     "office": true,
+     "note": "Replying to a message from the office, Karen asks for the visit to be closer to 5:30-6:00 but says any time that is convenient is fine. She does not say AM or PM, and she does not say which date this time applies to - it arrives alongside her unresolved request to move her booking from Tue/Wed to Thu/Fri, so the office should confirm both the day and the time.",
+     "quote": "If it is possible to have a visit closer to 5:30-6:00 that would be great, but whatever is convenient will be fine!"
     },
     {
      "cat": "home",
@@ -6769,16 +6739,6 @@
      "quote": "It was very loose/ diarrhea but pet seems fine otherwise"
     },
     {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Julie Smith visit report",
-     "office": false,
-     "note": "Julie reported Boo's first #2 was solid and the next few were loose; one stuck to her fur and Julie cleaned her up. The report's consistency field for the same visit says firm and healthy, so the two parts of the report disagree - treat the written note as the detail.",
-     "quote": "Her first #2 was solid, but the next few were a bit runny."
-    },
-    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -7171,16 +7131,6 @@
      "office": true,
      "note": "Conditional feeding and supplement protocol sitting in Company Notes that the brief was not carrying at all. ONLY IF DIRECTED: feed 1 full Ollie package of wet food from the fridge, half a dropper of Vitamin E oil, Pawfy and Ollie probiotic, mixed well with the red spatula, and feed 1 can of Fancy Feast wet food. The note does not say who gives the direction or on what visits, so a sitter has no way to know when it applies - the office should settle that. Do not do any of it unless told to.",
      "quote": "ONLY IF DIRECTED: Feed 1 full Ollie package wet food, from fridge"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Karen Grosser message, 6:12 PM",
-     "office": true,
-     "note": "Karen was called into work for tomorrow, Tuesday Nov 24, and is asking whether anyone is available. She says she is working 3-8 and that she scheduled a time herself, which she thinks was 5-8; she adds that coming earlier is fine and that she understands if nobody can make it. The window is her own uncertain recollection - she wrote 'I think' - so confirm it against the schedule rather than relying on the 5-8.",
-     "quote": "I was called into work tomorrow and if anyone is available, I scheduled a time."
     },
     {
      "cat": "behavior",
@@ -7588,16 +7538,6 @@
      "quote": "they hadn't eaten all the dry food from the last feeding"
     },
     {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "Margaret noted Abby is eating less than Phil but is still eating, and left photos of the food and amounts eaten. Worth watching Abby's intake on following visits. Her name is spelled both Abby and Abbey in the same report.",
-     "quote": "Obviously Abby is not eating as much as Phil, but she is eating."
-    },
-    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -7803,26 +7743,6 @@
      "office": false,
      "note": "Client answered the sitter's food-shortage message: they are driving back from vacation and will be home this evening after 8pm, and will buy more fresh food and broth themselves. This resolves the food shortage and means somebody will be home at the house tonight.",
      "quote": "I'll be home this evening some time after 8pm and will pick up some more food."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Julie Smith visit report, Nov 23 afternoon",
-     "office": true,
-     "note": "Bean could not be found on the Nov 23 afternoon visit. Julie checked his usual spot behind the couch, looked under the bed and went through the rest of the house without spotting him. The owners are away on vacation.",
-     "quote": "I looked all around the house but couldn’t spot him."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Shannon Anderson evening visit report",
-     "office": false,
-     "note": "Bean WAS found on the Nov 23 evening visit - the sitter reports finding him in his corner behind the couch. This resolves the Nov 23 afternoon report in which Bean could not be found.",
-     "quote": "I did find Bean in his corner behind the couch."
     },
     {
      "cat": "health",
@@ -8174,16 +8094,6 @@
      "office": true,
      "note": "Client's reply on Nov 23: the spray can be stopped, and the ear care continues as ongoing/routine. She does not name which spray or give a date, so the Pet Care Note needs checking against this.",
      "quote": "You can end the spray. The ears are ongoing/routine. Thanks"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Kristin Aldridge visit report, 6:00pm",
-     "office": true,
-     "note": "Kristin checked Sassie's meds at the evening visit. The spray label read 7-10 days from November 7, and the ear drops carried no discontinue date. End date for the ear drops is unclear from the labels.",
-     "quote": "I checked her meds and the spray said 7-10 days from November 7th, but the ear drops didn't have a discontinue date."
     },
     {
      "cat": "health",
@@ -8807,26 +8717,6 @@
     "Harper"
    ],
    "items": [
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Client private message, 11:35 AM",
-     "office": true,
-     "note": "Client replied that she can have something ready to be picked up this afternoon or tomorrow morning, and noted there is a cut-off later in the evening. Needs the office to arrange the pickup; the message itself does not say what the item is.",
-     "quote": "I could have it ready to be picked up this afternoon or tomorrow morning"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 23",
-     "source": "Client private message",
-     "office": true,
-     "note": "OFFICE: the client offered a pickup window on Nov 23 - that afternoon or the following morning - and said the place locks after 10 PM. The email does not say what the item is, so somebody has to check the conversation in Time To Pet. Both windows she offered have now passed with no reply visible in the mail.",
-     "quote": "I could have it ready to be picked up this afternoon or tomorrow morning! It does lock after 10 PM"
-    },
     {
      "cat": "behavior",
      "sev": "low",
