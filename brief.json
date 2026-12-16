@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:20:05-05:00",
+ "generated": "2026-12-15T21:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -11,6 +11,16 @@
     "Little Mr Sir"
    ],
    "items": [
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 15",
+     "source": "Shannon Anderson visit report, Dec 15 evening",
+     "office": false,
+     "note": "Livvie anticipates her medication and hides to avoid it. Shannon reports that saying Livvie's name is enough to set this off, because the cat associates it with being medicated - so expect to have to find her before meds can be given. The brief already carries Livvie's medicine and liquid gabapentin from Dec 6.",
+     "quote": "Livvie tried to hide after I said \"Hi Livvie Bell\". She knows that's when I have to give her meds."
+    },
     {
      "cat": "schedule",
      "sev": "high",
@@ -120,16 +130,6 @@
      "office": false,
      "note": "Livvie took her medicine and liquid gabapentin at the AM visit without trouble. Both the gabapentin and the opened wet food can were put back in the fridge.",
      "quote": "I got her medicine and gabapentin liquid ready, immediately. She took it, easily, she's a good girl."
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Client message",
-     "office": false,
-     "note": "Client is home tomorrow morning, so the bedroom door may be left open when the sitter leaves tonight, and the maintenance sign may come down.",
-     "quote": "you may open my bedroom door since I will be home in the morning"
     }
    ],
    "dormant": false
@@ -1091,6 +1091,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 15",
+     "source": "Tiarra Roberts visit report, Dec 15 evening",
+     "office": true,
+     "note": "Georgie was given treats and ice cubes again on the Dec 15 evening visit, after the sitter helped Mary Ann with his eyedrops and medicine. This is at least the fifth time the brief has recorded ice cubes since the no-ice-cubes point from his dental work was flagged - Dec 8, Dec 10, Dec 13, Dec 14 and now Dec 15. Telling sitters once in the brief has not changed the behaviour, so this needs a direct word from the office. His stool was reported firm and healthy.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 14",
      "source": "Tiarra Roberts visit report, Dec 14 evening visit",
      "office": true,
@@ -1196,16 +1206,6 @@
      "office": false,
      "note": "At the Dec 10 evening visit the sitter helped Mary Ann give Georgie his eyedrops and medicine, and the report's medication field is marked Yes. Mary Ann was home and took part. The email names no medication and no dose. Same pattern as the Dec 6, Dec 7 and Dec 8 evening visits.",
      "quote": "I helped Mary Ann with his eyedrops and medicine"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 8",
-     "source": "Tiarra Roberts visit report",
-     "office": false,
-     "note": "On the Dec 8 evening visit the sitter helped Mary Ann give Georgie his eyedrops and medicine, then gave treats and ice cubes after. The report's medication checkbox was marked yes. The client was home and took part, and the mail does not say whether this happens at every evening visit.",
-     "quote": "I helped Mary Ann with Georgie's eyedrops and medicine"
     }
    ],
    "dormant": false
