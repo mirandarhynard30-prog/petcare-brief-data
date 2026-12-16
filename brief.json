@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T05:20:06-05:00",
+ "generated": "2026-12-16T08:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2775,6 +2775,16 @@
      "quote": ""
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Harvett Ellington visit report, Dec 15 midday visit",
+     "office": false,
+     "note": "Milo went #1 but no #2 again on the Dec 15 midday walk, while Archer went both #1 and #2 with the consistency recorded as firm and healthy. This continues the run of no-#2 days for Milo that the brief has been tracking. On this report Milo's '#2?' question was left unanswered and only the consistency field carries the answer, so the structured data understates it.",
+     "quote": "No #2 today"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -2825,6 +2835,16 @@
      "quote": "Please don’t throw the dog poop bags in the kitchen trash can."
     },
     {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Harvett Ellington visit report, Dec 15 midday visit",
+     "office": false,
+     "note": "Housekeeping done on the Dec 15 midday visit: trash taken out, bowls cleaned and fresh water put down. No supplies were reported low and there were no accidents.",
+     "quote": ""
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -2843,16 +2863,6 @@
      "office": false,
      "note": "Milo skipped #2 on the midday visit because he was focused on the squirrels; both dogs went #1 and Archer's #2 was normal.",
      "quote": "Milo didn't go number two because he wanted to chase the squirrels."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Kiara Streety visit report",
-     "office": false,
-     "note": "Both water bowls were empty on arrival for the Dec 9 visit and the sitter refilled them during playtime.",
-     "quote": "I refilled both water bowls there was no water in them"
     }
    ],
    "dormant": false
@@ -2997,6 +3007,16 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 15",
+     "source": "Client message, Dec 15 12:47 PM",
+     "office": false,
+     "note": "The client settles how snow is handled: she expects Holly to walk in her yellow rain slicker rather than the walk being cut short. This fits the Dec 14 note that the slicker is Holly's wet-and-cold gear, and means the walk should be attempted in snow with the slicker on. In the same message she says Dan was on his way and that she was at the dentist.",
+     "quote": "It is snowing but I think Holly will walk in her yellow rain slicker."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -3035,16 +3055,6 @@
      "office": true,
      "note": "Lynne wrote at 12:46 PM that it was pouring, that Holly would not walk in it, and that the visit needs cancelling if the rain does not stop. Dan's midday visit had already happened by then (report sent 11:58 AM), so which visit she meant is not stated in the email - most likely a later or next visit. Office should confirm nothing was left on the schedule that she expected to be cancelled.",
      "quote": "It is pouring here. She won’t walk in this. We need to cancel if it doesn’t stop"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 13",
-     "source": "Client message via Time To Pet, Dec 13",
-     "office": true,
-     "note": "Lynne asks for help putting Holly's flea prevention on, saying a sitter did it well last time, and says Holly is scared of the smell. No date given for when it needs doing, so the office should confirm who does it and when.",
-     "quote": "I need help getting the flea prevention on Holly. You did it so well last time."
     }
    ],
    "dormant": false
@@ -8036,6 +8046,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Chrissy George visit report, Dec 15 morning visit",
+     "office": true,
+     "note": "NEW SYMPTOM. Chrissy George's written report for the Dec 15 morning visit says Sassie has a cough at the moment. Nothing in the structured fields covers it, and the report gives no duration, no severity and no other symptoms, so how long it has been going on is not known from this email. Everything else that visit was normal - #1 and #2 with firm and healthy consistency, water refreshed, ear drops given. Worth asking the client whether she is aware of it and whether a vet has seen her.",
+     "quote": "Sassie has a cough going on right now."
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -8520,11 +8540,11 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 14",
-     "source": "Margaret Bill visit report, 12:37 PM Dec 14",
-     "office": false,
-     "note": "Both dogs went out together on the Dec 14 walk, which the sitter flags as out of the ordinary. The client got Lola ready while the sitter got Luke. They settled into step with each other and neither minded the rain. One walk, not an established pattern - the Dec 11 report has only Luke wanting to go.",
-     "quote": "For some reason, both dogs wanted to walk today."
+     "date": "Dec 15",
+     "source": "Chrissy George visit report, Dec 15 late-morning walk",
+     "office": true,
+     "note": "Both dogs went out together again on the Dec 15 walk - the second day running, after the Dec 14 report flagged walking them together as out of the ordinary. The sitter took Luke and Lola round the block once, brought Lola back to the house, then walked Luke round the block a second time on his own. Worth settling with the client whether walking both at once is now what she wants. Note one inconsistency in the report: the opening line names the dogs waiting at the gate as Luke and Lily, while the rest of the write-up and both structured sections name Luke and Lola.",
+     "quote": ""
     },
     {
      "cat": "behavior",
@@ -8533,8 +8553,8 @@
      "date": "Dec 14",
      "source": "Margaret Bill visit report, 12:37 PM Dec 14",
      "office": false,
-     "note": "Lola has a habit of signalling when she wants to turn back, and on Dec 14 she did not do it. The sitter raises it as a change from the usual rather than a concern, and reports Lola went #1 numerous times and #2 with the consistency answered firm and healthy. Nothing in the report suggests she was unwell.",
-     "quote": "Lola usually lets me know when she wants to go back, but she didn't do that today."
+     "note": "Both dogs went out together on the Dec 14 walk, which the sitter flags as out of the ordinary. The client got Lola ready while the sitter got Luke. They settled into step with each other and neither minded the rain. One walk, not an established pattern - the Dec 11 report has only Luke wanting to go.",
+     "quote": "For some reason, both dogs wanted to walk today."
     }
    ],
    "dormant": false
