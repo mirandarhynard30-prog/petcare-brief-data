@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:20:07-05:00",
+ "generated": "2026-12-16T16:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7691,6 +7691,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 16",
+     "source": "Tracy Martin (client message)",
+     "office": true,
+     "note": "Client wrote at 3:28 PM that she likely will not book any visits until the week of Jan 4 - kids off school and vacation time, so the family is covering the puppy for the next couple of weeks. Standing visits through the holidays need pulling.",
+     "quote": "I likely will not be scheduling any pet visits until the week of January 4."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 3",
      "source": "Tracy Martin private message",
      "office": true,
@@ -7796,16 +7806,6 @@
      "office": false,
      "note": "Treat note from the Dec 15 visit only: Brutus took the bacon-strip style treats but turned down the peanut butter cookie ones. One observation, not established as a standing preference.",
      "quote": "he liked the bacon strip looking ones but not the peanut butter cookies ones"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Visit report from Robin Lewis",
-     "office": false,
-     "note": "Brutus's stool was logged as a little loose but not concerning on the Dec 10 morning visit. He was otherwise active and ate and drank normally.",
-     "quote": ""
     }
    ],
    "dormant": false
