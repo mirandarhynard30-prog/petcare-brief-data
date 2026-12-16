@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T21:20:09-05:00",
+ "generated": "2026-12-15T22:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -20,6 +20,16 @@
      "office": false,
      "note": "Livvie anticipates her medication and hides to avoid it. Shannon reports that saying Livvie's name is enough to set this off, because the cat associates it with being medicated - so expect to have to find her before meds can be given. The brief already carries Livvie's medicine and liquid gabapentin from Dec 6.",
      "quote": "Livvie tried to hide after I said \"Hi Livvie Bell\". She knows that's when I have to give her meds."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Shannon Anderson visit report 8:55 PM",
+     "office": false,
+     "note": "Dec 15 evening visit, with Grace Keeler taking the lead and Shannon supervising: Caleb was trying to be a bully again, then came out from under the table and sniffed Grace while she prepared dinner. Second visit in a row where he starts hostile and settles once the sitter is busy with food. Shannon's report, not Grace's.",
+     "quote": "He did come out from under the table and sniff Grace while she prepared dinner."
     },
     {
      "cat": "schedule",
@@ -120,16 +130,6 @@
      "office": false,
      "note": "Livvie was given her medicine plus liquid gabapentin at the Dec 6 morning visit; the gabapentin and the opened wet food can are kept in the fridge, and the wet food is mixed with hot water. Report describes only this visit, so treat the routine as unconfirmed for other days.",
      "quote": "I got her medicine 💊 and gabapentin liquid ready, immediately."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Tiarra Roberts AM visit report",
-     "office": false,
-     "note": "Livvie took her medicine and liquid gabapentin at the AM visit without trouble. Both the gabapentin and the opened wet food can were put back in the fridge.",
-     "quote": "I got her medicine and gabapentin liquid ready, immediately. She took it, easily, she's a good girl."
     }
    ],
    "dormant": false
@@ -9620,6 +9620,16 @@
      "office": true,
      "note": "Client replied at 1:41 PM to confirm that the time offered for tomorrow's visit (Wed Dec 16) works for her. The notification does not quote the time itself, so confirm which time is actually on the schedule before relying on this.",
      "quote": "Thank you, Miranda. The time tomorrow is perfect."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Client private message 9:27 PM",
+     "office": true,
+     "note": "Client wrote again at 9:27 PM, after her 1:41 PM confirmation, to say she wants the service on WEDNESDAYS ONLY and had asked for the Thursday appointment to be cancelled. She also says she tried to send a private message earlier and is not sure it went through because she could not find a send button, so she may believe the office has not seen this. The Thursday visit still needs pulling and a reply confirming Wednesdays only.",
+     "quote": "I wanted to use the service on Wednesdays only and I asked you to cancel the Thursday appointment."
     },
     {
      "cat": "behavior",
