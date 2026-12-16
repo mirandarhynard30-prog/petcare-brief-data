@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T08:20:06-05:00",
+ "generated": "2026-12-16T09:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3017,6 +3017,26 @@
      "quote": "It is snowing but I think Holly will walk in her yellow rain slicker."
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Dan Dantimo visit report, Dec 15 early-afternoon walk",
+     "office": false,
+     "note": "On the Dec 15 early-afternoon walk Dan Dantimo found Holly with food scraps on the ground outside and took them off her before she swallowed any. One observation from one walk, not a standing rule, but worth watching on the route.",
+     "quote": "I caught her with some food scraps which I quickly took away before she ate any"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Dan Dantimo visit report, Dec 15 early-afternoon walk",
+     "office": false,
+     "note": "Holly's #2 on the Dec 15 early-afternoon walk is logged as a little loose but not concerning. The sitter adds in his write-up that he never noticed her going #1; the report form for this visit only asked about #2, so there is no structured answer either way.",
+     "quote": "She did go number two but I never noticed her going number one"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -3035,26 +3055,6 @@
      "office": false,
      "note": "Holly would not stay out in the rain on the Dec 14 late-morning visit. She turned for home after a house or two, then sat down in the back yard, and did not go potty at all during the visit. Rain was forecast all day, so the next visit may find the same. The report logs no accidents in the home.",
      "quote": "She did not go potty."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 14",
-     "source": "Client private message, Dec 14 3:45 PM",
-     "office": false,
-     "note": "Holly now has a yellow rain slicker for wet and cold days. The client says Holly dislikes the hood, so the client removes it; the slicker fastens with Velcro under the belly and around the neck. A yellow towel is left on the clothes tree for wiping her down afterwards.",
-     "quote": "She doesn't like the hood so I will take it off. It fastens with Velcro under the belly and around the neck."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Client message, Dec 14 12:46 PM",
-     "office": true,
-     "note": "Lynne wrote at 12:46 PM that it was pouring, that Holly would not walk in it, and that the visit needs cancelling if the rain does not stop. Dan's midday visit had already happened by then (report sent 11:58 AM), so which visit she meant is not stated in the email - most likely a later or next visit. Office should confirm nothing was left on the schedule that she expected to be cancelled.",
-     "quote": "It is pouring here. She won’t walk in this. We need to cancel if it doesn’t stop"
     }
    ],
    "dormant": false
@@ -3267,6 +3267,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Thomas Rakovec visit report, Dec 15 morning walk",
+     "office": true,
+     "note": "Archie's left leg was limping slightly on the Dec 15 morning walk. Thomas Rakovec kept the walk slow because of it, and says he told Ray about the leg before leaving. Nothing else is recorded: the report's structured fields say nothing about the limp, and the email does not say how long it has been going on, which leg problems he has had before, or whether a vet is involved. Ray Koesel is on today's schedule, so watch the leg and keep the pace down until the office has asked the client about it.",
+     "quote": "Arch's left leg was limping a little so we took it real slow"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -3320,6 +3330,26 @@
      "cat": "health",
      "sev": "low",
      "type": "recent",
+     "date": "Dec 15",
+     "source": "Thomas Rakovec visit report, Dec 15 morning walk",
+     "office": false,
+     "note": "Archie went both #1 and #2 on the Dec 15 morning walk and the consistency field reads firm and healthy. That follows the Dec 14 walk, where he went #1 but no #2.",
+     "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Thomas Rakovec visit report, Dec 15 morning walk",
+     "office": false,
+     "note": "Ray was home for the Dec 15 morning walk, so the sitter did not go in to check the house, and the report records that the client asked for the door not to be locked. Same as Dec 1, 3, 9 and 10.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
      "date": "Dec 14",
      "source": "Thomas Rakovec visit report, 10:08 AM Dec 14",
      "office": false,
@@ -3355,36 +3385,6 @@
      "office": false,
      "note": "Archie went #1 but no #2 on the Dec 7 morning walk. The client put it down to the cold.",
      "quote": "Arch went #1 but didn't go #2 mostly cause the weather Ray says"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Sitter visit report (Thomas Rakovec), Dec 3",
-     "office": false,
-     "note": "Dec 3 report: Ray was home and had Archie ready to go at the door; the report records that the client asked for the door not to be locked.",
-     "quote": "Ray had a rambunctious Archie ready to go and away we went."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 1",
-     "source": "Thomas Rakovec post-visit report, Dec 1 morning",
-     "office": false,
-     "note": "On the Dec 1 morning visit the client was home and asked that the door not be locked, so the sitter did not go in to check the home. Tied to the client being there that day; not recorded as a standing rule.",
-     "quote": "Client was home during visit/ Client asked not to lock door"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Thomas Rakovec visit report, Nov 30 morning",
-     "office": false,
-     "note": "Nov 30 morning walk: Archie went #1 several times but did not go #2 at all, even though the sitter stayed out longer to give him the chance. The structured consistency field reads No #2 today. One missed #2, not a pattern on this report alone.",
-     "quote": "We had a great walk where he went #1 several times but did NOT #2."
     }
    ],
    "dormant": false
