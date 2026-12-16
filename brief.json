@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:20:06-05:00",
+ "generated": "2026-12-16T05:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -30,6 +30,16 @@
      "office": false,
      "note": "Dec 15 evening visit, with Grace Keeler taking the lead and Shannon supervising: Caleb was trying to be a bully again, then came out from under the table and sniffed Grace while she prepared dinner. Second visit in a row where he starts hostile and settles once the sitter is busy with food. Shannon's report, not Grace's.",
      "quote": "He did come out from under the table and sniff Grace while she prepared dinner."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 15",
+     "source": "Kelly Huntington message, Dec 15 9:10 PM",
+     "office": true,
+     "note": "Conflicts with the standing rule in this brief that the bedroom stays shut. Kelly calls the bedroom Livvie's safe space and says Livvie gave Shannon and Tiarra the stink eye every night she was away that it was not opened. She is describing it, not issuing an instruction, so the office needs to confirm whether the door is now to be opened on every visit and get it into the Pet Care Note. Until then the standing shut-door rule stands.",
+     "quote": "Thats her safe space! She gave Shannon and Tiarra the stink eye every night when I was gone for not opening it"
     },
     {
      "cat": "schedule",
@@ -120,16 +130,6 @@
      "office": true,
      "note": "Kelly is back home as of about 10:15am Mon Dec 7 - her train was stuck near Buffalo for over four hours, so she arrived later than planned. Her sit is over; office should check that no further visits remain on the schedule for her.",
      "quote": "Im home! Had a rough night."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Tiarra Roberts AM visit report",
-     "office": false,
-     "note": "Livvie was given her medicine plus liquid gabapentin at the Dec 6 morning visit; the gabapentin and the opened wet food can are kept in the fridge, and the wet food is mixed with hot water. Report describes only this visit, so treat the routine as unconfirmed for other days.",
-     "quote": "I got her medicine 💊 and gabapentin liquid ready, immediately."
     }
    ],
    "dormant": false
@@ -273,16 +273,6 @@
      "office": true,
      "note": "Follow-up to the Dec 7 access failure. The client said she would have a replacement set cut that evening, and in a later message confirmed a new set is in place and that the office is free to change where they are kept. Confirm access is sorted before anyone is sent back.",
      "quote": "Feel free to move it!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Margaret Bill visit report, Nov 24 midday",
-     "office": true,
-     "note": "Possible conflict with the Nov 21 cancellation. The Nov 24 sitter signed off to the client saying she would see her tomorrow, which is Wed Nov 25, but on Nov 21 the client said she had cancelled the Wednesday, Thursday and Friday visits and only needed Monday, Tuesday and Saturday. Nothing in the mail resolves which is right - the office should confirm whether a Nov 25 visit is on.",
-     "quote": "Have a nice day, Mary and I'll see you tomorrow!"
     },
     {
      "cat": "behavior",
@@ -498,16 +488,6 @@
      "office": false,
      "note": "Gordy's #2 on this morning's walk was logged as loose, with the sitter noting it was not concerning. He went #1 a lot and #2 twice and was otherwise happy on the usual route. One observation only - worth watching on the next visit rather than acting on.",
      "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Kathy Pastor visit report, Nov 24",
-     "office": false,
-     "note": "On the Nov 24 afternoon walk (temps in the 40s, cool wind) Gordy wore his winter jacket; the sitter wiped his paws and took the jacket off afterward.",
-     "quote": "Gordy had on his winter jacket and seemed happy as can be"
     }
    ],
    "dormant": false
@@ -2845,16 +2825,6 @@
      "quote": "Please don’t throw the dog poop bags in the kitchen trash can."
     },
     {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Kiara Streety visit report, Nov 24",
-     "office": false,
-     "note": "Nov 24 sitter walked the two dogs one at a time, crating Milo while she leashed Archer and again before leaving.",
-     "quote": "Came back in and put him in the crate while I leashed Archer up"
-    },
-    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -3600,16 +3570,6 @@
     {
      "cat": "schedule",
      "sev": "high",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Client private message, 3:41 PM",
-     "office": true,
-     "note": "Client no longer needs the one-time extra visit for Aayla - she found someone else to let her out. She had messaged at 2:40 PM that she could not get home, and a service order request was placed at 2:31 PM; that request is most likely still sitting unapproved and should be declined so nobody is dispatched or billed. She did not say which date or time slot the request covered.",
-     "quote": "I found someone to come let her out this one time so I will not need anyone now"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
      "type": "standing",
      "date": "Nov 20",
      "source": "Megan Nickoli private message",
@@ -4062,16 +4022,6 @@
      "office": true,
      "note": "The 11:00-11:02 AM rewrite of the Important and Company Notes dropped the previous instruction covering a CLOSED patio sliding door ('if closed, keep closed'); only the open-door case survives, so a sitter arriving to a closed door now has no instruction. Worth confirming with the client which it should be, and restoring the line in Time To Pet.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Noella Assi visit report, Tue midday",
-     "office": false,
-     "note": "Blackie was asleep in the bedroom on arrival and had to be called; he was ready to go once outside. The sitter carried treats on the walk and noted he loves them.",
-     "quote": "Blackie was fast asleep in the bedroom today. I called out for him as I looked for his leashes"
     }
    ],
    "dormant": false
@@ -4165,26 +4115,6 @@
      "office": false,
      "note": "The sitter had to watch Jaxson on the Dec 9 walk so he would not pick anything up to eat, though he was more interested in sniffing than scavenging.",
      "quote": "Still had to be a little cautious that he wouldn't eat anything"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "Jaxson tried to pick up trash the collection crew had dropped in the neighborhood; sitter kept a close eye on him and discouraged it, and he settled later in the walk. Worth watching on trash-collection days.",
-     "quote": "he was a devil today trying to pick up any trash the trash guys left on the ground"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Visit report from Dan Dantimo",
-     "office": false,
-     "note": "On the Nov 24 walk Jaxson repeatedly went for trash left on the ground after trash collection; the sitter had to watch him closely and discourage him the whole way around the block.",
-     "quote": "trying to pick up any trash the trash guys left on the ground"
     },
     {
      "cat": "behavior",
@@ -7073,16 +7003,6 @@
     {
      "cat": "health",
      "sev": "high",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Client message from Jennifer Wagar",
-     "office": true,
-     "note": "Client was running low on Suka's gabapentin and had been giving only a nighttime dose. She has ordered more and says she will also give a morning dose once the new prescription arrives, so the dosing schedule is due to change.",
-     "quote": "I ordered more gabapentin."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
      "type": "standing",
      "date": "Nov 24",
      "source": "Client message via Time To Pet",
@@ -8188,16 +8108,6 @@
     {
      "cat": "health",
      "sev": "high",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Kristin Aldridge evening visit report, 6:16 PM",
-     "office": false,
-     "note": "On the Nov 24 evening walk Sassie went #1 and #2 and it looked normal, but she strained a bit and it took longer than usual. The sitter said she would see how Sassie does on the morning visit, so the Nov 25 AM sitter should check and report whether straining happens again.",
-     "quote": "she did strain a bit and it took a bit longer than normal"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
      "type": "standing",
      "date": "Nov 23",
      "source": "Client private message, Nov 23 2:08pm",
@@ -8482,16 +8392,6 @@
      "office": false,
      "note": "New standing rule added to Important Notes: do not pet or excite the dogs on entry, or they will not hold their bladder. The rest of the note is unchanged.",
      "quote": "Do not pet or excite dogs when you enter, they will not hold their bladder"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 24",
-     "source": "Noella Assi visit report",
-     "office": false,
-     "note": "Ruri pulls on leash. On this visit Monica suggested walking to a nearby park with a gate in the fence so Ruri can run freely; Merlin and Suzaiko walked politely. Sitter was shadowing Monica, so this is one visit's suggestion rather than a confirmed standing rule.",
-     "quote": "Baby Ruri does pull on her walk"
     },
     {
      "cat": "behavior",
@@ -8878,7 +8778,7 @@
      "quote": ""
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Dawn Burke",
