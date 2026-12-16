@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:20:06-05:00",
+ "generated": "2026-12-16T18:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -558,7 +558,8 @@
    "url": "https://www.timetopet.com/dashboard/client/t61d7v5gMU27",
    "pets": [
     "Rex",
-    "CJ"
+    "CJ",
+    "Wendy"
    ],
    "items": [
     {
@@ -3177,6 +3178,16 @@
      "quote": "Just wanted to let you know we will not need anybody for Oakley on Dec 29th or 30th!"
     },
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Client private message",
+     "office": true,
+     "note": "Client says no sitter is needed for Oakley on Dec 29 or Dec 30.",
+     "quote": "we will not need anybody for Oakley on Dec 29th or 30th!"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -3250,41 +3261,31 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 16",
+     "source": "Visit report, Monica Hopewell",
+     "office": true,
+     "note": "Garage door would not lift on arrival, so the sitter used the other entry. On the way out it closed but would not reopen initially; it worked normally when she returned to the house. Sitter was unsure whether it was a one-time malfunction - worth checking with the client.",
+     "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 16",
+     "source": "Visit report, Monica Hopewell",
+     "office": false,
+     "note": "Monica's method for getting Oakley's harness on: hold a treat through the opening and slip the harness over his head while he eats it.",
+     "quote": "the trick to getting Oakley's harness on is holding a treat through the whole"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 15",
      "source": "Tiarra Roberts visit report, 11:32 AM",
      "office": true,
      "note": "Sitter thinks the garage door opener batteries may be going - she had to press the buttons quite hard to get the door open. Garage is the normal way in at this home, so this is worth raising with the client before it stops working.",
      "quote": "I think the garage door opener batteries may be dying?"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 1",
-     "source": "Ashley Corall visit report, 12:18 PM",
-     "office": false,
-     "note": "Oakley started eating grass as soon as he got outside and stopped once out of the cul-de-sac. He then pushed to go home, so Ashley headed back early in case he was not feeling well. She checked the basement and found nothing, and he ate and drank once inside. She flagged the grass eating to the client in case it repeats.",
-     "quote": "Once we got outside he immediately started to eat grass"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 12",
-     "source": "Tiarra Roberts updated Important Notes",
-     "office": false,
-     "note": "Paw wash in the laundry room after coming back inside; the towel for paws hangs on the back of the laundry room door. Orange leash and harness are in the laundry room.",
-     "quote": "Use paw wash in laundry room"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 13",
-     "source": "Important Notes edit by Tiarra Roberts 10:03am",
-     "office": false,
-     "note": "Important Notes gained a new opening clause at 10:03am: the mailbox is on the street. The rest of the note is unchanged (remove shoes before entering, paw wash for Oakley after the walk) and the whole note is now in capitals. The note does not say what the sitter is meant to do about the mailbox.",
-     "quote": "MAILBOX ON STREET, REMOVE SHOES BEFORE ENTERING AND USE PAW WASH FOR OAKLEY, WHEN FINISHED WITH WALK."
     }
    ],
    "dormant": false
@@ -4668,6 +4669,16 @@
      "office": true,
      "note": "Replying to a message from the office, Karen asks for the visit to be closer to 5:30-6:00 but says any time that is convenient is fine. She does not say AM or PM, and she does not say which date this time applies to - it arrives alongside her unresolved request to move her booking from Tue/Wed to Thu/Fri, so the office should confirm both the day and the time.",
      "quote": "If it is possible to have a visit closer to 5:30-6:00 that would be great, but whatever is convenient will be fine!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Client private message",
+     "office": true,
+     "note": "Client would prefer the visit closer to 5:30-6:00pm but says whatever is convenient will be fine. Needs a scheduling answer from the office.",
+     "quote": "If it is possible to have a visit closer to 5:30-6:00 that would be great"
     },
     {
      "cat": "home",
@@ -9384,6 +9395,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 15",
+     "source": "Client message",
+     "office": true,
+     "note": "Holiday schedule from the client: walks on the 21st and the 23rd only. During the week of New Year's they want the Tuesday walk only, and they are fine with moving it to Monday.",
+     "quote": "Holiday schedule, only the 21st and 23rd. The week of New Year’s, we will only do the Tuesday walk."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 13",
      "source": "Charlene & Phil Szunyog message",
      "office": true,
@@ -9650,6 +9671,16 @@
      "office": false,
      "note": "For tomorrow's visit the client confirms Lucy is to be put back in her bedroom crate at the end, which matches the standing containment rule already in her record. She calls the sitters 'the girls'.",
      "quote": "The girls know that Lucy will be in her crate in my bedroom"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Client account update and visit reports",
+     "office": false,
+     "note": "MJ Neel added a new puppy, Lucy, to the account on Dec 15. First visits with her on Dec 15 and 16 went well per the sitters' reports.",
+     "quote": ""
     },
     {
      "cat": "behavior",
