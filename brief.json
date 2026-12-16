@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:20:06-05:00",
+ "generated": "2026-12-16T11:20:14-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -458,6 +458,16 @@
      "office": false,
      "note": "The off-limits food list is longer than one flavour. As well as the Whitefish Tuna not agreeing with Sampson, the client says he will not eat the liver one or the giblet one, and she deliberately did not leave either out.",
      "quote": "He also does not like the liver one and giblet one."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Chelsea Tompkins visit report",
+     "office": true,
+     "note": "Gordy went #2 three times on the Dec 16 morning walk and the stool consistency field was marked as diarrhea. Chelsea's written note does not mention it at all - she describes the walk as going well and says he ate his food afterward - so it is unclear whether the client was told. Worth confirming with Chelsea and checking at the next visit.",
+     "quote": "It was very loose/ diarrhea but pet seems fine otherwise"
     },
     {
      "cat": "health",
@@ -3270,6 +3280,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 16",
+     "source": "Thomas Rakovec visit report",
+     "office": false,
+     "note": "Archie's limp was still present at the Dec 16 morning walk - a second consecutive day. Thomas shortened the walk and told Ray in person at the end of the visit. Archie went #1 but not #2. The report does not say which leg, so it is not confirmed whether it is still the left leg reported Dec 15.",
+     "quote": "Arch still has a slight limp so we're keep walk shorter."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 15",
      "source": "Thomas Rakovec visit report, Dec 15 morning walk",
      "office": true,
@@ -3375,16 +3395,6 @@
      "office": false,
      "note": "The client was home during the Dec 9 visit and asked that the door not be locked on the way out.",
      "quote": "Client was home during visit/ Client asked not to lock door"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Thomas Rakovec visit report",
-     "office": false,
-     "note": "Archie went #1 but no #2 on the Dec 7 morning walk. The client put it down to the cold.",
-     "quote": "Arch went #1 but didn't go #2 mostly cause the weather Ray says"
     }
    ],
    "dormant": false
