@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:20:14-05:00",
+ "generated": "2026-12-16T12:20:13-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -376,6 +376,16 @@
      "office": true,
      "note": "Liz says next week goes back to Monday through Friday and that she has entered the visit requests herself; no meals required on those visits. The submitted requests still need processing in the office.",
      "quote": "It will be back to Monday through Friday. No meals required."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Thomas Rakovec visit report",
+     "office": false,
+     "note": "Thomas could not find the dogs' jacket for the walk and went without it because the sun was out. Emma's eye drops were given and Berry's diaper changed as usual.",
+     "quote": "didn't see jacket but the sun was shining"
     },
     {
      "cat": "home",
@@ -4105,6 +4115,16 @@
      "office": false,
      "note": "Client confirms the alarm may be armed on arrival and expects the sitter to disarm it on entry. The code is in Time To Pet and is deliberately not recorded here. Message was addressed to one sitter by name, so a sitter who has not been given the code needs to get it from the office before the visit.",
      "quote": "Yes if the alarm is on just disarm it"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Dan Dantimo visit report",
+     "office": false,
+     "note": "Jaxson's #2 in the backyard was recorded as a little loose, flagged by the sitter as not concerning. First time this has been noted - watch the next visit to see whether it firms up.",
+     "quote": "It was a little loose but not concerning"
     },
     {
      "cat": "behavior",
@@ -8550,21 +8570,21 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 15",
-     "source": "Chrissy George visit report, Dec 15 late-morning walk",
-     "office": true,
-     "note": "Both dogs went out together again on the Dec 15 walk - the second day running, after the Dec 14 report flagged walking them together as out of the ordinary. The sitter took Luke and Lola round the block once, brought Lola back to the house, then walked Luke round the block a second time on his own. Worth settling with the client whether walking both at once is now what she wants. Note one inconsistency in the report: the opening line names the dogs waiting at the gate as Luke and Lily, while the rest of the write-up and both structured sections name Luke and Lola.",
-     "quote": ""
+     "date": "Dec 16",
+     "source": "Chrissy George visit report",
+     "office": false,
+     "note": "Lola refused to come out for the midday walk, so Chrissy walked Luke alone. Luke went #1 several times and #2 was firm and healthy. No reason given for Lola staying behind.",
+     "quote": "Lola did not want to come."
     },
     {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 14",
-     "source": "Margaret Bill visit report, 12:37 PM Dec 14",
-     "office": false,
-     "note": "Both dogs went out together on the Dec 14 walk, which the sitter flags as out of the ordinary. The client got Lola ready while the sitter got Luke. They settled into step with each other and neither minded the rain. One walk, not an established pattern - the Dec 11 report has only Luke wanting to go.",
-     "quote": "For some reason, both dogs wanted to walk today."
+     "date": "Dec 16",
+     "source": "Chrissy George visit report",
+     "office": true,
+     "note": "Chrissy walked a different route than usual today and then went around the block. The report does not say which way she went, so it is not clear whether this fits Rita's standing route instruction - worth confirming with Chrissy before assuming either way.",
+     "quote": "We went a different way today."
     }
    ],
    "dormant": false
