@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T13:20:07-05:00",
+ "generated": "2026-12-16T14:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3480,6 +3480,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 16",
+     "source": "Dan Dantimo visit report",
+     "office": false,
+     "note": "Muffy barked persistently at a woman walking in the community and Dan turned the walk around to avoid her. One sitter on one visit, so recorded as a one-off rather than a standing rule; she was otherwise listening to commands and walking well.",
+     "quote": "We saw one lady walking that Muffy kept barking at so I thought it best to turn around"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 2",
      "source": "Visit report from Dan Dantimo",
      "office": false,
@@ -3525,6 +3535,16 @@
      "office": false,
      "note": "Client states Muffy is still on prescription food and so cannot have table food. Raised in the context of Thanksgiving, but she describes it as an ongoing restriction. No dose or brand given and none should be assumed - follow Time To Pet.",
      "quote": "Poor Muffy is still on prescription food so she won’t be able to get table food on T-Day"
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Dan Dantimo visit report",
+     "office": false,
+     "note": "Muffy went #2 a couple of times on the walk and the consistency field was marked a little loose but not concerning. Dan's narrative was otherwise positive and he raised no concern. Quote omitted because the wording is a preset form option, not something the sitter wrote.",
+     "quote": ""
     }
    ],
    "dormant": false
@@ -9600,6 +9620,16 @@
      "office": false,
      "note": "First real Pet Care Note for this new client, replacing the intake paragraph. Leading safety point: Lucy is an escape risk, so be careful coming in and going out.",
      "quote": "Careful when entering/exiting, escape risk"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 16",
+     "source": "Kristin Ashick visit report",
+     "office": false,
+     "note": "Lucy is a young puppy who must be scooped up in a way that supports her spine. Kristin was shown her routine and this lift on her first visit. Harness on for a short walk around the complex, and she crates willingly with a treat.",
+     "quote": "I learned her little routine, and to scoup her up to protect her little spine"
     },
     {
      "cat": "home",
