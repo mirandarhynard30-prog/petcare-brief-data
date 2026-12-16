@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T12:20:13-05:00",
+ "generated": "2026-12-16T13:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -323,6 +323,16 @@
      "office": false,
      "note": "On the Dec 10 morning walk Puck went #2 a couple of times and some of it was fairly soft; the sitter reported she did not seem sick. The report form logged it as a little loose but not concerning. Rusty's was logged firm and healthy.",
      "quote": "some of it was fairly soft but she didn't seem sick"
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Margaret Bill visit report",
+     "office": false,
+     "note": "Rusty's #2 was firm today, which suggests the soft/mucousy stool flagged earlier has settled. She was not bothered by the cold.",
+     "quote": "and then she did number two. It was firm."
     }
    ],
    "dormant": false
@@ -1664,6 +1674,16 @@
      "quote": "nova comes straight back when called, but astra will bolt"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Ashley Corall visit report",
+     "office": true,
+     "note": "Astra's #2 was green and mushy on the morning walk. Ashley reported her as otherwise perfectly fine and the visit-report field was marked a little loose but not concerning. Green plus mushy is more distinctive than a routine loose stool and is worth one question to the client.",
+     "quote": "I did notice her #2 was green and mushy. She seemed perfectly fine though."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -1692,16 +1712,6 @@
      "office": false,
      "note": "Access Instructions were expanded today. Alongside the existing rule to park in the driveway turn-around and not block the garage, they now record where the leashes are kept: behind the garage entry door. The same entry also contains a garage code, which is deliberately NOT recorded here - it stays in Time To Pet.",
      "quote": "Leashes behind garage entry door"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 2",
-     "source": "Pet Care Note update by Tiarra Roberts",
-     "office": false,
-     "note": "Two dogs live here and only one is walked at a time.",
-     "quote": "2 dogs in home, walked only one at a time"
     }
    ],
    "dormant": false
@@ -3210,6 +3220,36 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 16",
+     "source": "Monica Hopewell visit report",
+     "office": true,
+     "note": "Garage door would not lift on arrival, so Monica entered by the backup method. On the way out the garage door closed but would not open again initially; it worked when she returned to the house. She is unsure whether it was user error or a one-time malfunction. Consistent with the failing garage-opener batteries already flagged.",
+     "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 16",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "Harness trick that works for Oakley: hold a treat through the harness opening and slip it over his head while he eats the treat.",
+     "quote": "I have learned the trick to getting Oakley's harness on is holding a treat through the whole and putting it over his head"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "Oakley was extra excited on this walk and pulled; he lunged when they saw a squirrel and the sitter nearly lost her footing. She notes she had worn the wrong shoes. One sitter, one visit - not a standing rule.",
+     "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 15",
      "source": "Tiarra Roberts visit report, 11:32 AM",
      "office": true,
@@ -3245,36 +3285,6 @@
      "office": false,
      "note": "Important Notes gained a new opening clause at 10:03am: the mailbox is on the street. The rest of the note is unchanged (remove shoes before entering, paw wash for Oakley after the walk) and the whole note is now in capitals. The note does not say what the sitter is meant to do about the mailbox.",
      "quote": "MAILBOX ON STREET, REMOVE SHOES BEFORE ENTERING AND USE PAW WASH FOR OAKLEY, WHEN FINISHED WITH WALK."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Sep 26",
-     "source": "Time To Pet record edit by Tiarra Roberts",
-     "office": true,
-     "note": "Pet Care Note replaced wholesale with 'REMOVE SHOES BEFORE ENTERING'. Deleted and not repeated anywhere: Oakley may hide upstairs or in the main-floor bedroom closet, and hardwood floors can scare him.",
-     "quote": "Oakley might be hiding upstairs, look in bedroom closet on the main floor. The hardwood floors can scare him."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Sep 10",
-     "source": "Pet Care Note updated by Tiarra Roberts, Sep 10 2:34pm",
-     "office": false,
-     "note": "New line on the hiding note: hardwood floors frighten Oakley. If he does not come down, check the main-floor bedroom, possibly the closet.",
-     "quote": "The hardwood floors can scare him."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Tiarra Roberts visit report, 11:32 AM",
-     "office": false,
-     "note": "The #2 bags kept on the leash had run out at today's visit. The sitter found more spares above the laundry room sink.",
-     "quote": "I found some more above the laundry room sink."
     }
    ],
    "dormant": false
@@ -5510,6 +5520,16 @@
      "quote": "Our house cleaning team comes tomorrow and then every other Thursday so you can mark those as days not to come"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Elizabeth Sigler visit report",
+     "office": false,
+     "note": "Elizabeth accidentally spilled roughly a dozen small treats and both dogs ate some before she cleaned up; she notes she normally gives only two or three each. She told the client herself in the report.",
+     "quote": "I accidentally spilled some of the small treats (probably around a dozen)"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -5548,16 +5568,6 @@
      "office": true,
      "note": "On the Dec 14 midday visit Shannon reported a door not fully closed as she was shutting the garage before going inside. The message does not say which door or whether she closed it; the report's own security question says she entered through the garage and the garage door was fully closed before leaving. Worth confirming with her.",
      "quote": "As I was closing the garage before entering the home, I noticed the door was not closed all the way."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Shannon Anderson visit report for Christine Jenison, Dec 14 12:25 PM",
-     "office": false,
-     "note": "Both dogs refused to go outside in the rain on the Dec 14 midday visit. The sitter tried three separate times across the visit and both walked away from the door each time, so they stayed inside. Reported as weather-related, not a change in either dog.",
-     "quote": "I did try on 3 different occasions during the visit to get them outside and all 3 times they refused."
     }
    ],
    "dormant": false
