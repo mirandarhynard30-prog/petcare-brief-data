@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:20:07-05:00",
+ "generated": "2026-12-16T10:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3137,6 +3137,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Client private message, 9:39 AM Dec 16",
+     "office": true,
+     "note": "Client wrote this morning to cancel the Dec 29 and Dec 30 visits - she will not need anybody for Oakley on either day. Pull both from the schedule and confirm back to her. Nothing else in her booking is said to change.",
+     "quote": "Just wanted to let you know we will not need anybody for Oakley on Dec 29th or 30th!"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -3245,16 +3255,6 @@
      "office": false,
      "note": "The #2 bags kept on the leash had run out at today's visit. The sitter found more spares above the laundry room sink.",
      "quote": "I found some more above the laundry room sink."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 15",
-     "source": "Tiarra Roberts updated Company Notes, 4:18 PM",
-     "office": false,
-     "note": "Company Notes gained one new line: extra poop bags are kept above the sink in the laundry room. The other three lines (bad weather use the backyard, the unfenced yard and green leash, poop bags in the small bin next to the garage trash can) are unchanged. This makes standing what a sitter found by chance at today's earlier visit when the bags on the leash ran out.",
-     "quote": "Extra poop bags above sink, in laundry room"
     }
    ],
    "dormant": false
