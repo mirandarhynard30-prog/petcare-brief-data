@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:20:06-05:00",
+ "generated": "2026-12-16T15:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3037,6 +3037,16 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Visit report from Julie Smith",
+     "office": false,
+     "note": "On today's midday visit the front door looked open but was locked, so Julie went in through the garage instead. Lynne was home; she asked that the door not be locked, and Julie left through the front door. One visit only, so not yet a standing rule.",
+     "quote": "when I arrived, the front door was open, but when I went to go inside, the door was locked"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -3075,16 +3085,6 @@
      "office": false,
      "note": "Client has left a Christmas card for the sitters on the table by the front door and asks that it be taken. She says there are also more new compression socks with zippers on the same table for Dan to take if he wants them.",
      "quote": "On same table. Please just take them."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Dan Dantimo visit report, 11:58 AM",
-     "office": false,
-     "note": "Holly would not stay out in the rain on the Dec 14 late-morning visit. She turned for home after a house or two, then sat down in the back yard, and did not go potty at all during the visit. Rain was forecast all day, so the next visit may find the same. The report logs no accidents in the home.",
-     "quote": "She did not go potty."
     }
    ],
    "dormant": false
@@ -5033,6 +5033,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Client message from Beth Nickel",
+     "office": true,
+     "note": "Beth is asking for one visit on Sun Dec 27 at about 3 PM, to feed and potty. Needs booking and a reply - she says she is waiting to hear back.",
+     "quote": "we do need 1 visit on 12-27-26. it would be to feed and potty. About 3ish?"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -5141,16 +5151,6 @@
      "office": false,
      "note": "The back hall is gated off for this stay - leave the gate shut. This is new and is not in the Time To Pet notes; it appears nowhere in the Dec 4 profile rewrites.",
      "quote": "We are keeping back hall closed of with gate."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 4",
-     "source": "Client message from Beth Nickel, 5:32 PM",
-     "office": false,
-     "note": "Feeding detail from the client, fuller than the Time To Pet note: bags are labeled with each dog's portion per meal, dinner and breakfast; bowls are on the counter; add water to the food to hydrate it and make a little gravy; they eat in the laundry room, where the water bowl also is. Cut carrots in a baggie in the fridge and cheese slices in the fridge are allowed as snacks. Beth names the pink bowl as belonging to 'Lance' - no pet of that name is listed for this home, so which dog the pink bowl is for is ambiguous as she wrote it.",
-     "quote": "add water to hydrate food and make a little gravy"
     }
    ],
    "dormant": false
@@ -9270,6 +9270,16 @@
      "quote": ""
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Visit report from Shannon Anderson (training Thomas Rakovec)",
+     "office": false,
+     "note": "Both pets were off during today's two-person training visit - Eva hid for the whole visit and Shannon read Ryker as unsettled, which she put down to a new person breaking routine. Worth expecting on the next shadowed visit here.",
+     "quote": "Eva was in hiding during the visit today. Ryker was in a mood today."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -9337,16 +9347,6 @@
      "source": "Shannon Anderson updated contact information for Gretchen Faro (Dec 8, 6:46 AM)",
      "office": false,
      "note": "Important Notes edited again on Dec 8 at 6:46 AM by Shannon Anderson. The only change from the previous wording is that the once-daily evening feed may now be given at any time - the food itself is unchanged (1 can wet food, handful dry food) and the sign-in-at-the-front-desk line is unchanged. So the evening feeding no longer has to wait for a set time.",
-     "quote": "Feed 1x daily (evening): 1 can wet food, handful dry food (can be fed at any time)"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 8",
-     "source": "Shannon Anderson contact information update",
-     "office": false,
-     "note": "Important Notes were edited on Dec 8 to add that the once-daily evening feeding can be given at any time. The food itself is unchanged - 1 can wet plus a handful of dry.",
      "quote": "Feed 1x daily (evening): 1 can wet food, handful dry food (can be fed at any time)"
     }
    ],
