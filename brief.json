@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T18:20:06-05:00",
+ "generated": "2026-12-15T19:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -305,6 +305,16 @@
      "quote": "yes rusty sure loves to out things in her mouth!!"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 15",
+     "source": "Margaret Bill visit report, Dec 15 late-morning walk",
+     "office": false,
+     "note": "Rusty's #2 on the Dec 15 late-morning walk is described in the sitter's own write-up as soft and mucousy, which is stronger wording than the report's structured field, where the consistency is answered 'It was a little loose but not concerning'. Puck's was firm and healthy on the same walk. Worth watching at the next visit; the report records no other sign of illness and Rusty was otherwise bright and eating her treats.",
+     "quote": "It was soft and mucousy."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -323,16 +333,6 @@
      "office": false,
      "note": "On the Dec 10 morning walk Puck went #2 a couple of times and some of it was fairly soft; the sitter reported she did not seem sick. The report form logged it as a little loose but not concerning. Rusty's was logged firm and healthy.",
      "quote": "some of it was fairly soft but she didn't seem sick"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Shannon Anderson visit report",
-     "office": false,
-     "note": "A man was walking slowly around the front of the house as the sitter came out on Dec 9. She waited for him to move on before finishing up, which is why the visit ran longer than usual.",
-     "quote": "There was a guy slowly walking around the front as I came out."
     }
    ],
    "dormant": false
