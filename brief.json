@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:20:07-05:00",
+ "generated": "2026-12-17T17:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -275,6 +275,16 @@
      "quote": "Feel free to move it!"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Mary Gilmore private message, Dec 17 4:38 PM",
+     "office": true,
+     "note": "Client has two weeks off from her weekday job but picked up extra grooming shifts, and says she will go through and cancel the visits she does not need herself. Worth watching that those cancellations actually come through rather than acting on her behalf.",
+     "quote": "Ill go through and cancel the visits i wont need."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -323,16 +333,6 @@
      "office": false,
      "note": "On the Dec 10 morning walk Puck went #2 a couple of times and some of it was fairly soft; the sitter reported she did not seem sick. The report form logged it as a little loose but not concerning. Rusty's was logged firm and healthy.",
      "quote": "some of it was fairly soft but she didn't seem sick"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "Rusty's #2 was firm today, which suggests the soft/mucousy stool flagged earlier has settled. She was not bothered by the cold.",
-     "quote": "and then she did number two. It was firm."
     }
    ],
    "dormant": false
@@ -347,6 +347,16 @@
     "Emma"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Liz Wainio private message, Dec 17 4:54 PM",
+     "office": true,
+     "note": "Client's holiday-week answer: she wants visits Monday through the 23rd and is off on the 25th. She wrote only \"Monday\" with no date, so which Monday she means (Dec 21 is the only Monday in that span) should be confirmed before the schedule is set.",
+     "quote": "I think just Monday thru the 23rd. I’m for sure off the 25th"
+    },
     {
      "cat": "health",
      "sev": "high",
@@ -6849,6 +6859,16 @@
     "BooBoo"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Joan (Lynn) Stemmer private message, Dec 17 4:49 PM",
+     "office": true,
+     "note": "Client picked her dates: the 18th, 21st and 23rd. She says she will deal with the following week later, so nothing is settled past Dec 23. Month is not stated in the message but the context is December.",
+     "quote": "Let’s do the 18th, 21, and 23 Will address the next week later. Txs"
+    },
     {
      "cat": "home",
      "sev": "medium",
