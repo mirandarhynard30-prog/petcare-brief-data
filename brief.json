@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T07:20:06-05:00",
+ "generated": "2026-12-17T08:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2793,6 +2793,16 @@
      "source": "Paulo Garcia private message",
      "office": true,
      "note": "Paulo has moved; the new service address is in Shaker Heights 44120. Get the address and the entry details from Time To Pet - do not use the old address. Office should confirm the move is updated in the system and that routing reflects it.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Harvett Ellington visit report, 11:57 AM",
+     "office": true,
+     "note": "Milo again went #1 with no #2 on the Dec 16 midday walk - his '#2?' field was left unanswered entirely rather than marked no, so the structured data understates it. Archer went both, firm and healthy. This extends the run of no-#2 days the brief has tracked for Milo since Nov 25 (Nov 25, Dec 11, Dec 14, Dec 15 and now Dec 16). The Dec 14 item already suggested mentioning it to the client; at five reports it is worth actually raising with Paulo.",
      "quote": ""
     },
     {
@@ -8170,11 +8180,11 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 15",
-     "source": "Josh Stone visit report, Dec 15 2:51 PM",
+     "date": "Dec 16",
+     "source": "Chrissy George visit report, 10:26 AM",
      "office": true,
-     "note": "Josh Stone's 2:51 PM report for today's later visit records a full walk, dinner and fresh water, #1 and #2 with firm consistency, and no supplies low - but it does not mention Sassie's ear drops, which the standing note says are given at the morning and the evening visit. It is not clear from the report whether this counted as the evening visit, so confirm with the sitter whether the drops were given today.",
-     "quote": "When we returned she had her dinner and I refreshed her water."
+     "note": "Dec 16 morning visit was normal: full walk, #1 and #2 recorded firm and healthy, water refreshed and ear drops given. The report makes NO mention of the cough that Chrissy flagged in her own Dec 15 morning report - it neither confirms it is gone nor says it continues. So the open question from Dec 15 about whether the client knows about the cough and whether a vet has seen Sassie is still unanswered, and nothing in this mailbox resolves it.",
+     "quote": "I refreshed her water and did her ear drops."
     }
    ],
    "dormant": false
