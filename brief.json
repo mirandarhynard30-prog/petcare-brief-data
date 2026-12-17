@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T22:20:10-05:00",
+ "generated": "2026-12-17T05:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -508,16 +508,6 @@
      "office": true,
      "note": "OFFICE: timer started on the wrong client, so the 10 AM visit logs about one minute. Full walk happened. Fix the record.",
      "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Visit report, Margaret Bill, 10:20 AM",
-     "office": false,
-     "note": "Gordy's #2 on this morning's walk was logged as loose, with the sitter noting it was not concerning. He went #1 a lot and #2 twice and was otherwise happy on the usual route. One observation only - worth watching on the next visit rather than acting on.",
-     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
@@ -925,26 +915,6 @@
      "office": false,
      "note": "On the same afternoon walk Chloe did not want to walk and was moving extra slowly, and the walk was cut short for cold and rain. She did go #1 and #2 and the consistency field was answered firm and healthy. Reluctance plus slow pace on one visit only - the morning report the same day described a good walk on the usual route.",
      "quote": "Chloe was going extra slow because she didn’t want to walk"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Harvett Ellington visit report, Nov 25 10:33 AM",
-     "office": false,
-     "note": "Chloe was WALKED on the Nov 25 MORNING visit by Harvett Ellington - usual route, 39 degrees, she went #1 and #2 and the consistency field was answered firm and healthy. The walk question was answered 'It was great! We did our usual route and everything went as planned'. Nov 25 was not previously on the record of days Chloe has been walked.",
-     "quote": "Chloe met two lovely young ladies during the walk."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Elizabeth Sigler visit report, Nov 25 2:47 PM",
-     "office": true,
-     "note": "Second walk of Nov 25, so Nov 25 was a two-walk day as well. Elizabeth Sigler's 2:47 PM report says she took Chloe out for the walk after talking with the client in the office, on a route she describes as almost the same as the previous day's and pretty long. Chloe was energetic the whole way with extra bursts near home, went #1 and #2, firm and healthy; the client was home during the visit. The report does NOT say whether the walking restriction was raised, confirmed or lifted in that conversation, so whether it still stands is unresolved - the sitter's wording only says the two of them spoke before she went out.",
-     "quote": "After talking with you in the office, I took her outside for her walk."
     }
    ],
    "dormant": false
@@ -2846,16 +2816,6 @@
      "quote": "We came back in and put Milo in crate and leashed archer."
     },
     {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Drew Walker visit report, Nov 25",
-     "office": false,
-     "note": "Drew Walker's Nov 25 report says Milo pulled a lot on his walk and was too riled up to go #2 - he went #1 only, and the structured field for Milo reads 'No #2 today'. Archer went #1 and #2, firm and healthy. The two dogs were walked separately, Milo taken out of his crate first and Archer after. One visit only, not a standing rule.",
-     "quote": "he pulled a lot today but it was fine"
-    },
-    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -3326,16 +3286,6 @@
      "office": true,
      "note": "11:47am rewrite cut Archie's temperament warning to four words, 'Leash hand-off at door'. Also lost: that Ray hooks him to the leash for us until he is used to us. A sitter reading the new notes has no idea why the hand-off exists.",
      "quote": "Archie is a little stand offish and will take some time to warm up to us"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Thomas Rakovec left a message for Ray Koesel",
-     "office": false,
-     "note": "Thomas Rakovec's 10:20 AM report has Archie going both #1 and #2 on the walk with the consistency rated firm and healthy. That closes out the Nov 24 report where he urinated but passed no stool and the sitter flagged it as unusual for him.",
-     "quote": "It was firm and healthy"
     },
     {
      "cat": "home",
@@ -4073,16 +4023,6 @@
      "office": false,
      "note": "Feeding routine as it stands after this morning's three edits: AM/PM only at 5-6pm, roughly half a cup of the labelled homemade food from the fridge heated about 15 seconds, plus half a cup of dry, then wash the bowl. Midday visits are still no-feeding.",
      "quote": "AM/PM feeding (5–6pm) white bowl inside food bowl — remove and use"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Tiarra Roberts contact information update",
-     "office": true,
-     "note": "The 11:00-11:02 AM rewrite of the Important and Company Notes dropped the previous instruction covering a CLOSED patio sliding door ('if closed, keep closed'); only the open-door case survives, so a sitter arriving to a closed door now has no instruction. Worth confirming with the client which it should be, and restoring the line in Time To Pet.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -5797,39 +5737,9 @@
      "office": false,
      "note": "Standing: cats AM only, one can of wet food split between two plates in the dining room. Baxter's dry food under the blue dish, Rosie's in the tall clear container, one scoop each AM. Hamster gets water plus a pinch of food from the white container; Cheerios or yogurt drops as treats.",
      "quote": "Baxter's food is under blue dish and Rosie's food is in tall, clear container"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 30",
-     "source": "Tiarra Roberts updated contact information for Ellen Krane",
-     "office": false,
-     "note": "Cats are fed AM only, one can of wet food split between two plates in the dining room, wet food possibly in the pantry. Two water bowls and two wet food plates sit in the dining room. Cats hide under beds and behind the recliner chairs.",
-     "quote": "AM ONLY; CATS: 1 can wet food split between 2 plates, in dining room"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 30",
-     "source": "Tiarra Roberts updated contact information for Ellen Krane",
-     "office": false,
-     "note": "Dogs go out one at a time on the extend leash kept next to the glass door. Baxter's food is under the blue dish, Rosie's in the tall clear container.",
-     "quote": "Let each pup out with the extend leash(next to glass door), one at a time"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 30",
-     "source": "Tiarra Roberts updated contact information for Ellen Krane",
-     "office": false,
-     "note": "Hamster is behind the first door on the left off the hallway: top up the water bottle and add a pinch of food from the white container to the donut bowl. Cheerios or yogurt drops are the treats. Close the enclosure doors afterwards.",
-     "quote": "add water to water bottle and a pinch of food (white container) to donut bowl"
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Nicole Zammit",
@@ -7649,16 +7559,6 @@
      "quote": "I found two accidents upstairs, where one of the two kitties had thrown up a little bit."
     },
     {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Josh Stone left a message for Marie Newlove",
-     "office": false,
-     "note": "Josh Stone's 10:49 AM report says the dry food from the previous feeding had not all been eaten; he topped it off and fed half a can of wet food each. This follows Margaret's Nov 23 note that Abby is eating less than Phil. The report does not say which cat left the food, so it is not clear whether this is Abby again.",
-     "quote": "they hadn't eaten all the dry food from the last feeding"
-    },
-    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -8550,16 +8450,6 @@
     {
      "cat": "behavior",
      "sev": "high",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Margaret Bill visit report, Nov 25",
-     "office": true,
-     "note": "The Nov 25 walk went to the LEFT of the house in a circle. The brief carries a standing warning not to go left because a neighbour keeps a loose, aggressive Newfoundland. This report does not mention that dog and does not say the warning was raised or lifted, so it is unclear whether the route was cleared with the office. Read alongside the same report's request for direction on Lola's route.",
-     "quote": "We walked to the left in around in a circle that took longer than last time."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
      "type": "standing",
      "date": "Nov 13",
      "source": "Company Notes updated by Margaret Bill",
@@ -8869,7 +8759,7 @@
      "quote": "Hi! Were you able to get in? I was busy and missed the call"
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Carolyn Bloch",
@@ -8959,16 +8849,6 @@
      "quote": "Allergies: beef"
     },
     {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Margaret Bill updated Important Notes for Dawn Burke, 4:13 PM",
-     "office": true,
-     "note": "Thanksgiving request written into Pepper's Important Notes rather than booked: Dawn will be out 10am-4pm on Thanksgiving (Thu Nov 26) and wants a visit in between for a walk/potty break and fresh water, with no feeding. This is a note, not a scheduled visit - the office needs to confirm it and put a sitter on it.",
-     "quote": "client will be gone from 10am-4pm on thanksgiving and wanting a visit in between for a walk/potty break and refreshing water."
-    },
-    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -8989,16 +8869,6 @@
      "quote": "Pepper was frantic and jumping up and down when I came in."
     },
     {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Time To Pet profile notification, 11:33 AM",
-     "office": true,
-     "note": "A pet named Pepper was added to Dawn Burke's account at 11:33 AM today. The notification gives the name only - no species, age, handling notes or feeding details. She is on today's schedule, so the office should confirm whether Pepper is included in today's visit and ask Dawn for Pepper's details.",
-     "quote": ""
-    },
-    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -9007,16 +8877,6 @@
      "office": false,
      "note": "Dawn Burke filled in her profile this morning: Access Instructions, a primary and secondary emergency contact and a second phone number are now on file. The access details are deliberately not repeated here - read them in Time To Pet before the visit. Until today there was nothing on file for this client at all.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Margaret Bill post-visit report, Nov 25 2:49 PM",
-     "office": false,
-     "note": "First in-person sitter contact with the newly added pet Pepper - Margaret Bill met Dawn, her family and Pepper and completed the walk without incident. Pepper is walked, so a dog, and is described as little. The report gives no other handling, feeding or temperament detail.",
-     "quote": "It was very nice to meet you, your family and handsome little Pepper."
     }
    ],
    "dormant": false
