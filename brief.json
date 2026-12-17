@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:20:05-05:00",
+ "generated": "2026-12-17T12:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -697,6 +697,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 17",
+     "source": "Angela Jozsa private message, Dec 17 12:03 PM",
+     "office": true,
+     "note": "REVERSES THE FRIDAY CANCELLATION. The client (signs as Carol) wrote at 12:03 PM today asking for a walker TOMORROW, Fri Dec 18, at about 11:00 or 11:30. Her Dec 14 message had asked for Friday to be cancelled, so Friday has to go back on the schedule and a sitter assigned. She asks for a reply.",
+     "quote": "I do need a walker for tomorrow if it’s possible!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 14",
      "source": "Angela Jozsa private message, 5:54 AM Dec 14",
      "office": true,
@@ -802,16 +812,6 @@
      "office": true,
      "note": "Client asks for visits around 11:00 or 11:30 for the rest of this week: she leaves before 7 AM and Dan is away all week, so Lucy is alone from about 7:30 AM. Needs an answer and a schedule change. Client signs her messages Carol.",
      "quote": "So I’m thinking around 11 or 11:30 is a great time if you can do that the rest of the week."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 20",
-     "source": "Important Notes updated by Margaret Bill (2:22 AM)",
-     "office": false,
-     "note": "The Important Notes were rewritten and the pen routine now has an explicit order: keep the leash on when finished, use it to guide Lucy back to her pen, and only then take the collar off, then tell her to go in her pen and give a treat. The previous version of the note said the collar and leash came off BEFORE she was put in the pen, so the order has been reversed. A sitter working from the old wording would do this backwards. This matches the client's Nov 19 message that she feels safer with the collar off.",
-     "quote": "Keep leash on when done, use it to guide her back to her pen then take the collar off"
     }
    ],
    "dormant": false
@@ -3983,6 +3983,16 @@
      "office": true,
      "note": "The 11:15am Company Notes rewrite deleted the Dog Overview and Walk Instructions. Three rules are gone from the record: Blackie is very food motivated and can be stubborn, he takes NO harness and the leash clips to his collar, and this is walks only with no backyard time.",
      "quote": "No harness - attach leash to collar"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Tiarra Roberts visit report for Fabiana Orlando, Dec 17 11:27 AM",
+     "office": true,
+     "note": "Blackie passed three liquid stools on this morning's walk - twice early on and once later. The consistency field reads very loose/diarrhea but pet seems fine otherwise. He was otherwise normal, ate nothing unusual that the report mentions and walked well on the leash. The brief carries no earlier loose-stool entry for Blackie, so there is no pattern to compare this with - worth asking the owner whether his food changed.",
+     "quote": "Blackie went #2, twice, it was very liquidy."
     },
     {
      "cat": "home",
@@ -9305,6 +9315,26 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 17",
+     "source": "Charlene & Phil Szunyog client message, Dec 17 12:02 PM",
+     "office": true,
+     "note": "Client cancelled TOMORROW'S visit, Fri Dec 18, at 12:02 PM today because Murphy is still unwell. She writes only 'tomorrow' with no date, so in context this is Fri Dec 18. The Dec 15 holiday plan - walks on the 21st and the 23rd - is separate and she did not change it.",
+     "quote": "So cancel tomorrow. Sorry."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Charlene & Phil Szunyog client message, Dec 17 12:02 PM",
+     "office": false,
+     "note": "Murphy is still not feeling well and was at the vet when the client wrote at 12:02 PM today - she says he had been there three hours by then. No diagnosis, no treatment and no return-to-service date given. This is the reason tomorrow's visit was cancelled.",
+     "quote": "He’s at the vet now (he’s been there for three hours!)."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 15",
      "source": "client message 10:49 AM",
      "office": true,
@@ -9400,26 +9430,6 @@
      "office": false,
      "note": "On the normal loop Murphy repeatedly went for neighbors' garbage and had to be redirected. One walk, not a standing rule.",
      "quote": "I had to pull him away from multiple people's garbage"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Monica Hopewell visit report",
-     "office": false,
-     "note": "Murphy went #1 only on the midday walk; no #2. Pace was quick with less sniffing than usual.",
-     "quote": "No #2 today"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 8",
-     "source": "Pet Care Note updated by Tiarra Roberts",
-     "office": false,
-     "note": "This client wants an ETA message when the sitter is on the way.",
-     "quote": "Send ETA when on the way"
     }
    ],
    "dormant": false
