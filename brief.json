@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T17:20:05-05:00",
+ "generated": "2026-12-17T18:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4083,6 +4083,16 @@
      "office": true,
      "note": "The 2:11pm Company Notes rewrite DELETED the leash-type rule. The previous version carried a line under Leash & Supplies saying not to use a retractable leash if possible; the new version has no leash-type rule at all. Nothing in the email says the rule was dropped on purpose - the office should confirm whether it still applies and restore it if so.",
      "quote": "Do NOT use retractable leash if possible"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 17",
+     "source": "Tiarra Roberts updated contact information for Fabiana Orlando, 6:03 PM",
+     "office": false,
+     "note": "Important Notes edited this evening. Comparing the Updated to and Previously blocks, the single change is a new first bullet reading 'Mailbox on street' - every other line is unchanged. It follows this morning's visit, where Tiarra noted the trash had been taken and rolled the bin to the garage. The note says where the mailbox is but does not say whether mail is to be brought in, so treat it as a location only, not an instruction to collect.",
+     "quote": "Mailbox on street"
     },
     {
      "cat": "behavior",
