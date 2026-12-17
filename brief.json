@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:20:07-05:00",
+ "generated": "2026-12-17T13:20:15-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -356,6 +356,16 @@
      "office": false,
      "note": "Emma was given her eye drops on the Dec 14 visit and the report's medication field for Emma is answered Yes. The email does not state the dosing schedule or whether every visit includes the drops, so check the Pet Care Note before administering.",
      "quote": "gave Emma her eye drops"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Thomas Rakovec visit report, Dec 17 12:28 PM",
+     "office": false,
+     "note": "Thomas carried Emma out to the backyard rather than walking her out. The email does not say why or whether she always needs carrying, so treat it as what one sitter did on one visit. Emma's eye drops were given and Berry's diaper changed on this visit as well.",
+     "quote": "got everyone out in the backyard ( carried Emma) and everyone went #1"
     },
     {
      "cat": "health",
@@ -3041,6 +3051,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 17",
+     "source": "Julie Smith visit report, Dec 17 12:35 PM",
+     "office": false,
+     "note": "Front door was locked again today and Julie went in through the garage; Lynne and Holly were out in the backyard. This is the second day running after the Dec 16 visit, where Lynne asked that the door not be locked. Today's report field again reads that the client asked not to lock the door.",
+     "quote": "When I arrived, the front door was locked, but I saw that you and Holly were sitting in the backyard."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 16",
      "source": "Visit report from Julie Smith",
      "office": false,
@@ -3076,16 +3096,6 @@
      "office": false,
      "note": "Holly's #2 on the Dec 15 early-afternoon walk is logged as a little loose but not concerning. The sitter adds in his write-up that he never noticed her going #1; the report form for this visit only asked about #2, so there is no structured answer either way.",
      "quote": "She did go number two but I never noticed her going number one"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Client message, 9:33 AM Dec 14",
-     "office": false,
-     "note": "Client has left a Christmas card for the sitters on the table by the front door and asks that it be taken. She says there are also more new compression socks with zippers on the same table for Dan to take if he wants them.",
-     "quote": "On same table. Please just take them."
     }
    ],
    "dormant": false
@@ -4146,6 +4156,16 @@
      "office": false,
      "note": "Client confirms the alarm may be armed on arrival and expects the sitter to disarm it on entry. The code is in Time To Pet and is deliberately not recorded here. Message was addressed to one sitter by name, so a sitter who has not been given the code needs to get it from the office before the visit.",
      "quote": "Yes if the alarm is on just disarm it"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Dan Dantimo visit report, Dec 17 12:45 PM",
+     "office": true,
+     "note": "Jaxson's #2 on today's midday walk is logged as a little loose again. With the Dec 9, Dec 10 and Dec 16 entries already in the brief, this is the fourth loose stool recorded in nine days. He walked, drank and took treats normally. No one has asked the client about it yet.",
+     "quote": "It was a little loose but not concerning"
     },
     {
      "cat": "health",
