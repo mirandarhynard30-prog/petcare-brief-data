@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:20:07-05:00",
+ "generated": "2026-12-17T11:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -483,6 +483,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 17",
+     "source": "Chelsea Tompkins visit report, Dec 17 morning walk",
+     "office": false,
+     "note": "Follow-up to the Dec 16 diarrhea. On the Dec 17 morning walk Gordy went #2 once and the consistency field reads 'It was a little loose but not concerning' - better than Dec 16, when he went three times and the field was marked diarrhea. Chelsea writes he was ready for her and enjoying the snow, and flagged nothing else.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 16",
      "source": "Chelsea Tompkins visit report",
      "office": true,
@@ -820,6 +830,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 17",
+     "source": "Harvett Ellington visit report, Dec 17 morning visit",
+     "office": false,
+     "note": "Chloe was taken outside again on the Dec 17 morning visit by Harvett Ellington - the walk/outside-time field reads usual route, everything as planned. This follows outings on Dec 15 and Dec 16 and continues the pattern the brief has been recording since Nov 26.",
+     "quote": "Went outside to explore"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 16",
      "source": "Elizabeth Sigler visit report, Dec 16 10:52 AM",
      "office": true,
@@ -925,16 +945,6 @@
      "office": true,
      "note": "Chloe was WALKED again on the Nov 26 AFTERNOON visit by Drew Walker - this is the second outdoor walk logged for her today, after Kiara Streety's morning walk. That is another two-walk day against the standing no-walking restriction the brief already carries for her. Client was home during the visit and told the sitter he was good to go.",
      "quote": "I began my walk with Chloe and we didn’t make it very far"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 26",
-     "source": "Drew Walker visit report, 1:27 PM",
-     "office": false,
-     "note": "On the same afternoon walk Chloe did not want to walk and was moving extra slowly, and the walk was cut short for cold and rain. She did go #1 and #2 and the consistency field was answered firm and healthy. Reluctance plus slow pace on one visit only - the morning report the same day described a good walk on the usual route.",
-     "quote": "Chloe was going extra slow because she didn’t want to walk"
     }
    ],
    "dormant": false
@@ -3316,6 +3326,16 @@
      "office": true,
      "note": "11:47am rewrite cut Archie's temperament warning to four words, 'Leash hand-off at door'. Also lost: that Ray hooks him to the leash for us until he is used to us. A sitter reading the new notes has no idea why the hand-off exists.",
      "quote": "Archie is a little stand offish and will take some time to warm up to us"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Thomas Rakovec visit report, Dec 17 morning walk",
+     "office": false,
+     "note": "Third day after the limp. The Dec 17 morning report makes no mention of Archie's left-leg limp, recorded Dec 15 and Dec 16; the walk was not shortened and Thomas writes Archie had a great day. The report does not say the limp has gone, so read this as silence, not an all-clear. Archie went #1 and #2, consistency firm and healthy. Thomas noted his phone was frozen on arrival at 9:35.",
+     "quote": "Archie had a great day"
     },
     {
      "cat": "home",
@@ -8180,11 +8200,11 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 16",
-     "source": "Chrissy George visit report, 10:26 AM",
+     "date": "Dec 17",
+     "source": "Chrissy George visit report, Dec 17 morning visit",
      "office": true,
-     "note": "Dec 16 morning visit was normal: full walk, #1 and #2 recorded firm and healthy, water refreshed and ear drops given. The report makes NO mention of the cough that Chrissy flagged in her own Dec 15 morning report - it neither confirms it is gone nor says it continues. So the open question from Dec 15 about whether the client knows about the cough and whether a vet has seen Sassie is still unanswered, and nothing in this mailbox resolves it.",
-     "quote": "I refreshed her water and did her ear drops."
+     "note": "The Dec 17 morning report mentions neither Sassie's ear drops - the standing rule is drops at both the morning and the evening visit - nor the cough Chrissy flagged on Dec 15. The form has no medication field, so whether the drops were given is not recorded either way. Walk and stool were normal, water refreshed. Second morning running with no cough or drops noted.",
+     "quote": ""
     }
    ],
    "dormant": false
