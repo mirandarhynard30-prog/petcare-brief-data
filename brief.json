@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:20:06-05:00",
+ "generated": "2026-12-16T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1102,6 +1102,26 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 16",
+     "source": "Grace Keeler visit report 8:04 PM",
+     "office": true,
+     "note": "Georgie was given an ice cube again on the Dec 16 evening visit. This is the sixth evening the brief has recorded ice cubes since the no-ice-cubes point from his dental work was first flagged - Dec 10, Dec 13, Dec 14, Dec 15 and now Dec 16 - and it is still not confirmed either way. The office needs to settle whether that restriction is lifted and tell the sitters, because a different sitter is doing it each night.",
+     "quote": "I treated Georgie to an ice cube before helping you with his nightly pill and eye drops."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Grace Keeler visit report 8:04 PM",
+     "office": false,
+     "note": "Dec 16 evening visit: the sitter helped Mary Ann give Georgie his nightly pill and eye drops, and the report's medication field is marked Yes. Mary Ann was home and took part, and asked that the door not be locked. The email names no medication and no dose. Same pattern as the Dec 10 through Dec 15 evening visits.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 15",
      "source": "Tiarra Roberts visit report, Dec 15 evening",
      "office": true,
@@ -1196,26 +1216,6 @@
      "source": "Tiarra Roberts visit report, Dec 11 evening",
      "office": false,
      "note": "At the Dec 11 evening visit the sitter helped Mary Ann give Georgie his eyedrops and medicine, then gave him a treat. Mary Ann was home for the visit. No medication name or dose is given in the email.",
-     "quote": "I helped Mary Ann with his eyedrops and medicine"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Tiarra Roberts visit report",
-     "office": true,
-     "note": "Georgie was given ice cubes again on the Dec 10 evening visit. That runs against the no-ice-cubes point from his dental work, which the brief already flagged as unresolved after the Nov 29 visit and which the client last addressed on Nov 19 saying ice cube treats were still on hold. The office needs to confirm whether the restriction is lifted and tell the sitters either way.",
-     "quote": "I gave the good boy a treat and some ice cubes."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Tiarra Roberts visit report",
-     "office": false,
-     "note": "At the Dec 10 evening visit the sitter helped Mary Ann give Georgie his eyedrops and medicine, and the report's medication field is marked Yes. Mary Ann was home and took part. The email names no medication and no dose. Same pattern as the Dec 6, Dec 7 and Dec 8 evening visits.",
      "quote": "I helped Mary Ann with his eyedrops and medicine"
     }
    ],
@@ -6659,6 +6659,26 @@
      "office": false,
      "note": "ANSWER to the open pantry-door question: the client says the pantry door stays CLOSED, because the dry food sits on the floor and Polly would dive into it. The pantry has a glass door on purpose - the cats like to follow them in, and at their prior house the cats were frequently shut in the pantry unnoticed. So close it, but check the low shelves for a cat before you do.",
      "quote": "so yes, door closed but keep an eye out for them. They love to dart and hunker on the low shelves."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 16",
+     "source": "Tiarra Roberts updated contact information for Lauren & Brian Stuy, 7:11 PM",
+     "office": false,
+     "note": "CORRECTION to the front door interior light switch. Tiarra edited the Important Notes tonight and the only change against the previous version is the switch position: it now reads FIRST switch from the RIGHT next to the front door, where it previously read second switch from the left. Same routine otherwise - on at the PM visit, off at the AM visit, and the same for the exterior garage lights (switch in the garage, right side).",
+     "quote": "Turn on front door interior light (first light switch from right, next to front door) in PM visit and turn off in AM visit"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Tiarra Roberts visit report 7:21 PM; client reply 7:19 PM",
+     "office": true,
+     "note": "Trash instructions now disagree with each other and the office should settle which one holds. Tiarra did not put the bins to the street at the Dec 16 evening visit, because no other house on the street had bins out and she was concerned about a fine; the client replied that there was no need to worry about the trash. The Important Notes updated the same evening say Trash day: Friday, while the standing item from Dec 15 says trash and recycling go out Wednesday evening and back in Thursday evening. The client's reply does not say whether she means only this week or from now on.",
+     "quote": "Thanks so much. No need to worry about the trash! Thank you!"
     },
     {
      "cat": "home",
