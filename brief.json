@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:20:15-05:00",
+ "generated": "2026-12-17T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2786,6 +2786,16 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 17",
+     "source": "Harvett Ellington visit report, 1:32 PM Dec 17",
+     "office": false,
+     "note": "The sitter describes Milo as trying to chase cars and says they are working on it, adding that he is doing much better with commands than two days ago. Treat as a leash-handling and road-safety point for anyone walking Milo. This is the sitter's characterisation of an ongoing habit, not a one-off observation.",
+     "quote": "Milo loves to try to chase cars 🚗...we are working 💪 it"
+    },
+    {
      "cat": "home",
      "sev": "high",
      "type": "standing",
@@ -2814,6 +2824,16 @@
      "office": true,
      "note": "Paulo has moved; the new service address is in Shaker Heights 44120. Get the address and the entry details from Time To Pet - do not use the old address. Office should confirm the move is updated in the system and that routing reflects it.",
      "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Harvett Ellington visit report, 1:32 PM Dec 17",
+     "office": true,
+     "note": "Milo's #2 on the midday walk is described in the narrative as almost ice-cream texture - the first time his stool consistency has been described rather than left blank. The report's own '#2?' field for Milo was again left unanswered while the narrative says both dogs went, so the two parts of the report disagree. Worth asking Paulo whether anything changed, given the run of Milo reports since Nov 25 with #1 recorded and #2 missing.",
+     "quote": "Both boys went numbers one and two (Milo number two is almost ice cream 🍦 texture)"
     },
     {
      "cat": "health",
@@ -2884,26 +2904,6 @@
      "office": false,
      "note": "Housekeeping done on the Dec 15 midday visit: trash taken out, bowls cleaned and fresh water put down. No supplies were reported low and there were no accidents.",
      "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Kiara Streety visit report, Dec 14 midday",
-     "office": false,
-     "note": "Milo went #1 several times on the Dec 14 midday walk but no #2; Archer went #1 and #2 and the consistency field reads firm and healthy. This is the third report since Nov 25 noting Milo skipping #2, so it may be worth mentioning to the client. It was raining all day and both dogs got wet.",
-     "quote": "he only did number 1 mutiple times! No number 2."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Harvett Ellington visit report",
-     "office": false,
-     "note": "Milo skipped #2 on the midday visit because he was focused on the squirrels; both dogs went #1 and Archer's #2 was normal.",
-     "quote": "Milo didn't go number two because he wanted to chase the squirrels."
     }
    ],
    "dormant": false
@@ -4679,6 +4679,16 @@
      "office": false,
      "note": "New feeding instructions added to the Pet Care Note: each dog gets 1/2 cup of kibble at both the AM and PM visit. If they have not eaten the AM food, top it rather than fully replacing it - the note says cheese or other meat is fine and that they are particular eaters. Food bowls are in the pantry near the food and treats; the water bowl and feeding spot are on the floor near the kitchen entryway.",
      "quote": "Each dog gets 1/2 cup of kibble both AM and PM"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Client message, 1:33 PM Dec 17",
+     "office": false,
+     "note": "For tonight's visit the client asks the sitter to take the ball launcher from the garage table, walk around the corner to the dog park and use the larger right-hand side so Rosie can burn off energy, or walk instead if that is easier. She also asks that a bowl of rice and tuna in the fridge be warmed 20 seconds and split between Rosie's and Frankie's kibble plates on the counter before leaving, and says extra time can be added if needed. Monica acknowledged at 1:54 PM, so no office action is outstanding.",
+     "quote": "I have a bowl of rice & tuna in the fridge, could you warm that for 20 seconds in the microwave"
     },
     {
      "cat": "schedule",
