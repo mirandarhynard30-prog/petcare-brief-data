@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T06:20:06-05:00",
+ "generated": "2026-12-18T07:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -285,6 +285,16 @@
      "quote": "Ill go through and cancel the visits i wont need."
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Margaret Bill midday visit report, Dec 16 12:43 PM",
+     "office": false,
+     "note": "Puck's #2 on the Dec 16 midday visit was logged on the report form as a little loose but not concerning; Rusty's was firm and healthy. Second soft stool recorded for Puck after Dec 10. On the Dec 16 evening visit both dogs were firm, so it did not carry through the day. Quote left empty on purpose - the only wording available is the form's standard consistency option, which collides with another client's entry in the de-duplication key.",
+     "quote": ""
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -323,16 +333,6 @@
      "office": false,
      "note": "On the Dec 14 rainy walk both dogs repeatedly tried to drink standing water outside. The sitter stopped Puck drinking from puddles; Rusty kept going for the outside water and then drank a lot once back inside. Neither dog minded the rain itself and both went #1 and #2, firm and healthy.",
      "quote": "she kept trying to drink the water outside"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Margaret Bill visit report, Dec 10 11:45 AM ET",
-     "office": false,
-     "note": "On the Dec 10 morning walk Puck went #2 a couple of times and some of it was fairly soft; the sitter reported she did not seem sick. The report form logged it as a little loose but not concerning. Rusty's was logged firm and healthy.",
-     "quote": "some of it was fairly soft but she didn't seem sick"
     }
    ],
    "dormant": false
@@ -2246,6 +2246,16 @@
      "quote": "Do NOT allow Ripley to pee around flagpole in front yard"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Kristin Ashick visit report, Dec 17 1:41 PM",
+     "office": true,
+     "note": "OFFICE ACTION. Kristin wrote in the Dec 17 1:04 PM visit report that she accidentally started the timer for Friday and apologised in case the client got a notification. Nothing in the mailbox confirms a stray Friday entry was removed - check Ripley's visit log and the billing for a Friday visit that did not happen. Same class of error as the Nov 30 wrong-client timer.",
+     "quote": "Accidentally started the timer for Friday. If you got a notification for that, sorry"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -2314,16 +2324,6 @@
      "office": false,
      "note": "Workers were in the home during the midday visit. Ripley had been shut in the bedroom and opened the door on her own; the sitter asked the worker whether to put her back and he said no.",
      "quote": "I noticed you had workers here and Ripley was in the bedroom."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Matt Konn private message (follow-up)",
-     "office": false,
-     "note": "In a later message he confirmed the pet will need to be fed at that requested visit.",
-     "quote": "Yes…she will need fed!"
     }
    ],
    "dormant": false
