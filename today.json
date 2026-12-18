@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:36:01-05:00",
+ "generated": "2026-12-18T10:36:34-05:00",
  "date": "2026-12-18",
  "label": "Dec 18, 2026",
  "clients": [
@@ -108,7 +108,14 @@
      "time": "12:30 PM",
      "sort": "1230",
      "staff": "Tiarra Roberts",
-     "service": "Dog Visit-30 minute",
+     "service": "Trainer Visit-30minute",
+     "pets": "Paula Rose \"Rosie\", Frankie Thomas \"Frankie\""
+    },
+    {
+     "time": "12:30 PM",
+     "sort": "1230",
+     "staff": "Yasmeen Abrams",
+     "service": "Shadow Visit with Staff Member-30 minute",
      "pets": "Paula Rose \"Rosie\", Frankie Thomas \"Frankie\""
     }
    ]
@@ -267,5 +274,5 @@
    ]
   }
  ],
- "visitCount": 24
+ "visitCount": 25
 }
