@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T07:20:06-05:00",
+ "generated": "2026-12-18T08:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -285,6 +285,16 @@
      "quote": "Ill go through and cancel the visits i wont need."
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Margaret Bill message, Dec 17 1:33 PM",
+     "office": true,
+     "note": "OFFICE ACTION. Margaret Bill wrote in her Dec 17 message for this home that she got distracted and never started her timer. Lacey Govil, who was shadowing her, started hers when they arrived and sent the report and pictures. Check the Dec 17 visit log and the billing for this visit. This is the second timer problem in the brief this week - Matt Konn's Dec 17 report has a stray Friday timer start.",
+     "quote": "got distracted and forgot to start my timer."
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -323,16 +333,6 @@
      "office": false,
      "note": "Rusty's #2 on the Dec 15 late-morning walk is described in the sitter's own write-up as soft and mucousy, which is stronger wording than the report's structured field, where the consistency is answered 'It was a little loose but not concerning'. Puck's was firm and healthy on the same walk. Worth watching at the next visit; the report records no other sign of illness and Rusty was otherwise bright and eating her treats.",
      "quote": "It was soft and mucousy."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Margaret Bill visit report, 11:37 AM",
-     "office": false,
-     "note": "On the Dec 14 rainy walk both dogs repeatedly tried to drink standing water outside. The sitter stopped Puck drinking from puddles; Rusty kept going for the outside water and then drank a lot once back inside. Neither dog minded the rain itself and both went #1 and #2, firm and healthy.",
-     "quote": "she kept trying to drink the water outside"
     }
    ],
    "dormant": false
@@ -860,6 +860,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 17",
+     "source": "Elizabeth Sigler visit report, Dec 17 afternoon",
+     "office": true,
+     "note": "Chloe was taken out and WALKED again on the Dec 17 afternoon visit by Elizabeth Sigler - a second outing on Dec 17, after Harvett Ellington had already taken her out that morning. The report describes the route as going towards Fairmount, crossing near the corner house, a little past the house and back; she went #1. The walk/outside-time field reads usual route, everything as planned. The walking restriction is still being contradicted - the office needs to either lift it or tell the sitters to stop.",
+     "quote": "Today’s walk took us towards Fairmount."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 16",
      "source": "Elizabeth Sigler visit report, Dec 16 10:52 AM",
      "office": true,
@@ -945,6 +955,16 @@
      "office": false,
      "note": "Nov 27 morning walk: it was very cold and Chloe was shaking from the cold. She went #1 twice and then wanted to go straight back inside, and the sitter cut the walk short for the weather - the report's walk field was answered 'We didn't stay out long because of the weather'. No #2 logged.",
      "quote": "It is very cold out this morning Chloe was shaking from being so cold"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Elizabeth Sigler visit report, Dec 17 afternoon",
+     "office": false,
+     "note": "Chloe was shaking when Elizabeth Sigler first tried to put her coat on at the Dec 17 afternoon visit. The sitter found it unusual, sat still with her and gave calming pets, which she says helped a lot, then zipped the coat slowly to avoid pinching her hair. One sitter on one visit, so recorded as a one-off and not as a standing rule.",
+     "quote": "When I first tried to put on her coat she was shaking and I found that unusual"
     }
    ],
    "dormant": false
