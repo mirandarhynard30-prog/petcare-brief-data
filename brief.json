@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:20:06-05:00",
+ "generated": "2026-12-18T11:20:11-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -503,6 +503,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 18",
+     "source": "Chelsea Tompkins visit report, Dec 18 10:31 AM",
+     "office": false,
+     "note": "Third day of the digestive watch that began with the Dec 16 diarrhea. On the Dec 18 morning walk Gordy went #2 once and the consistency field again reads that it was a little loose but not concerning - the same wording as Dec 17, so soft but not worsening. Chelsea's written narrative does not mention the stool at all; it describes a normal usual-route walk in the cold and snow. Gordy went #1 several times.",
+     "quote": "It was a little loose but not concerning"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 17",
      "source": "Chelsea Tompkins visit report, Dec 17 morning walk",
      "office": false,
@@ -850,6 +860,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 18",
+     "source": "Kiara Streety visit report, Dec 18 10:24 AM",
+     "office": true,
+     "note": "Chloe was taken outside AGAIN on the Dec 18 morning visit, by Kiara Streety - the fifth outing the brief has recorded since Dec 16 and the latest in the pattern running back to the Nov 6 walking restriction. Kiara woke Chloe in the bedroom, put her coat and leash on and took her out; she went #1, turned straight round and went back inside, and Kiara wiped her paws. The structured walk field reads that they did not stay out long because of the weather. The client was home during the visit, upstairs in a meeting.",
+     "quote": "She didn’t seem happy to be outside at all"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 17",
      "source": "Harvett Ellington visit report, Dec 17 morning visit",
      "office": false,
@@ -955,16 +975,6 @@
      "office": false,
      "note": "Nov 27 morning walk: it was very cold and Chloe was shaking from the cold. She went #1 twice and then wanted to go straight back inside, and the sitter cut the walk short for the weather - the report's walk field was answered 'We didn't stay out long because of the weather'. No #2 logged.",
      "quote": "It is very cold out this morning Chloe was shaking from being so cold"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 17",
-     "source": "Elizabeth Sigler visit report, Dec 17 afternoon",
-     "office": false,
-     "note": "Chloe was shaking when Elizabeth Sigler first tried to put her coat on at the Dec 17 afternoon visit. The sitter found it unusual, sat still with her and gave calming pets, which she says helped a lot, then zipped the coat slowly to avoid pinching her hair. One sitter on one visit, so recorded as a one-off and not as a standing rule.",
-     "quote": "When I first tried to put on her coat she was shaking and I found that unusual"
     }
    ],
    "dormant": false
