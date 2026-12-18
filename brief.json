@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:20:07-05:00",
+ "generated": "2026-12-17T22:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8157,6 +8157,26 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Joan- Gina Sullivan private message, Dec 17 evening",
+     "office": false,
+     "note": "Sassie got outside and loose on the evening of Dec 17. Per the client, building staff let her mother take Sassie out and then left the two of them locked out; Sassie got away and came back on her own. The client states explicitly that this was not the dog walker. Treat Sassie as a current escape risk on exits and re-entry.",
+     "quote": "they let my mom take Sassie out and then left them out there"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 17",
+     "source": "Joan- Gina Sullivan private message, Dec 17 evening",
+     "office": true,
+     "note": "Client is very upset about the Dec 17 lockout and says she will be contacting management at Heritage. Office reply needed; she has already been told it was not our walker and confirmed she agrees.",
+     "quote": "Sassie got away but came back. I am very upset about the situation."
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -8255,26 +8275,6 @@
      "office": false,
      "note": "Client says the spray can be stopped, and that the ears are ongoing and routine. The message names no product and gives no dose.",
      "quote": "You can end the spray. The ears are ongoing/routine."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 23",
-     "source": "Client private message, late morning",
-     "office": true,
-     "note": "Client relays that her mother visits her father on Mondays around 1, so Mom will not be there for Sassie's Monday visit. The client states this as a recurring Monday pattern rather than a one-off.",
-     "quote": "Also Mom visits my Dad on Mondays around 1."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 17",
-     "source": "Chrissy George visit report, Dec 17 morning visit",
-     "office": true,
-     "note": "The Dec 17 morning report mentions neither Sassie's ear drops - the standing rule is drops at both the morning and the evening visit - nor the cough Chrissy flagged on Dec 15. The form has no medication field, so whether the drops were given is not recorded either way. Walk and stool were normal, water refreshed. Second morning running with no cough or drops noted.",
-     "quote": ""
     }
    ],
    "dormant": false
