@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:20:11-05:00",
+ "generated": "2026-12-18T12:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -406,6 +406,16 @@
      "office": true,
      "note": "Liz says next week goes back to Monday through Friday and that she has entered the visit requests herself; no meals required on those visits. The submitted requests still need processing in the office.",
      "quote": "It will be back to Monday through Friday. No meals required."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Thomas Rakovec visit report, Dec 18 11:52 AM",
+     "office": false,
+     "note": "The sitter had trouble getting the jacket on over the harness on the Dec 18 visit and says he will have to work out how. He refers to the walking pair as S/B, so the email does not make clear which dog's jacket it was. It was too cold to take the other two out, so only the walking pair went.",
+     "quote": ""
     },
     {
      "cat": "home",
@@ -2718,6 +2728,16 @@
     {
      "cat": "behavior",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Kiara Streety visit report, Dec 18 11:32 AM",
+     "office": false,
+     "note": "Milo pulled on the leash and took the sitter off her feet on the driveway in snow - she slid down it with him. She abandoned the walk and used the fenced backyard instead, where he went #1 and #2. Snow was still falling and she describes the ground as very slippery and wet. One sitter, one visit, so this is a snow-day handling note rather than a standing rule.",
+     "quote": "He pulled today I slid right down the driveway"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
      "type": "standing",
      "date": "Dec 17",
      "source": "Harvett Ellington visit report, 1:32 PM Dec 17",
@@ -2824,16 +2844,6 @@
      "office": false,
      "note": "Do not put dog waste bags in the kitchen trash can. Leave them next to the garage until he gets a trash can out there.",
      "quote": "Please don’t throw the dog poop bags in the kitchen trash can."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Harvett Ellington visit report, Dec 15 midday visit",
-     "office": false,
-     "note": "Housekeeping done on the Dec 15 midday visit: trash taken out, bowls cleaned and fresh water put down. No supplies were reported low and there were no accidents.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -6828,6 +6838,16 @@
      "office": false,
      "note": "Client gives a standing way to tell whether she is home: a closed front door means she is out.",
      "quote": "if front door is closed I am not home"
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Dan Dantimo visit report, Dec 18 11:15 AM",
+     "office": false,
+     "note": "BooBoo's #2 on the Dec 18 morning walk is recorded in the structured consistency field as a little loose but not concerning. Dan's written report does not mention the stool at all - it only says she went #1 and #2 and enjoyed the walk until she wanted to go home. Client was home during the visit.",
+     "quote": ""
     },
     {
      "cat": "schedule",
