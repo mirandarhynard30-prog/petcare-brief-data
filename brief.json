@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:20:11-05:00",
+ "generated": "2026-12-18T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2256,6 +2256,16 @@
      "quote": "When we were leaving, though, I noticed her limping."
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Kristin Ashick message to client, Dec 18 1:41 PM",
+     "office": true,
+     "note": "Follow-up to the midday limp report: Kristin says the limp was in a FRONT leg, she believes the left, not the hip. She notes she meant to put it in the visit report and did not. Her wording is hedged ('I believe'), so the side is not certain. She was replying to a question from the client, so he is tracking this.",
+     "quote": "It was her front, I believe left."
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -2354,16 +2364,6 @@
      "office": false,
      "note": "Heavy car traffic on the route on Dec 11 - the sitter watched traffic the whole walk and Ripley sat for passing cars.",
      "quote": "Ripley sat for them."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Kristin Ashick visit report",
-     "office": false,
-     "note": "Client was home for the Dec 10 visit, so the sitter did not go in or check the house, and was asked not to lock the door.",
-     "quote": "Client was home (didn't go in/check)"
     }
    ],
    "dormant": false
