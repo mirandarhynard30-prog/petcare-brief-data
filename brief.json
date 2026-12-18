@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:20:05-05:00",
+ "generated": "2026-12-18T13:20:11-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -215,6 +215,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Client message 12:13 PM",
+     "office": false,
+     "note": "Client wrote at 12:13 PM that Rusty had diarrhea in the middle of the night and again this morning, and told sitters to expect loose stools. Nothing said about food, medication or a vet.",
+     "quote": "Rusty had diarrhea in the middle of the night and this morning, so expect loose stools!!"
+    },
+    {
      "cat": "home",
      "sev": "high",
      "type": "recent",
@@ -275,6 +285,16 @@
      "quote": "Feel free to move it!"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Lacey Govil visit report 12:45 PM",
+     "office": false,
+     "note": "On today's midday visit neither dog went #2 - Rusty and Puck each went #1 only - so no loose stool was actually seen despite the client's warning earlier in the day. Rusty had a long drink and the water was refilled.",
+     "quote": "We walked around her building but she did not go number two."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -313,26 +333,6 @@
      "office": false,
      "note": "Rusty picked up debris outdoors again on today's late-morning walk - within a minute of going out she had a piece of plastic in her mouth that the sitter had to pull out. The sitter notes Rusty is good about letting a hand go into her mouth. Watch what she picks up on the walk.",
      "quote": "a piece of plastic in her mouth that I had to drag out"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 15",
-     "source": "Mary Gilmore client message, 3:22 PM",
-     "office": false,
-     "note": "The CLIENT has now confirmed in her own words that Rusty habitually mouths objects, replying to the sitter's report of pulling plastic out of her mouth today. This makes the mouthing a standing trait to watch on every walk, not just the one-off Dec 15 observation.",
-     "quote": "yes rusty sure loves to out things in her mouth!!"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Margaret Bill visit report, Dec 15 late-morning walk",
-     "office": false,
-     "note": "Rusty's #2 on the Dec 15 late-morning walk is described in the sitter's own write-up as soft and mucousy, which is stronger wording than the report's structured field, where the consistency is answered 'It was a little loose but not concerning'. Puck's was firm and healthy on the same walk. Worth watching at the next visit; the report records no other sign of illness and Rusty was otherwise bright and eating her treats.",
-     "quote": "It was soft and mucousy."
     }
    ],
    "dormant": false
@@ -737,6 +737,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 18",
+     "source": "Client private message 12:19 PM",
+     "office": true,
+     "note": "OFFICE ACTION. Client (signs as Carol) wrote by private message at 12:19 PM that she only needs service on Tuesday and Wednesday next week. She gives no dates - next week's Tuesday and Wednesday are Dec 22 and Dec 23 - and the rest of next week's standing visits would need pulling. Not yet answered in this mailbox.",
+     "quote": "We will only need service on Tuesday and Wednesday next week."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 17",
      "source": "Angela Jozsa private message, Dec 17 12:03 PM",
      "office": true,
@@ -842,16 +852,6 @@
      "office": true,
      "note": "Client (signs as Carol) cancelled TOMORROW'S dog walk - Thu Dec 4 - by private message at 6:00 PM. She gives no reason and no end date, so as written only Dec 4 is affected. Still unread in the notification mailbox at 6:08 PM, so the cancellation may not yet be off the schedule.",
      "quote": "I am going to need to cancel tomorrow for dog walker!!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Client message",
-     "office": true,
-     "note": "Client asks for visits around 11:00 or 11:30 for the rest of this week: she leaves before 7 AM and Dan is away all week, so Lucy is alone from about 7:30 AM. Needs an answer and a schedule change. Client signs her messages Carol.",
-     "quote": "So I’m thinking around 11 or 11:30 is a great time if you can do that the rest of the week."
     }
    ],
    "dormant": false
@@ -2246,6 +2246,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Kristin Ashick visit report 12:42 PM",
+     "office": true,
+     "note": "Ripley was limping as the visit ended. It took about ten minutes to get down the driveway, she would not go back inside when the sitter tried, and she sat and rested on the way. She went #1 by the mailbox. The sitter took a short video. The brief carries no earlier limp for this dog, so whether walks should continue as scheduled needs an office decision.",
+     "quote": "When we were leaving, though, I noticed her limping."
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -2354,16 +2364,6 @@
      "office": false,
      "note": "Client was home for the Dec 10 visit, so the sitter did not go in or check the house, and was asked not to lock the door.",
      "quote": "Client was home (didn't go in/check)"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Visit report from Tiarra Roberts",
-     "office": false,
-     "note": "Workers were in the home during the midday visit. Ripley had been shut in the bedroom and opened the door on her own; the sitter asked the worker whether to put her back and he said no.",
-     "quote": "I noticed you had workers here and Ripley was in the bedroom."
     }
    ],
    "dormant": false
@@ -2988,6 +2988,16 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Client text message 1:07 PM",
+     "office": false,
+     "note": "Client texted during today's snow that the sitter should not risk the walk if it is icy. Filed as recent rather than standing because it was sent about today's conditions; the sitter replied that she judged the ground wet rather than icy and went ahead.",
+     "quote": "If it is icy don't risk it."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -3026,16 +3036,6 @@
      "office": false,
      "note": "On the Dec 15 early-afternoon walk Dan Dantimo found Holly with food scraps on the ground outside and took them off her before she swallowed any. One observation from one walk, not a standing rule, but worth watching on the route.",
      "quote": "I caught her with some food scraps which I quickly took away before she ate any"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Dan Dantimo visit report, Dec 15 early-afternoon walk",
-     "office": false,
-     "note": "Holly's #2 on the Dec 15 early-afternoon walk is logged as a little loose but not concerning. The sitter adds in his write-up that he never noticed her going #1; the report form for this visit only asked about #2, so there is no structured answer either way.",
-     "quote": "She did go number two but I never noticed her going number one"
     }
    ],
    "dormant": false
@@ -3180,6 +3180,16 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "standing",
+     "date": "Dec 18",
+     "source": "Tiarra Roberts note edit 12:24 PM",
+     "office": false,
+     "note": "Important Notes rewritten. Comparing the Updated to and Previously blocks, the one substantive change is that the dining room is now listed with a water bowl only - the food bowl is gone from the note. Everything else is reworded rather than changed, and in Company Notes the only edit is 'Poop bags' becoming '#2 bags'.",
+     "quote": "1 water bowl in dining room"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "recent",
      "date": "Dec 16",
      "source": "Monica Hopewell visit report",
@@ -3226,16 +3236,6 @@
      "office": false,
      "note": "Monica's method for getting Oakley's harness on: hold a treat through the opening and slip the harness over his head while he eats it.",
      "quote": "the trick to getting Oakley's harness on is holding a treat through the whole"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Tiarra Roberts visit report, 11:32 AM",
-     "office": true,
-     "note": "Sitter thinks the garage door opener batteries may be going - she had to press the buttons quite hard to get the door open. Garage is the normal way in at this home, so this is worth raising with the client before it stops working.",
-     "quote": "I think the garage door opener batteries may be dying?"
     }
    ],
    "dormant": false
@@ -3528,6 +3528,16 @@
     "Freddy"
    ],
    "items": [
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Kiara Streety visit report 12:27 PM",
+     "office": false,
+     "note": "Freddy came out to greet the sitter and watched her through the whole litter change and feeding, then turned - he hissed at her and went back to the bedroom. Worth knowing he can switch from friendly to hissing once the cleaning is done.",
+     "quote": "than he got mean and hissed at me and went back in the bedroom"
+    },
     {
      "cat": "home",
      "sev": "low",
@@ -4101,6 +4111,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 18",
+     "source": "Dan Dantimo visit report 12:14 PM",
+     "office": false,
+     "note": "Jaxson's #2 in the backyard on today's midday visit is logged on the report form as a little loose but not concerning. The brief already carries the same reading for Dec 9, Dec 10 and Dec 16, so this is the fourth such report this month. Dan's written narrative does not mention the stool at all.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 17",
      "source": "Dan Dantimo visit report, Dec 17 12:45 PM",
      "office": true,
@@ -4611,6 +4631,16 @@
      "quote": "Would it be possible to change my scheduled walk today from 5:30 to around 1:00pm!"
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Tiarra Roberts visit report 1:07 PM",
+     "office": false,
+     "note": "Tiarra, who was training Yasmeen Abrams on this visit, reports Rosie may have a little upset stomach and would not take a treat. She sat with Rosie on the couch for the rest of the visit.",
+     "quote": "Rosie might have a little upset stomach, she didn't want a treat."
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -4629,6 +4659,16 @@
      "office": false,
      "note": "New feeding instructions added to the Pet Care Note: each dog gets 1/2 cup of kibble at both the AM and PM visit. If they have not eaten the AM food, top it rather than fully replacing it - the note says cheese or other meat is fine and that they are particular eaters. Food bowls are in the pantry near the food and treats; the water bowl and feeding spot are on the floor near the kitchen entryway.",
      "quote": "Each dog gets 1/2 cup of kibble both AM and PM"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Yasmeen Abrams visit report 1:07 PM",
+     "office": false,
+     "note": "The trainee's own report for the same midday visit adds that Rosie appeared to need to throw up but did not, refused several different treats, and was more interested in grass than the walk. Neither dog went #2 - both consistency fields read no #2 today.",
+     "quote": "After we came in Rosie seem to have an upset stomach she seemed to have to throw up but did not actively do so"
     },
     {
      "cat": "behavior",
