@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:20:05-05:00",
+ "generated": "2026-12-18T09:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4584,6 +4584,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 18",
+     "source": "Client message, Dec 18 8:24 AM",
+     "office": true,
+     "note": "Client wrote at 8:24 AM today asking to move TODAY'S walk from 5:30 to around 1:00pm. Needs a schedule change and a reply this morning; no office answer appears in the mailbox.",
+     "quote": "Would it be possible to change my scheduled walk today from 5:30 to around 1:00pm!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 14",
      "source": "Client private message to the office, 10:09 AM Dec 14",
      "office": true,
@@ -6591,6 +6601,16 @@
      "quote": "Thanks so much. No need to worry about the trash! Thank you!"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 16",
+     "source": "Tiarra Roberts visit report, Dec 16 7:21 PM",
+     "office": true,
+     "note": "OFFICE ACTION - billing. Tiarra Roberts wrote that she was late starting her timer on the Dec 16 evening cat visit and that Grace Keeler started hers on arrival instead. Tiarra says they stayed the entire time. Check the Dec 16 visit log against the invoice.",
+     "quote": "I was late starting my Timer, but Grace started it when we arrived."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -6619,16 +6639,6 @@
      "office": false,
      "note": "CORRECTION to the litter box locations: the second box is in the DOWNSTAIRS bedroom, not the upstairs bedroom as the notes previously said. Three boxes in total - sunroom by the kitchen, downstairs bedroom, and by the upstairs stairwell/TV.",
      "quote": "3 litterboxes; sunroom (by kitchen), downstairs bedroom and by upstairs stairwell/TV"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 8",
-     "source": "Tiarra Roberts updated client-added General Information, Oct 8 9:16am",
-     "office": false,
-     "note": "CORRECTION to the AM treat placement: Pippa's pile of Temptation treats from the pantry goes on the DOWNSTAIRS bedroom dresser, not the upstairs one as the notes previously said.",
-     "quote": "Pile Temptation treats (pantry) on downstairs bedroom dresser for Pippa in AM visit."
     }
    ],
    "dormant": false
