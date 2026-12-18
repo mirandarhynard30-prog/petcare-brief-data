@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:20:05-05:00",
+ "generated": "2026-12-18T10:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3261,6 +3261,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 18",
+     "source": "Thomas Rakovec visit report, Dec 18 10:08 AM",
+     "office": false,
+     "note": "Follow-up on the left-leg limp watch. The Dec 18 morning walk report makes no mention of the leg or any limp. The narrative describes Archie as focused and trotting away, and the walk field reads that the usual route was done and everything went as planned. He went #1 and no #2 on this walk.",
+     "quote": "Archie was focused as always and just trotted away"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 17",
      "source": "Thomas Rakovec visit report, Dec 17 morning walk",
      "office": false,
@@ -3298,6 +3308,16 @@
      "quote": "I would not like you to keep Tommy from walking Archie. Archie and I don’t like change."
     },
     {
+     "cat": "schedule",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Client message, Dec 18 9:26 AM",
+     "office": false,
+     "note": "Client asked at 9:26 AM for the sitter to come as soon as possible because he had a breakfast date. Thomas Rakovec had already messaged at 9:14 AM saying he would be there in 25 minutes, and the visit report came in at 10:08 AM, so the visit went ahead. No office action appears outstanding.",
+     "quote": "Come soonest I have a breakfast date"
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -3326,26 +3346,6 @@
      "office": false,
      "note": "Archie went #1 a few times but no #2 on the Dec 14 morning walk, and the walk was kept short because the rain was heavy. The structured field reads No #2 today. This is the third no-#2 walk the brief carries for him since Nov 30, alongside Dec 7 which the client put down to the cold. Ray was home and asked that the door not be locked, which matches his standing note.",
      "quote": "Archie went #1 a few times but didn't #2."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Visit report - Thomas Rakovec",
-     "office": false,
-     "note": "Client was home for Archie's walk, so the sitter did not go in to check the house and left the door unlocked at the client's request.",
-     "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Thomas Rakovec visit report",
-     "office": false,
-     "note": "The client was home during the Dec 9 visit and asked that the door not be locked on the way out.",
-     "quote": "Client was home during visit/ Client asked not to lock door"
     }
    ],
    "dormant": false
