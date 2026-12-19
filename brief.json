@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:20:06-05:00",
+ "generated": "2026-12-19T13:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -288,6 +288,26 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 19",
+     "source": "Margaret Bill visit report",
+     "office": false,
+     "note": "Dec 19 midday walk: Puck went #2 only a little, and Margaret recorded the consistency as loose but not concerning.",
+     "quote": "It was a little loose but not concerning"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "Margaret Bill visit report",
+     "office": true,
+     "note": "Dec 19 midday walk: Rusty went #1 but produced no #2.",
+     "quote": "Rusty went number one but no number two."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 18",
      "source": "Lacey Govil visit report 12:45 PM",
      "office": false,
@@ -313,26 +333,6 @@
      "office": true,
      "note": "OFFICE ACTION. Margaret Bill wrote in her Dec 17 message for this home that she got distracted and never started her timer. Lacey Govil, who was shadowing her, started hers when they arrived and sent the report and pictures. Check the Dec 17 visit log and the billing for this visit. This is the second timer problem in the brief this week - Matt Konn's Dec 17 report has a stray Friday timer start.",
      "quote": "got distracted and forgot to start my timer."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Margaret Bill midday visit report, Dec 16 12:43 PM",
-     "office": false,
-     "note": "Puck's #2 on the Dec 16 midday visit was logged on the report form as a little loose but not concerning; Rusty's was firm and healthy. Second soft stool recorded for Puck after Dec 10. On the Dec 16 evening visit both dogs were firm, so it did not carry through the day. Quote left empty on purpose - the only wording available is the form's standard consistency option, which collides with another client's entry in the de-duplication key.",
-     "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Margaret Bill visit report, 12:06 PM",
-     "office": false,
-     "note": "Rusty picked up debris outdoors again on today's late-morning walk - within a minute of going out she had a piece of plastic in her mouth that the sitter had to pull out. The sitter notes Rusty is good about letting a hand go into her mouth. Watch what she picks up on the walk.",
-     "quote": "a piece of plastic in her mouth that I had to drag out"
     }
    ],
    "dormant": false
@@ -1512,6 +1512,26 @@
      "office": false,
      "note": "Bismark spent the 8:45 PM visit relaxing in the fenced backyard rather than walking. Harvett watched his hind leg for signs of added discomfort and took a video of it for Christina. No #2 on that visit.",
      "quote": "He chose to relax 😌 in the backyard this evening."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "client message",
+     "office": false,
+     "note": "Christina told us the sitter did not need to take the trash out. She said it in reply to the Dec 19 visit, so it is unclear whether she means it as a standing preference or only for that day.",
+     "quote": "Absolutely not necessary to do the trash, but thank you."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "client message",
+     "office": false,
+     "note": "Christina's reply to the Dec 19 visit calls her dog lazy about going outside and thanks the sitter for getting him out. She does not name which pet.",
+     "quote": "He’s just a lazy boy, but thanks for getting him outside, we appreciate it!"
     }
    ],
    "dormant": false
