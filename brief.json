@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:20:05-05:00",
+ "generated": "2026-12-19T08:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2225,17 +2225,27 @@
    ],
    "items": [
     {
-     "cat": "schedule",
+     "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Nov 22",
-     "source": "Derek Heussner (client message, 5:37 PM)",
-     "office": true,
-     "note": "Client messaged Sunday 5:37 PM that they are nearly back home. The message does not say whether any remaining visits should stand or be cancelled - confirm before the next scheduled visit.",
-     "quote": "Thank you so much, we are almost home!"
+     "date": "Dec 19",
+     "source": "Tiarra Roberts (visit report, 7:55 AM)",
+     "office": false,
+     "note": "Morning visit: Ginger was kept outside the food room while her food was prepared, then let in to eat, and treats were taken out of her room. Reported by one sitter on one visit - not stated anywhere as a standing rule, so check the Pet Care Note before treating it as the required routine.",
+     "quote": "Shannon had Ginger stay outside the food room. We got her food ready. She was allowed into the room to eat."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "Tiarra Roberts (visit report, 7:55 AM)",
+     "office": false,
+     "note": "Greeting at the door was excitable before Ginger settled; the report's structured answer to whether the pet was happy to see the sitter was that she warmed up over the course of the visit. Two sitters were present on this visit.",
+     "quote": "It was quite a welcome, but things calmed down."
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Matt Konn",
