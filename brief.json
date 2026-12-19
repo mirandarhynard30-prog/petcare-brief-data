@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T08:20:05-05:00",
+ "generated": "2026-12-19T10:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2736,6 +2736,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "Paulo Garcia private message, Dec 19 9:39 AM",
+     "office": true,
+     "note": "Client narrowed his service days to Monday through Wednesday. He does not say which week and gives no calendar dates, so the days are not pinned down - confirm the exact dates in writing before assigning. This reply answers an earlier exchange that is not in the same thread.",
+     "quote": "Oh! Just Monday through Wednesday will be fine!"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
@@ -2844,16 +2854,6 @@
      "office": false,
      "note": "Milo is crated and the two dogs go out one at a time - Kiara took Milo out first, returned him to the crate, then leashed Archer. She wiped both dogs' paws and refilled both water bowls on return.",
      "quote": "We came back in and put Milo in crate and leashed archer."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 24",
-     "source": "Client message",
-     "office": false,
-     "note": "Do not put dog waste bags in the kitchen trash can. Leave them next to the garage until he gets a trash can out there.",
-     "quote": "Please don’t throw the dog poop bags in the kitchen trash can."
     }
    ],
    "dormant": false
