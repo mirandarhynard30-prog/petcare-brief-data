@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:20:05-05:00",
+ "generated": "2026-12-19T11:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -867,6 +867,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "Client private message 10:15 AM",
+     "office": true,
+     "note": "Client replies to an office message and cancels Dec 24 and Dec 25 - no service needed either day. She says nothing about the rest of the holiday week, so the other days stand as scheduled unless she is asked.",
+     "quote": "we will not need anyone in the 24th nor the 25th"
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -975,16 +985,6 @@
      "office": true,
      "note": "Client asked this morning for someone to walk Chloe today between 1:30 and 2:30. She followed up five minutes later with “great thanks!”, so it may already have been answered — confirm the visit is actually on the schedule.",
      "quote": "any chance w could get someone to walk chloe today between 1:30-2:30?"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Harvett Ellington visit report 2:00 PM",
-     "office": true,
-     "note": "Chloe was WALKED again on the Dec 6 midday visit - usual route in the rain, outside time described as brief, she went #1 and #2 and the consistency field was answered firm and healthy. Client was home during the visit, no accidents, bowls cleaned and fresh water added, trash taken out. This was the 1:30-2:30 walk the client asked for this morning, so that open scheduling question is answered, but it is another outdoor walk logged against the walking restriction the brief already carries for her, which the office has still not confirmed as lifted.",
-     "quote": "It was great! We did our usual route and everything went as planned"
     }
    ],
    "dormant": false
@@ -2259,6 +2259,26 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 19",
+     "source": "Client message 10:32 AM",
+     "office": true,
+     "note": "Client answers the open question about the limp. Ripley is STILL limping this morning, four days on. He gives a cause for the first time: she chased deer by the driveway on Dec 18 and slid sideways in the woods, and he thinks that is when it happened. He says it is better. This does not settle whether walks should be shortened - that decision is still open with the office.",
+     "quote": "She is still limping a bit this morning."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "Client private message 10:34 AM",
+     "office": true,
+     "note": "Client gives his days as Monday to Thursday and adds that if no one can cover Christmas Eve it is fine to be off. He names no week and no calendar dates. Dec 19 is a Friday and Christmas Eve is Thursday Dec 24, so the days he means are most likely Dec 21-24 with Dec 24 optional, but he did not say that and this brief does not claim it. Confirm the dates in writing.",
+     "quote": "Let’s go Monday to Thursday . If u can’t find someone for Christmas Eve, that’s fine as well to be off!"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 18",
      "source": "Kristin Ashick visit report 12:42 PM",
      "office": true,
@@ -2354,26 +2374,6 @@
      "office": false,
      "note": "Monica's Dec 14 report says Ripley goes into the ditch on walks and came back wet enough to need drying off - she dried her as much as possible before leaving. Monica writes as though she has raised this with Matt before, but this email is the only record of it, so treat it as one sitter's observation rather than an established rule. Worth expecting in wet weather.",
      "quote": "she apparently thinks that ditch swimming is an Olympic sport"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Kristin Ashick visit report, Dec 11 afternoon",
-     "office": false,
-     "note": "Ripley cut the Dec 11 afternoon walk short - after going #2 she wanted to head back, so they did not go as far as usual; the return pace was calmer with a lot of sniffing.",
-     "quote": "she wanted to go back so we didn't go as far today"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Kristin Ashick visit report, Dec 11 afternoon",
-     "office": false,
-     "note": "Heavy car traffic on the route on Dec 11 - the sitter watched traffic the whole walk and Ripley sat for passing cars.",
-     "quote": "Ripley sat for them."
     }
    ],
    "dormant": false
@@ -4621,6 +4621,16 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 19",
+     "source": "Important Notes updated by Tiarra Roberts 10:35 AM",
+     "office": true,
+     "note": "Important Notes rewritten. New standing detail a sitter needs on arrival: there is a gate at the laundry door that must be put back at the end of the visit; leashes hang on the LEFT wall of the coat closet by the front door, green is Frankie and pink is Rosie; both water bowls are filled with FILTERED water (one by the kitchen counter, one in the bedroom). Note also what was REMOVED in the same edit - the standing instruction to send an ETA in case Karen's friend is there resting is gone, as is the poop-bag location. Confirm with the office whether dropping the ETA rule was deliberate.",
+     "quote": "Gate at laundry door, replace at end of visit"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -4831,17 +4841,17 @@
      "quote": "Miley is usually sleeping on the bed, in the bedroom"
     },
     {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Oct 18",
-     "source": "Visit report, Kristin Ashick, 9:37 AM",
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 19",
+     "source": "Important Notes updated by Tiarra Roberts 10:38 AM",
      "office": false,
-     "note": "Miley's medication was given but was harder to administer than usual on this visit. One observation by one sitter, not an established pattern. Report notes no supplies running low.",
-     "quote": "We had a harder time today but we did it!"
+     "note": "One bullet added to the top of Important Notes: the mailbox is on the street. The note does not say to collect the mail, only where the mailbox is. Everything else in this edit was reworded rather than changed - the Felimazole and feeding instructions are unchanged from what the brief already carries.",
+     "quote": "Mailbox on street"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Kayle Cruz",
