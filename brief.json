@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T20:20:05-05:00",
+ "generated": "2026-12-19T21:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1142,6 +1142,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 19",
+     "source": "Tiarra Roberts visit report, Dec 19 evening visit",
+     "office": false,
+     "note": "Dec 19 evening visit. The sitter helped Mary Ann with Georgie's eyedrops and medicine and the report's medication field is marked Yes, then gave him a treat AND ice cubes. Ice cubes are the point: this is the seventh evening the brief has recorded them since the no-ice-cubes instruction from his dental work. The Dec 18 evening report recorded none, so the pattern resumed rather than running unbroken. Otherwise a good visit - walked the usual route at 30 degrees, forward motion but no pulling, went #1 and #2 with consistency recorded as firm and healthy, paw protect on afterwards, no supplies low.",
+     "quote": "Giving him a treat and ice cubes, after."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 16",
      "source": "Grace Keeler visit report 8:04 PM",
      "office": true,
@@ -1247,16 +1257,6 @@
      "office": false,
      "note": "Bringing the mail in matters at this home. The mailbox is on the street; the client wrote to thank the sitter for bringing it in and said she relies on the service. Treat checking the mail as part of every visit. Her stated reason is personal and is recorded only in Time To Pet.",
      "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Tiarra Roberts visit report, Dec 11 evening",
-     "office": false,
-     "note": "At the Dec 11 evening visit the sitter helped Mary Ann give Georgie his eyedrops and medicine, then gave him a treat. Mary Ann was home for the visit. No medication name or dose is given in the email.",
-     "quote": "I helped Mary Ann with his eyedrops and medicine"
     }
    ],
    "dormant": false
@@ -9433,6 +9433,16 @@
      "quote": "Piper was at the door when I came up and he was barking, he sounded fearsome, but I knew better!"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "Client message from Carla Cremers, Dec 19 7:36 PM",
+     "office": false,
+     "note": "The client's own reply to Margaret Bill's Dec 19 visit report, in which Piper barked hard at the door. Carla thanks Margaret and says she is glad the barking did not deter her, and that it is nice not to worry about Piper. This is the client herself corroborating the standing Important Note that the bark is big but Piper is not aggressive with people - useful to a sitter meeting that bark for the first time. Note that Carla refers to Piper as 'her' while the sitter's report uses 'he'; the record is inconsistent on the pet's sex and this item does not resolve it.",
+     "quote": "Glad her barking didn't deter you!!"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -9501,16 +9511,6 @@
      "office": false,
      "note": "Feed 2x daily, morning and evening, 2/3 cup of kibble from the container. The client record notes an evening visit on the 19th arriving between 4 and 7pm for a potty break and feeding.",
      "quote": "Feed 2x daily (morning, evening): 2/3 cup.of kibble from container"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Time To Pet account notification, 7:07 PM Dec 9",
-     "office": true,
-     "note": "A pet named Piper was added to this account at 7:07 PM on Dec 9. The notification carries no breed, age or care details, and there is nothing else on this client in the brief yet.",
-     "quote": ""
     }
    ],
    "dormant": false
