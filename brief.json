@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:20:05-05:00",
+ "generated": "2026-12-19T19:50:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1678,6 +1678,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 18",
+     "source": "Tiarra Roberts visit report, 10:50 AM",
+     "office": false,
+     "note": "Tiarra Roberts recorded Astra's stool on the Dec 18 morning walk as a little loose but not concerning, and the same report notes Astra urinated repeatedly - twice early in the walk and a couple more times after. Single visit, no other symptoms reported and no action requested; noted so a pattern would be visible if it repeats. (Quote taken from the narrative rather than the stool field because the stock consistency wording collides with another client's item under the de-duplication key.)",
+     "quote": "She went #1 very early on, twice."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 16",
      "source": "Ashley Corall visit report",
      "office": true,
@@ -1703,16 +1713,6 @@
      "office": false,
      "note": "Astra's stool was looser than usual on the Dec 7 morning walk. She was otherwise behaving normally.",
      "quote": "her number two was a little bit looser but she was acting fine"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 2",
-     "source": "Tiarra Roberts updated Address - Access Instructions, 12:26 PM",
-     "office": false,
-     "note": "Access Instructions were expanded today. Alongside the existing rule to park in the driveway turn-around and not block the garage, they now record where the leashes are kept: behind the garage entry door. The same entry also contains a garage code, which is deliberately NOT recorded here - it stays in Time To Pet.",
-     "quote": "Leashes behind garage entry door"
     }
    ],
    "dormant": false
@@ -4291,6 +4291,16 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 19",
+     "source": "Client profile update, 12:04 PM",
+     "office": true,
+     "note": "Client updated her own Access Instructions at 12:04 PM on Dec 19 and the front door entry code was changed as part of that edit. Entry is the front door up the stairs from the garage: press the Yale button at the top, then enter the code. The code VALUE is deliberately not recorded here - any sitter assigned to this home must pull the current code from Time To Pet rather than reuse one they wrote down, or they will be locked out. OFFICE: confirm who is next assigned and that they have the new code.",
+     "quote": "Front door (up the stairs from the garage) has a code."
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "standing",
@@ -4309,39 +4319,9 @@
      "office": true,
      "note": "Client sent a medication update for Lucy: she now also takes 3 pills of fluoxetine at night in addition to the apoquel, and it can be given in peanut butter. Not yet reflected in her Pet Care Note - office should add it before the next dosing sitter arrives. The email does not state the apoquel dose or timing.",
      "quote": "She now also takes 3 pills of fluoxetine at night with the apoquel!"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Oct 25",
-     "source": "Client message",
-     "office": false,
-     "note": "Client's friends Chloe and Hector may be at the house using the backyard - do not be surprised to find people there. Full visit routine stays the same.",
-     "quote": "Yes please still do everything like food medicine water walk. Our friends are just there using the backyard"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Oct 25",
-     "source": "Shannon Anderson visit report, Oct 25 morning visit",
-     "office": false,
-     "note": "Follow-up to the Oct 24 litter scatter: Shannon Anderson checked the kitty area on the Oct 25 morning visit and reports everything there looked good, so the litter scattered in front of the boxes on Oct 24 appears to have been dealt with.",
-     "quote": "I also had time to check the kitty area while Lucy finished eating, everything there looked good"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Oct 25",
-     "source": "Shannon Anderson visit report, Oct 25 morning visit",
-     "office": false,
-     "note": "Lucy was reluctant to go #2 on the Oct 25 morning walk - they did the usual route and even walked past the house before she went. She did go both #1 and #2 and the consistency was logged firm and healthy.",
-     "quote": "She was very determined to skip going #2 but she finally did"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Kari Majewski",
