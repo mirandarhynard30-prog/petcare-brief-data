@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:20:06-05:00",
+ "generated": "2026-12-20T14:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -11,6 +11,16 @@
     "Little Mr Sir"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 20",
+     "source": "Kelly Huntington private message, Dec 20 1:54 PM",
+     "office": true,
+     "note": "Kelly asks whether Grace is available for AM visits Monday, Tuesday or Wednesday - Dec 21, 22 and 23 - having seen that Shannon is assigned Tuesday. She says a no is fine, but wants AM visits in order to get Livvie's AM meds learned. Her message does not say who is to do the learning; Grace is new to this household per the Dec 13 notes, so the likely reading is that she wants Grace on AMs, but the office should confirm rather than assume. The first of the three days is tomorrow, so this needs an answer today. Distinct from her unsettled week-of-the-29th questions already in the brief.",
+     "quote": "I was just hoping to get some AMs in to learn Livvies AM meds."
+    },
     {
      "cat": "health",
      "sev": "high",
@@ -120,16 +130,6 @@
      "office": false,
      "note": "Kelly's own reading of why Caleb watches a sitter: she frames it as a \"protector\" thing rather than fear. In the same message she adds that he is also very protective of Livvie. Useful framing for a sitter new to this household, alongside the hissy-and-hides greeting already in the brief.",
      "quote": "Its actually more of a “protector” thing with him too. Hes watching you! LOL"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Kelly Huntington has sent you a new message.",
-     "office": true,
-     "note": "Kelly is back home as of about 10:15am Mon Dec 7 - her train was stuck near Buffalo for over four hours, so she arrived later than planned. Her sit is over; office should check that no further visits remain on the schedule for her.",
-     "quote": "Im home! Had a rough night."
     }
    ],
    "dormant": false
@@ -1139,6 +1139,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 20",
+     "source": "Mary Ann Mckeever private message, Dec 20 1:46 PM",
+     "office": true,
+     "note": "Client cancels the Christmas morning walk - Fri Dec 25. She sent this to the office as a private message, so the sitter schedule will not reflect it until someone removes the visit. She named only Xmas morning and said nothing about the rest of the holiday week, so this does not settle her other dates. Separately, in a public message six minutes earlier she confirmed tonight's visit with Tiarra Roberts, which is unchanged.",
+     "quote": "You can cancel the walk for Xmas morning."
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -1247,16 +1257,6 @@
      "office": false,
      "note": "Entry routine: come in through the garage and ring the white doorbell button inside the garage, to the left of the door, before going in. The mailbox is on the street.",
      "quote": "Enter through garage, ring white doorbell button before entering (left of door inside garage)"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Client message to Tiarra Roberts, Dec 12 8:36 PM",
-     "office": false,
-     "note": "Bringing the mail in matters at this home. The mailbox is on the street; the client wrote to thank the sitter for bringing it in and said she relies on the service. Treat checking the mail as part of every visit. Her stated reason is personal and is recorded only in Time To Pet.",
-     "quote": ""
     }
    ],
    "dormant": false
