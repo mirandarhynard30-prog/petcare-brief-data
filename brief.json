@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T21:20:07-05:00",
+ "generated": "2026-12-19T22:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1452,6 +1452,16 @@
      "office": false,
      "note": "Client says her dog's back legs have been bothering him, so he may not want to walk and being extra lazy is fine. They saw the vet this week and go back again next week. Client did not give the dog's name in the message.",
      "quote": "He may not want to walk, his back legs have been bothering him"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "Harvett Ellington visit report, Dec 19 12:36 PM",
+     "office": true,
+     "note": "The standing do-not-handle-the-trash instruction was contradicted on this visit. Harvett's written report says she took the trash out, and the report's question about putting the trash or recycling cans by the road is answered Yes. The brief already carries the client's Dec 6 and Dec 7 statements that sitters do not need to handle the trash at all and should not take it out, and her Dec 19 reply repeating it was sent about two hours after this report. Office to confirm with the client whether the instruction is standing and to tell the sitter, because the sitter-side record still shows the trash being taken out.",
+     "quote": "Took out the trash 🗑"
     },
     {
      "cat": "home",
@@ -8576,6 +8586,16 @@
      "office": true,
      "note": "Chrissy walked a different route than usual today and then went around the block. The report does not say which way she went, so it is not clear whether this fits Rita's standing route instruction - worth confirming with Chrissy before assuming either way.",
      "quote": "We went a different way today."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 18",
+     "source": "Margaret Bill visit report, Dec 18 11:01 AM",
+     "office": false,
+     "note": "On this visit the report's home-security field was answered with the combined option covering the client being home during the visit and the client asking that the door not be locked. The option joins two statements with a slash, so it is not clear from the email which one applied, or whether either is meant to hold for future visits. Worth knowing that Rita may be at home when a sitter arrives. Nothing else in this report departs from her standing notes - the walk went to the right, away from the direction her loose-dog warning covers, and both dogs were firm and healthy.",
+     "quote": "Client was home during visit/ Client asked not to lock door"
     }
    ],
    "dormant": false
