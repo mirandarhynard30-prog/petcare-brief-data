@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T14:20:06-05:00",
+ "generated": "2026-12-20T15:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -20,6 +20,16 @@
      "office": true,
      "note": "Kelly asks whether Grace is available for AM visits Monday, Tuesday or Wednesday - Dec 21, 22 and 23 - having seen that Shannon is assigned Tuesday. She says a no is fine, but wants AM visits in order to get Livvie's AM meds learned. Her message does not say who is to do the learning; Grace is new to this household per the Dec 13 notes, so the likely reading is that she wants Grace on AMs, but the office should confirm rather than assume. The first of the three days is tomorrow, so this needs an answer today. Distinct from her unsettled week-of-the-29th questions already in the brief.",
      "quote": "I was just hoping to get some AMs in to learn Livvies AM meds."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 20",
+     "source": "Client private message to the office",
+     "office": true,
+     "note": "Kelly's 1:54 PM AM-visit question is now settled. At 2:09 PM she agreed to move the visit to tomorrow, Mon Dec 21, said she will be home, that scheduling the sitter on her own is fine, and that she is happy to show her Livvie's AM meds. At 2:11 PM she confirmed for tomorrow and at 2:12 PM agreed to 8:30. Note that these later messages say only 'her' and 'she' - her 1:54 PM message named Grace, so that is the likely reading, but it is not stated and is worth confirming. The following week is still unsettled; she wants to switch that too once the sitter knows her schedule.",
+     "quote": "Im happy to show her Livvies meds."
     },
     {
      "cat": "health",
@@ -120,16 +130,6 @@
      "office": true,
      "note": "Further narrowing of the week of the 29th she has been asking the office about. Kelly says Thursday mornings do not work because she is working 9-3 on Christmas Eve and New Year's Eve on her workplace's holiday schedule. Note this sits a little oddly against her message twelve minutes earlier calling Thursday and Friday that week holidays, so the office should take Thursday AM as unavailable but confirm Friday when it replies. Still waiting on an answer.",
      "quote": "I have to work 9-3 on Christmas Eve and NYE."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 13",
-     "source": "Kelly Huntington client message, 1:45 PM Dec 13",
-     "office": false,
-     "note": "Kelly's own reading of why Caleb watches a sitter: she frames it as a \"protector\" thing rather than fear. In the same message she adds that he is also very protective of Livvie. Useful framing for a sitter new to this household, alongside the hissy-and-hides greeting already in the brief.",
-     "quote": "Its actually more of a “protector” thing with him too. Hes watching you! LOL"
     }
    ],
    "dormant": false
