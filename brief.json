@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:20:07-05:00",
+ "generated": "2026-12-20T17:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -30,6 +30,26 @@
      "office": true,
      "note": "Kelly's 1:54 PM AM-visit question is now settled. At 2:09 PM she agreed to move the visit to tomorrow, Mon Dec 21, said she will be home, that scheduling the sitter on her own is fine, and that she is happy to show her Livvie's AM meds. At 2:11 PM she confirmed for tomorrow and at 2:12 PM agreed to 8:30. Note that these later messages say only 'her' and 'she' - her 1:54 PM message named Grace, so that is the likely reading, but it is not stated and is worth confirming. The following week is still unsettled; she wants to switch that too once the sitter knows her schedule.",
      "quote": "Im happy to show her Livvies meds."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 20",
+     "source": "Client private message",
+     "office": true,
+     "note": "Client is fine moving the Dec 29 visit to Dec 28; needs changing in the schedule.",
+     "quote": "If you want to go ahead and change the 29th visit to the 28th"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 20",
+     "source": "Client private message",
+     "office": false,
+     "note": "Livvie gets AM medication. Client wants morning visits so Grace is trained on the meds and has offered to show her.",
+     "quote": "I just want to work with you guys so Grace learns Liv’s meds"
     },
     {
      "cat": "health",
@@ -110,26 +130,6 @@
      "office": true,
      "note": "Narrowing the week of the 29th that she asked about earlier: Kelly says she forgot Thursday and Friday that week are holidays, so Monday to Wednesday. Her message reads 'So M-W'.",
      "quote": "BTW I forgot Thurs and Fri are holidays that week"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 13",
-     "source": "Client message to Grace Keeler, Dec 13 1:33pm",
-     "office": false,
-     "note": "How Caleb greets a sitter he does not know yet, written for Grace as she joins this household: expect him to be a little hissy and to hide under the dining room table at first. The client says he comes around once he has seen the sitter a few times.",
-     "quote": "Caleb will probably be a little “hissy” and hide under the dining room table at first"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 13",
-     "source": "Client private message 3:42 PM Dec 13",
-     "office": true,
-     "note": "Further narrowing of the week of the 29th she has been asking the office about. Kelly says Thursday mornings do not work because she is working 9-3 on Christmas Eve and New Year's Eve on her workplace's holiday schedule. Note this sits a little oddly against her message twelve minutes earlier calling Thursday and Friday that week holidays, so the office should take Thursday AM as unavailable but confirm Friday when it replies. Still waiting on an answer.",
-     "quote": "I have to work 9-3 on Christmas Eve and NYE."
     }
    ],
    "dormant": false
@@ -1474,6 +1474,16 @@
      "quote": "Took out the trash 🗑"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 19",
+     "source": "Client message",
+     "office": false,
+     "note": "Client calls Bismarck a lazy boy who often does not want a full walk; getting him out at all is appreciated.",
+     "quote": "He’s just a lazy boy, but thanks for getting him outside"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -1542,16 +1552,6 @@
      "office": false,
      "note": "Christina told us the sitter did not need to take the trash out. She said it in reply to the Dec 19 visit, so it is unclear whether she means it as a standing preference or only for that day.",
      "quote": "Absolutely not necessary to do the trash, but thank you."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 19",
-     "source": "client message",
-     "office": false,
-     "note": "Christina's reply to the Dec 19 visit calls her dog lazy about going outside and thanks the sitter for getting him out. She does not name which pet.",
-     "quote": "He’s just a lazy boy, but thanks for getting him outside, we appreciate it!"
     }
    ],
    "dormant": false
@@ -2266,6 +2266,16 @@
    "items": [
     {
      "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 20",
+     "source": "Shannon Anderson visit report",
+     "office": false,
+     "note": "Ginger startles easily. Open the front door slowly; leave the porch light and the light inside the door on so nobody walks into a dark house.",
+     "quote": "I cautiously opened the front door so I didn't startle her"
+    },
+    {
+     "cat": "behavior",
      "sev": "medium",
      "type": "recent",
      "date": "Dec 19",
@@ -2419,6 +2429,16 @@
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 19",
+     "source": "Client private message",
+     "office": true,
+     "note": "Monday through Thursday confirmed; fine to be off Christmas Eve if no sitter is free.",
+     "quote": "Let’s go Monday to Thursday"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 17",
      "source": "Kristin Ashick visit report, Dec 17 1:41 PM",
      "office": true,
@@ -2444,16 +2464,6 @@
      "office": false,
      "note": "A work crew was at the house again on today's 1:00 PM visit. Ripley stared at the men in the garage on the way out but was fine with them. Fits the earlier contractor notes for this address.",
      "quote": "she stared at some of the guys in the garage, but did fine"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Monica Hopewell visit report 2:11 PM",
-     "office": false,
-     "note": "Monica's Dec 14 report says Ripley goes into the ditch on walks and came back wet enough to need drying off - she dried her as much as possible before leaving. Monica writes as though she has raised this with Matt before, but this email is the only record of it, so treat it as one sitter's observation rather than an established rule. Worth expecting in wet weather.",
-     "quote": "she apparently thinks that ditch swimming is an Olympic sport"
     }
    ],
    "dormant": false
@@ -4691,6 +4701,36 @@
      "quote": "Each dog gets 1/2 cup of kibble both AM and PM"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 19",
+     "source": "Pet Care Note updated by Tiarra Roberts",
+     "office": false,
+     "note": "Leashes on the left wall of the coat closet by the front door. Green is Frankie's, pink is Rosie's.",
+     "quote": "green: Frankie, pink: Rosie"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 19",
+     "source": "Pet Care Note updated by Tiarra Roberts",
+     "office": false,
+     "note": "Enter through the garage. Gate at the laundry door goes back at the end of the visit. Trash day Friday.",
+     "quote": "Gate at laundry door, replace at end of visit"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 19",
+     "source": "Pet Care Note updated by Tiarra Roberts",
+     "office": false,
+     "note": "Each dog gets 1/2 cup kibble AM and PM; add cheese or meat if the morning food is untouched. Filtered water only.",
+     "quote": "add cheese or meats, to entice eating"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -4729,36 +4769,6 @@
      "office": true,
      "note": "Client would prefer the visit closer to 5:30-6:00pm but says whatever is convenient will be fine. Needs a scheduling answer from the office.",
      "quote": "If it is possible to have a visit closer to 5:30-6:00 that would be great"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 13",
-     "source": "Care note update",
-     "office": false,
-     "note": "Half a cup of kibble per dog, AM and PM. If morning food is untouched, top with cheese or meat to entice rather than replacing it. Send an ETA in case Karen's friend is there resting.",
-     "quote": "Each dog gets 1/2 cup kibble in AM and PM"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 7",
-     "source": "Karen Mitterholzer client message, Oct 7 4:28pm",
-     "office": false,
-     "note": "Client answers the sitter's question: Rosie snorts when excited and it can sound like she is struggling to breathe, but Karen says her vet has checked and she is fine. Not an emergency.",
-     "quote": "Rosie gets excited and “snorts”."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Sep 10",
-     "source": "Pet Care Note updated by Monica Hopewell",
-     "office": false,
-     "note": "Entry is through the attached garage at the Fox Villa apartments. The note asks the sitter to send an ETA in case Karen's friend is there resting.",
-     "quote": "Send an ETA just in case Karen's friend is there resting."
     }
    ],
    "dormant": false
@@ -4824,6 +4834,16 @@
      "cat": "health",
      "sev": "high",
      "type": "standing",
+     "date": "Dec 19",
+     "source": "Pet Care Note updated by Tiarra Roberts",
+     "office": false,
+     "note": "Felimazole 2.5mg twice daily, one small pink pill AM and one PM, in a pill pocket or wrap.",
+     "quote": "Miley is taking Felimazole 2.5mg twice daily (small pink pill)"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
      "date": "Oct 13",
      "source": "Client private message 11:13am",
      "office": false,
@@ -4869,6 +4889,16 @@
      "office": false,
      "note": "Miley gets blood pressure medication - one quarter pill each visit, in a pill pocket. Brittany pre-cuts the pills into quarters. Supplies, medication and the water jug are on the kitchen counter, along with a binder of instructions.",
      "quote": "Miley is usually sleeping on the bed, in the bedroom"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 19",
+     "source": "Pet Care Note updated by Tiarra Roberts",
+     "office": false,
+     "note": "Outdoor/feral cats get dry food and fresh water only; bowls go inside the plastic house behind the house.",
+     "quote": "Only give dry food and refresh water. Bowls go INSIDE plastic house"
     },
     {
      "cat": "home",
@@ -7132,6 +7162,16 @@
      "quote": "Excape Risk Keep screen door shut. Bruno will chase fed ex trucks and other dogs"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "Client message",
+     "office": true,
+     "note": "The button half of Bruno's beeper collar went home with Margaret by mistake. Client asked it be brought Tuesday.",
+     "quote": "I cannot find the other part of Bruno‘s beeper collar"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -7200,16 +7240,6 @@
      "office": false,
      "note": "Dec 9 midday walk: Margaret had planned to walk the dogs around the block but cut the route short when Suka's leg started to stiffen, and later saw some foot dragging. Both dogs went #1 and #2, consistency firm. Worth watching the leg early in the walk and shortening the route if stiffness shows.",
      "quote": "Suka was starting to get a very stiff leg"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Jennifer Wagar client message, Dec 9 1:38 PM",
-     "office": false,
-     "note": "Client answered the stiffness question herself: she DID give Suka her gabapentin this morning and she thinks the leg is just stiffer in the cold. This replies to today's midday report that Suka's leg stiffened and the route was cut short, and it follows the Nov 24 note about the gabapentin running low. Message logged 1:38 PM. No action asked of the sitter.",
-     "quote": "I did give Suka her gabapentin this morning, but I think it’s just more stiff with the cold anyways."
     }
    ],
    "dormant": false
@@ -9144,6 +9174,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 20",
+     "source": "Shannon Anderson visit report",
+     "office": false,
+     "note": "Eva hides in the closet. Came out when called, ate all her wet food, then went back to hide. Ryker came running for food.",
+     "quote": "After Eva ate, she went back to hide"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 17",
      "source": "Julie Smith visit report",
      "office": false,
@@ -9199,16 +9239,6 @@
      "office": true,
      "note": "Erik mentioned wanting treats for the cats; Shannon asked whether he likes the lickable vet-style treats and offered to bring some on her next visit. No answer yet - office needs to confirm whether we supply them and how that is handled.",
      "quote": "He also mentioned getting some treats for the kitties"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 12",
-     "source": "Shannon Anderson visit report, Dec 12 1:10 PM",
-     "office": false,
-     "note": "On the Dec 12 visit Eva came out of the closet while the food was being got ready and ate beside Ryker at the water bowl. That is one visit, not a change to the standing note that she hides and can take time to find.",
-     "quote": "She even ate right next to Ryker beside the water bowl."
     }
    ],
    "dormant": false
@@ -9393,6 +9423,16 @@
      "quote": "Also is there a way that I can leave by the front door and lock it without a 🔑 ?"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 20",
+     "source": "Margaret Bill message to client",
+     "office": true,
+     "note": "Sitter asked if the front door can be locked from outside without a key. Unanswered - needs a reply.",
+     "quote": "is there a way that I can leave by the front door and lock it without a 🔑 ?"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -9411,6 +9451,16 @@
      "office": false,
      "note": "The client's own reply to Margaret Bill's Dec 19 visit report, in which Piper barked hard at the door. Carla thanks Margaret and says she is glad the barking did not deter her, and that it is nice not to worry about Piper. This is the client herself corroborating the standing Important Note that the bark is big but Piper is not aggressive with people - useful to a sitter meeting that bark for the first time. Note that Carla refers to Piper as 'her' while the sitter's report uses 'he'; the record is inconsistent on the pet's sex and this item does not resolve it.",
      "quote": "Glad her barking didn't deter you!!"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "Margaret Bill visit report",
+     "office": false,
+     "note": "Piper barks hard at the door on arrival and sounds fierce, but is friendly. 2/3 cup kibble and a Kong with two scoops of peanut butter.",
+     "quote": "he was barking, he sounded fearsome, but I knew better"
     },
     {
      "cat": "home",
@@ -9451,26 +9501,6 @@
      "office": false,
      "note": "Feeding instruction from the new Company Notes. Kibble comes from the container.",
      "quote": "Feed 2x daily (morning, evening): 2/3 cup.of kibble from container"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 12",
-     "source": "Margaret Bill post-visit message, Dec 12 1:04 PM",
-     "office": true,
-     "note": "Closing out today's meet and greet, Margaret Bill writes that she is looking forward to caring for Piper next weekend. This is the sitter's statement rather than a request from the client, and no dates are given, so confirm next weekend's visits are actually on the schedule for this new client.",
-     "quote": "I am looking forward to caring for u⁹Piper next weekend."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 12",
-     "source": "Important Notes, updated by Margaret Bill Dec 12 3:09 PM",
-     "office": true,
-     "note": "The Important Notes name the actual booking the brief so far records only as \"next weekend\": an evening visit on the 19th, arriving between 4 and 7 PM, for a potty break and feeding. This text also stood in the previous version of the note, so it is not a change made on Dec 12 - it has simply never been carried in the brief. The note gives no month; in context the 19th is Saturday Dec 19. Office should confirm the visit is actually on the schedule and that the 4-7 PM window is what was agreed.",
-     "quote": "WILL BE USING US ON THE 19TH FOR AN EVENING VISIT ARRIVING BETWEEN 4-7PM FOR POTTY BREAK AND FEEDING"
     }
    ],
    "dormant": false
