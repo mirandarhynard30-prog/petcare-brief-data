@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T08:20:05-05:00",
+ "generated": "2026-12-20T09:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -9373,6 +9373,16 @@
      "quote": "NO WALKS, BACK YARD ONLY"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 20",
+     "source": "Margaret Bill visit report, Dec 20 8:32 AM",
+     "office": true,
+     "note": "Margaret Bill ends her Dec 20 morning report by asking whether she can leave through the front door and lock it behind her without a key. Unanswered - needs an office reply, since it decides how the house gets secured on exit. Sits alongside the Dec 18 note that the front door keypad does not always work. The report does not say whether the door was left locked.",
+     "quote": "Also is there a way that I can leave by the front door and lock it without a 🔑 ?"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -9451,16 +9461,6 @@
      "office": true,
      "note": "The Important Notes name the actual booking the brief so far records only as \"next weekend\": an evening visit on the 19th, arriving between 4 and 7 PM, for a potty break and feeding. This text also stood in the previous version of the note, so it is not a change made on Dec 12 - it has simply never been carried in the brief. The note gives no month; in context the 19th is Saturday Dec 19. Office should confirm the visit is actually on the schedule and that the 4-7 PM window is what was agreed.",
      "quote": "WILL BE USING US ON THE 19TH FOR AN EVENING VISIT ARRIVING BETWEEN 4-7PM FOR POTTY BREAK AND FEEDING"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Margaret Bill contact info update",
-     "office": false,
-     "note": "Feed 2x daily, morning and evening, 2/3 cup of kibble from the container. The client record notes an evening visit on the 19th arriving between 4 and 7pm for a potty break and feeding.",
-     "quote": "Feed 2x daily (morning, evening): 2/3 cup.of kibble from container"
     }
    ],
    "dormant": false
