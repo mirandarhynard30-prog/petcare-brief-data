@@ -1,20 +1,8 @@
 {
- "generated": "2026-12-19T00:05:07-05:00",
- "date": "2026-12-19",
- "label": "Dec 19, 2026",
+ "generated": "2026-12-20T00:05:06-05:00",
+ "date": "2026-12-20",
+ "label": "Dec 20, 2026",
  "clients": [
-  {
-   "name": "Carla Cremers",
-   "visits": [
-    {
-     "time": "5:00 PM",
-     "sort": "1700",
-     "staff": "Margaret Bill",
-     "service": "Dog Visit-30 minute",
-     "pets": "Piper"
-    }
-   ]
-  },
   {
    "name": "Christina Palmieri",
    "visits": [
@@ -34,29 +22,27 @@
      "time": "7:30 AM",
      "sort": "0730",
      "staff": "Shannon  Anderson",
-     "service": "Trainer Visit-30minute",
-     "pets": "Ginger"
-    },
-    {
-     "time": "7:30 AM",
-     "sort": "0730",
-     "staff": "Tiarra Roberts",
-     "service": "Shadow Visit with Staff Member-30 minute",
+     "service": "Long Range Visit-30 Minute",
      "pets": "Ginger"
     },
     {
      "time": "7:00 PM",
      "sort": "1900",
+     "staff": "Tiarra Roberts",
+     "service": "Long Range Visit-30 Minute",
+     "pets": "Ginger"
+    }
+   ]
+  },
+  {
+   "name": "Gretchen Faro",
+   "visits": [
+    {
+     "time": "1:00 PM",
+     "sort": "1300",
      "staff": "Shannon  Anderson",
-     "service": "Trainer Visit-30minute",
-     "pets": "Ginger"
-    },
-    {
-     "time": "7:00 PM",
-     "sort": "1900",
-     "staff": "Tiarra Roberts",
-     "service": "Shadow Visit with Staff Member-30 minute",
-     "pets": "Ginger"
+     "service": "Cat Visit-20 Minutes",
+     "pets": "Ryker, Eva"
     }
    ]
   },
@@ -64,10 +50,10 @@
    "name": "Lynne  Reno",
    "visits": [
     {
-     "time": "1:00 PM",
-     "sort": "1300",
+     "time": "12:00 PM",
+     "sort": "1200",
      "staff": "Shannon  Anderson",
-     "service": "Reassigned Visit-30 minute",
+     "service": "Long Range Visit-30 Minute",
      "pets": "Holly"
     }
    ]
@@ -85,18 +71,6 @@
    ]
   },
   {
-   "name": "Mary Gilmore",
-   "visits": [
-    {
-     "time": "12:00 PM",
-     "sort": "1200",
-     "staff": "Margaret Bill",
-     "service": "Dog Visit-45 minute",
-     "pets": "Puck, Rusty"
-    }
-   ]
-  },
-  {
    "name": "Megan Nickoli",
    "visits": [
     {
@@ -109,5 +83,5 @@
    ]
   }
  ],
- "visitCount": 10
+ "visitCount": 7
 }
