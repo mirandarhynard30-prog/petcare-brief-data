@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T22:20:05-05:00",
+ "generated": "2026-12-20T05:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -706,21 +706,21 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 18",
+     "source": "Ashley Corall",
+     "office": true,
+     "note": "Ashley Corall messaged the client three minutes after filing her Dec 18 midday report to say the alarm was disabled briefly because she had to go back into the house for something. The report itself answers Yes to setting the house alarm before leaving, but that answer was filed before the re-entry, so nothing on record confirms the alarm was armed again on the final exit - the sitter says only that it was off for a second. Flagged rather than assumed. This is the third alarm event at this home in eight days, after the Dec 11 visit where the alarm would not set at all, so it is worth one confirmation with the client.",
+     "quote": "I apologize I had to go back in for something so that’s why your alarm disabled for a second!"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 15",
      "office": false,
      "source": "Terry M private message 10:56 AM",
      "note": "Client is home today working in the basement and will not come up, so the visit runs as normal except that the sitter does not need to arm or disarm the alarm.",
      "quote": "I will be in the basement working. I will not come up from my office"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Monica Hopewell visit report 12:36 PM Dec 15",
-     "office": false,
-     "note": "CJ got into a basket of plastic bags kept next to his crate and chewed some. The sitter moved the basket out of his reach and took the chewed pieces out of the crate.",
-     "quote": "he had gotten into them so I just moved it a little bit further so he couldn't grab anymore"
     }
    ],
    "dormant": false
@@ -2693,36 +2693,6 @@
      "quote": "No gloves and dry cat food pitcher is empty."
     },
     {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Harvett Ellington visit report, Nov 28 11:08 AM",
-     "office": true,
-     "note": "Nov 28 morning cat visit: a pet got sick and sitter Harvett Ellington cleaned it up, with before and after pictures attached. The report does not say which animal, so that is unconfirmed.",
-     "quote": "The pet got sick and I cleaned it up"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Harvett Ellington visit report, Nov 28 11:08 AM",
-     "office": true,
-     "note": "Same Nov 28 morning visit: the sitter reports there are no gloves at the property, and the report's pet-supplies-getting-low question is answered Yes. That visit also included a complete litter change out and cleaning up after a sick pet.",
-     "quote": "Also, there are no gloves"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Harvett Ellington",
-     "office": true,
-     "note": "The Nov 28 afternoon sitter signed off as though the next visit were a week away, yet this client IS on the Nov 29 roster. Ambiguous - it may refer only to that sitter's own next shift rather than to the schedule. Confirm someone is going today.",
-     "quote": "Will see you all next week..."
-    },
-    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -2761,16 +2731,6 @@
      "office": false,
      "note": "Bella's stool was slightly loose on the Nov 29 morning walk; the sitter did not consider it concerning. She went #1 several times and #2 once.",
      "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Visit report from Kathy Pastor",
-     "office": false,
-     "note": "Client was home during the Nov 28 visit and asked that the door not be locked on leaving. Recorded once, so not confirmed as a standing rule.",
-     "quote": "Client asked not to lock door"
     }
    ],
    "dormant": false
@@ -4811,7 +4771,7 @@
      "quote": "I won’t be needing pet care for this time."
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Brittany Lisbon",
@@ -7630,16 +7590,6 @@
    "items": [
     {
      "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Marie Newlove message, Nov 28 10:50 AM",
-     "office": true,
-     "note": "Travelling home from vacation. She asks again to confirm the Sunday Nov 29 morning visit is coming, and adds the new detail that they do not get home until after 8:30 at night - so Sunday needs cover through the evening, not just the morning. She wrote 'Thank you.' three minutes later, which suggests someone answered, but no reply appears in the mail, so treat the Sunday schedule as unconfirmed.",
-     "quote": "We don’t get home until after 8:30 at night."
-    },
-    {
-     "cat": "schedule",
      "sev": "medium",
      "type": "recent",
      "date": "Nov 29",
@@ -7647,16 +7597,6 @@
      "office": true,
      "note": "Client writes about the trip in the past tense, which may mean they are back or close to it, but she does not say so and gives no return time. This matters because her earlier messages asked to confirm today's morning visit and said they were not home until after 8:30 PM. Needs the office to confirm with her whether today's remaining visits are still wanted.",
      "quote": "You’ve made our trip a lot less stressful knowing our fur babies were being so well taken care of."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Client message from Marie Newlove",
-     "office": true,
-     "note": "Marie is travelling home and asked to confirm that a visit is still coming Sunday Nov 29 in the morning. She says they do not get home until after 8:30 at night, so the cats still need covering that day. Needs a reply from the office.",
-     "quote": "You come tomorrow morning as well, correct? We don’t get home until after 8:30 at night."
     },
     {
      "cat": "behavior",
@@ -7687,16 +7627,6 @@
      "office": false,
      "note": "Client confirms they are home; the cat sit is over.",
      "quote": "We are home"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Sitter Margaret Bill, 10:41 AM",
-     "office": false,
-     "note": "Better than the recent pattern of Abbey hiding: on the Nov 28 morning visit only Phil met the sitter at the door, but Abbey stayed relaxed on the couch and let the sitter approach and stroke her. Both cats were fed and neither ran away.",
-     "quote": "Only Phil was at the door when I came in today. However, Abbey was sitting on the couch, relaxing."
     }
    ],
    "dormant": false
@@ -8169,16 +8099,6 @@
     {
      "cat": "health",
      "sev": "high",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Visit report - Kristin Aldridge",
-     "office": false,
-     "note": "Morning walk: Sassie went #1 and #2, stool firm and healthy, but then tried to go #1 about five more times. Sitter Kristin Aldridge flagged it, told Joan in person, and will report back on the afternoon visit. Ear meds given.",
-     "quote": "She did try to go #1 an additional 5 more times, which did concern me"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
      "type": "standing",
      "date": "Nov 27",
      "source": "Kristin Aldridge visit reports",
@@ -8486,16 +8406,6 @@
      "office": true,
      "note": "The Dec 14 midday walk again went to the LEFT out of the house. This is the third report since Nov 25 of the route going left, which is the direction the standing warning covers - a neighbour keeps a loose, aggressive Newfoundland that way. The sitter does not mention the warning or any encounter, so it reads as the route being walked without awareness of it. The warning is not reaching the sitters and needs saying to the team directly.",
      "quote": "We went out the door to the left to the right and then to the left."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 28",
-     "source": "Margaret Bill visit report",
-     "office": true,
-     "note": "Nov 28 midday walk with Luc again went to the LEFT out of the house, which is the direction the standing warning covers - a neighbour's loose, aggressive Newfoundland. This is now the second report in four days taking that route (Nov 25 was the other). The office should confirm with walking staff which direction is actually allowed, because the standing note and what sitters are doing do not match.",
-     "quote": "We went out the door and to the left.."
     },
     {
      "cat": "behavior",
