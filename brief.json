@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:50:08-05:00",
+ "generated": "2026-12-19T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2256,6 +2256,16 @@
     },
     {
      "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "Tiarra Roberts evening visit report, Dec 19 7:27 PM",
+     "office": false,
+     "note": "Evening visit, and a method that worked: after Ginger went out once and then settled on the couch, the sitters brought her back outside using treats as enticement, and she then sniffed around the yard and went #2. Tiarra calls the night big progress for Ginger. #2 firm and healthy, no accidents, no supplies low.",
+     "quote": "Tonight was big progress, with Ginger."
+    },
+    {
+     "cat": "behavior",
      "sev": "low",
      "type": "recent",
      "date": "Dec 19",
@@ -2263,6 +2273,16 @@
      "office": false,
      "note": "Greeting at the door was excitable before Ginger settled; the report's structured answer to whether the pet was happy to see the sitter was that she warmed up over the course of the visit. Two sitters were present on this visit.",
      "quote": "It was quite a welcome, but things calmed down."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "Shannon Anderson evening visit report, Dec 19 7:27 PM",
+     "office": false,
+     "note": "The second sitter on the same evening visit reports the entry itself went quietly - they walked in with no noise from Ginger, and she was trying to play. Filed separately from Tiarra's report for the same visit. Both describe her as warming up over the course of the visit rather than at the door.",
+     "quote": "We were able to walk in without Ginger making any kind noises. She was even trying to play."
     }
    ],
    "dormant": false
@@ -3018,6 +3038,16 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 19",
+     "source": "Shannon Anderson visit report, Dec 19 1:40 PM",
+     "office": true,
+     "note": "OFFICE CHECK. The sitter closes her Dec 19 report by wishing Lynne a safe trip to and from Medina and saying she will see everyone tomorrow afternoon. The travel comes from the sitter, not the client - Lynne has written nothing about being away, and the same report records her as home during this visit. Confirm whether she is travelling and whether a Sunday afternoon visit stands before relying on either.",
+     "quote": "I will see everyone tomorrow afternoon. Have a safe trip to and from Medina."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -3056,16 +3086,6 @@
      "office": false,
      "note": "The client settles how snow is handled: she expects Holly to walk in her yellow rain slicker rather than the walk being cut short. This fits the Dec 14 note that the slicker is Holly's wet-and-cold gear, and means the walk should be attempted in snow with the slicker on. In the same message she says Dan was on his way and that she was at the dentist.",
      "quote": "It is snowing but I think Holly will walk in her yellow rain slicker."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Dan Dantimo visit report, Dec 15 early-afternoon walk",
-     "office": false,
-     "note": "On the Dec 15 early-afternoon walk Dan Dantimo found Holly with food scraps on the ground outside and took them off her before she swallowed any. One observation from one walk, not a standing rule, but worth watching on the route.",
-     "quote": "I caught her with some food scraps which I quickly took away before she ate any"
     }
    ],
    "dormant": false
@@ -4790,6 +4810,16 @@
     "Miley"
    ],
    "items": [
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 19",
+     "source": "Tiarra Roberts updated contact information for Brittany Lisbon, Dec 19",
+     "office": false,
+     "note": "Standing medication in Important Notes: Miley is on Felimazole 2.5mg twice daily, one pill in the morning and one in the evening, given in a pill pocket or pill wrap. Today's edit only added a mailbox bullet - the medication text itself is unchanged from the previous version - but the brief has never carried it, so it is recorded here for any sitter arriving at this house.",
+     "quote": "Miley is taking Felimazole 2.5mg twice daily (small pink pill) 1 pill in AM, 1 pill in PM"
+    },
     {
      "cat": "health",
      "sev": "high",
