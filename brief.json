@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:20:08-05:00",
+ "generated": "2026-12-21T05:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -870,6 +870,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 21",
+     "source": "Client private message, 12:41 AM Sun/Mon overnight",
+     "office": true,
+     "note": "Follow-up to her Dec 19 cancellation of Dec 24 and Dec 25: she now also says she does not need anyone on Jan 1. If a Jan 1 visit is on the books it needs removing; the message does not say whether one is scheduled, and she still says nothing about Dec 26 through Dec 31.",
+     "quote": "i also don’t need anyone on Jan 1st."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 19",
      "source": "Client private message 10:15 AM",
      "office": true,
@@ -975,16 +985,6 @@
      "office": false,
      "note": "Chloe was WALKED again on the Dec 7 AFTERNOON visit by Elizabeth Sigler - a second outdoor walk logged for Dec 7, after Jade's morning walk. Usual route plus a stretch across the street to Nottinghill. Elizabeth says Chloe had lots of energy the whole time and seemed to enjoy being outside despite the cold. This report does not mention wheezing either way.",
      "quote": "Chloe had lots of energy the entire time and seemed to enjoy being outside despite the cold"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Client private message (Melody Siska)",
-     "office": true,
-     "note": "Client asked this morning for someone to walk Chloe today between 1:30 and 2:30. She followed up five minutes later with “great thanks!”, so it may already have been answered — confirm the visit is actually on the schedule.",
-     "quote": "any chance w could get someone to walk chloe today between 1:30-2:30?"
     }
    ],
    "dormant": false
@@ -2793,7 +2793,7 @@
      "quote": "there is only 4 outside cats we lost 2 of them"
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Jennifer Peganoff",
@@ -2811,16 +2811,6 @@
      "office": true,
      "note": "Client asks by private message this evening to stop ALL dog walking appointments, because of a family medical emergency. She says she will be in touch about whether it is a permanent end or a pause in service. She does not give a resume date. Needs the office to take Bella's upcoming visits off the schedule and reply to her.",
      "quote": "I need to stop all dog walking appts. I will be in touch if it is permanent end or a pause is service."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 29",
-     "source": "Visit report from Chelsea Tompkins",
-     "office": false,
-     "note": "Bella's stool was slightly loose on the Nov 29 morning walk; the sitter did not consider it concerning. She went #1 several times and #2 once.",
-     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
@@ -7699,16 +7689,6 @@
    ],
    "items": [
     {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 29",
-     "source": "Marie Newlove client message, Nov 29 11:21 AM",
-     "office": true,
-     "note": "Client writes about the trip in the past tense, which may mean they are back or close to it, but she does not say so and gives no return time. This matters because her earlier messages asked to confirm today's morning visit and said they were not home until after 8:30 PM. Needs the office to confirm with her whether today's remaining visits are still wanted.",
-     "quote": "You’ve made our trip a lot less stressful knowing our fur babies were being so well taken care of."
-    },
-    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -8463,16 +8443,6 @@
      "office": false,
      "note": "In the Dec 7 edit the crate-feeding instruction moved out of Important Notes into Company Notes. The wording is unchanged but it now sits where a sitter may not look first.",
      "quote": "Put dogs in crates for feeding. 1/2 cup Fresh Pet (fridge) twice daily and 2 scoops dry food (container, dining room corner)"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 29",
-     "source": "Client private message, Nov 29 1:02 PM",
-     "office": true,
-     "note": "Client replies by private message that she does not need any visits this week and will take the dogs to work with her. She does not name the days or which booked visits that covers, so the exact visits to release need confirming with her.",
-     "quote": "Hey there! Uhmm, none this week, thanks! I'm gonna take them to work with me"
     },
     {
      "cat": "behavior",
