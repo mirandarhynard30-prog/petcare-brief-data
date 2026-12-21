@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T13:20:06-05:00",
+ "generated": "2026-12-21T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2496,6 +2496,26 @@
      "quote": "Do NOT allow Ripley to pee around flagpole in front yard"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "Workers were at the property on the Dec 21 afternoon visit. The garage door was standing open for them and they were in the driveway when Monica returned with Ripley. The report records the home as secured by 'Client was home during visit/ Client asked not to lock door'. The email does not say how many more days the work runs.",
+     "quote": "The garage door was open for the workers so I just walked on into Miss noisy pants."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Monica Hopewell visit report",
+     "office": true,
+     "note": "The office was waiting on this visit for an update on Ripley's front-left limp, last confirmed still present on Dec 19. Monica's Dec 21 afternoon report does not mention the limp at all and describes the walk as normal; it does not state that the limp has resolved. Worth asking her directly rather than reading the silence either way.",
+     "quote": "She had a scent trail and she was going for it today and I was along for the ride."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -2514,26 +2534,6 @@
      "office": true,
      "note": "OFFICE ACTION. Kristin wrote in the Dec 17 1:04 PM visit report that she accidentally started the timer for Friday and apologised in case the client got a notification. Nothing in the mailbox confirms a stray Friday entry was removed - check Ripley's visit log and the billing for a Friday visit that did not happen. Same class of error as the Nov 30 wrong-client timer.",
      "quote": "Accidentally started the timer for Friday. If you got a notification for that, sorry"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Kristin Ashick visit report, 1:54 PM",
-     "office": false,
-     "note": "On today's 1:00 PM visit Ripley went #1 and #2. The sitter recorded the stool consistency as a little loose but said it was not concerning. No other health signs reported.",
-     "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Kristin Ashick visit report, 1:54 PM",
-     "office": false,
-     "note": "A work crew was at the house again on today's 1:00 PM visit. Ripley stared at the men in the garage on the way out but was fine with them. Fits the earlier contractor notes for this address.",
-     "quote": "she stared at some of the guys in the garage, but did fine"
     }
    ],
    "dormant": false
@@ -7225,6 +7225,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 21",
+     "source": "Margaret Bill message to client",
+     "office": false,
+     "note": "Margaret Bill messaged the client at 2:02 PM that she was on her way over with the remote for the collar and would leave it on the table if nobody was home. This is the button half of Bruno's beeper collar the client asked to have brought back.",
+     "quote": "I am bringing the remote for the collsr over now. I will put it on the table if no one is home."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 19",
      "source": "Client message",
      "office": true,
@@ -7290,16 +7300,6 @@
      "office": false,
      "note": "No mail pickup - apartment mailbox needs her own key. Packages brought in are appreciated.",
      "quote": "there is no need to get mine. I do appreciate every time they bring in a package."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "Dec 9 midday walk: Margaret had planned to walk the dogs around the block but cut the route short when Suka's leg started to stiffen, and later saw some foot dragging. Both dogs went #1 and #2, consistency firm. Worth watching the leg early in the walk and shortening the route if stiffness shows.",
-     "quote": "Suka was starting to get a very stiff leg"
     }
    ],
    "dormant": false
@@ -9475,6 +9475,16 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "standing",
+     "date": "Dec 21",
+     "source": "Client message",
+     "office": false,
+     "note": "Client answers Margaret Bill's Dec 20 question about leaving by the front door: it locks itself when pulled shut, so no key is needed to secure it on the way out.",
+     "quote": "The front door locks automatically when you pull the door shut- no need to use a key"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "recent",
      "date": "Dec 20",
      "source": "Margaret Bill visit report, Dec 20 8:32 AM",
@@ -9551,16 +9561,6 @@
      "office": false,
      "note": "Known triggers listed in the Company Notes.",
      "quote": "Triggers: cats, other dogs, wildlife and delivery men"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Company Notes updated by Margaret Bill, Dec 12 2:59 PM",
-     "office": false,
-     "note": "Feeding instruction from the new Company Notes. Kibble comes from the container.",
-     "quote": "Feed 2x daily (morning, evening): 2/3 cup.of kibble from container"
     }
    ],
    "dormant": false
