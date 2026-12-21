@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:20:05-05:00",
+ "generated": "2026-12-20T21:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1152,6 +1152,26 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 20",
+     "source": "Tiarra Roberts visit report, Dec 20 evening visit",
+     "office": false,
+     "note": "Dec 20 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine, and the report's medication field is marked Yes. No medication name or dose is given in the report. Mary Ann was present and did the dosing herself.",
+     "quote": "Next, I helped Mary Ann with his eyedrops and medicine"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 20",
+     "source": "Tiarra Roberts visit report, Dec 20 evening visit",
+     "office": false,
+     "note": "Georgie was given treats and ice cubes again after the eyedrops and medicine on the Dec 20 evening visit. The brief has recorded ice cubes on several previous evenings since the no-ice-cubes point from his dental work.",
+     "quote": "Giving him treats and ice cubes, after."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 19",
      "source": "Tiarra Roberts visit report, Dec 19 evening visit",
      "office": false,
@@ -1237,26 +1257,6 @@
      "office": false,
      "note": "Walking gear has CHANGED in the Important Notes. It previously read red harness and plaid leash; it now reads blue winter jacket and plaid leash, both kept in the laundry room, with a blue rain coat for rainy days.",
      "quote": "Blue winter jacket and plaid leash in laundry room. Blue rain coat for rainy days"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Important Notes edited by Tiarra Roberts, Dec 12 11:33 AM",
-     "office": false,
-     "note": "Containment rule that depends on whether the client is home. If Mary Ann is home Georgie has free roam; if she is out he goes in the pen in the living room and must be returned to it at the end of the visit.",
-     "quote": "If Mary Ann is not home, Georgie will be in pen (living room), return after visit"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Important Notes edited by Tiarra Roberts, Dec 12 11:33 AM",
-     "office": false,
-     "note": "Entry routine: come in through the garage and ring the white doorbell button inside the garage, to the left of the door, before going in. The mailbox is on the street.",
-     "quote": "Enter through garage, ring white doorbell button before entering (left of door inside garage)"
     }
    ],
    "dormant": false
