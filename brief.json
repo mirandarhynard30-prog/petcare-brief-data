@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T10:20:06-05:00",
+ "generated": "2026-12-21T11:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -288,6 +288,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 21",
+     "source": "Chrissy George visit report, Dec 21 morning visit",
+     "office": false,
+     "note": "Update on the digestive watch that began with the client's Dec 18 report of overnight diarrhea. On the Dec 21 morning visit Rusty went #1 and #2 and Chrissy George recorded the consistency as firm and healthy - the first firm stool recorded for Rusty since the Dec 18 message.",
+     "quote": "Rusty went #1 and #2 it was healthy."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 19",
      "source": "Margaret Bill visit report",
      "office": false,
@@ -323,16 +333,6 @@
      "office": true,
      "note": "Client has two weeks off from her weekday job but picked up extra grooming shifts, and says she will go through and cancel the visits she does not need herself. Worth watching that those cancellations actually come through rather than acting on her behalf.",
      "quote": "Ill go through and cancel the visits i wont need."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 17",
-     "source": "Margaret Bill message, Dec 17 1:33 PM",
-     "office": true,
-     "note": "OFFICE ACTION. Margaret Bill wrote in her Dec 17 message for this home that she got distracted and never started her timer. Lacey Govil, who was shadowing her, started hers when they arrived and sent the report and pictures. Check the Dec 17 visit log and the billing for this visit. This is the second timer problem in the brief this week - Matt Konn's Dec 17 report has a stray Friday timer start.",
-     "quote": "got distracted and forgot to start my timer."
     }
    ],
    "dormant": false
@@ -508,6 +508,16 @@
      "office": false,
      "note": "The off-limits food list is longer than one flavour. As well as the Whitefish Tuna not agreeing with Sampson, the client says he will not eat the liver one or the giblet one, and she deliberately did not leave either out.",
      "quote": "He also does not like the liver one and giblet one."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Chelsea Tompkins visit report, Dec 21 10:00 AM walk",
+     "office": false,
+     "note": "Sixth day of the digestive watch that began with Gordy's Dec 16 diarrhea. On the Dec 21 morning walk he went #2 twice and Chelsea Tompkins recorded the consistency as a little loose but not concerning - still not firm, so the watch should stay open.",
+     "quote": "It was a little loose but not concerning"
     },
     {
      "cat": "health",
@@ -3428,6 +3438,16 @@
      "quote": "I would not like you to keep Tommy from walking Archie. Archie and I don’t like change."
     },
     {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Thomas Rakovec visit report, Dec 21 morning walk",
+     "office": false,
+     "note": "Follow-up on Archie's left-leg limp, last actually seen on Dec 16. The Dec 21 morning report again makes no mention of the leg and Thomas Rakovec describes him as rambunctious with a great walk, so the limp appears to have resolved. Stool recorded as firm and healthy.",
+     "quote": "Arrived at Rays house to walk a rambunctious Archie."
+    },
+    {
      "cat": "schedule",
      "sev": "low",
      "type": "recent",
@@ -3456,16 +3476,6 @@
      "office": false,
      "note": "Ray was home for the Dec 15 morning walk, so the sitter did not go in to check the house, and the report records that the client asked for the door not to be locked. Same as Dec 1, 3, 9 and 10.",
      "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Thomas Rakovec visit report, 10:08 AM Dec 14",
-     "office": false,
-     "note": "Archie went #1 a few times but no #2 on the Dec 14 morning walk, and the walk was kept short because the rain was heavy. The structured field reads No #2 today. This is the third no-#2 walk the brief carries for him since Nov 30, alongside Dec 7 which the client put down to the cold. Ray was home and asked that the door not be locked, which matches his standing note.",
-     "quote": "Archie went #1 a few times but didn't #2."
     }
    ],
    "dormant": false
@@ -6970,6 +6980,26 @@
      "quote": "We went to dog park yesterday. She has been full of energy."
     },
     {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Tiarra Roberts visit report, Dec 21 10:24 AM visit",
+     "office": false,
+     "note": "Handling tip from the Dec 21 visit: Boo would not take her treats off the floor, so Tiarra Roberts washed the food bowl and put the treats in there instead, which worked. One observation from one visit, not yet a confirmed standing rule.",
+     "quote": "She was a little resistant to eat them off the floor."
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Tiarra Roberts visit report, Dec 21 10:24 AM visit",
+     "office": false,
+     "note": "Follow-up to the Dec 18 loose stool. Boo went #1 and #2 early in the Dec 21 walk and the consistency field records firm and healthy, so the stool is back to normal.",
+     "quote": ""
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -6998,26 +7028,6 @@
      "office": false,
      "note": "Answer to the mail/package offer: no mail collection at this home. The mailbox is locked and the client collects her own mail.",
      "quote": "No need for my mail to be picked up. The mailbox is locked. I am very capable of retrieving my mail."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 10",
-     "source": "Client private message",
-     "office": false,
-     "note": "Declined mail pickup - her mailbox is locked and she collects her own mail.",
-     "quote": "No need for my mail to be picked up."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "BooBoo has rain gear that goes on before a wet walk; Dan got it together at the Dec 4 visit and she waited happily for it.",
-     "quote": "Boo was super excited waiting for me to get the rain gear together"
     }
    ],
    "dormant": false
@@ -8107,6 +8117,26 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Lacey Govil visit report, Dec 21 morning visit",
+     "office": false,
+     "note": "NEW SYMPTOM. On the Dec 21 morning walk Sassie went #2 and Lacey Govil saw what looked like mucus in the stool. Lacey says Miranda has a picture. Note the contradiction on the same report: the structured consistency field was filled in as firm and healthy, while the written note describes mucus. Lacey says the sitters will keep an eye on her stool.",
+     "quote": "There looked to be some mucus in the stool. Miranda has a picture."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Client private message, Dec 21 10:25 AM",
+     "office": true,
+     "note": "Client asks the office at 10:25 AM whether both mornings and afternoons can be covered this week. This is the same request she made on Dec 14 and Dec 6 and it is unanswered. Needs an office reply and, if yes, the visits adding to the schedule.",
+     "quote": "Are you able to cover morning and afternoon this week? Thanks"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
@@ -8205,16 +8235,6 @@
      "office": true,
      "note": "Client's reply on Nov 23: the spray can be stopped, and the ear care continues as ongoing/routine. She does not name which spray or give a date, so the Pet Care Note needs checking against this.",
      "quote": "You can end the spray. The ears are ongoing/routine. Thanks"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 23",
-     "source": "Client private message, afternoon",
-     "office": false,
-     "note": "Client says the spray can be stopped, and that the ears are ongoing and routine. The message names no product and gives no dose.",
-     "quote": "You can end the spray. The ears are ongoing/routine."
     }
    ],
    "dormant": false
@@ -9362,6 +9382,16 @@
      "quote": "Macy can be dog reactive (barking and pulling)"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Michelle Carrara visit report, Dec 21 10:00 AM walk",
+     "office": false,
+     "note": "First visit report since the client cancelled Dec 18 because Murphy was unwell and at the vet. On the Dec 21 walk Michelle Carrara describes him as happy and healthy, his same curious self, moving at a good pace. He went #1 but not #2. This reads as the illness having passed, though no vet follow-up is mentioned.",
+     "quote": "It was so nice to see Murphy happy and healthy this morning"
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -9380,16 +9410,6 @@
      "office": false,
      "note": "The visit is a walk for Murphy - keep him moving and hurry him along if he stops to sniff.",
      "quote": "Focus is on walking Murphy, hurry him along if he starts to sniff"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 8",
-     "source": "Pet Care Note updated by Tiarra Roberts",
-     "office": false,
-     "note": "Arrival routine: park in the driveway, client will have Murphy ready, close the garage door behind you and knock on the glass door.",
-     "quote": "Client will have him ready, close garage door and knock on glass door"
     }
    ],
    "dormant": false
