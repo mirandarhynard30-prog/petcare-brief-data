@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T16:20:07-05:00",
+ "generated": "2026-12-21T18:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1383,6 +1383,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Regina Mathews has sent you a new message.",
+     "office": true,
+     "note": "Client wrote at 5:19 PM asking for drop-in visits tomorrow (Dec 22) and Wednesday (Dec 23), calling it last minute. She asks about availability rather than booking, so nothing is on the schedule from this message alone. Needs an answer tonight or first thing.",
+     "quote": "Hi, I know it's last minute but are you available tomorrow and Wednesday for a drop in visit?"
+    },
+    {
      "cat": "home",
      "sev": "high",
      "type": "standing",
@@ -1443,7 +1453,7 @@
      "quote": "Wipe butt with baby wipe (on top of microwave) after having bowel movement"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Christina Palmieri",
@@ -3241,6 +3251,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 21",
+     "source": "Anna Caraboolad has sent you a new private message.",
+     "office": true,
+     "note": "Private message at 5:18 PM cuts this week's coverage: she will now be home Wednesday and needs a sitter only tomorrow (Dec 22). Follows her earlier Dec 21 message about her husband working from home and still wanting Oakley's afternoon walk. Any Wednesday visit for Oakley needs pulling from the schedule.",
+     "quote": "I’m also now going to be home on Wednesday, so we’ll only need someone tomorrow!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 16",
      "source": "Client private message, 9:39 AM Dec 16",
      "office": true,
@@ -3345,16 +3365,6 @@
      "source": "Monica Hopewell visit report",
      "office": false,
      "note": "Oakley was extra excited on this walk and pulled; he lunged when they saw a squirrel and the sitter nearly lost her footing. She notes she had worn the wrong shoes. One sitter, one visit - not a standing rule.",
-     "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Visit report, Monica Hopewell",
-     "office": true,
-     "note": "Garage door would not lift on arrival, so the sitter used the other entry. On the way out it closed but would not reopen initially; it worked normally when she returned to the house. Sitter was unsure whether it was a one-time malfunction - worth checking with the client.",
      "quote": ""
     }
    ],
