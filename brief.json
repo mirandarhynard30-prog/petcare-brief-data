@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:20:05-05:00",
+ "generated": "2026-12-21T09:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6912,6 +6912,16 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Client message 8:16 AM",
+     "office": false,
+     "note": "Client messaged at 8:16 AM to say she is not home today and that entry is through the garage or the front door. Note this cuts across her standing signal in this brief that a closed front door means she is out - today she stated it outright instead.",
+     "quote": "I will not be home today. Entry thru garage or front door."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "standing",
      "date": "Dec 10",
      "source": "Joan (Lynn) Stemmer private message",
@@ -6948,6 +6958,16 @@
      "office": false,
      "note": "Client gives a standing way to tell whether she is home: a closed front door means she is out.",
      "quote": "if front door is closed I am not home"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Client message 8:16 AM",
+     "office": false,
+     "note": "Client says Boo will be happy for a walk and has been full of energy after a trip to the dog park on Dec 20.",
+     "quote": "We went to dog park yesterday. She has been full of energy."
     },
     {
      "cat": "health",
@@ -6998,26 +7018,6 @@
      "office": false,
      "note": "BooBoo has rain gear that goes on before a wet walk; Dan got it together at the Dec 4 visit and she waited happily for it.",
      "quote": "Boo was super excited waiting for me to get the rain gear together"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Visit report - Dan Dantimo",
-     "office": false,
-     "note": "BooBoo's #2 on the Nov 30 walk was recorded as a little loose but not concerning.",
-     "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "standing",
-     "date": "Nov 23",
-     "source": "Client message, 11:57 AM",
-     "office": false,
-     "note": "Client says Boo loves scratchies, attention and walking. She also described Boo trying to play with a butterfly near the front porch the day before.",
-     "quote": "Boo loves scratchies and attention. Also walking."
     }
    ],
    "dormant": false
