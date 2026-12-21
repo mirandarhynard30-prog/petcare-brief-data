@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T09:20:05-05:00",
+ "generated": "2026-12-21T10:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -11,6 +11,16 @@
     "Little Mr Sir"
    ],
    "items": [
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 21",
+     "source": "Grace Keeler visit report, Dec 21 morning",
+     "office": false,
+     "note": "What Livvie's AM medication actually consists of, from the first visit where the client showed it in person: a pill and then a syringe, both given before the wet food is prepared. The brief has carried since Dec 20 that Livvie gets AM medication and that Kelly wanted to train the sitter on it; this is the first report that records what is given. Wet food for Livvie and Caleb followed, then dry kibble topped up and the water bowl refreshed.",
+     "quote": "After giving Livvie her pill and syringe, I prepared the wet food for both her and Caleb."
+    },
     {
      "cat": "schedule",
      "sev": "high",
@@ -120,16 +130,6 @@
      "office": true,
      "note": "Kelly asks the office to keep her posted on the week of the 29th if the sitter is available. She says any morning that week works and she has no other visits booked that week, so any AM Monday to Friday is fine. This is a request still waiting on an answer from the office.",
      "quote": "Any morning that week should be good."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 13",
-     "source": "Client private message, Dec 13 3:30pm",
-     "office": true,
-     "note": "Narrowing the week of the 29th that she asked about earlier: Kelly says she forgot Thursday and Friday that week are holidays, so Monday to Wednesday. Her message reads 'So M-W'.",
-     "quote": "BTW I forgot Thurs and Fri are holidays that week"
     }
    ],
    "dormant": false
@@ -877,6 +877,16 @@
      "quote": "i also don’t need anyone on Jan 1st."
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Harvett Ellington visit report, Dec 21 morning",
+     "office": true,
+     "note": "Chloe was taken outside AGAIN on the Dec 21 morning visit by Harvett Ellington - another outing logged against the walking restriction this brief has been tracking since Nov 6, and the first one recorded since Dec 18. The structured walk field reads usual route, everything went as planned; she went #1 and #2. Harvett also took the trash out, cleaned the bowls and added fresh water. The client was home during the visit and asked that the door not be locked. The restriction is still not resolved either way in writing.",
+     "quote": "It was great! We did our usual route and everything went as planned"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -975,16 +985,6 @@
      "office": true,
      "note": "Chloe was WALKED again on the Dec 9 early-afternoon visit by Harvett Ellington - a second outdoor walk logged for Dec 9, after the morning walk. Harvett notes it was a lot warmer today and the walk was short but effective. Chloe went #1 and the consistency field was answered No #2 today. Client was home during the visit and asked not to lock the door.",
      "quote": "Chloe had a short but effective walk."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Elizabeth Sigler left a message for Melody Siska (2:51 PM report)",
-     "office": false,
-     "note": "Chloe was WALKED again on the Dec 7 AFTERNOON visit by Elizabeth Sigler - a second outdoor walk logged for Dec 7, after Jade's morning walk. Usual route plus a stretch across the street to Nottinghill. Elizabeth says Chloe had lots of energy the whole time and seemed to enjoy being outside despite the cold. This report does not mention wheezing either way.",
-     "quote": "Chloe had lots of energy the entire time and seemed to enjoy being outside despite the cold"
     }
    ],
    "dormant": false
