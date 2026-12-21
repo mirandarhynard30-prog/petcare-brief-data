@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:20:06-05:00",
+ "generated": "2026-12-21T13:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -366,6 +366,16 @@
      "office": false,
      "note": "Emma was given her eye drops on the Dec 14 visit and the report's medication field for Emma is answered Yes. The email does not state the dosing schedule or whether every visit includes the drops, so check the Pet Care Note before administering.",
      "quote": "gave Emma her eye drops"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Client private message",
+     "office": true,
+     "note": "Client replied to an office message saying she has a full day on Christmas Eve and that it works out. What was actually agreed is not visible in this thread - only her reply came through - so the Dec 24 visit arrangement still needs checking against the schedule.",
+     "quote": "I do have a full day on Christmas Eve, so that works out great!"
     },
     {
      "cat": "behavior",
@@ -3290,6 +3300,16 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Client message",
+     "office": false,
+     "note": "Client wrote that her husband will be working from home this week and will be in the basement. She still wants Oakley to have his afternoon walk. Heads-up that someone will be in the house during visits this week.",
+     "quote": "my husband will be working from home! But he would still like Oakley to get his afternoon walk"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "standing",
      "date": "Dec 18",
      "source": "Tiarra Roberts note edit 12:24 PM",
@@ -3336,16 +3356,6 @@
      "office": true,
      "note": "Garage door would not lift on arrival, so the sitter used the other entry. On the way out it closed but would not reopen initially; it worked normally when she returned to the house. Sitter was unsure whether it was a one-time malfunction - worth checking with the client.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 16",
-     "source": "Visit report, Monica Hopewell",
-     "office": false,
-     "note": "Monica's method for getting Oakley's harness on: hold a treat through the opening and slip the harness over his head while he eats it.",
-     "quote": "the trick to getting Oakley's harness on is holding a treat through the whole"
     }
    ],
    "dormant": false
