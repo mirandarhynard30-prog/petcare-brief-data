@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T10:20:19-05:00",
+ "generated": "2026-12-21T12:35:11-05:00",
  "date": "2026-12-21",
  "label": "Dec 21, 2026",
  "clients": [
@@ -150,18 +150,6 @@
    ]
   },
   {
-   "name": "Marcella Singer",
-   "visits": [
-    {
-     "time": "6:00 PM",
-     "sort": "1800",
-     "staff": "Robin Lewis",
-     "service": "Cat Visit-30 Minutes",
-     "pets": "Buttercup, Sandy, Simba, Misty"
-    }
-   ]
-  },
-  {
    "name": "Mary Ann Mckeever",
    "visits": [
     {
@@ -227,8 +215,8 @@
    "name": "Paulo Garcia",
    "visits": [
     {
-     "time": "1:00 PM",
-     "sort": "1300",
+     "time": "1:30 PM",
+     "sort": "1330",
      "staff": "Harvett Ellington",
      "service": "Dog Visit-45 minute",
      "pets": "Archer, Milo"
@@ -260,5 +248,5 @@
    ]
   }
  ],
- "visitCount": 23
+ "visitCount": 22
 }
