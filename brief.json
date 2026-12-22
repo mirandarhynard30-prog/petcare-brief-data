@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T15:20:05-05:00",
+ "generated": "2026-12-22T16:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -867,6 +867,16 @@
      "quote": "Our walk this morning took us in a little circle like it usually does!"
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 22",
+     "office": true,
+     "source": "Harvett Ellington left a message for Melody Siska.",
+     "note": "SECOND outing of Dec 22. Harvett Ellington's afternoon visit took Chloe outside again, separately from Elizabeth Sigler's morning visit already in the brief. The structured field records the usual route with everything as planned, and Chloe went both #1 and #2. That makes two outings in one day logged against the walking restriction the brief has tracked since Dec 14, by two different sitters. Either the restriction no longer applies and should come out of the notes, or the sitters have not been told - the office needs to settle which.",
+     "quote": "Chloe was at the top of the stairs"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -965,16 +975,6 @@
      "office": true,
      "note": "Chloe was taken out AGAIN on the Dec 16 afternoon visit by Harvett Ellington - a second outing on Dec 16 after Elizabeth Sigler's morning walk, continuing the two-walk pattern the brief has been tracking. The walk field reads usual route and everything as planned; she went #1 and #2. Chloe was found upstairs taking a nap; 32 degrees out. Trash taken out, bowls cleaned, mat cleaned and fresh water added, mail brought in. Client was home during the visit and asked that the door not be locked.",
      "quote": "It was great! We did our usual route and everything went as planned"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Harvett Ellington visit report, 3:39 PM",
-     "office": true,
-     "note": "Chloe was WALKED again on the Dec 15 afternoon visit - the second outing of today, after this morning's walk, continuing the two-walk pattern the brief has tracked since late November. She went #1 twice and there was no #2 today. The report records the client was home during the visit and asked that the door not be locked. Snow on the ground; the sitter describes her as more interested in exploring than walking.",
-     "quote": "Chloe made the number one twice. She was more into exploring than anything."
     }
    ],
    "dormant": false
@@ -1484,6 +1484,16 @@
      "quote": "He may not want to walk, his back legs have been bothering him"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 22",
+     "office": false,
+     "source": "Elizabeth Sigler left a message for Christina Palmieri.",
+     "note": "Dec 22 morning walk, following the Dec 21 report that Bismarck walked farther than the previous visit. This report describes a SHORT walk - out the side gate, a right turn, a little way down the street, then #1 and he wanted to go home - followed by some outside time in the sun. Note this report makes no mention of the hind leg either way, so it neither confirms nor contradicts the improvement seen on Dec 21; the shorter distance may simply be the dog's choice on the day.",
+     "quote": "was eager to get back home"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -1572,16 +1582,6 @@
      "office": false,
      "note": "On the Dec 7 evening visit Bismark approached the sitter, was leashed up and did walk a little and went #1, but it was cold so he was only outside about 10 minutes before going back in for the rest of the visit. He was given treats and his water bowl was refilled. The report does not mention his hind legs either way, so it says nothing about whether the back-leg trouble has changed.",
      "quote": "It is cold out tonight so he did walk a little did number 1 than went back to backyard to lay down."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 6",
-     "source": "Client message",
-     "office": false,
-     "note": "Client says the bucket under the kitchen sink is their compost bucket - do not empty or clean it. She also says sitters do not need to handle the trash at all; collection comes on set days.",
-     "quote": "That bucket under the sink is our compost bucket! No need to clean it out or do the trash, they come on specific days"
     }
    ],
    "dormant": false
@@ -3537,6 +3537,16 @@
     "Muffy"
    ],
    "items": [
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 22",
+     "source": "Dan Dantimo updated contact information for Roseann Fekete.",
+     "office": false,
+     "note": "Important Notes edited by Dan Dantimo on the afternoon of Dec 22. Comparing the new text with the previous version, exactly one line was added: an explicit warning that Muffy can be aggressive with other people and dogs. Every other line is unchanged. The existing note already said Muffy barks at other dogs and people and should be redirected before she reacts, so this raises it from barking to possible aggression. Walk her on your right side and take the treat bag every walk, as the note already instructs.",
+     "quote": "Can be aggressive with other people/dogs"
+    },
     {
      "cat": "home",
      "sev": "high",
