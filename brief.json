@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T08:20:06-05:00",
+ "generated": "2026-12-22T09:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4681,6 +4681,16 @@
      "quote": "Would it be possible to schedule a 6’ish walk? I won’t be home until 10pm"
     },
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Karen Mitterholzer private message, 8:40 AM",
+     "office": true,
+     "note": "Follow-up to her 8:06 AM ask for a 6ish walk - she confirms she wants it both today Dec 22 and tomorrow Dec 23. She also placed a service order request in the portal at 8:12 AM. Confirm what is actually booked for each day.",
+     "quote": "Yes! Today & tomorrow!"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -4733,6 +4743,16 @@
     {
      "cat": "behavior",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Karen Mitterholzer private message, 8:40 AM",
+     "office": false,
+     "note": "For these visits only - she has left kibble down and says the pets do not need feeding unless it is gone.",
+     "quote": "I left kibble down, so unless that is gone, (unlikely) no need to feed the kids!"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
      "type": "standing",
      "date": "Dec 19",
      "source": "Pet Care Note updated by Tiarra Roberts",
@@ -4769,26 +4789,6 @@
      "office": false,
      "note": "The trainee's own report for the same midday visit adds that Rosie appeared to need to throw up but did not, refused several different treats, and was more interested in grass than the walk. Neither dog went #2 - both consistency fields read no #2 today.",
      "quote": "After we came in Rosie seem to have an upset stomach she seemed to have to throw up but did not actively do so"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 17",
-     "source": "Client message, 1:33 PM Dec 17",
-     "office": false,
-     "note": "For tonight's visit the client asks the sitter to take the ball launcher from the garage table, walk around the corner to the dog park and use the larger right-hand side so Rosie can burn off energy, or walk instead if that is easier. She also asks that a bowl of rice and tuna in the fridge be warmed 20 seconds and split between Rosie's and Frankie's kibble plates on the counter before leaving, and says extra time can be added if needed. Monica acknowledged at 1:54 PM, so no office action is outstanding.",
-     "quote": "I have a bowl of rice & tuna in the fridge, could you warm that for 20 seconds in the microwave"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Client private message, Dec 15 1:18 AM",
-     "office": true,
-     "note": "Replying to a message from the office, Karen asks for the visit to be closer to 5:30-6:00 but says any time that is convenient is fine. She does not say AM or PM, and she does not say which date this time applies to - it arrives alongside her unresolved request to move her booking from Tue/Wed to Thu/Fri, so the office should confirm both the day and the time.",
-     "quote": "If it is possible to have a visit closer to 5:30-6:00 that would be great, but whatever is convenient will be fine!"
     }
    ],
    "dormant": false
