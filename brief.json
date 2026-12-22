@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:20:05-05:00",
+ "generated": "2026-12-22T11:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -568,6 +568,16 @@
      "office": false,
      "note": "Replying to Margaret Bill's Dec 2 message about Gordy's recovery, the client says he is eager for walks but his insides may not be ready. She names no symptom, sets no restriction and asks for nothing, so this is the owner's own read on his gut three days after the dental procedure, not an instruction. It is ambiguous whether she means he is loose right now or only that she expects it. Context already in the brief: the Dec 2 procedure put him on a medicine and a twice-daily chewable, and loose stool was logged Nov 16, Nov 17 and Nov 25.",
      "quote": "He is so ready for walks! But his insides might not be! Lol"
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Chelsea Tompkins visit report, Dec 22 10:32 AM",
+     "office": false,
+     "note": "Chelsea's Dec 22 morning report records Gordy's stool as a little loose but not concerning. He went #1 several times and #2 once. Anna Marie was home during the visit and asked that the door not be locked.",
+     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
@@ -7185,6 +7195,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 22",
+     "source": "Client message, Dec 22 10:40 AM",
+     "office": false,
+     "note": "Jennifer messaged on the morning of Dec 22 that a family member is unexpectedly home, so the sitter may run into someone in the house. She still needs the dogs covered as scheduled. Josh acknowledged the message.",
+     "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 21",
      "source": "Margaret Bill message to client",
      "office": false,
@@ -7250,16 +7270,6 @@
      "office": false,
      "note": "No mail collection at this home - it is an apartment mailbox the team has no key for. Bringing in delivered packages is appreciated and should continue.",
      "quote": "My mailbox is an apartment mailbox and you need the key to get it so there is no need to get mine."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 10",
-     "source": "Client private msg",
-     "office": false,
-     "note": "No mail pickup - apartment mailbox needs her own key. Packages brought in are appreciated.",
-     "quote": "there is no need to get mine. I do appreciate every time they bring in a package."
     }
    ],
    "dormant": false
