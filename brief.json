@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:20:17-05:00",
+ "generated": "2026-12-21T21:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1159,6 +1159,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Tiarra Roberts visit report, Dec 21 8:16 PM",
+     "office": false,
+     "note": "Dec 21 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine, then gave him treats and ice cubes after. The report's medication field is answered Yes. This continues the nightly eyedrops-and-medicine pattern the brief has recorded since Dec 12.",
+     "quote": "I helped Mary Ann with his eyedrops and medicine"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -1267,16 +1277,6 @@
      "office": false,
      "note": "Dec 12 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine and gave him a treat afterwards. No medication name or dose in the email. Mary Ann was home. No ice cubes were given on this visit, unlike Dec 10.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Important Notes edited by Tiarra Roberts, Dec 12 11:33 AM",
-     "office": false,
-     "note": "Walking gear has CHANGED in the Important Notes. It previously read red harness and plaid leash; it now reads blue winter jacket and plaid leash, both kept in the laundry room, with a blue rain coat for rainy days.",
-     "quote": "Blue winter jacket and plaid leash in laundry room. Blue rain coat for rainy days"
     }
    ],
    "dormant": false
