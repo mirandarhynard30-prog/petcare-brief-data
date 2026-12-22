@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:20:05-05:00",
+ "generated": "2026-12-22T12:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1373,6 +1373,16 @@
      "quote": "Yes mid day"
     },
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Client message",
+     "office": true,
+     "note": "Last-minute ask for drop-in visits Dec 22 and Dec 23; she followed up with \"Yes mid day\" when asked about timing.",
+     "quote": "are you available tomorrow and Wednesday for a drop in visit?"
+    },
+    {
      "cat": "home",
      "sev": "high",
      "type": "standing",
@@ -2278,6 +2288,26 @@
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
+     "date": "Dec 22",
+     "source": "Pet Care Note update by Tiarra Roberts",
+     "office": false,
+     "note": "Important Notes rewritten: do not pet, touch or lean over Ginger, keep your face away from her, and do not wipe her paws - the note now states paw-wiping is a trigger.",
+     "quote": "DO NOT pet, touch, lean over or pet Ginger. Do not put your face near her."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 22",
+     "source": "Pet Care Note update by Tiarra Roberts",
+     "office": false,
+     "note": "Ginger is backyard only - no walks.",
+     "quote": "Backyard visits ONLY, no walks"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
      "date": "Dec 21",
      "source": "Tiarra Roberts updated contact information for Derek Heussner, 7:22 PM",
      "office": false,
@@ -2317,6 +2347,26 @@
     {
      "cat": "behavior",
      "sev": "medium",
+     "type": "standing",
+     "date": "Dec 22",
+     "source": "Pet Care Note update by Tiarra Roberts",
+     "office": false,
+     "note": "Feeding routine as written in her notes; two water bowls, kitchen and feeding area.",
+     "quote": "Feed 2x daily (AM & PM) bedroom: 1 scoop dry food. Shut door while getting food"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Visit report - Shannon Anderson",
+     "office": false,
+     "note": "Shannon reports Ginger greeted her without barking, ate all her breakfast and rolled over for belly rubs; Shannon says she stayed very cautious about touching her. One visit - the written do-not-touch note was still in place as of the same day.",
+     "quote": "She is making tremendous progress with Tiarra and myself."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
      "type": "recent",
      "date": "Dec 21",
      "source": "Shannon Anderson visit report, Dec 21 morning",
@@ -2343,46 +2393,6 @@
      "office": true,
      "note": "The sitter asked the client, in the visit report, whether there is a radio or a TV remote near by that could be left on so the house is not so quiet for Ginger between visits. No answer yet - it needs one from the client, and the family is away.",
      "quote": "is there a radio or a tv remote close by that we can leave on for her"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 21",
-     "source": "Tiarra Roberts updated contact information for Derek Heussner, 7:22 PM",
-     "office": false,
-     "note": "Company Notes gained a second bullet in the same edit, saying where the bins live. Trash day Monday and rolling them to the street on Sunday is unchanged.",
-     "quote": "Trash cans located outside garage (right)"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 21",
-     "source": "Tiarra Roberts left a message for Derek Heussner, 7:31 PM",
-     "office": false,
-     "note": "Closes the Dec 20 bins item: the bins that were taken to the curb on Sunday evening have now been brought back up and put on the right side of the garage. Mail was collected and added to the pile on the ottoman.",
-     "quote": "I got the mail and wheeled the trash and recycling ♻️ bins to the right side of the garage"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 21",
-     "source": "Tiarra Roberts left a message for Derek Heussner, 7:31 PM",
-     "office": false,
-     "note": "Ginger continues to warm to this sitter. After eating she came to find her in the living room, and later settled on the couch while the sitter sat in the rocking chair. The sitter still did not attempt to pet her, in line with the standing rule.",
-     "quote": "She is getting used to me, smelling my pants. I did not try to pet, though."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 21",
-     "source": "Tiarra Roberts updated contact information for Derek Heussner, 7:22 PM",
-     "office": false,
-     "note": "The Address - Access Instructions block was rewritten in the same 7:22 PM edit - the lock and unlock steps are now worded differently from the previous version, and the garage opener line changed too. The details are deliberately not reproduced here; read the current Access Instructions in Time To Pet before the next visit rather than working from memory.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -6980,6 +6990,16 @@
      "quote": ""
     },
     {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Client message",
+     "office": false,
+     "note": "Boo had been to the dog park the day before and was running high on energy.",
+     "quote": "Boo will be happy for a walk. We went to dog park yesterday. She has been full of energy."
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -6998,16 +7018,6 @@
      "office": false,
      "note": "Client messaged the sitter at 9:58 AM to say she is not home for the Dec 14 visit. The sitter replied that he had figured as much and would arrive by 10:30-10:40. Consistent with her standing signal that a closed front door means she is out.",
      "quote": "Dan I am not home."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 10",
-     "source": "Client private message 2:44 PM Dec 10",
-     "office": false,
-     "note": "Answer to the mail/package offer: no mail collection at this home. The mailbox is locked and the client collects her own mail.",
-     "quote": "No need for my mail to be picked up. The mailbox is locked. I am very capable of retrieving my mail."
     }
    ],
    "dormant": false
@@ -7205,6 +7215,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 22",
+     "source": "Client message",
+     "office": false,
+     "note": "Her 11-year-old is home unexpectedly because the child's sitter is sick; dog visits still go ahead and a sitter may run into her.",
+     "quote": "My 11 year old is home. Her sitter got sick. I still need you for the dogs but you may run into her."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 21",
      "source": "Margaret Bill message to client",
      "office": false,
@@ -7260,16 +7280,6 @@
      "office": false,
      "note": "Bruno did not come to greet the sitter on Dec 12. The client's first thought was that he had been shut in a room, and she named her daughter's room, the second door on the left upstairs, as the likely one, saying calling him should get a response. He turned out to have been asleep. Worth knowing where to look, but this was the client's guess on one occasion, not a standing rule.",
      "quote": "Maybe my daughter’s room it’s the second door on the left upstairs."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 10",
-     "source": "Client private message, 2:58 PM",
-     "office": false,
-     "note": "No mail collection at this home - it is an apartment mailbox the team has no key for. Bringing in delivered packages is appreciated and should continue.",
-     "quote": "My mailbox is an apartment mailbox and you need the key to get it so there is no need to get mine."
     }
    ],
    "dormant": false
