@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T14:20:08-05:00",
+ "generated": "2026-12-22T15:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -857,6 +857,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Elizabeth Sigler visit report, Dec 22 morning",
+     "office": true,
+     "note": "Chloe was WALKED again on the Dec 22 morning visit by Elizabeth Sigler - the latest outing logged against the walking restriction this brief has been tracking since Dec 14. Elizabeth describes the usual little circle route and treats it as routine. Chloe went #1 only; Elizabeth thought a couple of times she might go #2 but she did not. Client was home during the visit and asked that the door not be locked. The office still needs to settle whether the walking restriction stands, because sitters are plainly not working to one.",
+     "quote": "Our walk this morning took us in a little circle like it usually does!"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -965,16 +975,6 @@
      "office": true,
      "note": "Chloe was WALKED again on the Dec 15 afternoon visit - the second outing of today, after this morning's walk, continuing the two-walk pattern the brief has tracked since late November. She went #1 twice and there was no #2 today. The report records the client was home during the visit and asked that the door not be locked. Snow on the ground; the sitter describes her as more interested in exploring than walking.",
      "quote": "Chloe made the number one twice. She was more into exploring than anything."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Harvett Ellington visit report 2:54 PM",
-     "office": true,
-     "note": "Chloe was taken out AGAIN on the Dec 14 afternoon visit - a second outing today after the morning visit, continuing the two-walk pattern the brief has been tracking. Usual route, raining, and Harvett says Chloe enjoyed herself. Melody was home and told Harvett that Chloe had just come back in before she arrived, so this was a third time outside for Chloe today. The report also contradicts itself on #2: the written note says she went #1 and no #2, while the checklist answers #2 as Yes. Harvett told Melody she would see her tomorrow.",
-     "quote": "She went number one no number two."
     }
    ],
    "dormant": false
@@ -3108,6 +3108,16 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Julie Smith visit report, Dec 22 midday",
+     "office": false,
+     "note": "Holly went #1 and #2 twice on the Dec 22 midday walk. Julie Smith writes that the second #2 was softer than the first and that Holly then seemed to want to go more but was possibly struggling. The structured consistency field on the same report records firm and healthy, so the report contradicts itself; treat the written note as the fuller account and watch the next visit.",
+     "quote": "The second #2 was a bit softer than the first."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -3146,16 +3156,6 @@
      "office": false,
      "note": "On today's midday visit the front door looked open but was locked, so Julie went in through the garage instead. Lynne was home; she asked that the door not be locked, and Julie left through the front door. One visit only, so not yet a standing rule.",
      "quote": "when I arrived, the front door was open, but when I went to go inside, the door was locked"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 15",
-     "source": "Client message, Dec 15 12:47 PM",
-     "office": false,
-     "note": "The client settles how snow is handled: she expects Holly to walk in her yellow rain slicker rather than the walk being cut short. This fits the Dec 14 note that the slicker is Holly's wet-and-cold gear, and means the walk should be attempted in snow with the slicker on. In the same message she says Dan was on his way and that she was at the dentist.",
-     "quote": "It is snowing but I think Holly will walk in her yellow rain slicker."
     }
    ],
    "dormant": false
