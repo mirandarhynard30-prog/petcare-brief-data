@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:20:05-05:00",
+ "generated": "2026-12-22T08:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -568,16 +568,6 @@
      "office": false,
      "note": "Replying to Margaret Bill's Dec 2 message about Gordy's recovery, the client says he is eager for walks but his insides may not be ready. She names no symptom, sets no restriction and asks for nothing, so this is the owner's own read on his gut three days after the dental procedure, not an instruction. It is ambiguous whether she means he is loose right now or only that she expects it. Context already in the brief: the Dec 2 procedure put him on a medicine and a twice-daily chewable, and loose stool was logged Nov 16, Nov 17 and Nov 25.",
      "quote": "He is so ready for walks! But his insides might not be! Lol"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Margaret Bill msg Nov 30",
-     "office": true,
-     "note": "OFFICE: timer started on the wrong client, so the 10 AM visit logs about one minute. Full walk happened. Fix the record.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -681,36 +671,6 @@
      "office": true,
      "note": "Sitter could not get the alarm to set when leaving the Dec 11 visit. Doors were locked and the garage door was closed. Office needs to confirm with the client whether the alarm is faulty or the arming instructions have changed.",
      "quote": "I tried to set the alarm but it wasn't working?"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Terry M private message",
-     "office": true,
-     "note": "Client messaged at 6:00 AM Mon Nov 30 to say she is home today and no services are needed today. Terry M is on today's roster, so today's visit needs pulling off the schedule. The message gives no end date, so it reads as today only.",
-     "quote": "I’ll be home today no need for services today.. thanks you."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Client private message",
-     "office": true,
-     "note": "Client messaged early Nov 30 to say they would be home and did not need that day's visit.",
-     "quote": "I’ll be home today no need for services today.."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Client private message",
-     "office": true,
-     "note": "The cancellation never reached the sitter - Wendy arrived and did the visit anyway. Client says no harm done (the dogs got an extra walk) but wrote again to confirm the message was received. Office should check why the cancellation did not reach the sitter.",
-     "quote": "Wendy had stated she didn’t receive a message that the visit was cancelled."
     },
     {
      "cat": "schedule",
@@ -1961,16 +1921,6 @@
      "quote": "I closed bedroom doors. They were here in the family room with me."
     },
     {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Client text message, Nov 30 11:58 AM",
-     "office": true,
-     "note": "OFFICE: client asks to be reminded on Wednesday. Neither of her two messages says what about, so the subject needs confirming before Wednesday.",
-     "quote": "Remind me Wednesday. Been busy cooking & baking bread."
-    },
-    {
      "cat": "behavior",
      "sev": "low",
      "type": "recent",
@@ -2307,6 +2257,16 @@
     {
      "cat": "behavior",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Shannon Anderson visit report, Dec 22 7:45 AM",
+     "office": true,
+     "note": "Third day running of physical contact with Ginger, against the standing Important Note that says do not pet, touch or lean over her and do not put your face near her. On this visit Ginger rolled over and offered her belly, the sitter touched her cautiously, and Ginger gave her a tiny kiss. The sitter describes it as tremendous progress with both her and Tiarra. Two different sitters are now making contact while the written restriction still stands, so the office needs to decide whether the note is out of date or the rule is being broken.",
+     "quote": "I was very cautious with her allowing me to touch her. She even gave me a tiny kiss this morning."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
      "type": "standing",
      "date": "Dec 21",
      "source": "Tiarra Roberts updated contact information for Derek Heussner, 7:22 PM",
@@ -2413,16 +2373,6 @@
      "office": false,
      "note": "The Address - Access Instructions block was rewritten in the same 7:22 PM edit - the lock and unlock steps are now worded differently from the previous version, and the garage opener line changed too. The details are deliberately not reproduced here; read the current Access Instructions in Time To Pet before the next visit rather than working from memory.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 20",
-     "source": "Tiarra Roberts updated contact information for Derek Heussner.",
-     "office": false,
-     "note": "Feeding and water, as recorded in the Dec 20 Important Notes edit: fed twice a day in the bedroom, one scoop of dry food, with the door shut while the food is being prepared. Two water bowls - kitchen and the dog room (feeding area).",
-     "quote": "Feed 2x daily (morning and evening, in bedroom): 1 scoop dry food. Shut door while getting food"
     }
    ],
    "dormant": false
@@ -3779,16 +3729,6 @@
      "quote": "so I will be opting out of the mail service"
     },
     {
-     "cat": "schedule",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Client private message, Mon Nov 30 6:39 AM",
-     "office": true,
-     "note": "Client replied to a check-in to say she has added all of her December visits herself. Nothing is asked of the sitter; the office may want to confirm the December visits are on the schedule as she expects.",
-     "quote": "Thank you for checking in, I have added all of Decembers visits"
-    },
-    {
      "cat": "behavior",
      "sev": "low",
      "type": "standing",
@@ -4731,6 +4671,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Client private message, Dec 22 8:06 AM",
+     "office": true,
+     "note": "Client wrote at 8:06 AM this morning asking for a walk at around 6pm because she will not be home until 10pm. She calls it a last-minute request and does not give a calendar date, so the day is not stated outright - a message sent this morning most likely means today, but the office should confirm before assigning. No visit appears booked for it and there is no reply in the mailbox.",
+     "quote": "Would it be possible to schedule a 6’ish walk? I won’t be home until 10pm"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -4839,16 +4789,6 @@
      "office": true,
      "note": "Replying to a message from the office, Karen asks for the visit to be closer to 5:30-6:00 but says any time that is convenient is fine. She does not say AM or PM, and she does not say which date this time applies to - it arrives alongside her unresolved request to move her booking from Tue/Wed to Thu/Fri, so the office should confirm both the day and the time.",
      "quote": "If it is possible to have a visit closer to 5:30-6:00 that would be great, but whatever is convenient will be fine!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Client private message",
-     "office": true,
-     "note": "Client would prefer the visit closer to 5:30-6:00pm but says whatever is convenient will be fine. Needs a scheduling answer from the office.",
-     "quote": "If it is possible to have a visit closer to 5:30-6:00 that would be great"
     }
    ],
    "dormant": false
@@ -7759,7 +7699,7 @@
      "quote": "We are home"
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Tracy Martin",
@@ -7964,39 +7904,9 @@
      "office": false,
      "note": "Feeding method and evening additive: measure out the food, then measure out broth or water, and add Gland X at the PM visit - 1/2 tsp for Penny Rue, 1/4 tsp for Valentine. The 1:30 PM edit changed this line from 'broth' to 'broth or water'.",
      "quote": "Measure out food and measure out broth or water. Add Gland X in PM"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 20",
-     "source": "Pet Care Note rewrite by Tiarra Roberts, Nov 20 1:30 PM",
-     "office": false,
-     "note": "Both dogs get vitamins at the PM visit. Penny: 1 full cosequin, 1 Fortiflora, 2 big parts of hip and joint chew. Valentine: 1/2 cosequin, 1/2 Fortiflora, 2 corners of Penny's hip and joint chew.",
-     "quote": "Penny: 1 full cosequin, 1 Fortiflora, 2 big parts of hip and joint chew"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 20",
-     "source": "Pet Care Note update",
-     "office": false,
-     "note": "Penny gets Rimadyl, half a tablet, at the AM visit per the Important Notes.",
-     "quote": "Meds (dog): Rimadyl for Penny, Give Penny 1/2 tablet in AM"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 20",
-     "source": "Important/Company Notes updated by Tiarra Roberts",
-     "office": false,
-     "note": "Standing do-not rule, now in Company Notes: no tug of war with Penny Rue. Older note gave the reason as lost teeth.",
-     "quote": "Do not play tug of war with Penny Rue"
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Manisha Chand",
