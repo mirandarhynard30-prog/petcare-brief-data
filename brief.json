@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:20:05-05:00",
+ "generated": "2026-12-22T13:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -418,6 +418,16 @@
      "quote": "It will be back to Monday through Friday. No meals required."
     },
     {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Visit report, Thomas Rakovec, Dec 22",
+     "office": false,
+     "note": "One of the dogs urinated on Emma's jacket. The sitter hung it on the rail going downstairs and it was still soaked.",
+     "quote": "Someone took a #1 on Emma's jacket so I hung it in on the fence thing going downstairs"
+    },
+    {
      "cat": "behavior",
      "sev": "low",
      "type": "recent",
@@ -456,16 +466,6 @@
      "office": false,
      "note": "In heavy rain on Dec 14 only Stella would go outside, where she went #1 and #2 and was dried off afterwards. Berry and the others refused to go out at all, so there were no walks and the visit was spent indoors. Pee pads were all fine.",
      "quote": "The other pups wanted nothing to do with the rain."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 13",
-     "source": "Liz Wainio private message, Dec 13",
-     "office": false,
-     "note": "Walks are for Berry and Stella only, weather permitting.",
-     "quote": "And just Berry and Stella for walks weather permitting."
     }
    ],
    "dormant": false
@@ -1356,6 +1356,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 22",
+     "source": "Client message, Dec 22",
+     "office": true,
+     "note": "Client wrote at 12:59pm that Milo is with her. She had asked for mid-day drop-ins today and Wednesday, so confirm which of those visits is still needed - the message does not say.",
+     "quote": "Forgot to tell you Milo is with me"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 21",
      "source": "Regina Mathews has sent you a new message.",
      "office": true,
@@ -1715,6 +1725,16 @@
      "quote": "nova comes straight back when called, but astra will bolt"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Visit report, Monica Hopewell, Dec 22",
+     "office": false,
+     "note": "Astra pulled on leash on this visit; the sitter went over time correcting it and said she would pass on what she did to the other sitters. Astra went #1 only.",
+     "quote": "Astra was definitely trying to pull so I took the time to correct it"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -1743,16 +1763,6 @@
      "office": false,
      "note": "On the Dec 7 walk Astra went for garland, the plastic kind in particular, and Monica had to keep redirecting her off it. Worth watching holiday decorations along the route. One visit only so far, not an established pattern.",
      "quote": "Astra and I did have to have a long conversation about how she is not supposed to eat Garland"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Monica Hopewell visit report",
-     "office": false,
-     "note": "Astra's stool was looser than usual on the Dec 7 morning walk. She was otherwise behaving normally.",
-     "quote": "her number two was a little bit looser but she was acting fine"
     }
    ],
    "dormant": false
