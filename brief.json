@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T13:20:06-05:00",
+ "generated": "2026-12-22T14:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2496,6 +2496,16 @@
      "quote": "Do NOT allow Ripley to pee around flagpole in front yard"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Monica Hopewell visit report 1:12 PM",
+     "office": true,
+     "note": "Ripley heard Matt partway through the walk, bolted back to the house at speed and the sitter had to chase her, so most of the trail was walked but the walk was cut short. Monica's report does not mention the front-left limp either way, so the office's open limp question is still unanswered. She went #1 only, no #2.",
+     "quote": "she took off right to the house and I was chasing after"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -2524,16 +2534,6 @@
      "office": true,
      "note": "Monday through Thursday confirmed; fine to be off Christmas Eve if no sitter is free.",
      "quote": "Let’s go Monday to Thursday"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 17",
-     "source": "Kristin Ashick visit report, Dec 17 1:41 PM",
-     "office": true,
-     "note": "OFFICE ACTION. Kristin wrote in the Dec 17 1:04 PM visit report that she accidentally started the timer for Friday and apologised in case the client got a notification. Nothing in the mailbox confirms a stray Friday entry was removed - check Ripley's visit log and the billing for a Friday visit that did not happen. Same class of error as the Nov 30 wrong-client timer.",
-     "quote": "Accidentally started the timer for Friday. If you got a notification for that, sorry"
     }
    ],
    "dormant": false
@@ -3606,6 +3606,26 @@
      "office": false,
      "note": "Client states Muffy is still on prescription food and so cannot have table food. Raised in the context of Thanksgiving, but she describes it as an ongoing restriction. No dose or brand given and none should be assumed - follow Time To Pet.",
      "quote": "Poor Muffy is still on prescription food so she won’t be able to get table food on T-Day"
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Dan Dantimo visit report 1:40 PM",
+     "office": false,
+     "note": "Muffy's #2 on the Dec 22 walk was recorded in the consistency field as a little loose but not concerning. Same wording as her Dec 16 report, so this is the second loose reading in a week.",
+     "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Dan Dantimo visit report 1:40 PM",
+     "office": false,
+     "note": "Muffy passed people on the Dec 22 walk and did not want to greet them - she sniffed and walked on. No barking this time, unlike Dec 16. Dan also kept to the streets rather than the usual path to avoid goose droppings.",
+     "quote": "Muffy was not in the mood to meet people just sniff and walk"
     },
     {
      "cat": "health",
