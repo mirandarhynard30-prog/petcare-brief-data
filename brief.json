@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T18:20:07-05:00",
+ "generated": "2026-12-21T19:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1393,6 +1393,16 @@
      "quote": "Hi, I know it's last minute but are you available tomorrow and Wednesday for a drop in visit?"
     },
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Client message 6:46 PM",
+     "office": true,
+     "note": "Follow-up to her 5:19 PM request: she confirms she wants the Dec 22 and Dec 23 drop-ins at midday. Still only a request - nothing has been booked from it, so it needs an answer and the visits putting on the schedule.",
+     "quote": "Yes mid day"
+    },
+    {
      "cat": "home",
      "sev": "high",
      "type": "standing",
@@ -1506,6 +1516,26 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "standing",
+     "date": "Dec 21",
+     "source": "Client message 6:52 PM",
+     "office": false,
+     "note": "Client asks in her own words that sitters skip taking out the trash: she puts it out only once a week and composts, and is trying to keep waste minimal. Restates the standing rule already in her notes.",
+     "quote": "If it’s okay, can you skip taking out the trash?"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 21",
+     "source": "Harvett Ellington message 6:55 PM",
+     "office": false,
+     "note": "Harvett Ellington acknowledged the request three minutes later and committed to stop handling the trash, which closes out the contradiction logged on the Dec 19, Dec 20 and Dec 21 visits.",
+     "quote": "Yes maam of course!!! It is a habit my apologies no more taking out the trash"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "recent",
      "date": "Dec 20",
      "source": "Harvett Ellington visit report",
@@ -1562,26 +1592,6 @@
      "office": false,
      "note": "Client says the bucket under the kitchen sink is their compost bucket - do not empty or clean it. She also says sitters do not need to handle the trash at all; collection comes on set days.",
      "quote": "That bucket under the sink is our compost bucket! No need to clean it out or do the trash, they come on specific days"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Harvett Ellington visit report",
-     "office": false,
-     "note": "At the Dec 6 evening visit Bismarck wanted to go outside for a little while and the sitter reported no hind leg shaking, with a video taken. Reads as the sitter checking against hind-leg shaking seen before, but this report only confirms none that visit.",
-     "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 5",
-     "source": "Client message, 6:55pm Dec 5",
-     "office": false,
-     "note": "Client explicitly releases the sitter from getting Bismark to walk while his back legs are being treated - if he is extra lazy that is fine. Sitter Harvett Ellington acknowledged and said she would keep an eye on his back leg.",
-     "quote": "so if he’s extra lazy that’s okay"
     }
    ],
    "dormant": false
