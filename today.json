@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:05:11-05:00",
+ "generated": "2026-12-22T09:50:32-05:00",
  "date": "2026-12-22",
  "label": "Dec 22, 2026",
  "clients": [
@@ -131,6 +131,18 @@
      "staff": "Lacey Govil",
      "service": "Dog Visit-45 minute",
      "pets": "Sassie"
+    }
+   ]
+  },
+  {
+   "name": "Karen Mitterholzer",
+   "visits": [
+    {
+     "time": "5:00 PM",
+     "sort": "1700",
+     "staff": "Yasmeen Abrams",
+     "service": "Last Minute Visit- 45 minute",
+     "pets": "Paula Rose \"Rosie\", Frankie Thomas \"Frankie\""
     }
    ]
   },
@@ -300,5 +312,5 @@
    ]
   }
  ],
- "visitCount": 28
+ "visitCount": 29
 }
