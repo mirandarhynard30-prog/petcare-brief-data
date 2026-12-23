@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:20:06-05:00",
+ "generated": "2026-12-23T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -218,6 +218,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 23",
+     "source": "Mary Gilmore has sent you a new message.",
+     "office": false,
+     "note": "Client wrote at 1:35 PM that Puck hurt her FRONT leg yesterday (Dec 22) and was limping. She says Puck seems better today but asks sitters to keep an eye on it, and adds that Puck may want a shorter walk today. This is a new injury, separate from the digestive watch the brief already carries for this household. The email does not say which front leg or whether a vet has been contacted.",
+     "quote": "puck hurt her front leg yesterday and was limping. She seems better today but please keep an eye out for it!"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 18",
      "source": "Client message 12:13 PM",
      "office": false,
@@ -323,16 +333,6 @@
      "office": false,
      "note": "On today's midday visit neither dog went #2 - Rusty and Puck each went #1 only - so no loose stool was actually seen despite the client's warning earlier in the day. Rusty had a long drink and the water was refilled.",
      "quote": "We walked around her building but she did not go number two."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 17",
-     "source": "Mary Gilmore private message, Dec 17 4:38 PM",
-     "office": true,
-     "note": "Client has two weeks off from her weekday job but picked up extra grooming shifts, and says she will go through and cancel the visits she does not need herself. Worth watching that those cancellations actually come through rather than acting on her behalf.",
-     "quote": "Ill go through and cancel the visits i wont need."
     }
    ],
    "dormant": false
@@ -2519,41 +2519,41 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 22",
-     "source": "Monica Hopewell visit report 1:12 PM",
+     "date": "Dec 23",
+     "source": "Monica Hopewell left a message for Matt Konn.",
      "office": true,
-     "note": "Ripley heard Matt partway through the walk, bolted back to the house at speed and the sitter had to chase her, so most of the trail was walked but the walk was cut short. Monica's report does not mention the front-left limp either way, so the office's open limp question is still unanswered. She went #1 only, no #2.",
-     "quote": "she took off right to the house and I was chasing after"
+     "note": "OFFICE - the open front-left limp question. On the Dec 23 midday visit Ripley took a FULL walk, all the way down to the second cul-de-sac, in the rain and with the client home. Monica does not mention the limp either way, so this is the third report running (Dec 21, Dec 22, Dec 23) that is silent on it - but the first to describe a full-length walk rather than a shortened one. It does not state the limp has resolved. Close the question by asking Monica directly rather than reading the silence.",
+     "quote": "I am truly surprised today that the princess named Ripley actually took a full walk today"
     },
     {
-     "cat": "home",
+     "cat": "behavior",
      "sev": "medium",
-     "type": "recent",
-     "date": "Dec 21",
-     "source": "Monica Hopewell visit report",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Monica Hopewell left a message for Matt Konn.",
      "office": false,
-     "note": "Workers were at the property on the Dec 21 afternoon visit. The garage door was standing open for them and they were in the driveway when Monica returned with Ripley. The report records the home as secured by 'Client was home during visit/ Client asked not to lock door'. The email does not say how many more days the work runs.",
-     "quote": "The garage door was open for the workers so I just walked on into Miss noisy pants."
+     "note": "Route warning from Monica's Dec 23 report: Ripley stops dead at one particular house in the second cul-de-sac - the one with the new puppy - and will not move past it. Monica says this happens every single time, so expect it on that route.",
+     "quote": "She knows exactly which house has the new puppy in the second cul-de-sac because that's the house that she stops at"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Monica Hopewell left a message for Matt Konn.",
+     "office": false,
+     "note": "Handling routine Monica says she has built with Ripley: when a car passes they stop and sit, and Ripley will not get up again until the sitter says the full phrase 'good girl yes'. She found this out on Dec 23 by forgetting to say it. This is Monica's own routine rather than an owner instruction, so another sitter walking Ripley may not know the phrase.",
+     "quote": "she did not get up until I said the whole statement"
     },
     {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 21",
-     "source": "Monica Hopewell visit report",
+     "date": "Dec 22",
+     "source": "Monica Hopewell visit report 1:12 PM",
      "office": true,
-     "note": "The office was waiting on this visit for an update on Ripley's front-left limp, last confirmed still present on Dec 19. Monica's Dec 21 afternoon report does not mention the limp at all and describes the walk as normal; it does not state that the limp has resolved. Worth asking her directly rather than reading the silence either way.",
-     "quote": "She had a scent trail and she was going for it today and I was along for the ride."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 19",
-     "source": "Client private message",
-     "office": true,
-     "note": "Monday through Thursday confirmed; fine to be off Christmas Eve if no sitter is free.",
-     "quote": "Let’s go Monday to Thursday"
+     "note": "Ripley heard Matt partway through the walk, bolted back to the house at speed and the sitter had to chase her, so most of the trail was walked but the walk was cut short. Monica's report does not mention the front-left limp either way, so the office's open limp question is still unanswered. She went #1 only, no #2.",
+     "quote": "she took off right to the house and I was chasing after"
     }
    ],
    "dormant": false
@@ -7212,6 +7212,16 @@
      "quote": "Excape Risk Keep screen door shut. Bruno will chase fed ex trucks and other dogs"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Jennifer Wagar has sent you a new message.",
+     "office": false,
+     "note": "The owner's own explanation of Bruno not coming for his harness, replying to Lacey Govil's Dec 23 morning report. She says this is something he does: he sits on the couch and she has to go over and put the harness on him there. Handling point for sitters - go to him on the couch rather than waiting for him to come. This also speaks to the Dec 12 reports of Bruno not coming to the door, though the client does not link them herself.",
+     "quote": "Sometimes Bruno does that where he just sits on the couch and I have to go over to him and put his harness on."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -7280,16 +7290,6 @@
      "office": false,
      "note": "Cold tolerance on the Dec 12 midday visit: it was chilly with a breeze and Bruno began shivering even with his coat on, so the sitter shortened the walk. Both dogs went #1 twice and neither went #2. Suka ate her dry food and both got treats.",
      "quote": "we did a shorter walk because Bruno was starting to shiver, even with his coat on"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 12",
-     "source": "Dec 12 client message",
-     "office": false,
-     "note": "Bruno did not come to greet the sitter on Dec 12. The client's first thought was that he had been shut in a room, and she named her daughter's room, the second door on the left upstairs, as the likely one, saying calling him should get a response. He turned out to have been asleep. Worth knowing where to look, but this was the client's guess on one occasion, not a standing rule.",
-     "quote": "Maybe my daughter’s room it’s the second door on the left upstairs."
     }
    ],
    "dormant": false
