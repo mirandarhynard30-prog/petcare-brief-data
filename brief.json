@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:20:06-05:00",
+ "generated": "2026-12-22T21:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1132,6 +1132,26 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 22",
+     "source": "Tiarra Roberts evening visit report, Dec 22 8:37 PM",
+     "office": false,
+     "note": "Dec 22 evening visit: the sitter helped Mary Ann administer Georgie's eyedrops and medicine, and the report's medication field is marked Yes. Mary Ann was home and took part. No medication name or dose is given in the email.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Tiarra Roberts evening visit report, Dec 22 8:37 PM",
+     "office": true,
+     "note": "Georgie was given treats AND ice cubes again after the eyedrops and medicine on the Dec 22 evening visit - the latest in the run of evenings the brief has logged against the no-ice-cubes point from his dental work. Still unresolved; the office has never confirmed whether ice cubes are allowed again.",
+     "quote": "I helped Mary Ann administer eyedrops and medicine 💊 Giving him treats and ice cubes 🧊, after."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 21",
      "source": "Tiarra Roberts visit report, Dec 21 8:16 PM",
      "office": false,
@@ -1227,26 +1247,6 @@
      "office": false,
      "note": "Dec 14 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine, and the report's medication field is marked Yes. Mary Ann was home and took part. The email names no medication and no dose.",
      "quote": "I helped Mary Ann with his eyedrops and medicine"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 13",
-     "source": "Tiarra Roberts evening visit report, Dec 13 8:27 PM",
-     "office": true,
-     "note": "Georgie was given ice cubes again on the Dec 13 evening visit. This is the second time since the brief flagged the no-ice-cubes point from his dental work as unresolved, and Dec 12 had explicitly recorded none given. The office still needs to confirm whether that restriction is lifted and tell the sitters either way. Eyedrops and medicine were also given at this visit with Mary Ann home and helping, as on the preceding evenings; no medication name or dose appears in the email.",
-     "quote": "Giving him treats and ice cubes 🧊, afterwards."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 12",
-     "source": "Tiarra Roberts visit report 7:54 PM",
-     "office": false,
-     "note": "Dec 12 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine and gave him a treat afterwards. No medication name or dose in the email. Mary Ann was home. No ice cubes were given on this visit, unlike Dec 10.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -3548,6 +3548,16 @@
      "quote": "Can be aggressive with other people/dogs"
     },
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Dan Dantimo visit report, Dec 22 1:40 PM",
+     "office": true,
+     "note": "OFFICE CHECK - the sitter states in his Dec 22 report that he came a day early, and signs off saying he will see them next week. The email does not say whether the visit was deliberately moved or whether the booked day is wrong, and it implies nothing further is expected this week. Confirm against the schedule, including whether a Dec 23 visit is still on the books.",
+     "quote": "I arrived to an excited and puzzled Muffy seeing that I'm a day early but she didn't seem to mind at all."
+    },
+    {
      "cat": "home",
      "sev": "high",
      "type": "standing",
@@ -4811,6 +4821,16 @@
      "quote": "I left kibble down, so unless that is gone, (unlikely) no need to feed the kids!"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Yasmeen Abrams evening visit report, Dec 22 5:49 PM",
+     "office": false,
+     "note": "Supplies: the kabob treats are gone. The sitter used the last two on the Dec 22 evening visit and told the client directly that she will have to order more. The report's supplies-getting-low field is answered Yes. Sitters on the next visits should not expect kabob treats to be there.",
+     "quote": "They seem to love the kabobs treats you will have to order more. I use the last two."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -4839,16 +4859,6 @@
      "office": false,
      "note": "Each dog gets 1/2 cup kibble AM and PM; add cheese or meat if the morning food is untouched. Filtered water only.",
      "quote": "add cheese or meats, to entice eating"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 18",
-     "source": "Yasmeen Abrams visit report 1:07 PM",
-     "office": false,
-     "note": "The trainee's own report for the same midday visit adds that Rosie appeared to need to throw up but did not, refused several different treats, and was more interested in grass than the walk. Neither dog went #2 - both consistency fields read no #2 today.",
-     "quote": "After we came in Rosie seem to have an upset stomach she seemed to have to throw up but did not actively do so"
     }
    ],
    "dormant": false
