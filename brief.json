@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:20:05-05:00",
+ "generated": "2026-12-23T12:35:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -368,6 +368,16 @@
      "quote": "gave Emma her eye drops"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Thomas Rakovec report, Dec 23 12:04 PM",
+     "office": false,
+     "note": "Emma had her eye drops on the Dec 23 midday visit; medication field answered Yes. Thomas says she takes them easily now. Brief also records them Dec 14 and Dec 15; how often they are due is still not stated.",
+     "quote": "I got Emma her eye drops"
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -421,6 +431,26 @@
      "cat": "home",
      "sev": "low",
      "type": "recent",
+     "date": "Dec 23",
+     "source": "Thomas Rakovec report, Dec 23 12:04 PM",
+     "office": false,
+     "note": "Living-room pee pad used for #1 and #2 and slightly overshot. Thomas cleaned and sanitised the area and replaced those pads; kitchen pads were fine. Same as Dec 15.",
+     "quote": "The pee pad in the living room was used #1 #2"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Thomas Rakovec report, Dec 23 12:04 PM",
+     "office": false,
+     "note": "Berry's diaper was checked Dec 23, found clean and put back on, so not changed. Brief records a change Dec 14; frequency still not stated.",
+     "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
      "date": "Dec 22",
      "source": "Visit report, Thomas Rakovec, Dec 22",
      "office": false,
@@ -436,36 +466,6 @@
      "office": false,
      "note": "The sitter had trouble getting the jacket on over the harness on the Dec 18 visit and says he will have to work out how. He refers to the walking pair as S/B, so the email does not make clear which dog's jacket it was. It was too cold to take the other two out, so only the walking pair went.",
      "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Thomas Rakovec visit report",
-     "office": false,
-     "note": "Thomas could not find the dogs' jacket for the walk and went without it because the sun was out. Emma's eye drops were given and Berry's diaper changed as usual.",
-     "quote": "didn't see jacket but the sun was shining"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Thomas Rakovec visit report 12:13 PM Dec 15",
-     "office": false,
-     "note": "A pee pad had been used for both #1 and #2 on the Dec 15 visit. The sitter cleaned it up and replaced the pad. He put it down to Emma, but says so as his own guess rather than something he saw.",
-     "quote": "The p pad was used #1 #2 and I fig it was Emma and cleaned it up and replaced it"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Thomas Rakovec visit report, 11:59 AM",
-     "office": false,
-     "note": "In heavy rain on Dec 14 only Stella would go outside, where she went #1 and #2 and was dried off afterwards. Berry and the others refused to go out at all, so there were no walks and the visit was spent indoors. Pee pads were all fine.",
-     "quote": "The other pups wanted nothing to do with the rain."
     }
    ],
    "dormant": false
@@ -1655,6 +1655,26 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Monica Hopewell report, Dec 23 11:41 AM",
+     "office": false,
+     "note": "CHECK BEFORE WALKING NOVA. She went out Dec 23 with her invisible-fence collar still on and hid under the sitter's legs rather than walk. Monica Hopewell took it off and pocketed it; Nova then walked normally. The report's #1/#2 fields are filled in for Astra only though the narrative is about Nova.",
+     "quote": "she started walking instead of hiding underneath my legs"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Client message, Dec 23 11:45 AM",
+     "office": true,
+     "note": "Client's reply four minutes later confirms the collar should not have been on and that she left it on. Decide whether a pre-walk collar check belongs in her standing notes.",
+     "quote": "I'm SO glad you caught that. Mom's not on it today"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -1738,41 +1758,21 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 22",
-     "source": "Visit report, Monica Hopewell, Dec 22",
+     "date": "Dec 23",
+     "source": "Monica Hopewell report, Dec 23 11:41 AM",
      "office": false,
-     "note": "Astra pulled on leash on this visit; the sitter went over time correcting it and said she would pass on what she did to the other sitters. Astra went #1 only.",
-     "quote": "Astra was definitely trying to pull so I took the time to correct it"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 18",
-     "source": "Tiarra Roberts visit report, 10:50 AM",
-     "office": false,
-     "note": "Tiarra Roberts recorded Astra's stool on the Dec 18 morning walk as a little loose but not concerning, and the same report notes Astra urinated repeatedly - twice early in the walk and a couple more times after. Single visit, no other symptoms reported and no action requested; noted so a pattern would be visible if it repeats. (Quote taken from the narrative rather than the stool field because the stock consistency wording collides with another client's item under the de-duplication key.)",
-     "quote": "She went #1 very early on, twice."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Ashley Corall visit report",
-     "office": true,
-     "note": "Astra's #2 was green and mushy on the morning walk. Ashley reported her as otherwise perfectly fine and the visit-report field was marked a little loose but not concerning. Green plus mushy is more distinctive than a routine loose stool and is worth one question to the client.",
-     "quote": "I did notice her #2 was green and mushy. She seemed perfectly fine though."
+     "note": "With the collar off, Nova chased a squirrel and pulled the sitter into a neighbour's yard; Monica says she went willingly rather than being dragged.",
+     "quote": "full squirrel chase today"
     },
     {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 7",
-     "source": "Monica Hopewell visit report",
+     "date": "Dec 22",
+     "source": "Visit report, Monica Hopewell, Dec 22",
      "office": false,
-     "note": "On the Dec 7 walk Astra went for garland, the plastic kind in particular, and Monica had to keep redirecting her off it. Worth watching holiday decorations along the route. One visit only so far, not an established pattern.",
-     "quote": "Astra and I did have to have a long conversation about how she is not supposed to eat Garland"
+     "note": "Astra pulled on leash on this visit; the sitter went over time correcting it and said she would pass on what she did to the other sitters. Astra went #1 only.",
+     "quote": "Astra was definitely trying to pull so I took the time to correct it"
     }
    ],
    "dormant": false
@@ -2899,6 +2899,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 23",
+     "source": "Harvett Ellington report, Dec 23 11:53 AM",
+     "office": false,
+     "note": "Milo went #1 but no #2 again on the Dec 23 midday walk; his consistency field reads No #2 today, Archer's firm and healthy. Continues the Dec 15 and Dec 16 pattern.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 17",
      "source": "Harvett Ellington visit report, 1:32 PM Dec 17",
      "office": true,
@@ -2944,16 +2954,6 @@
      "office": false,
      "note": "Harvett's Dec 7 midday report says Milo had a soft #2. The structured field for Milo only records that he went #2 - no consistency option was answered - so the soft stool comes from the sitter's written note. Worth watching whether it repeats.",
      "quote": "Milo had soft number 2 and Archer went twice!!!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Kiara Streety visit report",
-     "office": false,
-     "note": "Milo is crated and the two dogs go out one at a time - Kiara took Milo out first, returned him to the crate, then leashed Archer. She wiped both dogs' paws and refilled both water bowls on return.",
-     "quote": "We came back in and put Milo in crate and leashed archer."
     }
    ],
    "dormant": false
@@ -6733,6 +6733,16 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Monica Hopewell report, Dec 23 10:02 AM",
+     "office": false,
+     "note": "SUPPLY LOCATION: the garbage bags for the litter boxes are in the laundry room. Monica searched every cabinet on Dec 23 before finding them there.",
+     "quote": "check the laundry room because that's where sensible people keep"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "recent",
      "date": "Dec 22",
      "source": "Lauren (client message)",
@@ -6759,16 +6769,6 @@
      "office": false,
      "note": "CORRECTION to the front door interior light switch. Tiarra edited the Important Notes tonight and the only change against the previous version is the switch position: it now reads FIRST switch from the RIGHT next to the front door, where it previously read second switch from the left. Same routine otherwise - on at the PM visit, off at the AM visit, and the same for the exterior garage lights (switch in the garage, right side).",
      "quote": "Turn on front door interior light (first light switch from right, next to front door) in PM visit and turn off in AM visit"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Tiarra Roberts visit report 7:21 PM; client reply 7:19 PM",
-     "office": true,
-     "note": "Trash instructions now disagree with each other and the office should settle which one holds. Tiarra did not put the bins to the street at the Dec 16 evening visit, because no other house on the street had bins out and she was concerned about a fine; the client replied that there was no need to worry about the trash. The Important Notes updated the same evening say Trash day: Friday, while the standing item from Dec 15 says trash and recycling go out Wednesday evening and back in Thursday evening. The client's reply does not say whether she means only this week or from now on.",
-     "quote": "Thanks so much. No need to worry about the trash! Thank you!"
     }
    ],
    "dormant": false
@@ -6910,6 +6910,16 @@
      "quote": "Let’s do the 18th, 21, and 23 Will address the next week later. Txs"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Dan Dantimo report, Dec 23 11:31 AM",
+     "office": false,
+     "note": "BooBoo went #1 and #2 on the Dec 23 morning walk; consistency field reads a little loose but not concerning. Same as Dec 18; Dec 21 was firm.",
+     "quote": ""
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -6960,6 +6970,16 @@
      "quote": "if front door is closed I am not home"
     },
     {
+     "cat": "schedule",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Dan Dantimo report, Dec 23 11:31 AM",
+     "office": true,
+     "note": "Dan signs off saying he will see her next week. Her Dec 17 message gave only the 18th, 21st and 23rd and left the following week open, so next week's days are still not set.",
+     "quote": "see you next week"
+    },
+    {
      "cat": "behavior",
      "sev": "low",
      "type": "recent",
@@ -6998,26 +7018,6 @@
      "office": false,
      "note": "Boo had been to the dog park the day before and was running high on energy.",
      "quote": "Boo will be happy for a walk. We went to dog park yesterday. She has been full of energy."
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 18",
-     "source": "Dan Dantimo visit report, Dec 18 11:15 AM",
-     "office": false,
-     "note": "BooBoo's #2 on the Dec 18 morning walk is recorded in the structured consistency field as a little loose but not concerning. Dan's written report does not mention the stool at all - it only says she went #1 and #2 and enjoyed the walk until she wanted to go home. Client was home during the visit.",
-     "quote": ""
-    },
-    {
-     "cat": "schedule",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Client message to the sitter, 9:58 AM Dec 14",
-     "office": false,
-     "note": "Client messaged the sitter at 9:58 AM to say she is not home for the Dec 14 visit. The sitter replied that he had figured as much and would arrive by 10:30-10:40. Consistent with her standing signal that a closed front door means she is out.",
-     "quote": "Dan I am not home."
     }
    ],
    "dormant": false
@@ -7031,13 +7031,33 @@
    "items": [
     {
      "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Client message, Dec 23 11:17 AM",
+     "office": true,
+     "note": "FEEDING INSTRUCTION MISSING FROM THE RECORD. Client says she forgot to put it in the notes: feed Juniper one container of wet food. Add it to the Pet Care Note - nothing on feeding has been carried for this client.",
+     "quote": "I forgot to put on the notes for Juniper to feed her one thing"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Client message, Dec 23 11:17 AM",
+     "office": false,
+     "note": "Same message: the mailbox does not need checking on these visits.",
+     "quote": "no need to check our mailbox it should be fine"
+    },
+    {
+     "cat": "schedule",
      "sev": "low",
      "type": "recent",
-     "date": "Oct 12",
-     "source": "Elizabeth Cuffari visit report, Oct 12 2:12pm",
-     "office": false,
-     "note": "Third visit for Juniper and no hiding reported at all - she came out on her own for attention. She was fed wet food, given treats and the litter box was scooped. The water-bowl refill field was answered No; the house has a fountain rather than a bowl, which may be why.",
-     "quote": "She came out to say hi and get some attention"
+     "date": "Dec 23",
+     "source": "Elizabeth Cuffari message to client, Dec 23 11:20 AM",
+     "office": true,
+     "note": "The sitter's reply wishes her a nice trip, implying Denise is away. No dates appear in the email - confirm travel dates and which visits are covered.",
+     "quote": "Ok Denise have a nice trip."
     },
     {
      "cat": "home",
@@ -7050,7 +7070,7 @@
      "quote": "I noticed on the camera a squirrel got into our pumpkin lol!"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Clara Florian",
