@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T18:20:10-05:00",
+ "generated": "2026-12-22T19:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6691,6 +6691,16 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 22",
+     "source": "Important Notes / Access Instructions edit by Tiarra Roberts, 6:52 PM",
+     "office": false,
+     "note": "Pippa's escape routine moved out of the Important Notes and into the Access Instructions in tonight's edit: if Pippa gets into the garage, wait ten minutes and she comes back in on her own. The escape-risk warning about entering and exiting carefully stays in the Important Notes, so both halves of the rule are still live, just in two different places now.",
+     "quote": "If Pippa escapes into garage, wait 10 minutes and she will come back in"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -6763,6 +6773,16 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Lauren & Brian Stuy client message, 7:06 PM",
+     "office": false,
+     "note": "Lauren explains the car in the garage and the running dishwasher that made Tiarra think someone was home on the evening visit: they took Brian's car, so Lauren's car stays in the garage for the whole trip, and they started the dishwasher on the way out. Nobody is home.",
+     "quote": "we took brian’s car so my car will be in the garage the whole time"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "standing",
      "date": "Dec 16",
      "source": "Tiarra Roberts updated contact information for Lauren & Brian Stuy, 7:11 PM",
@@ -6789,26 +6809,6 @@
      "office": true,
      "note": "OFFICE ACTION - billing. Tiarra Roberts wrote that she was late starting her timer on the Dec 16 evening cat visit and that Grace Keeler started hers on arrival instead. Tiarra says they stayed the entire time. Check the Dec 16 visit log against the invoice.",
      "quote": "I was late starting my Timer, but Grace started it when we arrived."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Client private message, Dec 15 2:10 PM",
-     "office": false,
-     "note": "Christmas lights for this trip: the outdoor ones are on a timer and need nothing done. Exterior lights are turned on and off as normal. The interior Christmas lights are optional - the sitter may switch them on if they like, but must turn them off before leaving.",
-     "quote": "the outdoor ones are on a timer and no need to do anything"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 14",
-     "source": "Tiarra Roberts updated contact information, 10:35am",
-     "office": false,
-     "note": "The open pantry-door question now has a written answer. The last of the five edits added the rule to the Important Notes feeding line, so it is in the record rather than only in the brief.",
-     "quote": "CLOSE PANTRY DOOR"
     }
    ],
    "dormant": false
@@ -7333,6 +7333,16 @@
     "Garrett"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Karen Grosser private message, 7:02 PM",
+     "office": true,
+     "note": "Karen wrote at 7:02 PM asking for a walker for Chloe tomorrow, Dec 23. She works 10-6, says two friends backed out on her, and will book the visit if someone can come any time after 12. This runs against her Dec 14 message pausing service until the new year, so the standing schedule and a walker both need sorting out tonight.",
+     "quote": "If someone could come any time after 12 I will book it?"
+    },
     {
      "cat": "schedule",
      "sev": "high",
