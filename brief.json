@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:20:05-05:00",
+ "generated": "2026-12-23T16:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -880,6 +880,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 23",
+     "source": "Harvett Ellington visit report",
+     "office": true,
+     "note": "SECOND outing of Dec 23. Harvett Ellington's afternoon visit walked Chloe again, separately from Elizabeth Sigler's morning outing already in the brief. The structured walk field reads usual route, everything went as planned, and Chloe went both #1 and #2. That is two outings in one day by two different sitters logged against the walking restriction the brief has been tracking. The office still needs to settle whether the restriction stands or should come out of the notes.",
+     "quote": "Chloe and I enjoyed our walk."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 22",
      "source": "Elizabeth Sigler visit report, Dec 22 morning",
      "office": true,
@@ -975,16 +985,6 @@
      "office": true,
      "note": "Chloe was taken out and WALKED again on the Dec 17 afternoon visit by Elizabeth Sigler - a second outing on Dec 17, after Harvett Ellington had already taken her out that morning. The report describes the route as going towards Fairmount, crossing near the corner house, a little past the house and back; she went #1. The walk/outside-time field reads usual route, everything as planned. The walking restriction is still being contradicted - the office needs to either lift it or tell the sitters to stop.",
      "quote": "Today’s walk took us towards Fairmount."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Elizabeth Sigler visit report, Dec 16 10:52 AM",
-     "office": true,
-     "note": "Chloe was WALKED on the Dec 16 morning visit by Elizabeth Sigler - usual start, then a right turn toward Fairmount, and she went #1 a couple of times before turning back. She was found asleep in the chair upstairs and was given time to wake up first; her paws were wiped afterwards, which she did not like, and she got half a big treat from the ziploc bag. Water bowls were refilled except the tiny one. Client was home during the visit and asked that the door not be locked. This is another outdoor walk logged against the walking restriction the brief already carries for her, which the office has still not confirmed as lifted.",
-     "quote": "Today we took a right hand turn (toward Fairmount) and she went #1 a couple of times before turning back for home."
     }
    ],
    "dormant": false
@@ -7078,6 +7078,26 @@
      "office": true,
      "note": "The sitter's reply wishes her a nice trip, implying Denise is away. No dates appear in the email - confirm travel dates and which visits are covered.",
      "quote": "Ok Denise have a nice trip."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Elizabeth Cuffari visit report",
+     "office": false,
+     "note": "Entry can be slow - Elizabeth says the lock has taken her a minute to work on past visits, though it opened straight away this time. Allow a little extra time on arrival.",
+     "quote": "I know in the past it’s taken me a minute to get the key working."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Elizabeth Cuffari visit report",
+     "office": false,
+     "note": "Juniper was hiding under the couch on arrival and came out as soon as she was found, then stayed on Elizabeth's lap for most of the visit. One visit only, so treat as a place to look rather than a rule.",
+     "quote": "Then I went looking for her, and she was hiding under the couch."
     },
     {
      "cat": "home",
