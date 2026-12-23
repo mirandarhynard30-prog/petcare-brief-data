@@ -1,27 +1,8 @@
 {
- "generated": "2026-12-23T00:05:36-05:00",
+ "generated": "2026-12-23T09:20:16-05:00",
  "date": "2026-12-23",
  "label": "Dec 23, 2026",
  "clients": [
-  {
-   "name": "Angela Jozsa",
-   "visits": [
-    {
-     "time": "11:00 AM",
-     "sort": "1100",
-     "staff": "Margaret Bill",
-     "service": "Trainer Visit-30minute",
-     "pets": "Lucy"
-    },
-    {
-     "time": "11:00 AM",
-     "sort": "1100",
-     "staff": "Ellie Lambacher",
-     "service": "Shadow Visit with Staff Member-30 minute",
-     "pets": "Lucy"
-    }
-   ]
-  },
   {
    "name": "Anna Marie LeMaster",
    "visits": [
@@ -355,5 +336,5 @@
    ]
   }
  ],
- "visitCount": 33
+ "visitCount": 31
 }
