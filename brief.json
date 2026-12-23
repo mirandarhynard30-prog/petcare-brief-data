@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T07:20:06-05:00",
+ "generated": "2026-12-23T08:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2278,6 +2278,16 @@
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 23",
+     "source": "Shannon Anderson visit report, 7:43 AM Dec 23",
+     "office": true,
+     "note": "Fourth day running of physical contact with Ginger, against the standing Important Note that says do not pet, touch or lean over her. On this morning's visit Ginger rolled over and offered her belly and Shannon gave her belly rubs, and kept going when Shannon stopped. Shannon reports no fear on entry, a full breakfast eaten, and both potty breaks done. The written do-not-touch restriction was still in place as of Dec 22, so the office still needs to decide whether that note is out of date or the rule is being broken - this is now three different visits since Dec 21 reporting contact.",
+     "quote": "She was in such a good mood this morning, that she rolled over and gave me her belly for rubs."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 22",
      "source": "Shannon Anderson visit report, Dec 22 7:45 AM",
      "office": true,
@@ -2383,16 +2393,6 @@
      "office": false,
      "note": "Feeding method used on this visit: the sitter had Ginger sit and wait until the bowl was on the floor and she had stepped far enough back that Ginger did not have to worry about anything. Ginger ate all but a few bites and came to find the sitter when she was done. Reported by one sitter on one visit, not recorded anywhere as the required routine.",
      "quote": "I made Ginger sit and wait until I put the bowl down and was far enough away"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 21",
-     "source": "Shannon Anderson visit report, Dec 21 morning",
-     "office": true,
-     "note": "The sitter asked the client, in the visit report, whether there is a radio or a TV remote near by that could be left on so the house is not so quiet for Ginger between visits. No answer yet - it needs one from the client, and the family is away.",
-     "quote": "is there a radio or a tv remote close by that we can leave on for her"
     }
    ],
    "dormant": false
