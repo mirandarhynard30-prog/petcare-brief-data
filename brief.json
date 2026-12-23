@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:20:06-05:00",
+ "generated": "2026-12-23T09:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3021,6 +3021,26 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 23",
+     "source": "Client message 8:55 AM",
+     "office": false,
+     "note": "Lynne is out taking her grandson to basketball tournaments and will not be back until 4:00, and asks that Holly get at least a potty break. She notes it is supposed to rain all day. Julie Smith replied at 8:59 AM confirming she would cover it.",
+     "quote": "Holly will need at least a potty break"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Client message 8:55 AM",
+     "office": false,
+     "note": "Holly's lunch food was not put down yesterday. Lynne says it is on the kitchen counter and asks the walker to put it down. Julie Smith confirmed at 8:59 AM that she would.",
+     "quote": "I forgot her lunch food yesterday so could the walker please put it down for her."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 15",
      "source": "Client message 12:46 PM Dec 15",
      "office": false,
@@ -3088,6 +3108,16 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Client message 9:08 AM",
+     "office": true,
+     "note": "Follow-up text 13 minutes after her first message, adding that Holly needs a #2 break as well as the potty break. It arrived after Julie Smith's 8:59 AM reply, so this addition has not been acknowledged by anyone yet.",
+     "quote": "Needs #2 break too."
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -3106,36 +3136,6 @@
      "office": true,
      "note": "OFFICE CHECK. The sitter closes her Dec 19 report by wishing Lynne a safe trip to and from Medina and saying she will see everyone tomorrow afternoon. The travel comes from the sitter, not the client - Lynne has written nothing about being away, and the same report records her as home during this visit. Confirm whether she is travelling and whether a Sunday afternoon visit stands before relying on either.",
      "quote": "I will see everyone tomorrow afternoon. Have a safe trip to and from Medina."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 18",
-     "source": "Client text message 1:07 PM",
-     "office": false,
-     "note": "Client texted during today's snow that the sitter should not risk the walk if it is icy. Filed as recent rather than standing because it was sent about today's conditions; the sitter replied that she judged the ground wet rather than icy and went ahead.",
-     "quote": "If it is icy don't risk it."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 17",
-     "source": "Julie Smith visit report, Dec 17 12:35 PM",
-     "office": false,
-     "note": "Front door was locked again today and Julie went in through the garage; Lynne and Holly were out in the backyard. This is the second day running after the Dec 16 visit, where Lynne asked that the door not be locked. Today's report field again reads that the client asked not to lock the door.",
-     "quote": "When I arrived, the front door was locked, but I saw that you and Holly were sitting in the backyard."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Visit report from Julie Smith",
-     "office": false,
-     "note": "On today's midday visit the front door looked open but was locked, so Julie went in through the garage instead. Lynne was home; she asked that the door not be locked, and Julie left through the front door. One visit only, so not yet a standing rule.",
-     "quote": "when I arrived, the front door was open, but when I went to go inside, the door was locked"
     }
    ],
    "dormant": false
@@ -7312,6 +7312,16 @@
      "office": false,
      "note": "Crate and leash routine from the current Important Notes, which the brief was not carrying: Chloe goes in the crate, and she is put back inside after the walk by snapping fingers. Her purple leash hangs next to the front door.",
      "quote": "Chloe will be in crate, put her back inside, after walk, by snapping fingers"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Client message 9:07 AM",
+     "office": false,
+     "note": "Karen apologises for the smell in the apartment and attributes it to the wet carpet from the flood. She says standing water sat in the kitchen until the night of Dec 22, which is why the kitchen is untidy and she avoided running the dishwasher. She warns sitters not to wear good footwear and says the umbrella on the door handle may be used.",
+     "quote": "Don't wear nice shoes. Please don't."
     },
     {
      "cat": "home",
