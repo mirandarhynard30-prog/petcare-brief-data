@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:35:05-05:00",
+ "generated": "2026-12-23T13:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1431,6 +1431,26 @@
      "office": false,
      "note": "Gate check widened from side gate only to side AND back gate before the dogs go out. Safety item.",
      "quote": "Check side, back gate is CLOSED (left corner) before letting them out"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "ACCESS PROBLEM on the Dec 23 drop-in: the breezeway door would not open from the outside even though it was unlocked. The sitter went in by the front door instead and left through the breezeway. Expect to use the front door on arrival.",
+     "quote": "even though it was unlocked I couldn't get it open from the outside"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Monica Hopewell visit report",
+     "office": true,
+     "note": "OFFICE CHECK. The standing note says Lila and India are kept apart at the start of every visit. This report has all three dogs taken out together and says nothing about separating them. The email does not say whether the rule was followed or no longer applies - confirm which.",
+     "quote": "I grabbed all three pups and we had a straight out back."
     },
     {
      "cat": "behavior",
@@ -8530,6 +8550,16 @@
     {
      "cat": "behavior",
      "sev": "medium",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Ellie Lambacher visit report, relaying Margaret Bill",
+     "office": false,
+     "note": "Handling rule passed on by Margaret Bill while training a new sitter: Lola is older and sometimes will not go on the walk at all, and goes in the fenced back yard instead. Plan on the yard as the fallback rather than extending the walk.",
+     "quote": "because Lola is older she sometimes will not go while on a walk and will go in the fenced in backyard"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
      "type": "recent",
      "date": "Dec 21",
      "source": "Chrissy George visit report, Dec 21 11:30 AM",
@@ -8556,16 +8586,6 @@
      "office": true,
      "note": "Chrissy walked a different route than usual today and then went around the block. The report does not say which way she went, so it is not clear whether this fits Rita's standing route instruction - worth confirming with Chrissy before assuming either way.",
      "quote": "We went a different way today."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 21",
-     "source": "Chrissy George visit report, Dec 21 11:30 AM",
-     "office": false,
-     "note": "Handling on this visit: the dogs were walked one at a time - Lola around the block first, then back to the house to take her leash and sweater off, then Luke around the block. One sitter on one visit, so not a standing rule. The route is described only as around the block and the usual route, so it does not say whether it went left, which is the direction the standing Newfoundland warning covers.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -9164,6 +9184,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 23",
+     "source": "Dan Dantimo visit report",
+     "office": false,
+     "note": "Eva was not seen at all on the Dec 23 midday visit. Ryker was found on the bed with Erik and came off it for food. This continues the hiding pattern the Dec 16, 17 and 20 reports describe - plan on Eva not appearing.",
+     "quote": "I arrived at Erik's to take care of Ryker and Eva, who I never did see."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 20",
      "source": "Shannon Anderson visit report, 1:17 PM",
      "office": false,
@@ -9229,16 +9259,6 @@
      "office": false,
      "note": "Erik is low on trash bags. Shannon bagged the scooped litter and set it under the little shelf outside his door, but the household supply is running out.",
      "quote": "Erik is low on actual trash bags."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 12",
-     "source": "Shannon Anderson visit report",
-     "office": true,
-     "note": "Erik mentioned wanting treats for the cats; Shannon asked whether he likes the lickable vet-style treats and offered to bring some on her next visit. No answer yet - office needs to confirm whether we supply them and how that is handled.",
-     "quote": "He also mentioned getting some treats for the kitties"
     }
    ],
    "dormant": false
