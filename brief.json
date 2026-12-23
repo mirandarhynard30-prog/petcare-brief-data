@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:20:07-05:00",
+ "generated": "2026-12-22T22:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6711,6 +6711,16 @@
      "quote": "If Pippa escapes into garage, wait 10 minutes and she will come back in"
     },
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 22",
+     "source": "Tiarra Roberts contact information update, Dec 22 6:52 PM",
+     "office": true,
+     "note": "ESCAPE RULE DELETED FROM THE NOTES - office to confirm before the next visit. The 6:52 PM Important Notes edit removed the Pippa garage-escape line and the new Important Notes text does not carry it anywhere; the 6:54 PM Company Notes edit does not add it either, and no Access Instructions edit was notified in the last two days. So the mail does not show where, if anywhere, this rule now lives. An earlier Dec 22 brief entry states it moved into the Access Instructions - that is not visible in any notification and should be checked in Time To Pet. Until then treat Pippa as an escape risk at the garage: front door and garage entry/exit are both still flagged in the notes.",
+     "quote": "If Pippa escapes into garage, wait 10 minutes and she will come back"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -6809,16 +6819,6 @@
      "office": true,
      "note": "Trash instructions now disagree with each other and the office should settle which one holds. Tiarra did not put the bins to the street at the Dec 16 evening visit, because no other house on the street had bins out and she was concerned about a fine; the client replied that there was no need to worry about the trash. The Important Notes updated the same evening say Trash day: Friday, while the standing item from Dec 15 says trash and recycling go out Wednesday evening and back in Thursday evening. The client's reply does not say whether she means only this week or from now on.",
      "quote": "Thanks so much. No need to worry about the trash! Thank you!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Tiarra Roberts visit report, Dec 16 7:21 PM",
-     "office": true,
-     "note": "OFFICE ACTION - billing. Tiarra Roberts wrote that she was late starting her timer on the Dec 16 evening cat visit and that Grace Keeler started hers on arrival instead. Tiarra says they stayed the entire time. Check the Dec 16 visit log against the invoice.",
-     "quote": "I was late starting my Timer, but Grace started it when we arrived."
     }
    ],
    "dormant": false
