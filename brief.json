@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:20:08-05:00",
+ "generated": "2026-12-23T07:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -727,6 +727,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 23",
+     "source": "Client private message, Dec 23 6:48 AM",
+     "office": true,
+     "note": "Angela (signs as Carol) cancelled today's dog walk - her husband will be home. Came in 6:48 AM Dec 23, after the brief was last published, so today's visit still needs cancelling in the schedule and the assigned sitter told.",
+     "quote": "I am sorry such a late notice but I will be canceling Dog Walker for today! My husband will be home."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 18",
      "source": "Client private message 12:19 PM",
      "office": true,
@@ -832,16 +842,6 @@
      "office": true,
      "note": "Sent Sun Dec 6 evening asking to cancel the dog walker for 'tomorrow' (Mon Dec 7) and Friday. She is not on today's roster, so the Monday cancellation appears to have been applied; the Friday one still needs confirming. The message is signed 'carol' rather than Angela.",
      "quote": "Can you please cancel dog walker this week for tomorrow and Friday ?"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Angela Jozsa private message, Dec 3 6:00 PM",
-     "office": true,
-     "note": "Client (signs as Carol) cancelled TOMORROW'S dog walk - Thu Dec 4 - by private message at 6:00 PM. She gives no reason and no end date, so as written only Dec 4 is affected. Still unread in the notification mailbox at 6:08 PM, so the cancellation may not yet be off the schedule.",
-     "quote": "I am going to need to cancel tomorrow for dog walker!!"
     }
    ],
    "dormant": false
@@ -2004,16 +2004,6 @@
     {
      "cat": "behavior",
      "sev": "medium",
-     "type": "recent",
-     "date": "Dec 1",
-     "source": "Client message",
-     "office": false,
-     "note": "Murphy's brother Beau is visiting. Client asks that the garage door be put down on arrival.",
-     "quote": "Please put garage door down when you get here because I have Murphy’s brother, Beau visiting!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
      "type": "standing",
      "date": "Nov 16",
      "source": "Company Notes edit by Tiarra Roberts, 2:11 PM",
@@ -2618,16 +2608,6 @@
      "office": false,
      "note": "Feeding correction from the client this evening: the SECOND flavor must be divided across THREE plates for the other three cats. She says that for this whole trip it was split between only two plates. Xara's own fish-and-shrimp plate is separate and unchanged.",
      "quote": "the second flavor needs divided by three to the other cats please"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 1",
-     "source": "Tiarra Roberts left a message for Brandy Harkless.",
-     "office": false,
-     "note": "On the 7:48 PM visit Xander tried to bolt out the door as the sitter came in; she picked him up and carried him inside. One sitter's single observation, not an established rule, but worth blocking the door on entry.",
-     "quote": "Xander made a break for it, but I quickly picked him up and entered the apartment, with him in tow"
     },
     {
      "cat": "home",
@@ -4525,26 +4505,6 @@
    "items": [
     {
      "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 1",
-     "source": "Robin Lewis visit message",
-     "office": true,
-     "note": "Sitter arrived to find no food or water set out for Lilly - only a little food left in her bowl. She located water in the closet and asked the office what to do. Needs an answer from the office before the next visit.",
-     "quote": "Good morning when i got to the house there was no food or water in the fridge for Lilly."
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 1",
-     "source": "Robin Lewis visit report",
-     "office": true,
-     "note": "Follow-up to the earlier no-food-or-water message: on the completed Dec 1 visit the sitter still could not find Lilly's food, and refilled the water bowl using water she found in the closet. The sitter had asked the office what to do; no reply from the client appears in the notification mail.",
-     "quote": "Brought her back inside and added more water to the bowl. Unable to locate her food."
-    },
-    {
-     "cat": "home",
      "sev": "medium",
      "type": "recent",
      "date": "Dec 9",
@@ -5659,26 +5619,6 @@
      "office": true,
      "note": "OFFICE: Elizabeth Cuffari filed a visit report for Louise and Frank at 8:29 PM on Dec 2 - the next night, at close to the 8:00 PM the client asked for in her Dec 1 private messages. So her request to push the visit back looks to have been actioned. Nothing in the mail shows the office confirming the new time back to her, so the confirmation may still be owed.",
      "quote": "I arrived this evening to visit Louise and Frank."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 1",
-     "source": "Christine Jenison has sent you a new private message.",
-     "office": true,
-     "note": "7:37 PM private message about her own service change request: she asks for the visit to be pushed to tomorrow night and would rather it land closer to 8:00 PM than later, even if that means moving it earlier. Needs the office to confirm a time.",
-     "quote": "If possible, we would like closer to 8:00 than later even if the visit needs to be earlier."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 1",
-     "source": "Client private message, Dec 1 7:39 PM",
-     "office": true,
-     "note": "Second private message, two minutes after her request to push the visit back to the following night: she confirms no feeding is needed on that visit because they will feed the pets earlier themselves. Goes with her request for a time closer to 8:00 PM than later. Still needs the office to confirm the new time back to her.",
-     "quote": "Correct. No feeding needed. We will fees them earlier."
     },
     {
      "cat": "behavior",
@@ -7169,39 +7109,9 @@
      "office": false,
      "note": "Midday feeding ends with Ollie being crated. Standing text in the Pet Care Note, not a new change - it was simply never in the brief; the earlier feeding item covered the food but not the crate.",
      "quote": "Midday: put a small handful of dry food in his bowl and put in his crate"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 12",
-     "source": "Pet detail update for Ollie, Oct 12 11:30am",
-     "office": false,
-     "note": "Vet details added for Ollie for the first time - these fields were previously blank. Cuyahoga Valley Vet Clinic, 3850 Brecksville Road, Richfield OH 44286, 330 659-0712.",
-     "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 11",
-     "source": "Josh Stone visit report, Oct 11 2:46pm",
-     "office": false,
-     "note": "New client, first visit done. Josh Stone's Oct 11 meet-and-greet report answers only one question - that he photographed where things are kept - and ten photos are attached to that report in Time To Pet. Until Ollie's care details are written into her Pet Care Note, that report is the only guide to the house; open it before the first solo visit.",
-     "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 1",
-     "source": "Margaret Bill visit report, Dec 1 10:42 AM",
-     "office": false,
-     "note": "What drew Ollie's attention in the back yard on this visit: the barking dog next door and the chickens next door. Margaret Bill also steered him away from the area around the wheelbarrow; the report does not say why.",
-     "quote": "I didn't want to keep him over in that area."
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Jennifer Wagar",
@@ -7382,16 +7292,6 @@
      "office": true,
      "note": "Will not need a walker this coming weekend and says she will cancel it herself in the portal, then enter the rest of her December needs. Next day she needs a walker is 12/12. She wrote “this weekend” without naming dates; the message was sent Friday Dec 4 evening, so confirm which days she means before cancelling anything.",
      "quote": "I won't be going to work this weekend so I won't need the walker. My next day I will need one is 12/12."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 1",
-     "source": "Karen Grosser private message, 1:36 PM",
-     "office": true,
-     "note": "Karen sent a private message at 1:36 PM saying it \"should be 11-6 on Sunday\" and that she is not 100% sure. She does not say what 11-6 refers to - in context it reads as her own hours on Sunday, which would be the window Chloe needs cover in - and no visit time is confirmed. Office should confirm the Sunday window with her directly rather than assume.",
-     "quote": "I'm not 100% sure. But it should be 11-6 on Sunday thank you"
     },
     {
      "cat": "health",
@@ -7877,16 +7777,6 @@
      "office": false,
      "note": "Client thinks the dog is having a hard time on the days she is in the office, and wonders if that is why he was running up to the bedrooms. She noted the kids will be off school for winter break soon. No quote recorded - the sentence wraps across lines in the email.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 1",
-     "source": "Robin Lewis visit report, Dec 1 12:42 PM",
-     "office": false,
-     "note": "How Robin Lewis ran the Dec 1 visit with Brutus: out for #1, back in to change his water and let him eat, out again for #2, then play and chewing on his bone, and a kong before he went back in the crate. Recorded from this one visit - the client has not stated it as the routine.",
-     "quote": "Gave him his kong and back in the cage"
     },
     {
      "cat": "home",
