@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:20:07-05:00",
+ "generated": "2026-12-22T20:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7344,6 +7344,16 @@
      "quote": "If someone could come any time after 12 I will book it?"
     },
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Karen Grosser private message, 7:11 PM",
+     "office": true,
+     "note": "Karen reported at 7:11 PM that her apartment has flooded and now has a strong garbage-like odour, and asked that nobody with asthma or breathing trouble be sent while it lasts. Whoever is assigned to Chloe's Dec 23 visit has to be someone who can be in the apartment safely. She gives no cause or repair timeline, so it is not known how long this lasts.",
+     "quote": "I've had a flood in my apartment and it smells like summer garbage in here. So if someone has asthma please don't come."
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -7396,6 +7406,16 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "recent",
+     "date": "Dec 22",
+     "source": "Karen Grosser private message, 7:18 PM",
+     "office": false,
+     "note": "Follow-up to the flood message: Karen says the smell is noticeable as soon as the sitter steps off the elevator, before reaching her door, and she apologises for it in advance. In the same message she said she would go ahead and schedule, so the Dec 23 walk she asked about at 7:02 PM is one she intends to book herself.",
+     "quote": "Oh she'll be aware the minute she gets off the elevator. Please apologize for me."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "standing",
      "date": "Dec 12",
      "source": "Tiarra Roberts updated contact information for Karen Grosser - Other/Important Notes, Dec 12",
@@ -7432,26 +7452,6 @@
      "office": false,
      "note": "The cat dry food instruction was moved out of Important Notes and into Company Notes today. The wording is unchanged, so check Company Notes for it rather than Important Notes.",
      "quote": "Fill cat dry food bowl (kitchen bar counter) from grey air-tight container next to portable dishwasher"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Company Notes edited by Tiarra Roberts 3:54 PM",
-     "office": true,
-     "note": "The treats line was deleted from Company Notes in today's 3:54 PM edit. It previously recorded where the treats were kept, so there is now no documented treat location for this client anywhere in the notes. Worth restoring if the treats are still there.",
-     "quote": "Treats on microwave, in clear air-tight container"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Tiarra Roberts contact info update",
-     "office": false,
-     "note": "Water setup changed to 3 bowls: kitchen island counter, in front of the portable dishwasher, and in the crate. Cat dry food moved to Company Notes and is refilled from the grey air-tight container next to the portable dishwasher. Wet food only if directed. Hoover stick vacuum only.",
-     "quote": "use FILTERED WATER from inside fridge. Close fridge door FIRMLY"
     }
    ],
    "dormant": false
