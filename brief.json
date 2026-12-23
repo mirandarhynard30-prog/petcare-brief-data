@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:20:06-05:00",
+ "generated": "2026-12-23T11:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -523,6 +523,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 23",
+     "source": "Chelsea Tompkins visit report, Dec 23 morning",
+     "office": false,
+     "note": "Gordy's stool was recorded as a little loose but not concerning again on the Dec 23 morning walk - the digestive watch that began with his Dec 16 diarrhea is still running, with the same reading logged on Dec 17, Dec 18, Dec 21 and Dec 22. He went #1 several times and #2 once. Chelsea's written note describes an otherwise normal slow walk in the rain and no pulling. Anna Marie was home during the visit.",
+     "quote": "It was a little loose but not concerning"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 21",
      "source": "Chelsea Tompkins visit report, Dec 21 10:00 AM walk",
      "office": false,
@@ -860,6 +870,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 23",
+     "source": "Elizabeth Sigler visit report, Dec 23 morning",
+     "office": true,
+     "note": "Chloe was taken outside again on the Dec 23 morning visit by Elizabeth Sigler - the latest outing logged against the walking restriction the brief carries, after the two on Dec 22 and two on Dec 21. The outing was kept short because of rain and Melody was home during the visit. Either the restriction in Time To Pet is out of date or the sitters are still not being told about it; the office needs to settle which.",
+     "quote": "Then when we went outside, I noticed it was raining. We kept it short so that Chloe didn’t get soaked!"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 22",
      "source": "Elizabeth Sigler visit report, Dec 22 morning",
      "office": true,
@@ -965,16 +985,6 @@
      "office": true,
      "note": "Chloe was WALKED on the Dec 16 morning visit by Elizabeth Sigler - usual start, then a right turn toward Fairmount, and she went #1 a couple of times before turning back. She was found asleep in the chair upstairs and was given time to wake up first; her paws were wiped afterwards, which she did not like, and she got half a big treat from the ziploc bag. Water bowls were refilled except the tiny one. Client was home during the visit and asked that the door not be locked. This is another outdoor walk logged against the walking restriction the brief already carries for her, which the office has still not confirmed as lifted.",
      "quote": "Today we took a right hand turn (toward Fairmount) and she went #1 a couple of times before turning back for home."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Harvett Ellington visit report, Dec 16 2:27 PM",
-     "office": true,
-     "note": "Chloe was taken out AGAIN on the Dec 16 afternoon visit by Harvett Ellington - a second outing on Dec 16 after Elizabeth Sigler's morning walk, continuing the two-walk pattern the brief has been tracking. The walk field reads usual route and everything as planned; she went #1 and #2. Chloe was found upstairs taking a nap; 32 degrees out. Trash taken out, bowls cleaned, mat cleaned and fresh water added, mail brought in. Client was home during the visit and asked that the door not be locked.",
-     "quote": "It was great! We did our usual route and everything went as planned"
     }
    ],
    "dormant": false
@@ -9513,6 +9523,26 @@
      "quote": "Careful when entering/exiting, escape risk"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Client message, Dec 23 10:26 AM",
+     "office": false,
+     "note": "Client wrote at 10:26 AM that she will be home when the sitters arrive and is not going out until about noon. She adds that she knows it is too late to reschedule, so the visit stands as booked. Tiarra replied that she and Michelle would be there around 11am.",
+     "quote": "Yes, I’ll be going but not until about noon so I’ll be home when the girls come"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Contact information updated by Tiarra Roberts, Dec 23 10:54 AM",
+     "office": false,
+     "note": "Tiarra Roberts edited this client's Access Instructions on Dec 23. A landmark for finding the apartment complex from the road was added at the top, and the duplicate access line that had been sitting in General Information was cleared out. The entry method itself is unchanged. Read the current Access Instructions in Time To Pet before the first visit - the details are not repeated here.",
+     "quote": ""
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -9581,26 +9611,6 @@
      "office": false,
      "note": "New Company Notes for this client cover waste disposal and where the spare bags are. Parking is in the apartment lot. Water is one bowl in the living-room play pen; treats are in the white bowl on the kitchen island.",
      "quote": "Dispose of #2 bags at stations around complex or dumpster"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Tiarra Roberts contact info update",
-     "office": false,
-     "note": "Yellow harness is under the TV, leash hangs at the front door. One water bowl in the living-room play pen, treats in the white bowl on the kitchen island. Waste bags go in the stations around the complex or the dumpster, extras under the TV. Park in the apartment parking lot.",
-     "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 10",
-     "source": "Monica Hopewell visit report",
-     "office": false,
-     "note": "New client. Meet and Greet done Dec 10 with Tiarra Roberts and Monica Hopewell. Monica's report answers Yes to having photographed where things are located and attaching the pictures, so open that Dec 10 report in Time To Pet before a first visit. No handling, access or care detail came through in the notification itself.",
-     "quote": ""
     }
    ],
    "dormant": false
