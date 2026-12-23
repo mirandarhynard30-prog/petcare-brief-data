@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:20:05-05:00",
+ "generated": "2026-12-23T15:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -9679,6 +9679,26 @@
      "office": true,
      "note": "Client edited her own Address - Access Instructions on Dec 10. The notification shows a single block of text under both the \"Updated to:\" and \"Previously:\" headings, so it is not clear from the email which version is now current - worth confirming against her profile in Time To Pet.",
      "quote": ""
+    }
+   ],
+   "dormant": false
+  },
+  {
+   "name": "Joan- Gina Sullivan",
+   "url": "https://www.timetopet.com/dashboard/client/t7fnymq07A1G",
+   "pets": [
+    "Sassie"
+   ],
+   "items": [
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Ellie Lambacher afternoon visit report, with Josh shadowing",
+     "office": true,
+     "note": "Afternoon walk around the building: Sassie went #1, which Ellie said looked great, but did not go #2. Client was home during the visit. The report carries no medication field and does not mention the ear drops the standing note puts at both visits, so Dec 23 now has two reports with no medication confirmation.",
+     "quote": "she sniffed a little bit and went #1, which looked great but did not go #2"
     }
    ],
    "dormant": false
