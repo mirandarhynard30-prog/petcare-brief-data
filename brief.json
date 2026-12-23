@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:20:05-05:00",
+ "generated": "2026-12-23T18:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -298,6 +298,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 23",
+     "source": "Margaret Bill visit report, 5:25 PM",
+     "office": false,
+     "note": "Dec 23 afternoon visit, the first since the client's 1:35 PM report that Puck hurt her front leg. Margaret kept the walk short because it was mild but rainy. Puck went #1 almost immediately and did not go #2. The report does not mention Puck's leg or any lameness either way. Rusty went #1 and #2, firm. Both dogs ate after Margaret left and the water was refilled.",
+     "quote": "We went outside and she took a short walk. She went number one almost immediately, but she did not go number two."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 21",
      "source": "Chrissy George visit report, Dec 21 morning visit",
      "office": false,
@@ -323,16 +333,6 @@
      "office": true,
      "note": "Dec 19 midday walk: Rusty went #1 but produced no #2.",
      "quote": "Rusty went number one but no number two."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 18",
-     "source": "Lacey Govil visit report 12:45 PM",
-     "office": false,
-     "note": "On today's midday visit neither dog went #2 - Rusty and Puck each went #1 only - so no loose stool was actually seen despite the client's warning earlier in the day. Rusty had a long drink and the water was refilled.",
-     "quote": "We walked around her building but she did not go number two."
     }
    ],
    "dormant": false
@@ -1456,6 +1456,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts contact information update, 6:02 PM",
+     "office": true,
+     "note": "Important Notes edited tonight. The rule keeping Lila and India apart at the start of the visit is UNCHANGED and still stands, which answers half of the open Dec 23 question about the report that had all three dogs out together - the rule was not quietly removed. One line was added: bring #2 bags and clean up after the pups. The pre-release gate check is still absent from Important Notes after this edit.",
+     "quote": "Keep Lila and India separated, at first, during beginning of visit (high energy together)"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
      "date": "Nov 26",
      "source": "Important Notes updated by Tiarra Roberts, 12:56 PM",
      "office": false,
@@ -1471,16 +1481,6 @@
      "office": false,
      "note": "Standing: shut the kennel doors so Milo does not steal bones. Treats are on top of the kennel in the dog room.",
      "quote": "Shut kennel doors so Milo does not steal bones"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 26",
-     "source": "Important Notes updated by Tiarra Roberts, 12:56 PM",
-     "office": false,
-     "note": "Standing handling step the brief was not carrying: wipe the dog's bottom with a baby wipe after a bowel movement. The wipes are kept on top of the microwave.",
-     "quote": "Wipe butt with baby wipe (on top of microwave) after having bowel movement"
     }
    ],
    "dormant": false
@@ -4349,6 +4349,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts contact information update, 5:44 PM",
+     "office": true,
+     "note": "Pet Care Note edited tonight and the wet-food QUANTITY was removed. Important Notes previously read '1 canned wet (fridge) food total' and now reads '1 canned wet (fridge) food' - the word total is gone. The same edit also deleted the Company Notes line that spelled the amount out as '1/2 can each, 1 can total, split between 2 plates'. Nothing in the notes now states how much wet food each of the two dogs gets. This feeding amount has been flagged as ambiguous since Oct 13 and tonight's edit removed both of the remaining clarifiers. Same edit added filling the water bowl as well as the fountain, and moved the dry-food location and pee-pad lines from Company Notes into Important Notes unchanged.",
+     "quote": "AM/PM Feeding: 1 canned wet (fridge) food - split between 2 white plates, top off dry food, fill fountain/water bowl"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -4409,7 +4419,7 @@
      "quote": "Bedtime Visits 8pm-10pm: Potty break and refreshing water bowls ONLY(1 in kitchen, 2 upstairs)"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Emily Tharp",
