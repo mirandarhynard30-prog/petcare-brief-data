@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T15:20:06-05:00",
+ "generated": "2026-12-24T16:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2479,6 +2479,26 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 24",
+     "source": "Tiarra Roberts visit report, Dec 24 afternoon",
+     "office": false,
+     "note": "No limp on the Dec 24 afternoon visit. Ripley came straight up, the leash went on easily, and they walked the usual route to the cul-de-sac and back with #1 twice. Second visit running with no sign of the front-left limp, after the full walk on Dec 23.",
+     "quote": "Ripley came right up to me. The leash went on easily, as well."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Tiarra Roberts visit report, Dec 24 afternoon",
+     "office": false,
+     "note": "Ripley needed enticing to eat: the sitter added a little warm water to her food bowl, stirred it and added one treat stick, which got her eating. The email does not say whether she refused the food first, so it is unclear whether this is a new appetite problem or just this sitter's method.",
+     "quote": "I added just a little bit of warm water to her food bowl, stirred it around and added 1 treat stick to it."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 23",
      "source": "Monica Hopewell left a message for Matt Konn.",
      "office": true,
@@ -2494,26 +2514,6 @@
      "office": false,
      "note": "Route warning from Monica's Dec 23 report: Ripley stops dead at one particular house in the second cul-de-sac - the one with the new puppy - and will not move past it. Monica says this happens every single time, so expect it on that route.",
      "quote": "She knows exactly which house has the new puppy in the second cul-de-sac because that's the house that she stops at"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 23",
-     "source": "Monica Hopewell left a message for Matt Konn.",
-     "office": false,
-     "note": "Handling routine Monica says she has built with Ripley: when a car passes they stop and sit, and Ripley will not get up again until the sitter says the full phrase 'good girl yes'. She found this out on Dec 23 by forgetting to say it. This is Monica's own routine rather than an owner instruction, so another sitter walking Ripley may not know the phrase.",
-     "quote": "she did not get up until I said the whole statement"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 22",
-     "source": "Monica Hopewell visit report 1:12 PM",
-     "office": true,
-     "note": "Ripley heard Matt partway through the walk, bolted back to the house at speed and the sitter had to chase her, so most of the trail was walked but the walk was cut short. Monica's report does not mention the front-left limp either way, so the office's open limp question is still unanswered. She went #1 only, no #2.",
-     "quote": "she took off right to the house and I was chasing after"
     }
    ],
    "dormant": false
@@ -6960,6 +6960,16 @@
      "quote": "no need to check our mailbox it should be fine"
     },
     {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Elizabeth Cuffari visit report, Dec 24 afternoon",
+     "office": false,
+     "note": "Juniper was under the couch on arrival again and came straight out once found, then spent the whole visit on the sitter's lap. Second visit running with the same pattern (Dec 23, Dec 24), so treat hiding on arrival as usual for her. Wet food fed, litter cleaned, treats given.",
+     "quote": "she was under the couch but came right out"
+    },
+    {
      "cat": "schedule",
      "sev": "low",
      "type": "recent",
@@ -8490,32 +8500,32 @@
     {
      "cat": "behavior",
      "sev": "medium",
-     "type": "standing",
-     "date": "Dec 23",
-     "source": "Ellie Lambacher visit report, relaying Margaret Bill",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Margaret Bill visit report, Dec 24 midday",
      "office": false,
-     "note": "Handling rule passed on by Margaret Bill while training a new sitter: Lola is older and sometimes will not go on the walk at all, and goes in the fenced back yard instead. Plan on the yard as the fallback rather than extending the walk.",
-     "quote": "because Lola is older she sometimes will not go while on a walk and will go in the fenced in backyard"
+     "note": "The Dec 24 midday walk went to the RIGHT out of the house, then the side streets and up South Edgerton - away from the direction the notes warn about, where the neighbour's loose Newfoundland is. First report since Dec 14 that does not go left. Both went #1, Luc went #2, firm and healthy.",
+     "quote": "We went to the right and then around the side streets, and then we went straight up South Edgerton."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Margaret Bill visit report, Dec 24 midday",
+     "office": false,
+     "note": "Lola's arthritis showing on the walk: Luc walked fast and Lola lagged behind. Matches the Company Notes line added earlier the same day saying she cannot keep pace with Luc. The sitter let both set their own pace, which is the right handling.",
+     "quote": "Luc walked fast and Lola lagged behind."
     },
     {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 21",
-     "source": "Chrissy George visit report, Dec 21 11:30 AM",
-     "office": false,
-     "note": "Lola did come out and walk on the Dec 21 visit, unlike Dec 16 when she refused the midday walk. She went #1 multiple times and no #2. Both dogs met the sitter at the gate and wore sweaters, collars and leashes.",
-     "quote": "Lola went #1 multiple times but no #2 today."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Chrissy George visit report",
-     "office": false,
-     "note": "Lola refused to come out for the midday walk, so Chrissy walked Luke alone. Luke went #1 several times and #2 was firm and healthy. No reason given for Lola staying behind.",
-     "quote": "Lola did not want to come."
+     "date": "Dec 24",
+     "source": "Margaret Bill visit report, Dec 24 midday",
+     "office": true,
+     "note": "OFFICE - the report fields contradict the written note. The message describes a full walk to the right, the side streets and South Edgerton, but the structured walk field on the same report says the time was spent in the fenced back yard. Same kind of mismatch as the #2-consistency field on Lynne Reno's recent reports, so worth correcting how sitters fill these fields in.",
+     "quote": "We had a great time in the fenced in back yard!"
     }
    ],
    "dormant": false
