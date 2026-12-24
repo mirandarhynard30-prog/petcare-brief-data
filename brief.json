@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:20:05-05:00",
+ "generated": "2026-12-23T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6783,6 +6783,16 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts updated contact information for Lauren & Brian Stuy, 7:17 PM",
+     "office": true,
+     "note": "NEW STANDING RULE added to Important Notes in tonight's 7:17 PM edit - the laundry room door is now to be kept closed. Diffed line by line against the email's own Previously block: this is the only change, one added bullet placed just after CLOSE PANTRY DOOR, and every other bullet (garage entry, shoes off, escape risk, feeding, three litterboxes, scooping bags, dehumidifier, light switches) is word-for-word identical. The edit gives no reason. OFFICE: worth confirming whether this is a containment rule like the pantry door - the brief already records that the pantry stays shut because the cats dart in and hunker on the low shelves, and sitters do go into the laundry room because the litterbox garbage bags are kept there.",
+     "quote": "Keep laundry room door closed"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "recent",
      "date": "Dec 22",
      "source": "Lauren (client message)",
@@ -6799,16 +6809,6 @@
      "office": false,
      "note": "Lauren explains the car in the garage and the running dishwasher that made Tiarra think someone was home on the evening visit: they took Brian's car, so Lauren's car stays in the garage for the whole trip, and they started the dishwasher on the way out. Nobody is home.",
      "quote": "we took brian’s car so my car will be in the garage the whole time"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 16",
-     "source": "Tiarra Roberts updated contact information for Lauren & Brian Stuy, 7:11 PM",
-     "office": false,
-     "note": "CORRECTION to the front door interior light switch. Tiarra edited the Important Notes tonight and the only change against the previous version is the switch position: it now reads FIRST switch from the RIGHT next to the front door, where it previously read second switch from the left. Same routine otherwise - on at the PM visit, off at the AM visit, and the same for the exterior garage lights (switch in the garage, right side).",
-     "quote": "Turn on front door interior light (first light switch from right, next to front door) in PM visit and turn off in AM visit"
     }
    ],
    "dormant": false
