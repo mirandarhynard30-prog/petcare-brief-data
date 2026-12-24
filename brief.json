@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:20:07-05:00",
+ "generated": "2026-12-23T22:20:11-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3984,24 +3984,14 @@
    ],
    "items": [
     {
-     "cat": "health",
+     "cat": "schedule",
      "sev": "high",
      "type": "recent",
-     "date": "Sep 19",
-     "source": "Client message to the business, Sep 19 6:03am",
-     "office": false,
-     "note": "For today's lunch visit the client says no dog needs any medication, but she has deliberately left the emergency seizure kit out just in case. Sitter should know where it is before starting the visit.",
-     "quote": "No one needs any meds 😊 We did leave the emergency seizure kit out just in case."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Sep 19",
-     "source": "Client message",
-     "office": false,
-     "note": "Client left the emergency seizure kit out for the Sep 19 midday visit, as a precaution. She states no dog needs medication at this visit. The message does not say which dog the kit is for.",
-     "quote": "We did leave the emergency seizure kit out just in case."
+     "date": "Dec 23",
+     "source": "Client message from Krysten Whitesel, Dec 23 9:16 PM",
+     "office": true,
+     "note": "Client writes to say her dog Ted passed away after Thanksgiving and thanks the team for caring for him. She gives no exact date beyond 'after Thanksgiving'. Needs an office reply and a review of any recurring or upcoming visits on this account. Her client record still carries standing care instructions written for Ted, including the Sep 3 rule about walking him up onto the porch - those need retiring, but check with her first which pets still need visits rather than assuming.",
+     "quote": "We wanted to let you know that Ted passed away after Thanksgiving."
     },
     {
      "cat": "behavior",
@@ -4012,39 +4002,9 @@
      "office": false,
      "note": "Ted is now to be walked back up onto the porch rather than allowed to run or jump up - client says his vision has made him clumsier since the last booking.",
      "quote": "we are now walking Ted back up on the porch instead of letting him run/jump"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Sep 19",
-     "source": "Client message to the business, Sep 19 6:03am",
-     "office": false,
-     "note": "The dogs' lunch has been set out on the counter for today's midday visit - lunch snack, potty and play.",
-     "quote": "We set their lunch out on the counter."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Sep 19",
-     "source": "Client message to the business, Sep 19 6:03am",
-     "office": false,
-     "note": "Client warns she may have no cell service today and has named a nearby relative as backup contact, said to live under 10 minutes away. That contact's phone number is in Time To Pet and is deliberately not reproduced here.",
-     "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Sep 19",
-     "source": "Client message",
-     "office": false,
-     "note": "Client warned she may be unreachable by cell on Sep 19 and named a local backup contact who lives under ten minutes away. Contact details are in Time To Pet, not repeated here.",
-     "quote": "We may not have cell phone service"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Christina Carlisle",
