@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:20:06-05:00",
+ "generated": "2026-12-24T13:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -371,6 +371,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 24",
+     "source": "Thomas Rakovec visit report, Dec 24 12:59 PM",
+     "office": false,
+     "note": "Emma had her eye drops again on the Dec 24 midday visit and the report's medication field for Emma is answered Yes. The brief now records the drops on Dec 14, Dec 15, Dec 23 and Dec 24, which points to every visit, but no email has yet stated the dosing schedule - check the Pet Care Note before administering.",
+     "quote": "gave Emma her eye drops"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 23",
      "source": "Thomas Rakovec report, Dec 23 12:04 PM",
      "office": false,
@@ -456,16 +466,6 @@
      "office": false,
      "note": "One of the dogs urinated on Emma's jacket. The sitter hung it on the rail going downstairs and it was still soaked.",
      "quote": "Someone took a #1 on Emma's jacket so I hung it in on the fence thing going downstairs"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 18",
-     "source": "Thomas Rakovec visit report, Dec 18 11:52 AM",
-     "office": false,
-     "note": "The sitter had trouble getting the jacket on over the harness on the Dec 18 visit and says he will have to work out how. He refers to the walking pair as S/B, so the email does not make clear which dog's jacket it was. It was too cold to take the other two out, so only the walking pair went.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -3058,6 +3058,26 @@
      "quote": "Hesitant with males-will take a little bit to warm up to initially, please ignore her until she feels more comfortable"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Julie Smith visit report, Dec 24 12:28 PM",
+     "office": true,
+     "note": "Second report in three days of Holly having difficulty with #2 - Julie writes she seemed to be struggling a little with it on the Dec 24 midday walk, after the Dec 22 report of a softer second #2 and possible struggling. As on Dec 22, the structured consistency field on the same report records firm and healthy, so the report contradicts itself; treat the written note as the fuller account. Two days of straining is worth raising with Lynne.",
+     "quote": "She seemed to be struggling a little bit with number two."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Julie Smith visit report, Dec 24 12:28 PM",
+     "office": true,
+     "note": "The sitter refers to a new family puppy and hopes Holly will be okay with it. This comes from the sitter, not from Lynne, and the email does not say whether the puppy is joining Lynne's household or a relative's, or when - confirm with her before sitters arrive expecting a second dog.",
+     "quote": "Hopefully Holly will be ok with the new family puppy!"
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -3066,26 +3086,6 @@
      "office": true,
      "note": "Follow-up text 13 minutes after her first message, adding that Holly needs a #2 break as well as the potty break. It arrived after Julie Smith's 8:59 AM reply, so this addition has not been acknowledged by anyone yet.",
      "quote": "Needs #2 break too."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 22",
-     "source": "Julie Smith visit report, Dec 22 midday",
-     "office": false,
-     "note": "Holly went #1 and #2 twice on the Dec 22 midday walk. Julie Smith writes that the second #2 was softer than the first and that Holly then seemed to want to go more but was possibly struggling. The structured consistency field on the same report records firm and healthy, so the report contradicts itself; treat the written note as the fuller account and watch the next visit.",
-     "quote": "The second #2 was a bit softer than the first."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 19",
-     "source": "Shannon Anderson visit report, Dec 19 1:40 PM",
-     "office": true,
-     "note": "OFFICE CHECK. The sitter closes her Dec 19 report by wishing Lynne a safe trip to and from Medina and saying she will see everyone tomorrow afternoon. The travel comes from the sitter, not the client - Lynne has written nothing about being away, and the same report records her as home during this visit. Confirm whether she is travelling and whether a Sunday afternoon visit stands before relying on either.",
-     "quote": "I will see everyone tomorrow afternoon. Have a safe trip to and from Medina."
     }
    ],
    "dormant": false
