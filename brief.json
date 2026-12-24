@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:20:05-05:00",
+ "generated": "2026-12-24T12:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8268,6 +8268,16 @@
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
+     "date": "Dec 24",
+     "source": "Client message, Dec 24 11:34 AM",
+     "office": false,
+     "note": "Client sent current feeding instructions this morning ahead of tomorrow's morning visit, with photos in the order of the instructions. Merlin: bowls closest to the sliding door, 2 scoops Kirkland signature fresh food (fridge top shelf) plus 1 pump fish oil (bottom door shelf of fridge), swirl the bowl to distribute the oil. Suzaiko: small bowls next to Merlin's, same instructions as Merlin. Ruri: feed in her crate, bigger bowl on the crate door, 1 scoop kibble from the container on the coffee table plus a quarter can of Kirkland soft food (top shelf on fridge door), add water and mix with a spoon until soupy - the client says poodles are picky and this is the easiest way to get her to eat.",
+     "quote": "Ruri- PLEASE FEED IN CRATE. The bigger bowl on the crate door is her food bowl."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
      "date": "Dec 7",
      "source": "Client message",
      "office": false,
@@ -8293,6 +8303,16 @@
      "office": false,
      "note": "A line was added to Important Notes on Dec 7: Merlin and Suzaiko free-roam the apartment, so take care going in and out of the door.",
      "quote": "Careful when entering/exiting, Merlin & Suzaiko free-roam"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Client message, Dec 24 11:34 AM",
+     "office": true,
+     "note": "The client is not sure the feeding instructions saved in Time To Pet are current, which is why she sent them by message instead. Office should reconcile her saved Pet Care Note against the Dec 24 message so sitters are not working from two versions.",
+     "quote": "I'm not entirely certain the girl's feeding instructions are up to date"
     },
     {
      "cat": "behavior",
