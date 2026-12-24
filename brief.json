@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T08:20:05-05:00",
+ "generated": "2026-12-24T09:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8438,6 +8438,16 @@
      "quote": "lola drinks a lot of water due to Cushing's disease"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 24",
+     "source": "Company Notes updated by Margaret Bill, Dec 24",
+     "office": false,
+     "note": "Company Notes gained one new line today: Lola has arthritis as well as Cushing's disease and cannot keep pace with Luc. Walk to Lola's pace and expect her to lag or stop. The rest of the Company Notes are unchanged from the previous version. Separately, the pet formerly recorded as Luke was renamed Luc the same morning - same dog, so earlier reports naming Luke refer to Luc.",
+     "quote": "Lola struggles to keep up with Luc due to arthritis and Cushings disease"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -8466,16 +8476,6 @@
      "office": false,
      "note": "Lola refused to come out for the midday walk, so Chrissy walked Luke alone. Luke went #1 several times and #2 was firm and healthy. No reason given for Lola staying behind.",
      "quote": "Lola did not want to come."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Chrissy George visit report",
-     "office": true,
-     "note": "Chrissy walked a different route than usual today and then went around the block. The report does not say which way she went, so it is not clear whether this fits Rita's standing route instruction - worth confirming with Chrissy before assuming either way.",
-     "quote": "We went a different way today."
     }
    ],
    "dormant": false
