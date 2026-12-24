@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:20:05-05:00",
+ "generated": "2026-12-24T17:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4691,6 +4691,16 @@
      "quote": "Each dog gets 1/2 cup of kibble both AM and PM"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Monica Hopewell report, Dec 23 evening visit",
+     "office": false,
+     "note": "The ball launcher came apart at the dog park on the Dec 23 evening visit and the nut that held it together could not be found. The report does not say whose launcher it is or whether it was brought back, so check before relying on it for ball play.",
+     "quote": "don't see the nut that was used to hold it together anywhere."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -4729,16 +4739,6 @@
      "office": false,
      "note": "Enter through the garage. Gate at the laundry door goes back at the end of the visit. Trash day Friday.",
      "quote": "Gate at laundry door, replace at end of visit"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 19",
-     "source": "Pet Care Note updated by Tiarra Roberts",
-     "office": false,
-     "note": "Each dog gets 1/2 cup kibble AM and PM; add cheese or meat if the morning food is untouched. Filtered water only.",
-     "quote": "add cheese or meats, to entice eating"
     }
    ],
    "dormant": false
@@ -8285,6 +8285,36 @@
      "quote": "Ruri- PLEASE FEED IN CRATE. The bigger bowl on the crate door is her food bowl."
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Client message 4:25 PM",
+     "office": false,
+     "note": "DO NOT FILL THE WATER BOWLS AT EVENING VISITS. The client wrote at 4:25 PM that the pets go about 11 hours before being let out again, so waters are to be left unfilled at the evening visit. She frames it around the current evening visits; the message does not say whether this is permanent. Tiarra Roberts acknowledged it at 4:47 PM.",
+     "quote": "please do not fill their waters"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 24",
+     "source": "Client message 11:34 AM",
+     "office": false,
+     "note": "FEEDING, MERLIN AND SUZAIKO, in the client's own words ahead of the Christmas morning visit: Merlin's bowls are the ones closest to the sliding door and Suzaiko's small bowls sit next to his. Each gets 2 scoops of Kirkland Signature fresh food from the top shelf of the fridge plus 1 pump of fish oil from the bottom door shelf, then swirl the bowl to spread the oil. She says she is not certain the instructions saved in Time To Pet are current, so treat this message as the live version.",
+     "quote": "Merlin- bowls closest to sliding door."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 24",
+     "source": "Client message 11:34 AM",
+     "office": false,
+     "note": "FEEDING, RURI, same message: feed her in her crate. The bigger bowl on the crate door is her food bowl - 1 scoop of kibble from the container on the coffee table plus a quarter can of Kirkland soft food from the top shelf of the fridge door, then add water and mix to a soupy consistency. The client says that is the only reliable way to get her to eat.",
+     "quote": "PLEASE FEED IN CRATE."
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -8363,36 +8393,6 @@
      "office": true,
      "note": "The Dec 7 Important Notes rewrite dropped a line that had been there before, telling sitters to leave for the walk through the sliding glass door. Nothing replaced it, so the exit route for walks is now unstated. Worth confirming the removal was intended.",
      "quote": "Leave for walk through sliding glass door"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 7",
-     "source": "Tiarra Roberts contact information update",
-     "office": false,
-     "note": "In the Dec 7 edit the crate-feeding instruction moved out of Important Notes into Company Notes. The wording is unchanged but it now sits where a sitter may not look first.",
-     "quote": "Put dogs in crates for feeding. 1/2 cup Fresh Pet (fridge) twice daily and 2 scoops dry food (container, dining room corner)"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 26",
-     "source": "Important Notes updated by Tiarra Roberts",
-     "office": false,
-     "note": "New standing rule added to Important Notes: do not pet or excite the dogs on entry, or they will not hold their bladder. The rest of the note is unchanged.",
-     "quote": "Do not pet or excite dogs when you enter, they will not hold their bladder"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 24",
-     "source": "Visit report from Noella Assi",
-     "office": false,
-     "note": "Ruri pulls on her walk; Monica suggested walking down to the park with a gated fence so she can run around freely. The report spells the third dog's name both \"suziaco\" and \"Suzaiko\", so the spelling is unclear.",
-     "quote": "Baby Ruri does pull on her walk so Monica suggested to walk down the park that had a gate in fence"
     }
    ],
    "dormant": false
