@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:20:06-05:00",
+ "generated": "2026-12-24T11:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2355,6 +2355,16 @@
      "quote": "DO NOT pet, touch, or lean over Ginger. Do not put your face near her. Do not wipe paws"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Shannon Anderson visit report, Dec 24 7:47 AM",
+     "office": false,
+     "note": "Arrival detail from the Dec 24 morning report that is useful for a dog under a no-touch note: Ginger was nowhere to be seen when the sitter came in, and only came out once she was called by name, prancing from the bedroom off the living room, which Shannon says is where she sleeps at night. So do not assume she will meet you at the door - call for her. This is one sitter's observation on one visit, not an owner instruction.",
+     "quote": "She sleeps in the one bedroom off the living room."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -2365,24 +2375,14 @@
      "quote": "The Nudges treats are getting low."
     },
     {
-     "cat": "behavior",
+     "cat": "home",
      "sev": "medium",
      "type": "standing",
-     "date": "Dec 22",
-     "source": "Pet Care Note update by Tiarra Roberts",
+     "date": "Dec 23",
+     "source": "Important Notes edit by Tiarra Roberts, Dec 23 6:07 PM",
      "office": false,
-     "note": "Feeding routine as written in her notes; two water bowls, kitchen and feeding area.",
-     "quote": "Feed 2x daily (AM & PM) bedroom: 1 scoop dry food. Shut door while getting food"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 22",
-     "source": "Visit report - Shannon Anderson",
-     "office": false,
-     "note": "Shannon reports Ginger greeted her without barking, ate all her breakfast and rolled over for belly rubs; Shannon says she stayed very cautious about touching her. One visit - the written do-not-touch note was still in place as of the same day.",
-     "quote": "She is making tremendous progress with Tiarra and myself."
+     "note": "Important Notes edited on the evening of Dec 23. Diffed against the email's own Previously block, the only real change is one ADDED bullet at the top: the mailbox is on the street. Every other bullet - the no-touch rules, backyard visits only, the 2x daily feeding in the bedroom with the door shut, the two water bowls - is the same apart from wording ('Do not wipe paws' became 'or wipe paws' on the same line, and 'while getting food' became 'while preparing food'). So the hands-off rules for Ginger are unchanged by this edit. The note does not say whether sitters are expected to bring the mail in; the Dec 24 morning report answered No to bringing mail or packages in.",
+     "quote": "Mailbox on street"
     }
    ],
    "dormant": false
@@ -3609,6 +3609,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Client message, Dec 24 10:54 AM",
+     "office": true,
+     "note": "MOVING WITHIN THE BUILDING: the client wrote this morning that on Tuesday Dec 29 she moves to apartment 284, on the second floor of the same building she is in now. She says the lockbox will be the same and signs off 'See you next week in my new apartment'. The message also gives the full new street address, which is not recorded here - take it from the message and update the client record in Time To Pet. OFFICE: confirm the new apartment and any access change before the first visit on or after Dec 29, and make sure sitters scheduled that week are told the unit number has changed.",
+     "quote": "On Tuesday, December 29, 2026 I will be moving to apartment 284 in the same building I am currently in."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -3617,6 +3627,16 @@
      "office": false,
      "note": "Freddy came out to greet the sitter and watched her through the whole litter change and feeding, then turned - he hissed at her and went back to the bedroom. Worth knowing he can switch from friendly to hissing once the cleaning is done.",
      "quote": "than he got mean and hissed at me and went back in the bedroom"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 24",
+     "office": false,
+     "source": "Kiara Streety visit report, Dec 24 10:36 AM",
+     "note": "Freddy came out and approached the sitter on arrival at the Dec 24 morning visit, with no hissing reported - the first report since Dec 18, when he watched the sitter through the whole visit and then hissed at her. One visit only, so this is a datapoint on that watch rather than a change to it. Marcia was home during this visit and spoke with the sitter in the hallway.",
+     "quote": "I came in and was approached by Freddy"
     },
     {
      "cat": "home",
@@ -8687,6 +8707,16 @@
      "office": false,
      "note": "ACCESS: the client wrote on the morning of Dec 24 that her door needs to be reset and cannot be done until next week, so she has been entering with the physical key instead of the fob. Expect to use the key, not the keypad, until the reset. Key location is in Time To Pet, not recorded here.",
      "quote": "my door needs to be reset and can’t be until next week"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Harvett Ellington message, Dec 24 10:42 AM",
+     "office": false,
+     "note": "The sitter left a black bag at the home after the Dec 24 morning visit and says she will collect it at the afternoon visit the same day. The message does not say what is in the bag or where in the home it was left. Mentioned so the afternoon sitter and the client are not puzzled by it.",
+     "quote": "Just to let you know, I left a black bag... I will pick it up at this afternoon visit."
     }
    ],
    "dormant": false
