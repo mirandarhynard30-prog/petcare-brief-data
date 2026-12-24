@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T22:20:11-05:00",
+ "generated": "2026-12-24T06:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -204,7 +204,7 @@
      "quote": "She’s definitely a creature of habit and it sounds like these visits are part of her routine now."
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Mary Gilmore",
@@ -479,16 +479,6 @@
     "Gordy (Gordon)"
    ],
    "items": [
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client message, 8:06 AM",
-     "office": false,
-     "note": "Owner's account of Gordy coming home from his procedure: they also cleaned his teeth and pulled one that had a cavity. He is on a medicine and a chewable twice a day with food, which the owner says she gives at 7 am and 7 pm and has already prepared - no dose is stated and none is recorded here. No cone, no whining or signs of soreness, still very groggy, and he went for his food and treats on arriving home despite being warned he might not eat.",
-     "quote": "He has medicine an chewable to be given 2 times a day with food. They said 7 am and 7 pm."
-    },
     {
      "cat": "behavior",
      "sev": "high",
@@ -1139,6 +1129,26 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts visit report, Dec 23 evening visit",
+     "office": false,
+     "note": "Check and tighten the straps on Georgie's jacket in the laundry room before the walk. Tiarra tightened them again on the Dec 23 evening visit and says they loosen over time when Georgie pulls on the leash. The client's own message the same morning calls it 'his harness on the jacket', so the jacket and the harness appear to be two separate items - the straps in question are on the harness worn over the jacket.",
+     "quote": "I tightened the straps on it, I think they just loosen over time when Georgie pulls on the leash."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Client message from Mary Ann Mckeever, Dec 23 9:29 AM",
+     "office": true,
+     "note": "OFFICE: the client asked on the morning of Dec 23 whether Georgie's harness over the jacket is tight enough - she says it looked to be dragging in a video the sitter sent. Tiarra replied at 9:36 AM that she would check it that night, and her evening report confirms she tightened the straps. The client has not been told the outcome, and nobody has said whether the harness itself is the right fit.",
+     "quote": "Is his harness on the jacket tight enough?"
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -1237,26 +1247,6 @@
      "office": true,
      "note": "Georgie was given treats and ice cubes again on the Dec 15 evening visit, after the sitter helped Mary Ann with his eyedrops and medicine. This is at least the fifth time the brief has recorded ice cubes since the no-ice-cubes point from his dental work was flagged - Dec 8, Dec 10, Dec 13, Dec 14 and now Dec 15. Telling sitters once in the brief has not changed the behaviour, so this needs a direct word from the office. His stool was reported firm and healthy.",
      "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Tiarra Roberts visit report, Dec 14 evening visit",
-     "office": true,
-     "note": "Georgie was given treats and ice cubes again on the Dec 14 evening visit. This is the third time the brief has recorded ice cubes since the no-ice-cubes point from his dental work was first flagged, after Dec 10 and Dec 13, and it is still not confirmed either way. The office needs to settle whether the restriction is lifted and tell the sitters.",
-     "quote": "I gave Georgie some treats and ice cubes afterwards."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Tiarra Roberts visit report, Dec 14 evening visit",
-     "office": false,
-     "note": "Dec 14 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine, and the report's medication field is marked Yes. Mary Ann was home and took part. The email names no medication and no dose.",
-     "quote": "I helped Mary Ann with his eyedrops and medicine"
     }
    ],
    "dormant": false
@@ -1959,36 +1949,6 @@
      "office": false,
      "note": "Robin Lewis's Dec 7 evening visit refers to something wrong with Sandy's tail. The message does not say what it is or how it happened, so check with the client before assuming.",
      "quote": "I hope her tail gets better soon."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client message, 5:40 PM",
-     "office": false,
-     "note": "Entry approach the client asked for this evening: come in and call the cats softly by name rather than going looking for them. She sent this a minute after saying she had shut the bedroom doors.",
-     "quote": "So just come in & maybe softly call their names."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client message, 5:39 PM",
-     "office": false,
-     "note": "Client shut the bedroom doors, so the cats should be in the family room rather than scattered through the house. Her wording is past tense and does not make clear whether she is home now or was describing how she left things; access details she gave in the same message are deliberately not recorded here and remain in Time To Pet.",
-     "quote": "I closed bedroom doors. They were here in the family room with me."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client message, 5:41 PM",
-     "office": false,
-     "note": "Client says two of the cats were after a brushing. She does not say it is required, so treat it as a nice-to-do if there is time.",
-     "quote": "Misty & Buttercup were looking to be brushed."
     }
    ],
    "dormant": false
@@ -2385,6 +2345,16 @@
      "quote": "DO NOT pet, touch, or lean over Ginger. Do not put your face near her. Do not wipe paws"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts visit report, Dec 23 evening visit",
+     "office": true,
+     "note": "SUPPLIES: the Nudges treats are getting low. Reported on the Dec 23 evening visit and the report's supplies-getting-low field is marked Yes. Ginger is given treats at several points in the visit, so this will run out soon.",
+     "quote": "The Nudges treats are getting low."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -2413,16 +2383,6 @@
      "office": false,
      "note": "Monday morning visit. Ginger was not afraid on entry - she came prancing around the kitchen island, later sat next to the sitter on the couch and gave a few tiny kisses, and is now allowing small light pets. This is one sitter's experience on one visit; the Important Notes still say do not pet, touch or lean over her, so the no-touch rule stands until Miranda or the client changes it.",
      "quote": "She's doing so well with me that she's coming really close and allowing small light pets."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 21",
-     "source": "Shannon Anderson visit report, Dec 21 morning",
-     "office": false,
-     "note": "Feeding method used on this visit: the sitter had Ginger sit and wait until the bowl was on the floor and she had stepped far enough back that Ginger did not have to worry about anything. Ginger ate all but a few bites and came to find the sitter when she was done. Reported by one sitter on one visit, not recorded anywhere as the required routine.",
-     "quote": "I made Ginger sit and wait until I put the bowl down and was far enough away"
     }
    ],
    "dormant": false
@@ -2678,46 +2638,6 @@
      "office": false,
      "note": "The two-plate feeding rule now says who gets which plate. The fish-and-shrimp plate is Xara's - the client says it is the only flavour she eats - and the other three cats split the other can. Xara picks at hers and the client expects Xander and Lenny to finish what she leaves. The only change from the previous Important Notes is the words FOR XARA on the fish-and-shrimp line.",
      "quote": "1 can (fish & shrimp - blue can) place on ONE plate FOR XARA"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client message from Brandy Harkless",
-     "office": false,
-     "note": "Client says the home has run out of paper towels.",
-     "quote": "sorry there are no more paper towels"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Client message, 4:21 PM",
-     "office": false,
-     "note": "What prompted the correction: the client checked this morning's visit and saw only two plates put down instead of three.",
-     "quote": "the other flavor is supposed to be divided into three plates. i only see two plates from this morning"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Tiarra Roberts message to client, 4:24 PM",
-     "office": false,
-     "note": "Sitter Tiarra acknowledged the plate error the same evening and said she will divide the other flavor onto three plates from now on. The client replied that it has always been done that way and something went different this time.",
-     "quote": "from now on I will divide the other flavor onto 3 plates. That was my mistake"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Sitter Tiarra Roberts visit report, Dec 2 7:20 PM",
-     "office": false,
-     "note": "At the Dec 2 evening visit, with the corrected feeding in place, the sitter had to move Xander off Xara's fish-and-shrimp plate three separate times. One visit only, so not yet a standing rule, but expect Xander to go for that plate and plan to stand over it.",
-     "quote": "I moved Xander away from the fish and shrimp plate, three times!"
     }
    ],
    "dormant": false
@@ -2843,7 +2763,7 @@
      "quote": "I need to stop all dog walking appts. I will be in touch if it is permanent end or a pause is service."
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Paulo Garcia",
@@ -3586,16 +3506,6 @@
      "office": false,
      "note": "Muffy barked persistently at a woman walking in the community and Dan turned the walk around to avoid her. One sitter on one visit, so recorded as a one-off rather than a standing rule; she was otherwise listening to commands and walking well.",
      "quote": "We saw one lady walking that Muffy kept barking at so I thought it best to turn around"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Visit report from Dan Dantimo",
-     "office": false,
-     "note": "An unfriendly dog was out on the street the sitter first picked, so he turned around and walked a different street instead.",
-     "quote": "we came across an unfriendly dog so we turned around to go down another street"
     },
     {
      "cat": "home",
@@ -4512,16 +4422,6 @@
      "office": false,
      "note": "The sitter used the last of the client's water from the pantry on Dec 9 and said so in the message, although the report's pet-supplies-low box was still marked No.",
      "quote": "Just an FYI i just took your last water out of the panty."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Robin Lewis visit report",
-     "office": false,
-     "note": "Lilly appeared to strain to go #2 and did not produce one on the Dec 2 late-morning visit; the sitter was unsure whether she is constipated and flagged it to the client. She did go #1, was fed dry food and had her water refilled. Worth watching on the next visit.",
-     "quote": "It seems like she has to go number 2 but seems like she can’t"
     },
     {
      "cat": "behavior",
@@ -5620,16 +5520,6 @@
     "Louise/Weezy"
    ],
    "items": [
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Elizabeth Cuffari visit report, Dec 2 8:29 PM",
-     "office": true,
-     "note": "OFFICE: Elizabeth Cuffari filed a visit report for Louise and Frank at 8:29 PM on Dec 2 - the next night, at close to the 8:00 PM the client asked for in her Dec 1 private messages. So her request to push the visit back looks to have been actioned. Nothing in the mail shows the office confirming the new time back to her, so the confirmation may still be owed.",
-     "quote": "I arrived this evening to visit Louise and Frank."
-    },
     {
      "cat": "behavior",
      "sev": "high",
@@ -8921,26 +8811,6 @@
     {
      "cat": "home",
      "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Elizabeth Sigler visit report, 12:38 PM",
-     "office": false,
-     "note": "How access was handled on today's visit, per the report form: the sitter collected the client's key from the apartment front desk and returned it to the desk when leaving. Recorded from one visit, so treat it as how it was done today rather than a confirmed standing rule.",
-     "quote": "Apartment: I got the client's key from the front desk and return it back to them"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Elizabeth Sigler visit report, Dec 2 12:38 PM",
-     "office": false,
-     "note": "What Chupa's visit covered on Dec 2, written up by Elizabeth Sigler while Shannon Anderson trained her: one spoonful of wet food, litter boxes scooped with before and after pictures, the floor swept around them, his food bowl and spoon washed, and the water fountain checked and found working. Recorded from this one visit - the client has not stated it as the routine.",
-     "quote": "we started by giving him one spoonful of his wet food"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
      "type": "standing",
      "date": "Dec 1",
      "source": "Client message from Ashley DuBois, Dec 1 5:55 PM",
@@ -8967,16 +8837,6 @@
      "office": false,
      "note": "No mail collection needed - the team has no way to access her mailbox, so she collects her own mail.",
      "quote": "No issue with getting our mail personally"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 2",
-     "source": "Elizabeth Sigler visit report, Dec 2 12:38 PM",
-     "office": false,
-     "note": "Chupa met both sitters at the door on Dec 2 and stayed friendly through the visit, with time left over for pets at the end. Shannon Anderson's own note earlier the same day also has him waiting at the door. Two sitters were there because Elizabeth Sigler was being trained on this visit.",
-     "quote": "He greeted us at the door"
     }
    ],
    "dormant": false
