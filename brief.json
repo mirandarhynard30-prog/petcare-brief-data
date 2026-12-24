@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:20:05-05:00",
+ "generated": "2026-12-24T14:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7214,6 +7214,26 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts updated Important Notes, Dec 23 6:20 PM",
+     "office": false,
+     "note": "Chloe is crated between visits. Walk her on the sidewalks in front of the apartment building, and put her back in the crate after the walk by snapping your fingers. Her purple leash hangs next to the front door and extra #2 bags are on top of the fridge. This is the full current Important Notes text; nothing for this client appears in the brief before today.",
+     "quote": "Chloe will be in crate, put her back inside, after walk, by snapping fingers"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts updated Important Notes, Dec 23 6:20 PM",
+     "office": false,
+     "note": "Three water bowls to fill: kitchen island counter, in front of the oven, and in the crate. Use the filtered water from inside the fridge and close the fridge door firmly. The Dec 23 edit moved that third bowl's landmark - it previously read in front of the portable dishwasher and now reads in front of the oven, so the bowl itself may or may not have moved.",
+     "quote": "use FILTERED WATER from inside fridge. Close fridge door FIRMLY"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -7286,6 +7306,16 @@
     {
      "cat": "home",
      "sev": "medium",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts updated Important Notes, Dec 23 6:20 PM",
+     "office": false,
+     "note": "The automatic litterbox is to be left alone. There is a litterbox but the notes do not name the cat.",
+     "quote": "Leave automatic litterbox alone"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
      "type": "recent",
      "date": "Dec 22",
      "source": "Karen Grosser private message, 7:18 PM",
@@ -7302,36 +7332,6 @@
      "office": false,
      "note": "Water bowl setup in Important Notes was rewritten today. It now reads three bowls: kitchen island counter, in front of the portable dishwasher, and in the crate. The previous version listed a fountain on the kitchen bar counter and a bowl in the crate. Still fill from the filtered water inside the fridge and close the fridge door firmly.",
      "quote": "3 water bowls: kitchen island counter, in front of portable dishwasher and in crate"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Tiarra Roberts contact info update",
-     "office": false,
-     "note": "Important Notes: Chloe goes back in her crate after the walk, recalled by snapping fingers. Purple leash hangs next to the front door, extra poop bags on top of the fridge. Leave the automatic litterbox alone.",
-     "quote": "Chloe will be in crate, put her back inside, after walk, by snapping fingers"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 28",
-     "source": "Client message from Karen Grosser, Nov 28",
-     "office": false,
-     "note": "The large bowls of water standing around the apartment are deliberate - the client puts them out to add humidity to the air and stop static sparks at the light switches. They are not spills and not pet bowls. Leave them where they are.",
-     "quote": "I place large bowls of water around the apartment to add humidity back into the air"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Tiarra Roberts updated contact information for Karen Grosser - Other/Company Notes, Dec 12",
-     "office": false,
-     "note": "The cat dry food instruction was moved out of Important Notes and into Company Notes today. The wording is unchanged, so check Company Notes for it rather than Important Notes.",
-     "quote": "Fill cat dry food bowl (kitchen bar counter) from grey air-tight container next to portable dishwasher"
     }
    ],
    "dormant": false
