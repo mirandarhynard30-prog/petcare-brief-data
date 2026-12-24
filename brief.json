@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:20:06-05:00",
+ "generated": "2026-12-23T19:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2745,12 +2745,12 @@
     {
      "cat": "behavior",
      "sev": "medium",
-     "type": "recent",
-     "date": "Oct 25",
-     "source": "Tiarra Roberts visit report, 2:38 PM",
-     "office": false,
-     "note": "All three dogs walked together; the sitter put Frankie on his own leash rather than sharing one and says that works much better. At feeding, Frankie waited until the others had finished and then cleaned up the remaining bowls.",
-     "quote": "Putting Frankie on his own leash, again. That works out so much better."
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts note edit",
+     "office": true,
+     "note": "Tonight's Pet Care Note edit REMOVED the leash-handling warning from Important Notes and put a mailbox line in its place. The notes no longer warn that the dogs pull hard on lead, while still instructing sitters to walk them around the property. All three dogs go out at this home. Everything else in the note (utility room gate, 3x daily feeding, kibble and chicken/rice, water bowl) is unchanged.",
+     "quote": "Very strong, will pull during walk"
     },
     {
      "cat": "home",
@@ -2793,7 +2793,7 @@
      "quote": "All 3 dogs stay in the utility room. Make sure to replace the gate and keep door shut, leading to house."
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Vicki Davey",
@@ -5085,6 +5085,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts note edit",
+     "office": true,
+     "note": "Tonight's Pet Care Note edit DELETED the potty instruction. Important Notes previously carried a line telling sitters to walk around the house for potty time; it is gone and nothing replaced it. The note now covers the play pen, where the leash and bags are, where used bags go, the water bowl and no feeding, but no longer says how or where the dog is taken out. Rest of the edit was terminology cleanup (bags, capitalised cleaning-supply line with an added location).",
+     "quote": "Walk around house for potty time"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
      "date": "Oct 13",
      "source": "Care note update",
      "office": false,
@@ -5132,7 +5142,7 @@
      "quote": "Lunge line in backyard"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Tom Noble",
