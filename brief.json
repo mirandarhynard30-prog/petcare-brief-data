@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T06:20:05-05:00",
+ "generated": "2026-12-24T07:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8679,27 +8679,17 @@
    ],
    "items": [
     {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Nov 25",
-     "source": "Harvett Ellington visit report",
-     "office": false,
-     "note": "A potty accident was found in the home on the Nov 25 evening visit and cleaned up by the sitter, with before and after pictures attached to the report. One occurrence only.",
-     "quote": "There was a potty accident and I cleaned it up"
-    },
-    {
      "cat": "home",
-     "sev": "low",
+     "sev": "high",
      "type": "recent",
-     "date": "Nov 25",
-     "source": "Client message, 8:56 PM",
+     "date": "Dec 24",
+     "source": "Client message, Dec 24 6:20 AM",
      "office": false,
-     "note": "During the Nov 25 evening visit the client missed a call from the team about ten minutes earlier and wrote to ask whether they had been able to get in. She sent a private message in the same minute thanking the office for updating her, so it reads as resolved, but nothing in the mail says what the access problem was or how it was handled. Same visit as the potty accident already on record. Worth knowing she may not pick up the phone at that hour.",
-     "quote": "Hi! Were you able to get in? I was busy and missed the call"
+     "note": "ACCESS: the client wrote on the morning of Dec 24 that her door needs to be reset and cannot be done until next week, so she has been entering with the physical key instead of the fob. Expect to use the key, not the keypad, until the reset. Key location is in Time To Pet, not recorded here.",
+     "quote": "my door needs to be reset and can’t be until next week"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Carolyn Bloch",
