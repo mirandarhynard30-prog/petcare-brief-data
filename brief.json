@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T17:20:05-05:00",
+ "generated": "2026-12-24T18:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -378,6 +378,16 @@
      "quote": "gave Emma her eye drops"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Thomas Rakovec left a message for Liz Wainio.",
+     "office": false,
+     "note": "Berry's diaper was changed on the Dec 24 midday visit. The brief records a change on Dec 14 and a check-but-no-change on Dec 23, so this is the third diaper entry in eleven days and the second change.",
+     "quote": "I changed B diaper."
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -438,6 +448,16 @@
      "quote": "It will be back to Monday through Friday. No meals required."
     },
     {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Thomas Rakovec left a message for Liz Wainio.",
+     "office": false,
+     "note": "Dec 24 midday elimination fields: Stella and Berry both went #2, consistency firm and healthy. Emma went #1 but the report logs no #2. Louie's entry also reads no #2 and the email does not record whether he went #1 at all. Single visit, no other symptom reported. Outside time was kept short because of the cold.",
+     "quote": ""
+    },
+    {
      "cat": "home",
      "sev": "low",
      "type": "recent",
@@ -446,26 +466,6 @@
      "office": false,
      "note": "Living-room pee pad used for #1 and #2 and slightly overshot. Thomas cleaned and sanitised the area and replaced those pads; kitchen pads were fine. Same as Dec 15.",
      "quote": "The pee pad in the living room was used #1 #2"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 23",
-     "source": "Thomas Rakovec report, Dec 23 12:04 PM",
-     "office": false,
-     "note": "Berry's diaper was checked Dec 23, found clean and put back on, so not changed. Brief records a change Dec 14; frequency still not stated.",
-     "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 22",
-     "source": "Visit report, Thomas Rakovec, Dec 22",
-     "office": false,
-     "note": "One of the dogs urinated on Emma's jacket. The sitter hung it on the rail going downstairs and it was still soaked.",
-     "quote": "Someone took a #1 on Emma's jacket so I hung it in on the fence thing going downstairs"
     }
    ],
    "dormant": false
@@ -2536,6 +2536,16 @@
      "quote": "WEARS RED LEASH, WRAPPED AROUND BODY"
     },
     {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts updated contact information for Helyn Cobourn.",
+     "office": false,
+     "note": "Short edit, nothing lost: a mailbox-on-street line was added to Important Notes and the waste line was reworded only. The standing rule to send an ETA when on the way is unchanged, as is disposing of #2 bags in the flower pot on the front porch.",
+     "quote": "Send ETA when on the way"
+    },
+    {
      "cat": "home",
      "sev": "low",
      "type": "standing",
@@ -2556,7 +2566,7 @@
      "quote": "Dispose of used poop bags in flower pot on front porch"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Brandy Harkless",
@@ -5642,6 +5652,26 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts updated contact information for Lauren White.",
+     "office": false,
+     "note": "RESTORED - the mulch warning is back in Important Notes after the Oct 14 deletion the brief flagged. Current wording is shorter than the old one: it says to prevent Oakley from eating mulch but no longer says to watch him while he is outside.",
+     "quote": "Prevent Oakley from eating mulch"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts updated contact information for Lauren White.",
+     "office": true,
+     "note": "FEEDING RESTORED to Important Notes, also lost on Oct 14. Current text: Bailey twice daily, 1 scoop, from the clear bin under the coffee bar in the kitchen. Oakley 3 times daily, 1 scoop, from the clear bin on the fireplace, bowls inside his crate; midday visits include feeding him. This does not match what the brief recorded as lost on Oct 14 (1 cup per meal, and time windows 5-7am, 11-1pm, 4-6pm) - the quantity now reads 1 scoop and no times are given. Office to confirm which is right.",
+     "quote": ""
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "standing",
@@ -5685,6 +5715,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts updated contact information for Lauren White.",
+     "office": false,
+     "note": "Harness and leash setup from the current Important Notes, which the brief was not carrying: harnesses and leashes hang near the food and water bowls, Bailey wears the blue harness and Oakley the green, and both clip together onto one leash. Walks are preferred, though there is a lead available in the backyard.",
+     "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
      "date": "Oct 14",
      "source": "Tiarra Roberts updated contact information, 10:44am",
      "office": false,
@@ -5700,9 +5740,19 @@
      "office": true,
      "note": "Feeding times were lost in the same rewrite. Company Notes was cut to three lines and no longer gives Bailey's 4-5am and 4-5pm windows or Oakley's 5-7am, 11am-1pm and 4-6pm windows; the only timing left is that midday visits include feeding Oakley. Also gone: that Bailey sometimes eats little while the owners are away and may be offered more, and where her water bowl is.",
      "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts updated contact information for Lauren White.",
+     "office": false,
+     "note": "The waste-disposal line was removed from Important Notes in this edit but reappears in Company Notes, so nothing was lost: used #2 bags go in the red bucket on the back porch if out back, or in the trash can in front of the garage.",
+     "quote": ""
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Brandon Keyes",
@@ -6352,6 +6402,16 @@
      "cat": "home",
      "sev": "high",
      "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts updated contact information for Kim Knight.",
+     "office": true,
+     "note": "STILL MISSING after this rewrite: the warning that the front door does not latch and must be locked from inside. The brief has flagged its absence since Oct 7 and this Dec 23 edit does not restore it. Three cats and the notes themselves record an escape risk. Office to put it back before her next visit.",
+     "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
      "date": "Oct 28",
      "source": "Tiarra Roberts updated contact information for Kim Knight, 10:49am ET",
      "office": true,
@@ -6407,9 +6467,19 @@
      "office": false,
      "note": "The Pet Care Note now holds only this warning.",
      "quote": "BE CAREFUL WHEN ENTERING/EXITING HOUSE; ESCAPE RISK"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts updated contact information for Kim Knight.",
+     "office": false,
+     "note": "Diffed against the email's own Previously block, this edit moved the trash-day line out of Important Notes and into Company Notes; the rest is reordering and wording only, so nothing was lost. Trash day is Friday, placed near the street directly in front of the house.",
+     "quote": "Trash day: Friday, place near street, directly in front of house"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Mary Walters",
