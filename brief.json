@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T19:20:05-05:00",
+ "generated": "2026-12-24T20:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2368,21 +2368,21 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 24",
+     "source": "Tiarra Roberts visit report, 7:36 PM Dec 24",
+     "office": true,
+     "note": "SUPPLIES - THE NUDGES TREATS ARE NOW GONE, not just low. The Dec 24 evening report says they would run out that night and that the empty bag went into the trash bin; the supplies-getting-low field is marked Yes. This escalates the Dec 23 low-supply note. Nothing in the email says a replacement was bought or who is buying it.",
+     "quote": "We are going to run out of the Nudges treats, tonight."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 23",
      "source": "Tiarra Roberts visit report, Dec 23 evening visit",
      "office": true,
      "note": "SUPPLIES: the Nudges treats are getting low. Reported on the Dec 23 evening visit and the report's supplies-getting-low field is marked Yes. Ginger is given treats at several points in the visit, so this will run out soon.",
      "quote": "The Nudges treats are getting low."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 23",
-     "source": "Important Notes edit by Tiarra Roberts, Dec 23 6:07 PM",
-     "office": false,
-     "note": "Important Notes edited on the evening of Dec 23. Diffed against the email's own Previously block, the only real change is one ADDED bullet at the top: the mailbox is on the street. Every other bullet - the no-touch rules, backyard visits only, the 2x daily feeding in the bedroom with the door shut, the two water bowls - is the same apart from wording ('Do not wipe paws' became 'or wipe paws' on the same line, and 'while getting food' became 'while preparing food'). So the hands-off rules for Ginger are unchanged by this edit. The note does not say whether sitters are expected to bring the mail in; the Dec 24 morning report answered No to bringing mail or packages in.",
-     "quote": "Mailbox on street"
     }
    ],
    "dormant": false
@@ -4369,6 +4369,36 @@
      "office": true,
      "note": "Client sent a medication update for Lucy: she now also takes 3 pills of fluoxetine at night in addition to the apoquel, and it can be given in peanut butter. Not yet reflected in her Pet Care Note - office should add it before the next dosing sitter arrives. The email does not state the apoquel dose or timing.",
      "quote": "She now also takes 3 pills of fluoxetine at night with the apoquel!"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Shannon Anderson visit report, 7:59 PM Dec 24",
+     "office": true,
+     "note": "Follow-up on the possible lockout. The Dec 24 evening visit got in on the door code with no trouble and the report records the house locked on the way out, so entry was working as of that visit. The report does NOT say the keyless entry battery was changed, so the client's worry is not confirmed resolved - Shannon had said earlier that afternoon she would take care of it that evening.",
+     "quote": "I entered with a door key code, I checked to make sure the all doors are locked"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Shannon Anderson visit report, 7:59 PM Dec 24",
+     "office": false,
+     "note": "Escape watch at the garage door: while the sitter was checking which door led to the garage, Silas the cat made a move to slip through it. Keep him back from that door. This is one visit's observation, not a rule written in the client's notes.",
+     "quote": "he thought he was going to try and sneak into the garage"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Shannon Anderson visit report, 7:59 PM Dec 24",
+     "office": false,
+     "note": "Lucy's medications were not sitting out on the counter as they usually are on the Dec 24 evening visit - the sitter had to work out which cabinet they were in. She gave the apoquel and the Prozac in a small amount of peanut butter after Lucy ate, and left everything on the counter afterwards. No dose change is stated anywhere in the email.",
+     "quote": "I did have to find the cabinet that it was all in as it was not out on the counter as usual"
     }
    ],
    "dormant": false
@@ -5124,6 +5154,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Client message, 7:36 PM Dec 24",
+     "office": true,
+     "note": "OFFICE - STILL CHASING AN ANSWER ON SUN DEC 27. Beth wrote again at 7:36 PM on Christmas Eve to say she has had no reply about one visit on Sun Dec 27, the request the brief has carried since Dec 16. Her next message at 7:58 PM opens 'Oh thank you!', so somebody appears to have answered her between the two, but no reply from the office or a sitter appears in this mailbox, so whether that visit is actually booked and staffed is unconfirmed.",
+     "quote": "I haven’t heard back from you regarding: Sun 12-27-26? Will you have someone available for 1 visit?"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -5232,16 +5272,6 @@
      "office": true,
      "note": "A second profile edit at 9:21pm deleted only the Apoquel line from Important Notes and changed nothing else. Louie is still on it - Beth confirmed that same evening and said the family would give it before they leave Saturday. Time To Pet now carries no dosing instruction for him, and her message does not say who covers the Saturday evening or Sunday doses of the Dec 5-6 overnight.",
      "quote": "Louie receives Apoquel for skin allergies, given during AM and PM feedings"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 4",
-     "source": "Client message from Beth Nickel, 5:32 PM",
-     "office": false,
-     "note": "Arrival behavior in the client's own words, ahead of the Dec 5-6 overnight: Louie barks when a sitter comes in, and Lanie is the easier of the two with strangers. Beth frames this as normal for Louie, not as a warning.",
-     "quote": "Louie will bark when you come in. Lanie is slightly more accepting of strangers."
     }
    ],
    "dormant": false
