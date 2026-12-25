@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T08:20:05-05:00",
+ "generated": "2026-12-25T09:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2268,6 +2268,16 @@
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 25",
+     "source": "Shannon Anderson visit report, Dec 25 8:38 AM",
+     "office": true,
+     "note": "Sixth day running of physical contact with Ginger, against the standing Important Note that says do not pet, touch or lean over her. This morning's report records ear scratches, butt rubs and belly rubs, plus fixing her blankets on the couch. The sitter also reports she is relaxed and no longer barking or on guard. Office to decide whether the standing note still reflects what the client wants, or whether the sitter needs reminding.",
+     "quote": "I was able to give her some ear scratches, butt rubs and belly rubs today."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 24",
      "source": "Shannon Anderson visit report, Dec 24 morning",
      "office": true,
@@ -2373,16 +2383,6 @@
      "office": true,
      "note": "SUPPLIES - THE NUDGES TREATS ARE NOW GONE, not just low. The Dec 24 evening report says they would run out that night and that the empty bag went into the trash bin; the supplies-getting-low field is marked Yes. This escalates the Dec 23 low-supply note. Nothing in the email says a replacement was bought or who is buying it.",
      "quote": "We are going to run out of the Nudges treats, tonight."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 23",
-     "source": "Tiarra Roberts visit report, Dec 23 evening visit",
-     "office": true,
-     "note": "SUPPLIES: the Nudges treats are getting low. Reported on the Dec 23 evening visit and the report's supplies-getting-low field is marked Yes. Ginger is given treats at several points in the visit, so this will run out soon.",
-     "quote": "The Nudges treats are getting low."
     }
    ],
    "dormant": false
@@ -9679,6 +9679,29 @@
      "office": true,
      "note": "Afternoon walk around the building: Sassie went #1, which Ellie said looked great, but did not go #2. Client was home during the visit. The report carries no medication field and does not mention the ear drops the standing note puts at both visits, so Dec 23 now has two reports with no medication confirmation.",
      "quote": "she sniffed a little bit and went #1, which looked great but did not go #2"
+    }
+   ],
+   "dormant": false
+  },
+  {
+   "name": "Mandy Wasserman",
+   "url": "https://www.timetopet.com/dashboard/client/tqinves4IrcL",
+   "pets": [
+    "Samantha",
+    "Buttons",
+    "Max",
+    "Emma, Bobby, Gabe, don't know last one's name"
+   ],
+   "items": [
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 25",
+     "source": "Client message, Dec 25 9:06 AM",
+     "office": true,
+     "note": "OFFICE - RELAY TO TODAY'S SITTER. The client asks that the outdoor cats be shut in on the sunporch today, but ONLY if all four are there - if they are not all there, do not do it. Her suggested method: feed them, then go around through the backyard while they are eating and close the door, rather than going out through the dining room, so they are distracted and do not run out. The message names the sitter as 'Harvet'. This is the first care information of any kind on this client; her record otherwise holds only pet names.",
+     "quote": "could you please ask Harvet to enclose the outdoor cats on the sunporch today if all 4 are there?"
     }
    ],
    "dormant": false
