@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T09:20:07-05:00",
+ "generated": "2026-12-25T13:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8558,6 +8558,16 @@
      "quote": "lola drinks a lot of water due to Cushing's disease"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 25",
+     "source": "Josh Stone visit report, Dec 25 12:41 PM",
+     "office": true,
+     "note": "The Christmas Day midday visit was apparently not expected by the client - Josh opens the report by apologising for surprising her with it. The walk went ahead and the client was home. Office to confirm the visit was on the schedule and is billed as intended; the email does not say why it was unexpected.",
+     "quote": "Sorry we surprised you with a visit today but I'm happy that it worked out in Luc and Lola's favor!"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "standing",
@@ -8586,16 +8596,6 @@
      "office": false,
      "note": "Lola's arthritis showing on the walk: Luc walked fast and Lola lagged behind. Matches the Company Notes line added earlier the same day saying she cannot keep pace with Luc. The sitter let both set their own pace, which is the right handling.",
      "quote": "Luc walked fast and Lola lagged behind."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 24",
-     "source": "Margaret Bill visit report, Dec 24 midday",
-     "office": true,
-     "note": "OFFICE - the report fields contradict the written note. The message describes a full walk to the right, the side streets and South Edgerton, but the structured walk field on the same report says the time was spent in the fenced back yard. Same kind of mismatch as the #2-consistency field on Lynne Reno's recent reports, so worth correcting how sitters fill these fields in.",
-     "quote": "We had a great time in the fenced in back yard!"
     }
    ],
    "dormant": false
