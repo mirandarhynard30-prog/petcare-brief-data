@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:20:06-05:00",
+ "generated": "2026-12-25T15:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7072,6 +7072,16 @@
     {
      "cat": "behavior",
      "sev": "low",
+     "type": "standing",
+     "date": "Dec 25",
+     "source": "Elizabeth Cuffari visit report, Dec 25 2:52 PM",
+     "office": false,
+     "note": "Arrival pattern now confirmed three visits running (Dec 23, Dec 24, Dec 25): Juniper is under the couch when the sitter arrives, comes straight out once found, and then wants lap time and petting. Treat as how she greets rather than as a hiding problem.",
+     "quote": "Again, she was under the couch but came right out and wanted to sit on my lap and get petted."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
      "type": "recent",
      "date": "Dec 24",
      "source": "Elizabeth Cuffari visit report, Dec 24 afternoon",
@@ -9732,6 +9742,16 @@
      "office": true,
      "note": "OFFICE - RELAY TO TODAY'S SITTER. The client asks that the outdoor cats be shut in on the sunporch today, but ONLY if all four are there - if they are not all there, do not do it. Her suggested method: feed them, then go around through the backyard while they are eating and close the door, rather than going out through the dining room, so they are distracted and do not run out. The message names the sitter as 'Harvet'. This is the first care information of any kind on this client; her record otherwise holds only pet names.",
      "quote": "could you please ask Harvet to enclose the outdoor cats on the sunporch today if all 4 are there?"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 25",
+     "source": "Harvett Ellington visit report, Dec 25 2:40 PM",
+     "office": true,
+     "note": "OFFICE - CLOSE OUT THE SUNPORCH REQUEST. The client's 9:06 AM request was that the outdoor cats be shut in on the sunporch today only if all four were there. The 2:40 PM report covers litter, sweeping, water and photos of the INDOOR cats, but says nothing either way about the outdoor cats or the sunporch, so whether the request was carried out is unclear from the email. The client replied at 2:41 PM that it all looks great, which may or may not mean she considers it done. Confirm with Harvett.",
+     "quote": "Also, as requested, photos 📸 of the indoor cats 🐈 were taken."
     }
    ],
    "dormant": false
