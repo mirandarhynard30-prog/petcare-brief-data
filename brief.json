@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T05:20:08-05:00",
+ "generated": "2026-12-25T08:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4324,6 +4324,16 @@
      "cat": "home",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 25",
+     "source": "Shannon Anderson visit report, Dec 25 morning",
+     "office": true,
+     "note": "Keyless entry battery still flagging. The Christmas morning visit got in on the door code with no trouble and all doors were checked locked on the way out, but the sitter reports the low battery warning appeared again last night, so the warning has now persisted across Dec 24 and Dec 25. She has a backup way in arranged and recorded in Time To Pet. Office still needs the battery replaced.",
+     "quote": "I only had the low battery warning last night"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 24",
      "source": "Client message, Dec 24 4:54 PM",
      "office": true,
@@ -8405,6 +8415,26 @@
      "quote": "Careful when entering/exiting, Merlin & Suzaiko free-roam"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 25",
+     "source": "Tiarra Roberts visit report, Dec 25 morning",
+     "office": false,
+     "note": "Suzaiko did not want his breakfast at the Christmas morning visit. He was out beforehand and went #1 three times and #2, so he was otherwise bright. Merlin and Ruri both ate. One missed meal only - worth watching at the next visit rather than acting on.",
+     "quote": "Suzaiko didn't seem to want to eat."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 25",
+     "source": "Tiarra Roberts visit report, Dec 25 morning",
+     "office": false,
+     "note": "Merlin went for Suzaiko's food during the Christmas morning feed and the sitter had to block her. Lines up with the standing rule that these two cannot be left with food down. Keep them apart until both have finished.",
+     "quote": "Merlin tried to eat Suzaiko's food, I prevented that."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -8433,26 +8463,6 @@
      "office": false,
      "note": "Cold-weather option the client offered for today's visit: walk the two little dogs only until they go #1, then take Ruri out on her own. She says Merlin and Ruri already went #2 this morning and Suzaiko usually waits until before bed, so they should not need to go again.",
      "quote": "you can just walk the 2 little dogs until they go #1, then Ruri by herself"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 7",
-     "source": "Important Notes updated by Tiarra Roberts 1:29 PM",
-     "office": false,
-     "note": "Important Notes rewritten this afternoon add two new standing Ruri rules: put Ruri back into her crate, and add water to the bowl in her cage. The existing 'DO NOT PET' leash rule for Ruri is unchanged.",
-     "quote": "Put Ruri back into crate"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Tiarra Roberts contact information update",
-     "office": true,
-     "note": "The Dec 7 Important Notes rewrite dropped a line that had been there before, telling sitters to leave for the walk through the sliding glass door. Nothing replaced it, so the exit route for walks is now unstated. Worth confirming the removal was intended.",
-     "quote": "Leave for walk through sliding glass door"
     }
    ],
    "dormant": false
