@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:20:05-05:00",
+ "generated": "2026-12-25T05:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2454,16 +2454,6 @@
      "office": true,
      "note": "Asked this morning for a last-minute visit today between 4 and 5pm. Confirm a visit is actually on the schedule before 4.",
      "quote": "any way to get someone to stop by today btwn 4-5? TY!"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Client message to Kristin, Dec 3 11:43 AM",
-     "office": false,
-     "note": "Client messaged at 11:43 AM that there are contractors at the house today and it is chaotic. He says Ripley is in the front bedroom just past the kitchen, and that he will be back about 2. Note that the brief already carries an Oct 20 standing rule and a Nov 30 report about Ripley coming at the door.",
-     "quote": "chaos w contractors at my house…Ripley is in front bedroom just past kitchen.ill be back about 2"
     },
     {
      "cat": "behavior",
@@ -5164,6 +5154,16 @@
      "quote": "I haven’t heard back from you regarding: Sun 12-27-26? Will you have someone available for 1 visit?"
     },
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Client message, 7:58 PM Dec 24",
+     "office": true,
+     "note": "TRAVEL DATES FOR LATE MARCH, not previously recorded anywhere in the brief. In the same 7:58 PM message that opens 'Oh thank you!', Beth gives her next away dates: vacation from March 22 to March 31. She also writes that after the holidays she would like to go over care of the dogs. That second half is an office follow-up and bears directly on the walks question the brief has carried unresolved since Dec 4 - but she sets no date for the conversation, so who contacts whom is not stated. The brief's Dec 24 item for this client covers only her earlier 7:36 PM chase about Sun Dec 27; these two facts come from the later message and were not captured with it.",
+     "quote": "We are going on vacation end of March. The 22nd to 31st. After the holidays I’d like to go over care of dogs."
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -5262,16 +5262,6 @@
      "office": true,
      "note": "The no-walks rule was DELETED from Important Notes in this edit (present in Previously, absent from the new text). The brief still carries backyard-visits-only from Nov 25, and Beth's own message the same day points out where the leashes are 'if you take them for a walk'. So walks may now be allowed, but nothing says so outright. Office should settle it before tonight's overnight.",
      "quote": "No walks, backyard visit ONLY"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 4",
-     "source": "Tiarra Roberts updated contact information for Beth Nickel (9:21pm)",
-     "office": true,
-     "note": "A second profile edit at 9:21pm deleted only the Apoquel line from Important Notes and changed nothing else. Louie is still on it - Beth confirmed that same evening and said the family would give it before they leave Saturday. Time To Pet now carries no dosing instruction for him, and her message does not say who covers the Saturday evening or Sunday doses of the Dec 5-6 overnight.",
-     "quote": "Louie receives Apoquel for skin allergies, given during AM and PM feedings"
     }
    ],
    "dormant": false
@@ -7789,16 +7779,6 @@
      "quote": "I likely will not be scheduling any pet visits until the week of January 4."
     },
     {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Tracy Martin private message",
-     "office": true,
-     "note": "Asked for a visit tomorrow (Dec 4) on short notice because her schedule shifted. She submitted the request in Time To Pet and wants to know if it can be accommodated, otherwise she will ask a friend or neighbor. Needs an answer from the office today.",
-     "quote": "I just submitted a request for a visit tomorrow. Sorry for the short notice, just got word that my schedule shifted."
-    },
-    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -7837,36 +7817,6 @@
      "office": true,
      "note": "Treat bin at the home is empty. Sitter used a bully stick instead. Office should tell Tracy or arrange a restock.",
      "quote": "Just an FYI you are out of treats in the bin"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Client message 12:29 PM",
-     "office": false,
-     "note": "Replying to Robin Lewis's report, the client says Brutus has a hard time on the days she is in the office and thinks that is why he was running up to the bedrooms. She adds that the kids are off school soon for winter break but that it is still worth noting. This is the client's own interpretation, not a vet opinion.",
-     "quote": "I suspect he’s having a hard time on these days I’m in the office."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Client private message, Dec 3 morning",
-     "office": true,
-     "note": "Client messaged the morning of Dec 3 saying she had just submitted a request for a visit the next day (Dec 4) on short notice because her schedule shifted, and asked to be told if it could not be accommodated. She replied \"Thank you!\" about an hour later, so it appears to have been answered.",
-     "quote": "I just submitted a request for a visit tomorrow."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Client message on sitter's visit report, Dec 3",
-     "office": false,
-     "note": "Client thinks the dog is having a hard time on the days she is in the office, and wonders if that is why he was running up to the bedrooms. She noted the kids will be off school for winter break soon. No quote recorded - the sentence wraps across lines in the email.",
-     "quote": ""
     },
     {
      "cat": "home",
@@ -8787,16 +8737,6 @@
      "office": false,
      "note": "Follow-up clarification from the client the same afternoon, confirming the diaper can be left off entirely rather than re-fitted after the walk.",
      "quote": "No, you can just leave it off entirely. It’s okay"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 3",
-     "source": "Elizabeth Sigler visit report, Dec 3 evening",
-     "office": false,
-     "note": "Huck's #2 was loose on the Dec 3 evening walk - the sitter marked the consistency field \"very loose/ diarrhea but pet seems fine otherwise\" and said it was noticeably different from his afternoon potty. One occurrence so far; worth watching on the next visits. He was otherwise energetic, well behaved, ate his treat and played normally.",
-     "quote": "His #2 was a bit mushy this time. It seemed a lot different than when he had gone potty this afternoon."
     },
     {
      "cat": "schedule",
