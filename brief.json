@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:20:05-05:00",
+ "generated": "2026-12-25T14:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3061,6 +3061,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 25",
+     "source": "Dan Dantimo visit report, Dec 25 1:42 PM",
+     "office": false,
+     "note": "Holly's #2 on the Dec 25 midday walk was recorded as a little loose, which the sitter did not consider concerning. This follows earlier reports of her having difficulty with #2, so the next sitter should note what they see rather than assume it has settled.",
+     "quote": "It was a little loose but not concerning"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 24",
      "source": "Julie Smith visit report, Dec 24 12:28 PM",
      "office": true,
@@ -3076,16 +3086,6 @@
      "office": true,
      "note": "The sitter refers to a new family puppy and hopes Holly will be okay with it. This comes from the sitter, not from Lynne, and the email does not say whether the puppy is joining Lynne's household or a relative's, or when - confirm with her before sitters arrive expecting a second dog.",
      "quote": "Hopefully Holly will be ok with the new family puppy!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 23",
-     "source": "Client message 9:08 AM",
-     "office": true,
-     "note": "Follow-up text 13 minutes after her first message, adding that Holly needs a #2 break as well as the potty break. It arrived after Julie Smith's 8:59 AM reply, so this addition has not been acknowledged by anyone yet.",
-     "quote": "Needs #2 break too."
     }
    ],
    "dormant": false
@@ -8799,6 +8799,16 @@
      "quote": "my door needs to be reset and can’t be until next week"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 25",
+     "source": "Kiara Streety visit report, Dec 25 2:01 PM",
+     "office": true,
+     "note": "The Dec 25 midday report says the building's buzz-in entry doors were posted out of order, so the sitter walked in without buzzing. The email does not say how long the sign has been up or whether the building is aware. Office may want to check with the client or building management.",
+     "quote": ""
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -8807,6 +8817,26 @@
      "office": false,
      "note": "Harper had an indoor potty accident right before coming back inside at the Dec 24 afternoon visit. The sitter cleaned it up and the report records before and after pictures. First accident the brief carries for her; worth watching whether it repeats, given the client is currently entering with a physical key while the door waits to be reset.",
      "quote": "She had a little accident right before coming inside her apartment."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 25",
+     "source": "Kiara Streety visit report, Dec 25 2:01 PM",
+     "office": false,
+     "note": "Harper repeatedly jumped at the kitchen cabinets reaching for something on the counter during the Dec 25 visit. Single observation from one sitter, so treat as a one-off rather than a standing rule, but worth keeping counters clear.",
+     "quote": "She kept jumping on the cabinets like she wanted what was on the counter very smart girl!"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 25",
+     "source": "Kiara Streety visit report, Dec 25 2:01 PM",
+     "office": false,
+     "note": "Harper did not want to stay out in the cold on Dec 25 - she walked, went #1 only, and headed back to the door. The sitter kept the outside time short because of the weather.",
+     "quote": "You can tell she does not like the cold"
     },
     {
      "cat": "home",
