@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:20:05-05:00",
+ "generated": "2026-12-24T19:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4333,6 +4333,16 @@
     {
      "cat": "home",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Client message, Dec 24 4:54 PM",
+     "office": true,
+     "note": "OFFICE - POSSIBLE LOCKOUT THIS WEEKEND. The client wrote this afternoon that she is worried the keyless entry battery is low and that if it dies the sitters will have no way into the house. She proposed a back-up access arrangement in the same message; those details are deliberately NOT recorded here and must stay in Time To Pet. Shannon Anderson replied at 4:55 PM that she would take care of it that evening. Confirm the keypad battery was actually replaced before the next visit.",
+     "quote": "I’ve had a panic moment worrying that the keyless entry"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
      "type": "standing",
      "date": "Dec 19",
      "source": "Client profile update, 12:04 PM",
@@ -5114,6 +5124,16 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts contact information update, Dec 23 5:37 PM",
+     "office": true,
+     "note": "OFFICE - the no-walks rule is STILL absent. The brief has flagged since Dec 4 that 'No walks, backyard visit ONLY' was deleted from Important Notes. Tonight's rewrite was diffed line by line against its own Previously block and the rule has not been put back, so the record still says nothing about whether these dogs get walked - while two Dec 5 reports in the brief contradict each other, one walking both dogs and one staying in the fenced yard. The containment rules that ARE present: Louie wears the orange invisible-fence collar, Lanie must be hooked to a lunge line if taken out back, close the gate afterwards.",
+     "quote": "Louie has invisible fence collar (orange) and Lanie will need to"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -5222,16 +5242,6 @@
      "office": false,
      "note": "Arrival behavior in the client's own words, ahead of the Dec 5-6 overnight: Louie barks when a sitter comes in, and Lanie is the easier of the two with strangers. Beth frames this as normal for Louie, not as a warning.",
      "quote": "Louie will bark when you come in. Lanie is slightly more accepting of strangers."
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 4",
-     "source": "Client message from Beth Nickel, 5:32 PM",
-     "office": false,
-     "note": "The back hall is gated off for this stay - leave the gate shut. This is new and is not in the Time To Pet notes; it appears nowhere in the Dec 4 profile rewrites.",
-     "quote": "We are keeping back hall closed of with gate."
     }
    ],
    "dormant": false
@@ -5344,6 +5354,16 @@
      "office": false,
      "note": "Blue gets very worked up at the word walk, so do not use it unless you are actually about to take him out. There are no sidewalks right by the house - use the mowed grass paths out to the sidewalk.",
      "quote": "Do not say the word “walk” unless you are actually taking him for a walk, as he gets very excited"
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts contact information update, Dec 23 5:56 PM",
+     "office": false,
+     "note": "Two real changes in tonight's otherwise cosmetic rewrite. Princess's wet food now says to put the remainder of the can in the fridge. The medication line now asks sitters to record the medication TIME on the kitchen notepad, where it previously said to record administration. Dose and method are unchanged - half a pill AM and half PM, crushed into her wet food, Princess only.",
+     "quote": "1/3 wet food (put remainder in fridge)"
     },
     {
      "cat": "home",
@@ -5765,26 +5785,6 @@
    ],
    "items": [
     {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 1",
-     "source": "Elizabeth Cuffari visit report, Nov 1 2:01 PM",
-     "office": false,
-     "note": "Nov 1 afternoon walk: Flacko had two bowel movements that were essentially liquid and a large volume, and squatted several more times without producing anything. He went #1 several times. Report consistency field reads 'It was very loose/ diarrhea but pet seems fine otherwise'. This is a return of the diarrhea, not a continuation of a resolved episode.",
-     "quote": "two number twos that were basically liquid, and quite a lot of it"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 1",
-     "source": "Elizabeth Cuffari visit report, Nov 1 2:01 PM",
-     "office": true,
-     "note": "Sitter raises a vet visit if the diarrhea continues and suggests diet as a possible cause. In the same report she says she saw diarrhea in another walker's report earlier this week, and that about two weeks ago she walked him through two liquid days. Needs an office decision and a reply to the client.",
-     "quote": "If this continues, maybe a quick vet visit might be good."
-    },
-    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -5803,9 +5803,19 @@
      "office": false,
      "note": "First behavior profile for this brand new client, written into Company Notes on Sep 15. The dog is NOT dog friendly and IS an escape risk. Listed triggers are German Shepherds or Shepherd-looking dogs, and car toppers. Allergies recorded as N/a. Treat as a solo walk and keep well clear of other dogs.",
      "quote": "Escape risk: Yes"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 23",
+     "source": "Tiarra Roberts contact information update, Dec 23 5:48 PM",
+     "office": false,
+     "note": "Access rule the brief was not carrying: do not lock the door handle - the keypad is what locks and unlocks. Park behind the house. Leash and bags are by the back door and the collar slides over the head; an umbrella and a blue jacket are by the back door on the shoe rack. Diffed line by line, the Dec 23 edit itself changed nothing of substance - it reworded poop bags to #2 bags and hyphenated Shepherd-looking. Nothing was lost.",
+     "quote": "Do NOT lock the door handle, use code to lock/unlock"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Ellen Krane",
@@ -6714,6 +6724,26 @@
      "cat": "home",
      "sev": "medium",
      "type": "standing",
+     "date": "Dec 24",
+     "source": "Tiarra Roberts contact information update, Dec 24 6:29 PM",
+     "office": false,
+     "note": "The PM light task was re-identified in tonight's Important Notes edit. The front door interior light is now described as the SECOND light switch from the LEFT next to the front door; it previously read first from the right. Same task otherwise - on at the PM visit, off at the AM visit, and the same for the exterior garage lights from the switch on the right side of the garage. Diffed line by line against the email's own Previously block, this was the ONLY change in the edit.",
+     "quote": "Turn on front door interior light (second light switch from left,"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Tiarra Roberts visit report, Dec 24 6:46 PM",
+     "office": false,
+     "note": "Potty accident at the Dec 24 evening visit, cleaned up by the sitter, with before and after pictures on the report. She found it on the kitchen floor and thinks it was Polly, who went after dinner - she says 'could have been', so which cat it was is not certain.",
+     "quote": "There was a potty accident and I cleaned it up"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
      "date": "Dec 23",
      "source": "Monica Hopewell report, Dec 23 10:02 AM",
      "office": false,
@@ -6729,26 +6759,6 @@
      "office": true,
      "note": "NEW STANDING RULE added to Important Notes in tonight's 7:17 PM edit - the laundry room door is now to be kept closed. Diffed line by line against the email's own Previously block: this is the only change, one added bullet placed just after CLOSE PANTRY DOOR, and every other bullet (garage entry, shoes off, escape risk, feeding, three litterboxes, scooping bags, dehumidifier, light switches) is word-for-word identical. The edit gives no reason. OFFICE: worth confirming whether this is a containment rule like the pantry door - the brief already records that the pantry stays shut because the cats dart in and hunker on the low shelves, and sitters do go into the laundry room because the litterbox garbage bags are kept there.",
      "quote": "Keep laundry room door closed"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 22",
-     "source": "Lauren (client message)",
-     "office": false,
-     "note": "Christmas-week trash change: their normal Friday pickup falls on Christmas so there is no pickup that day and it moves to Saturday. Lauren asks that trash AND recycling go out to the curb on Friday night, Dec 25. Note the office has an unresolved conflict on this client's standing trash instruction, so confirm this overrides it for this week.",
-     "quote": "Would you please take out the trash and recycling to the curb on Friday night?"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 22",
-     "source": "Lauren & Brian Stuy client message, 7:06 PM",
-     "office": false,
-     "note": "Lauren explains the car in the garage and the running dishwasher that made Tiarra think someone was home on the evening visit: they took Brian's car, so Lauren's car stays in the garage for the whole trip, and they started the dishwasher on the way out. Nobody is home.",
-     "quote": "we took brian’s car so my car will be in the garage the whole time"
     }
    ],
    "dormant": false
