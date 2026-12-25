@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:20:07-05:00",
+ "generated": "2026-12-24T21:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1129,6 +1129,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 24",
+     "source": "Tiarra Roberts evening visit report, Dec 24 8:54 PM",
+     "office": false,
+     "note": "Dec 24 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine, and the report's medication field is marked Yes. Mary Ann was home and took part. No medication name, dose or change appears in the email. This continues the run of evenings the brief records from Dec 15 onward.",
+     "quote": "I helped Mary Ann with his eyedrops and medicine"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -1236,16 +1246,6 @@
      "source": "Grace Keeler visit report 8:04 PM",
      "office": false,
      "note": "Dec 16 evening visit: the sitter helped Mary Ann give Georgie his nightly pill and eye drops, and the report's medication field is marked Yes. Mary Ann was home and took part, and asked that the door not be locked. The email names no medication and no dose. Same pattern as the Dec 10 through Dec 15 evening visits.",
-     "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Tiarra Roberts visit report, Dec 15 evening",
-     "office": true,
-     "note": "Georgie was given treats and ice cubes again on the Dec 15 evening visit, after the sitter helped Mary Ann with his eyedrops and medicine. This is at least the fifth time the brief has recorded ice cubes since the no-ice-cubes point from his dental work was flagged - Dec 8, Dec 10, Dec 13, Dec 14 and now Dec 15. Telling sitters once in the brief has not changed the behaviour, so this needs a direct word from the office. His stool was reported firm and healthy.",
      "quote": ""
     }
    ],
