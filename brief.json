@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:20:07-05:00",
+ "generated": "2026-12-26T16:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6620,6 +6620,16 @@
      "quote": "I would prefer he is leash walked around the backyard/fence line instead of letting him roam free per usual"
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 26",
+     "source": "Client message",
+     "office": false,
+     "note": "Client confirms Brody gets 2 Cosequin on top of his food every day, ongoing. Sent as a yes-answer to a question, so it is unclear whether this is the same as the two Dog is Human vitamins already noted for the morning visit or a separate daily supplement - check the Pet Care Note before doubling up.",
+     "quote": "Yes still doing 2 Cosequin on top of his food every day"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -8829,6 +8839,26 @@
      "quote": "she did number 2 inside I cleaned it up right away!"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 26",
+     "source": "Sitter visit report (Harvett Ellington, afternoon)",
+     "office": false,
+     "note": "On the afternoon walk Harper went after things much larger than her, including a Cleveland Clinic van she passed. Sitter described it light-heartedly, but keep a short leash near moving vehicles.",
+     "quote": "challenge anything larger than her, like the Cleveland Clinic van she came across"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 26",
+     "source": "Sitter visit report (Harvett Ellington, afternoon)",
+     "office": false,
+     "note": "A potty accident was found and cleaned up at the afternoon visit, with before and after photos. The same report answers No #2 today for Harper, so whether the accident was #1 or #2 is unclear. This is the second indoor accident reported at this house today.",
+     "quote": "There was a potty accident and I cleaned it up (before and after pictures included)"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -9792,6 +9822,16 @@
      "office": true,
      "note": "OFFICE - CLOSE OUT THE SUNPORCH REQUEST. The client's 9:06 AM request was that the outdoor cats be shut in on the sunporch today only if all four were there. The 2:40 PM report covers litter, sweeping, water and photos of the INDOOR cats, but says nothing either way about the outdoor cats or the sunporch, so whether the request was carried out is unclear from the email. The client replied at 2:41 PM that it all looks great, which may or may not mean she considers it done. Confirm with Harvett.",
      "quote": "Also, as requested, photos 📸 of the indoor cats 🐈 were taken."
+    },
+    {
+     "cat": "schedule",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 26",
+     "source": "Sitter message (Harvett Ellington)",
+     "office": true,
+     "note": "Sitter signed off to the client saying she cared for the cats one last time, which confirms the final visit was completed today. Supports pulling the remaining visits off the schedule and settling what is billable.",
+     "quote": "It was a pleasure to take care of her cats one last time."
     }
    ],
    "dormant": false
