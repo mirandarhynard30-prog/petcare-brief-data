@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T20:20:05-05:00",
+ "generated": "2026-12-26T06:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1132,6 +1132,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 25",
+     "source": "Tiarra Roberts visit report, Dec 25 evening",
+     "office": true,
+     "note": "Georgie was given treats and ice cubes again after his eyedrops and medicine on the Dec 25 evening visit - Christmas Day, and the latest in the run of evenings the brief logs against the no-ice-cubes point from his dental work. Mary Ann was home and the sitter helped her with the dosing; the report's medication field is marked Yes and names no medication or dose. Still unresolved - the office has never confirmed whether ice cubes are allowed again.",
+     "quote": "I helped Mary Ann with Georgie's eyedrops and medicine 💊. Giving him treats and ice cubes after."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 24",
      "source": "Tiarra Roberts evening visit report, Dec 24 8:54 PM",
      "office": false,
@@ -1237,16 +1247,6 @@
      "office": true,
      "note": "Georgie was given an ice cube again on the Dec 16 evening visit. This is the sixth evening the brief has recorded ice cubes since the no-ice-cubes point from his dental work was first flagged - Dec 10, Dec 13, Dec 14, Dec 15 and now Dec 16 - and it is still not confirmed either way. The office needs to settle whether that restriction is lifted and tell the sitters, because a different sitter is doing it each night.",
      "quote": "I treated Georgie to an ice cube before helping you with his nightly pill and eye drops."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Grace Keeler visit report 8:04 PM",
-     "office": false,
-     "note": "Dec 16 evening visit: the sitter helped Mary Ann give Georgie his nightly pill and eye drops, and the report's medication field is marked Yes. Mary Ann was home and took part, and asked that the door not be locked. The email names no medication and no dose. Same pattern as the Dec 10 through Dec 15 evening visits.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -1962,36 +1962,6 @@
    ],
    "items": [
     {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Client message + Michelle Carrara",
-     "office": true,
-     "note": "Murphy's Dec 4 walk moved from 11:00 am to 4:00 pm. Charlene questioned walking him in the rain, Michelle offered to come back in the afternoon once the rain was due to stop, and Charlene agreed to 4:00. Michelle confirmed she will come at 4. Schedule in Time To Pet may still show 11:00.",
-     "quote": "Four would be fine, if it works for you!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Client message in Time To Pet",
-     "office": false,
-     "note": "Client questioned taking the dog out in the rain, asking the sitter if she was sure. The message does not say to skip the walk.",
-     "quote": "Michelle, are you sure you want to take him in the rain?"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Client message in Time To Pet",
-     "office": true,
-     "note": "Client agreed to a time referred to only as \"four\" in reply to the sitter. The email does not say what the time or date refers to, so the agreed visit time needs confirming against the schedule.",
-     "quote": "Four would be fine, if it works for you! Thanks!"
-    },
-    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -2040,16 +2010,6 @@
      "office": false,
      "note": "Important Notes edited at 10:59 AM. The only line removed was the one naming Charlene's husband Phil, which the brief has carried since Oct 22; his name now sits in the primary contact field instead, so sitters can still see who they are greeting. Every care instruction is unchanged - send an ETA on the way, park in the driveway, client has Murphy ready, close the garage door and knock on the glass door, focus on walking Murphy and hurry him along if he sniffs, Macy can be dog reactive.",
      "quote": "CHARLENE & PHIL SZUNYOG"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Michelle Carrara visit report",
-     "office": false,
-     "note": "Michelle Carrara's Dec 4 4pm visit report logged Murphy's #2 consistency as a little loose but not concerning. Murphy went #1 and #2 and was otherwise normal on the walk.",
-     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
@@ -5294,16 +5254,6 @@
      "quote": "Louie’s orange collar is the invisible fence collar. Lanie doesn’t have that collar. She stays on leash."
     },
     {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Beth Nickel client message, 8:13pm",
-     "office": false,
-     "note": "Beth answered Tiarra's question about Louie's allergy medication: he is still on it, and the family will give it themselves before they leave Saturday morning. Ambiguous how far that covers - she does not say whether it is only the Saturday morning dose or the whole trip, so the sitter should confirm before dosing at any visit.",
-     "quote": "Yes, but we will give before we leave. So no worries!"
-    },
-    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -5334,16 +5284,6 @@
      "office": false,
      "note": "Tiarra retitled the medication section in the Pet Care Note to say the thyroid medication is for Princess the cat ONLY. The dose and method are unchanged (half a pill AM, half PM, crushed into wet food), but the heading now makes clear it is not for Blue. This was the only change in the second of two edits tonight.",
      "quote": "Medication (Princess ONLY)"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Tiarra Roberts updated contact information for Denise Spurio",
-     "office": true,
-     "note": "Tonight's rewrite moved Blue and Princess's care detail out of Company Notes and into Important Notes, and trimmed Company Notes to two lines. Several standing rules were dropped and not replaced anywhere in the record: that Blue can reach Princess's medicated wet food and her meal must be watched, that Blue has skin allergies, that Blue is not allowed on furniture, that Blue must sit before receiving food, that bedtime visits should include a walk, that Princess may hide and is not social with new people, and the Equalizer-cleaner instruction for accidents. The medicated-food warning is the one worth restoring first. This is the same pattern as the Sep 26 rewrite already on the brief.",
-     "quote": ""
     },
     {
      "cat": "health",
@@ -7000,16 +6940,6 @@
      "quote": "No need for my mail to be picked up. The mailbox is locked."
     },
     {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "Boo's #2 on the Dec 4 morning walk was diarrhea. The structured consistency field on the same report records it as very loose/diarrhea with the pet seeming fine otherwise. She moved quickly and wanted out of the rain.",
-     "quote": "It was very loose/ diarrhea but pet seems fine otherwise"
-    },
-    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -7434,16 +7364,6 @@
      "quote": "I'm going to have to pause this service."
     },
     {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Karen Grosser private message",
-     "office": true,
-     "note": "Will not need a walker this coming weekend and says she will cancel it herself in the portal, then enter the rest of her December needs. Next day she needs a walker is 12/12. She wrote “this weekend” without naming dates; the message was sent Friday Dec 4 evening, so confirm which days she means before cancelling anything.",
-     "quote": "I won't be going to work this weekend so I won't need the walker. My next day I will need one is 12/12."
-    },
-    {
      "cat": "health",
      "sev": "high",
      "type": "standing",
@@ -7857,26 +7777,6 @@
      "office": false,
      "note": "Client answered the towel request the same day and will put out one or two towels for wiping Brutus off. She said the mud was to be expected.",
      "quote": "Yes I will put a towel or 2 out to use to wipe him off."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Robin Lewis visit report",
-     "office": false,
-     "note": "Brutus was back to his normal self this morning after being subdued on an earlier visit - barking, jumping, ate all his food, went #1 and #2, stool firm. Implies he was off recently; the email does not say what was wrong.",
-     "quote": "Brutus was so much happier this morning when I got here barking, jumping doing his old normal self"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Robin Lewis visit report",
-     "office": true,
-     "note": "Treat bin at the home is empty. Sitter used a bully stick instead. Office should tell Tracy or arrange a restock.",
-     "quote": "Just an FYI you are out of treats in the bin"
     },
     {
      "cat": "home",
@@ -8767,16 +8667,6 @@
      "office": true,
      "note": "Ambiguous and worth checking: the accident field on the Dec 5 evening report was answered with the option that says there was a potty accident AND the pet got sick, but Elizabeth's written report describes only two urine spots on the carpet and does not mention vomiting. Office should confirm whether Huck was also sick.",
      "quote": "There was a potty accident and the pet got sick, and I cleaned it up"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 4",
-     "source": "Visit report from Elizabeth Sigler, 9:23 PM",
-     "office": false,
-     "note": "Huck's #2 on the Dec 4 evening walk was normal - the sitter described it as seemingly healthy and the structured consistency field was answered firm and healthy. This follows the Dec 3 evening report of loose stool, so the loose stool looks like it was a one-off rather than something ongoing.",
-     "quote": "He went #1 and had a seemingly healthy #2."
     },
     {
      "cat": "behavior",
