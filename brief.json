@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:20:07-05:00",
+ "generated": "2026-12-26T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3061,6 +3061,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 26",
+     "source": "Shannon Anderson visit report, Dec 26 1:45 PM",
+     "office": false,
+     "note": "Holly went both #1 and #2 on the Dec 26 midday walk and the consistency was recorded as firm and healthy. This is the first normal #2 recorded after the Dec 22 and Dec 24 reports of her struggling with it and the Dec 25 report of a little loose. Lynne was home during the visit.",
+     "quote": "She went #1 and #2 and decided she was ready to come back home."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 25",
      "source": "Dan Dantimo visit report, Dec 25 1:42 PM",
      "office": false,
@@ -3076,16 +3086,6 @@
      "office": true,
      "note": "Second report in three days of Holly having difficulty with #2 - Julie writes she seemed to be struggling a little with it on the Dec 24 midday walk, after the Dec 22 report of a softer second #2 and possible struggling. As on Dec 22, the structured consistency field on the same report records firm and healthy, so the report contradicts itself; treat the written note as the fuller account. Two days of straining is worth raising with Lynne.",
      "quote": "She seemed to be struggling a little bit with number two."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 24",
-     "source": "Julie Smith visit report, Dec 24 12:28 PM",
-     "office": true,
-     "note": "The sitter refers to a new family puppy and hopes Holly will be okay with it. This comes from the sitter, not from Lynne, and the email does not say whether the puppy is joining Lynne's household or a relative's, or when - confirm with her before sitters arrive expecting a second dog.",
-     "quote": "Hopefully Holly will be ok with the new family puppy!"
     }
    ],
    "dormant": false
