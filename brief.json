@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:20:09-05:00",
+ "generated": "2026-12-26T13:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -298,6 +298,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 26",
+     "source": "Margaret Bill visit report, Dec 26 12:54 PM",
+     "office": false,
+     "note": "Follow-up on the front-leg watch opened by the client on Dec 23. On this afternoon visit Margaret took Puck out second and they walked a full route; the report records no limp, no soreness and no shortened walk.",
+     "quote": "Then, I got Puck out and we also went for a pretty decent walk."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 23",
      "source": "Margaret Bill visit report, 5:25 PM",
      "office": false,
@@ -323,16 +333,6 @@
      "office": false,
      "note": "Dec 19 midday walk: Puck went #2 only a little, and Margaret recorded the consistency as loose but not concerning.",
      "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 19",
-     "source": "Margaret Bill visit report",
-     "office": true,
-     "note": "Dec 19 midday walk: Rusty went #1 but produced no #2.",
-     "quote": "Rusty went number one but no number two."
     }
    ],
    "dormant": false
@@ -6741,6 +6741,16 @@
      "quote": "so yes, door closed but keep an eye out for them. They love to dart and hunker on the low shelves."
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 26",
+     "source": "Grace Keeler visit report, Dec 26 10:57 AM",
+     "office": true,
+     "note": "The garage-escape precaution was followed again on the Dec 26 morning visit - the sitter waited for the garage door to close before going into the house. Sitters keep doing this in practice although the rule was deleted from the notes on Dec 22.",
+     "quote": "I walked in through the garage and made sure to wait for it to close before entering the house"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -6769,16 +6779,6 @@
      "office": false,
      "note": "SUPPLY LOCATION: the garbage bags for the litter boxes are in the laundry room. Monica searched every cabinet on Dec 23 before finding them there.",
      "quote": "check the laundry room because that's where sensible people keep"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 23",
-     "source": "Tiarra Roberts updated contact information for Lauren & Brian Stuy, 7:17 PM",
-     "office": true,
-     "note": "NEW STANDING RULE added to Important Notes in tonight's 7:17 PM edit - the laundry room door is now to be kept closed. Diffed line by line against the email's own Previously block: this is the only change, one added bullet placed just after CLOSE PANTRY DOOR, and every other bullet (garage entry, shoes off, escape risk, feeding, three litterboxes, scooping bags, dehumidifier, light switches) is word-for-word identical. The edit gives no reason. OFFICE: worth confirming whether this is a containment rule like the pantry door - the brief already records that the pantry stays shut because the cats dart in and hunker on the low shelves, and sitters do go into the laundry room because the litterbox garbage bags are kept there.",
-     "quote": "Keep laundry room door closed"
     }
    ],
    "dormant": false
