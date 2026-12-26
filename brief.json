@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T15:20:05-05:00",
+ "generated": "2026-12-25T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2570,6 +2570,16 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 25",
+     "source": "Client private message, 7:25 PM",
+     "office": true,
+     "note": "For the Jan 1-4 stay the client says the Litter-Robot will be back out and asks that it be taken care of. This cuts against the standing Sep 19 Pet Care Note rule to leave the robot alone, so the office needs to confirm with her what handling she wants and update the record before that stay.",
+     "quote": "the litter robot will be back out if that can be taken care of please"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -2610,6 +2620,16 @@
      "quote": "Automated litter box in living room near patio door (leave alone unless directed otherwise)"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 25",
+     "source": "Client private message, 7:25 PM",
+     "office": true,
+     "note": "Client messaged that she has put in a request for Jan 1-4, 2027. The request itself is sitting in Time To Pet awaiting approval; she is asking the office, not a sitter.",
+     "quote": "i submitted a request for jan 1st-4th."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "standing",
@@ -2638,6 +2658,26 @@
      "office": false,
      "note": "The two-plate feeding rule now says who gets which plate. The fish-and-shrimp plate is Xara's - the client says it is the only flavour she eats - and the other three cats split the other can. Xara picks at hers and the client expects Xander and Lenny to finish what she leaves. The only change from the previous Important Notes is the words FOR XARA on the fish-and-shrimp line.",
      "quote": "1 can (fish & shrimp - blue can) place on ONE plate FOR XARA"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 25",
+     "source": "Client private message, 7:25 PM",
+     "office": false,
+     "note": "Client's preferred way to plate the four cats' food: do it on the kitchen counter next to the fridge, dish out all four plates first, then hand them out. The who-gets-which rules she repeats (Xara's fish-and-shrimp plate, the other flavor split three ways) are unchanged from what is already on her record.",
+     "quote": "the easiest way to feed all four is on the kitchen counter next to the fridge"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 25",
+     "source": "Client private message, 7:25 PM",
+     "office": false,
+     "note": "Broken trash can lid at this home - it will not stay up on its own and slams shut if released. Client flagged it so sitters are not startled by it.",
+     "quote": "the trash can lid is broken so it doesnt stay up when you lift it and it will slam if you let it go"
     }
    ],
    "dormant": false
