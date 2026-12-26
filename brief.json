@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T14:20:05-05:00",
+ "generated": "2026-12-26T15:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6590,6 +6590,36 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 26",
+     "source": "Client message 2:58 PM",
+     "office": false,
+     "note": "Brody has been dealing with arthritis in his hips and hind legs for the last few months and is on a daily medication called Galliprant plus a daily multivitamin. The client gives both together each morning, so morning visits cover the dosing: one Galliprant and two Dog is Human vitamins. He eats them as a treat. The client attached pictures of both.",
+     "quote": "One Galliprant and two Dog is Human vitamins."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 26",
+     "source": "Client message 2:58 PM",
+     "office": false,
+     "note": "Brody tweaked his right hind leg running around the yard a few days ago and has been walking with a noticeable limp since. The client has a vet appointment scheduled for when they are back next week. This is separate from the ongoing arthritis.",
+     "quote": "he seemed to tweak his right hind leg a few days ago running around the yard"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 26",
+     "source": "Client message 2:58 PM",
+     "office": false,
+     "note": "For this week's visits only, while the leg is sore, Brody is to be leash walked around the backyard / fence line instead of being let out to roam free as usual. It may take a couple of laps for him to do all his business; once he has, the sitter can come back inside for the rest of the visit. The client framed this as a preference for this week, not a permanent change.",
+     "quote": "I would prefer he is leash walked around the backyard/fence line instead of letting him roam free per usual"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -6623,6 +6653,26 @@
      "cat": "home",
      "sev": "medium",
      "type": "standing",
+     "date": "Dec 26",
+     "source": "Client message 3:04 PM",
+     "office": false,
+     "note": "Supplies are staged at the sliding back door: Brody's leash and collar combination, plus a harness the client does not use himself but sitters may use if they prefer, plus baggies and hand towels for drying his paws.",
+     "quote": "Will also have baggies and plenty of hand towels to dry his paws off at the back sliding door"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 26",
+     "source": "Client message 2:58 PM",
+     "office": true,
+     "note": "Brody's visits start tomorrow, Dec 27. The client is away and says they are back next week, when the vet appointment falls. The message does not give a return date or a last visit date, so the end of the booking is unconfirmed here.",
+     "quote": "With Brody’s visits starting tomorrow I wanted to give the sitting group an update on him."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
      "date": "Oct 3",
      "source": "Tiarra Roberts updated contact information for Ryan Stanton (4:56 PM)",
      "office": false,
@@ -6650,7 +6700,7 @@
      "quote": "Poop bags go in grey trashcan on back patio"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Lauren & Brian Stuy",
@@ -7038,6 +7088,26 @@
      "office": true,
      "note": "FEEDING INSTRUCTION MISSING FROM THE RECORD. Client says she forgot to put it in the notes: feed Juniper one container of wet food. Add it to the Pet Care Note - nothing on feeding has been carried for this client.",
      "quote": "I forgot to put on the notes for Juniper to feed her one thing"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 26",
+     "source": "Elizabeth Sigler 2:22 PM and 2:33 PM",
+     "office": true,
+     "note": "Elizabeth Sigler found Juniper's water bowl filling only to a very low level, photographed it and asked the client before touching it in case something was broken. She then topped it up by hand with two cupfuls from a cup at the bowl and washed the cup afterwards. The client replied only with thanks, so whether the bowl or its reservoir is actually faulty is still unresolved.",
+     "quote": "The water level is only coming up to where my nail is"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 26",
+     "source": "Elizabeth Sigler visit report 2:57 PM",
+     "office": false,
+     "note": "On the 2:57 PM visit Juniper stayed behind the couch the whole time. She sniffed at her wet food and seemed interested but would not come all the way out for it; she did take a treat from the sitter. Wet food was fed and the litter box was scooped.",
+     "quote": "She sniffed at the wet food and seemed interested in it but was she still too shy to come all the way out"
     },
     {
      "cat": "home",
@@ -9693,6 +9763,16 @@
     "Emma, Bobby, Gabe, don't know last one's name"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 26",
+     "source": "Client message 3:08 PM",
+     "office": true,
+     "note": "Client wrote at 3:08 PM that her mother will not be coming home and that she is taking the cats home with her today, ending the remaining visits. The message thanks the team and apologises for the short notice. Office needs to clear the remaining schedule and settle what is billable; no end date was stated beyond today.",
+     "quote": "I’m taking the cats home with me today, and I’m sorry I put you all through this only to have to end it!"
+    },
     {
      "cat": "behavior",
      "sev": "high",
