@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T15:20:05-05:00",
+ "generated": "2026-12-27T16:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -11,6 +11,26 @@
     "Little Mr Sir"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Kelly Huntington private message, 1:48 PM Sun Dec 27",
+     "office": true,
+     "note": "OFFICE - TWO THINGS TO ANSWER. Kelly has seen that Grace is on tomorrow AM. She offers to switch her AM visit on Tue Jan 5, 2027 to Mon Jan 4 AM so Grace gets more practice with Livvie's meds, and she asks whether Miranda being scheduled on that Tuesday is a real assignment or a temporary placeholder as in the past. She is fine either way but is waiting on a reply.",
+     "quote": "I dont know if you did that temporarily like you used to"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Kelly Huntington private message, 3:31 PM Sun Dec 27",
+     "office": true,
+     "note": "CONFIRMED - Kelly has now given a clear yes to moving the Tue Jan 5, 2027 AM visit to Mon Jan 4 AM. This settles the swap she raised at 1:48 PM; the schedule still has to be changed. Her question about whether the Tuesday slot showing Miranda is a real assignment is separate and is not answered by this message.",
+     "quote": "If you want to go ahead and change the 5th to the 4th to get ahead Im OK with that."
+    },
     {
      "cat": "health",
      "sev": "high",
@@ -110,26 +130,6 @@
      "office": true,
      "note": "Kelly says she will not be home for tonight's visit or for Tuesday, and adds that she will not be able to reply to messages while she is away and will catch up when she leaves. So do not expect an answer from her on either of those visits. She does not say where she is or give a return time.",
      "quote": "I will not be home for tonight’s visit or Tuesday but I look forward to meeting you soon!"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 13",
-     "source": "Kelly Huntington message, Dec 13 1:33 PM",
-     "office": false,
-     "note": "One-off instruction for tonight only: Kelly tells Shannon she may open the bedroom door for the cats before leaving. The brief otherwise carries a standing rule that the bedroom stays shut, so this applies to tonight's visit as written and does not cancel the standing rule.",
-     "quote": "Shannon you may go ahead and open my bedroom door for them before you leave"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 13",
-     "source": "Client private message, Dec 13 1:23pm",
-     "office": true,
-     "note": "Kelly asks the office to keep her posted on the week of the 29th if the sitter is available. She says any morning that week works and she has no other visits booked that week, so any AM Monday to Friday is fine. This is a request still waiting on an answer from the office.",
-     "quote": "Any morning that week should be good."
     }
    ],
    "dormant": false
@@ -5174,6 +5174,16 @@
      "quote": "I have a visit with the pups around 3pm"
     },
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Grace Keeler visit report for Beth Nickel, 3:22 PM Sun Dec 27",
+     "office": true,
+     "note": "OFFICE - BEARS ON THE UNRESOLVED NO-WALKS QUESTION. Both dogs were taken out on a street walk at today's 3 PM visit - they crossed the street, went #1 and #2 on the walk, and the report's walk field calls it the usual route. Tiarra was shadowing Grace, so two sitters treated a street walk as normal. The brief has carried since Dec 4 that 'No walks, backyard visit ONLY' was deleted from Important Notes and never restored. This is one visit, not a rule, but it is direct evidence that sitters are walking these dogs, and the record still says nothing either way.",
+     "quote": "It was great! We did our usual route and everything went as planned"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -5262,16 +5272,6 @@
      "office": false,
      "note": "Beth wrote this morning that food will be prepared in advance for the 3pm feeding and the sitter only needs to add a little water to it. Her message also gave an entry detail, which is deliberately not recorded here.",
      "quote": "Food will be ready for 3pm feeding. Just add a little h2o to hydrate."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Client message, Dec 27 9:49 AM",
-     "office": false,
-     "note": "APPETITE. At 9:49 AM Beth wrote the morning food had not been touched. She spells the name 'Laney'; the record carries 'Lanie' and 'Lainey', so which dog is meant is not certain from the message alone.",
-     "quote": "Laney’s food is still sitting there from this morning"
     }
    ],
    "dormant": false
