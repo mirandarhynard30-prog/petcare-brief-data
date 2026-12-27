@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:20:05-05:00",
+ "generated": "2026-12-26T21:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4374,6 +4374,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 26",
+     "source": "Elizabeth Sigler visit report, Dec 26 8:53 PM",
+     "office": true,
+     "note": "Third consecutive entry on the door code with no trouble, and all doors checked locked on leaving. This report records no low-battery warning at all, which is not the same as the battery having been replaced - the open lockout question from Dec 24 and 25 is still unanswered either way.",
+     "quote": "I entered with a door key code, I checked to make sure the all doors are locked"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 24",
      "source": "Shannon Anderson visit report, 7:59 PM Dec 24",
      "office": true,
@@ -4399,6 +4409,16 @@
      "office": false,
      "note": "Lucy's medications were not sitting out on the counter as they usually are on the Dec 24 evening visit - the sitter had to work out which cabinet they were in. She gave the apoquel and the Prozac in a small amount of peanut butter after Lucy ate, and left everything on the counter afterwards. No dose change is stated anywhere in the email.",
      "quote": "I did have to find the cabinet that it was all in as it was not out on the counter as usual"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 26",
+     "source": "Elizabeth Sigler visit report, Dec 26 8:53 PM",
+     "office": false,
+     "note": "The sitter went down to the cat area specifically to look at the auto feeder and found it normal. The report does not say what prompted the check, so treat it as a check that came back clear rather than as a problem being closed.",
+     "quote": "The auto feeder looked about how it always does and nothing seems to be amiss."
     }
    ],
    "dormant": false
