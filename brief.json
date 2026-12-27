@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:20:05-05:00",
+ "generated": "2026-12-27T11:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5167,6 +5167,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 27",
+     "source": "Tiarra Roberts message to client, 11:08 AM Dec 27",
+     "office": true,
+     "note": "RESOLVED - THE DEC 27 VISIT IS COVERED. At 11:08 AM Tiarra told Beth directly that she has the visit with the dogs around 3 PM. This answers the request Beth first made Dec 16 and chased on Dec 24 and again at 9:48 AM today, which the brief has carried as unanswered. The sitter-side confirmation is now on the record; the office should still confirm it back to Beth in writing, since every previous chase went unanswered from the office.",
+     "quote": "I have a visit with the pups around 3pm"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 24",
      "source": "Client message, 7:36 PM Dec 24",
      "office": true,
@@ -5262,16 +5272,6 @@
      "office": false,
      "note": "APPETITE. At 9:49 AM Beth wrote the morning food had not been touched. She spells the name 'Laney'; the record carries 'Lanie' and 'Lainey', so which dog is meant is not certain from the message alone.",
      "quote": "Laney’s food is still sitting there from this morning"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Client message, Dec 27 9:49 AM",
-     "office": false,
-     "note": "Two peanut butter bones left out in the kitchen, to be given after the pets have eaten.",
-     "quote": "I also put two peanut butter bones out in the kitchen. Please give them after they eat."
     }
    ],
    "dormant": false
@@ -7928,6 +7928,16 @@
     {
      "cat": "health",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Michelle Carrara visit report, 10:27 AM Dec 27",
+     "office": true,
+     "note": "THE SITTER HAS CONFIRMED THE MORNING MEDICATION ERROR IN HER OWN WORDS. In a follow-up report at 10:27 AM she states she accidentally gave BOTH Penny Rue and Valentine their PM supplements at the morning feeding, and that she did give Penny Rue her rimadyl. All were hand fed. This is the sitter's own account of the error the client flagged separately; it names both dogs and confirms the PM supplements were in fact administered this morning. The evening sitter must be told so the PM supplements are NOT given again tonight - double-dose risk for both dogs. Office to confirm with the client whether tonight's supplements should be skipped.",
+     "quote": "accidentally gave each of them their PM supplements-"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
      "type": "standing",
      "date": "Nov 22",
      "source": "Shannon Anderson visit report",
@@ -7994,6 +8004,16 @@
      "office": false,
      "note": "Dec 27 morning visit: indoor accidents in the living room and upstairs, both cleaned with before/after photos. Sitter also cleaned all litter boxes, vacuumed around the downstairs box, and found no eggs. She flagged broth and chicken feed as looking low - the client's message answers the feed question.",
      "quote": "There were accidents both in the living room and upstairs."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Michelle Carrara visit report, 10:27 AM Dec 27",
+     "office": false,
+     "note": "Bean (cat) could not be found at the Dec 27 morning visit. The sitter checked his usual hiding spots and did not locate him. No sign of a problem reported, but sitters should expect to have to look for him and should confirm he is seen and eating at later visits.",
+     "quote": "Bean was hiding."
     },
     {
      "cat": "behavior",
