@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:20:05-05:00",
+ "generated": "2026-12-27T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6602,6 +6602,16 @@
     {
      "cat": "health",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Monica Hopewell visit report",
+     "office": true,
+     "note": "At the 1:34 PM visit Brody's food and his medicine were both still sitting uneaten in his bowl, so the sitter left the bowl as it was rather than refreshing it. The report does not say how long the food had been down or whether the medicine was a morning dose. The owner's reply later the same afternoon did not address the uneaten food or medicine.",
+     "quote": "he still had his food and medicine in his bowl so I did not refresh that"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
      "type": "standing",
      "date": "Dec 26",
      "source": "Client message 2:58 PM",
@@ -6708,16 +6718,6 @@
      "office": true,
      "note": "Access Instructions cut to garage entry and which opener button to use. The previous version also pointed to a lockbox on the front porch as the backup if the garage door misbehaves; that fallback is no longer written down. Codes stay in Time To Pet.",
      "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Oct 3",
-     "source": "Tiarra Roberts updated contact information for Ryan Stanton (4:56 PM)",
-     "office": false,
-     "note": "Waste disposal, per the new Company Notes.",
-     "quote": "Poop bags go in grey trashcan on back patio"
     }
    ],
    "dormant": false
@@ -7342,6 +7342,16 @@
      "quote": "Suka didn't eat her treats. She dropped them on the floor and Bruno got them. I don't know, maybe she's not feeling good."
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Jennifer Wagar message",
+     "office": true,
+     "note": "Owner confirms that Suka refusing her snacks is out of character for her. This is the owner's own read on the same visit where the sitter reported the back leg worse and the walk cut short.",
+     "quote": "That’s unusual for her to not eat her snacks.!!!!!"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -7390,16 +7400,6 @@
      "office": true,
      "note": "The button half of Bruno's beeper collar went home with Margaret by mistake. Client asked it be brought Tuesday.",
      "quote": "I cannot find the other part of Bruno‘s beeper collar"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 18",
-     "source": "Client and sitter messages, Dec 18 evening",
-     "office": true,
-     "note": "The other part of Bruno's beeper collar went home with the sitter after the Dec 18 afternoon visit. The client messaged that night that she could not find it; the sitter confirmed she had it and offered to bring it straight back. The client said she does not need it right away and asked that it come back Tuesday rather than the sitter making an extra trip. The sitter said she would let Miranda know so the return can be arranged, and the client agreed. Until it is returned, Bruno's beeper collar is incomplete.",
-     "quote": "I have the other part of the beeper collar in my fanny pack."
     }
    ],
    "dormant": false
