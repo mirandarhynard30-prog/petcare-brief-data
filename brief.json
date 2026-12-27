@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:20:05-05:00",
+ "generated": "2026-12-27T10:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5157,6 +5157,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 27",
+     "source": "Client message, Dec 27 9:48 AM",
+     "office": true,
+     "note": "OFFICE - STILL UNANSWERED AND SHE IS STILL ASKING. At 9:48 AM Sun Dec 27 Beth chased the Dec 27 visit again. She first asked Dec 16 and chased Christmas Eve; no office reply exists anywhere in this mailbox. Oddity: she sent today's feeding instructions at 9:09 AM then asked this 39 min later, so it is unclear whether she is chasing today's visit or has lost the thread. Either way, no answer.",
+     "quote": "Good morning, any luck for Sunday? The 27th?"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 24",
      "source": "Client message, 7:36 PM Dec 24",
      "office": true,
@@ -5242,6 +5252,26 @@
      "office": false,
      "note": "Beth wrote this morning that food will be prepared in advance for the 3pm feeding and the sitter only needs to add a little water to it. Her message also gave an entry detail, which is deliberately not recorded here.",
      "quote": "Food will be ready for 3pm feeding. Just add a little h2o to hydrate."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Client message, Dec 27 9:49 AM",
+     "office": false,
+     "note": "APPETITE. At 9:49 AM Beth wrote the morning food had not been touched. She spells the name 'Laney'; the record carries 'Lanie' and 'Lainey', so which dog is meant is not certain from the message alone.",
+     "quote": "Laney’s food is still sitting there from this morning"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Client message, Dec 27 9:49 AM",
+     "office": false,
+     "note": "Two peanut butter bones left out in the kitchen, to be given after the pets have eaten.",
+     "quote": "I also put two peanut butter bones out in the kitchen. Please give them after they eat."
     }
    ],
    "dormant": false
@@ -7886,24 +7916,14 @@
    ],
    "items": [
     {
-     "cat": "home",
+     "cat": "health",
      "sev": "high",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Shannon Anderson, Nov 30 morning message",
+     "type": "standing",
+     "date": "Dec 27",
+     "source": "Client private message, Dec 27 10:00 AM",
      "office": true,
-     "note": "Sitter flags the dogs' fresh food and broth are running low - she has enough for tonight but says they may have no breakfast tomorrow. Needs the office to reach the client or arrange food today. Separate message sent just after her Nov 30 morning report.",
-     "quote": "The girls are low on fresh pet and broth. I should have enough for tonight"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Nov 30",
-     "source": "Client message, Nov 30 10:22 AM",
-     "office": false,
-     "note": "Client answered the sitter's food-shortage message: they are driving back from vacation and will be home this evening after 8pm, and will buy more fresh food and broth themselves. This resolves the food shortage and means somebody will be home at the house tonight.",
-     "quote": "I'll be home this evening some time after 8pm and will pick up some more food."
+     "note": "MEDICATION TIMING CORRECTED BY CLIENT. The Dec 27 morning sitter reported preparing breakfast 'including supplements/meds'; the client wrote back that only Penney's rimadyl belongs with breakfast and every other supplement and med is for the EVENING feeding. The Nov 22 item only says 'Penny gets an AM pill mixed into her breakfast food' - it does not name it or say the rest is evening-only, so a sitter following the note as written can over-medicate. Office: reconcile into the Pet Care Note.",
+     "quote": "which should only be at night time besides Penney getting the rimadyl once in the morning"
     },
     {
      "cat": "health",
@@ -7944,9 +7964,49 @@
      "office": false,
      "note": "Feeding method and evening additive: measure out the food, then measure out broth or water, and add Gland X at the PM visit - 1/2 tsp for Penny Rue, 1/4 tsp for Valentine. The 1:30 PM edit changed this line from 'broth' to 'broth or water'.",
      "quote": "Measure out food and measure out broth or water. Add Gland X in PM"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Client private message, Dec 27 9:46 AM",
+     "office": true,
+     "note": "The family is AWAY - they left about 5 AM Dec 27. First direct client confirmation that the current visits are intended; the brief has carried an open question on this record since late November. A sitter visit did take place this morning.",
+     "quote": "Sorry, we left this morning at around 5"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Client private message, Dec 27 9:52 AM",
+     "office": false,
+     "note": "SUPPLIES. Client says the chicken feed order was delayed by Amazon and is now expected Dec 30 or 31, so sitters should not expect restocked feed before then. She says the dogs' broth is in the bottom of the pantry in the laundry room.",
+     "quote": "chicken feed got delayed by Amazon deveral days and supposed to be in the 30th or 31st"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Michelle Carrara visit report, Dec 27 9:18 AM",
+     "office": false,
+     "note": "Dec 27 morning visit: indoor accidents in the living room and upstairs, both cleaned with before/after photos. Sitter also cleaned all litter boxes, vacuumed around the downstairs box, and found no eggs. She flagged broth and chicken feed as looking low - the client's message answers the feed question.",
+     "quote": "There were accidents both in the living room and upstairs."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Client private message, Dec 27 9:46 AM",
+     "office": false,
+     "note": "Client's explanation for the Dec 27 mess: she thinks the indoor accidents happened because the family left at 5 AM, and the litter boxes were bad because their daughter skipped chores the day before. A one-off explanation, not a standing pattern.",
+     "quote": "I think the poops in the house were because we left"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Manisha Chand",
@@ -8757,6 +8817,26 @@
      "office": false,
      "note": "ACCESS: the client wrote on the morning of Dec 24 that her door needs to be reset and cannot be done until next week, so she has been entering with the physical key instead of the fob. Expect to use the key, not the keypad, until the reset. Key location is in Time To Pet, not recorded here.",
      "quote": "my door needs to be reset and can’t be until next week"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Kiara Streety visit report, Dec 27 9:25 AM",
+     "office": false,
+     "note": "EXCITEMENT PEE AGAIN. Dec 27 morning: the sitter leashed Harper straight out of the crate and carried her outside specifically to beat this, and she still urinated indoors; cleaned up with photos. Second consecutive day a sitter has logged taking her straight from the crate for this reason. Caution: the same report reads 'She did number 1 mutiple times! No number 1!' - apparently meaning no bowel movement, but ambiguous as written.",
+     "quote": "She still managed to get happy pee on the floor!"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Kiara Streety visit report, Dec 27 9:25 AM",
+     "office": false,
+     "note": "PICA RISK ON WALKS. On the Dec 27 walk the sitter repeatedly had to stop Harper picking up and mouthing unidentified items outside. Sits alongside the Dec 26 note about her going after much larger objects.",
+     "quote": "I had to get her from eating stuff because I don’t know what she was putting in her mouth!"
     },
     {
      "cat": "behavior",
