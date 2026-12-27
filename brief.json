@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:20:05-05:00",
+ "generated": "2026-12-27T09:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4294,6 +4294,16 @@
      "cat": "home",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 27",
+     "source": "Visit report from Shannon Anderson, Dec 27 8:32 AM",
+     "office": true,
+     "note": "The door lock warned the sitter about a low battery again on this morning's visit. A second reported warning, so the battery is likely close to failing and could lock a sitter out. Entry details from the report are deliberately not recorded here.",
+     "quote": "The lock did notify me again that the battery is low."
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 25",
      "source": "Shannon Anderson visit report, Dec 25 morning",
      "office": true,
@@ -5222,6 +5232,16 @@
      "office": true,
      "note": "The no-walks rule was DELETED from Important Notes in this edit (present in Previously, absent from the new text). The brief still carries backyard-visits-only from Nov 25, and Beth's own message the same day points out where the leashes are 'if you take them for a walk'. So walks may now be allowed, but nothing says so outright. Office should settle it before tonight's overnight.",
      "quote": "No walks, backyard visit ONLY"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Client message from Beth Nickel, Dec 27 9:09 AM",
+     "office": false,
+     "note": "Beth wrote this morning that food will be prepared in advance for the 3pm feeding and the sitter only needs to add a little water to it. Her message also gave an entry detail, which is deliberately not recorded here.",
+     "quote": "Food will be ready for 3pm feeding. Just add a little h2o to hydrate."
     }
    ],
    "dormant": false
@@ -6165,6 +6185,16 @@
     "Valentino"
    ],
    "items": [
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Visit report from Monica Hopewell, Dec 27 8:48 AM",
+     "office": true,
+     "note": "The morning sitter did not know that only two cats are in the house and searched the whole house calling for Tino before seeing the message in the app. She prepared four bowls of food and left the two extra bowls covered on the kitchen counter, so the next sitter will find them. Confirms the reduced cat count is not reaching sitters.",
+     "quote": "since I didn't know that there was only two cats I scooped out four bowls"
+    },
     {
      "cat": "behavior",
      "sev": "high",
