@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:20:08-05:00",
+ "generated": "2026-12-27T13:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -9291,6 +9291,16 @@
      "quote": ""
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Thomas Rakovec visit report, Dec 27 12:41 PM",
+     "office": true,
+     "note": "SUPPLIES. On the Dec 27 midday visit Thomas used the litter freshener and reported the freshener box is now empty, so more is needed. The report also marks the pet-supplies-low field Yes. This is a second supply gap at Erik's room - the brief already carries the Dec 12 note that trash bags were running low.",
+     "quote": "the freshener box is empty so he'll need more"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -9359,16 +9369,6 @@
      "office": false,
      "note": "Gretchen confirms she wants one visit per day on the days in question. The duplicate-looking requests were her attempt to give the sitter a wider arrival window, now resolved.",
      "quote": "Just one visit per day!"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 12",
-     "source": "Shannon Anderson visit report",
-     "office": false,
-     "note": "Erik is low on trash bags. Shannon bagged the scooped litter and set it under the little shelf outside his door, but the household supply is running out.",
-     "quote": "Erik is low on actual trash bags."
     }
    ],
    "dormant": false
