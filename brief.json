@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T11:20:05-05:00",
+ "generated": "2026-12-28T12:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -371,6 +371,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 28",
+     "source": "Thomas Rakovec visit report, Dec 28 morning visit",
+     "office": false,
+     "note": "Emma had her eye drops again on the Dec 28 visit and the report's medication field is answered Yes. The brief now records the drops on Dec 14, Dec 15, Dec 23, Dec 24 and Dec 28, which continues to point to every visit, but no email has yet stated the drug, the dose or the schedule - check the Pet Care Note before administering. Berry's diaper was replaced on this visit as well, and the pee pads were recorded as fine.",
+     "quote": "gave Emma her eye drops"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 24",
      "source": "Thomas Rakovec visit report, Dec 24 12:59 PM",
      "office": false,
@@ -456,16 +466,6 @@
      "office": false,
      "note": "Dec 24 midday elimination fields: Stella and Berry both went #2, consistency firm and healthy. Emma went #1 but the report logs no #2. Louie's entry also reads no #2 and the email does not record whether he went #1 at all. Single visit, no other symptom reported. Outside time was kept short because of the cold.",
      "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 23",
-     "source": "Thomas Rakovec report, Dec 23 12:04 PM",
-     "office": false,
-     "note": "Living-room pee pad used for #1 and #2 and slightly overshot. Thomas cleaned and sanitised the area and replaced those pads; kitchen pads were fine. Same as Dec 15.",
-     "quote": "The pee pad in the living room was used #1 #2"
     }
    ],
    "dormant": false
@@ -1474,6 +1474,16 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Kiara Streety visit report, Dec 28 morning visit",
+     "office": true,
+     "note": "The standing do-not-handle-the-trash instruction has still not reached every sitter. Kiara Streety, a different sitter from the one the Dec 21 correction was given to, writes that she would have brought the trash cans back if the collection had run on that side of the street. She did not in fact handle the cans, so nothing was done against the client's wishes on this visit, but the wording shows she does not know the rule. Harvett Ellington committed on Dec 21 to stop handling the trash; that commitment covered only herself. Office to pass the instruction to the whole team rather than to individual sitters as it comes up.",
+     "quote": "The trash guys didn’t do your side of the street yet or I would of brought the trash cans back for you"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -1572,6 +1582,16 @@
      "office": false,
      "note": "On the Dec 7 evening visit Bismark approached the sitter, was leashed up and did walk a little and went #1, but it was cold so he was only outside about 10 minutes before going back in for the rest of the visit. He was given treats and his water bowl was refilled. The report does not mention his hind legs either way, so it says nothing about whether the back-leg trouble has changed.",
      "quote": "It is cold out tonight so he did walk a little did number 1 than went back to backyard to lay down."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Kiara Streety visit report, Dec 28 morning visit",
+     "office": false,
+     "note": "Bismark refused the walk again on the Dec 28 morning visit. He left the gate and got about two minutes down the street, turned back, was coaxed on, and turned back a second time; the sitter accepted it and spent the visit with him in the fenced back yard instead, sitting and lying down for rubs. Water bowls refilled and treats given. This is consistent with the Dec 19 standing note that he often does not want a full walk and with the short Dec 22 walk, so backyard time instead of a walk should be treated as a normal outcome for him rather than a problem. The report does not mention his hind leg either way.",
+     "quote": "he turned right around I tried to pull him to at least walk and he turned around again"
     }
    ],
    "dormant": false
@@ -6970,6 +6990,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Dan Dantimo visit report, Dec 28 morning walk",
+     "office": true,
+     "note": "Dan Dantimo reports Boo struggled badly to pass stool on the Dec 28 walk - straining, and when not straining she was dragging her behind on the ground trying to relieve herself, which continued for most of the walk. He did pick up the little she passed. The structured consistency field for BooBoo reads very loose/diarrhea but pet seems fine otherwise. She still went #1 a couple of times and completed the walk, and Dan says she seemed clean when they got home; he notes she will not let him clean her up. This is a clear change from the Dec 23 entry of a little loose but not concerning and the Dec 21 firm entry. Dan asked the client to let the company know of any further issues, so somebody should check whether Lynn has replied.",
+     "quote": "she was really struggling to go number two"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -7078,16 +7108,6 @@
      "office": false,
      "note": "Follow-up to the Dec 18 loose stool. Boo went #1 and #2 early in the Dec 21 walk and the consistency field records firm and healthy, so the stool is back to normal.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 21",
-     "source": "Client message",
-     "office": false,
-     "note": "Boo had been to the dog park the day before and was running high on energy.",
-     "quote": "Boo will be happy for a walk. We went to dog park yesterday. She has been full of energy."
     }
    ],
    "dormant": false
@@ -8658,6 +8678,16 @@
      "quote": "lola drinks a lot of water due to Cushing's disease"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Chrissy George visit report, Dec 28 11:30 AM walk",
+     "office": false,
+     "note": "Workable handling for Lola's arthritis, which the Dec 24 Company Notes line says keeps her from matching Luc's pace: Chrissy George walked both dogs around the block once, handed Lola back to Rita at the house, then took Luc on for a longer second loop. Both got treats on the walk and both walked well. The client was home during the visit. One sitter's approach on one visit, not a stated rule, but it fits the standing note and is worth offering to the next sitter. The report describes the route only as around the block and does not say which direction they turned, so it neither confirms nor contradicts the standing warning about walking to the left.",
+     "quote": "We walked around the block once before taking lola back home."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -8686,16 +8716,6 @@
      "office": false,
      "note": "The Dec 24 midday walk went to the RIGHT out of the house, then the side streets and up South Edgerton - away from the direction the notes warn about, where the neighbour's loose Newfoundland is. First report since Dec 14 that does not go left. Both went #1, Luc went #2, firm and healthy.",
      "quote": "We went to the right and then around the side streets, and then we went straight up South Edgerton."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 24",
-     "source": "Margaret Bill visit report, Dec 24 midday",
-     "office": false,
-     "note": "Lola's arthritis showing on the walk: Luc walked fast and Lola lagged behind. Matches the Company Notes line added earlier the same day saying she cannot keep pace with Luc. The sitter let both set their own pace, which is the right handling.",
-     "quote": "Luc walked fast and Lola lagged behind."
     }
    ],
    "dormant": false
