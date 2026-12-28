@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T10:20:09-05:00",
+ "generated": "2026-12-28T11:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -508,6 +508,16 @@
      "office": false,
      "note": "The off-limits food list is longer than one flavour. As well as the Whitefish Tuna not agreeing with Sampson, the client says he will not eat the liver one or the giblet one, and she deliberately did not leave either out.",
      "quote": "He also does not like the liver one and giblet one."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Chelsea Tompkins visit report, 10:30 AM Dec 28",
+     "office": false,
+     "note": "Gordy's stool is recorded as a little loose but not concerning again on the Dec 28 morning walk. He went #2 twice. This continues the digestive watch the brief has been tracking since the Dec 16 diarrhea, with the same consistency wording logged on Dec 17, 18, 21, 22 and 23. Chelsea's written note does not mention the stool.",
+     "quote": "It was a little loose but not concerning"
     },
     {
      "cat": "health",
@@ -3739,6 +3749,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Margaret Bill visit report, 10:58 AM Dec 28",
+     "office": false,
+     "note": "Murphy went #1 several times on the Dec 28 morning walk but no #2. Margaret writes that he 'again' did not go, which implies this has now happened on more than one walk, though her report does not say which earlier walk she means. The structured field for #2 is blank on this report.",
+     "quote": "He went number one a few times but he again did not go number two."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -3767,6 +3787,16 @@
      "office": false,
      "note": "Julie is normally home for the walk and asks that the door not be locked. Recorded the same way on both the Aug 17 and Aug 24 visit reports, so sitters have not needed to enter or secure the house.",
      "quote": "Client was home during visit/ Client asked not to lock door"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Margaret Bill visit report, 10:58 AM Dec 28",
+     "office": false,
+     "note": "Murphy's new red coat runs large. He walked in it anyway but set off at a slower pace than usual. Margaret nearly took it off mid-walk and says the reason she left it on is that removing it would have meant clipping the leash to his collar instead. She also thought the day may have been too warm for that coat.",
+     "quote": "We put on his new coat ol and it appears to be too big."
     },
     {
      "cat": "behavior",
@@ -7252,6 +7282,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Jennifer Wagar message, 10:28 AM Dec 28",
+     "office": true,
+     "note": "CANCELS TODAY'S VISIT. Jennifer messaged at 10:28 AM that she stayed home from work, forgot to cancel, and nobody needs to come today. She adds she knows she will still be charged and that is fine. She does not appear on today's roster snapshot taken at 10:20 AM, so the office should confirm whether the visit is already off the schedule and make sure the assigned sitter knows. No word yet on Suka's two discharge medicines or on whether Suka is walked at all.",
+     "quote": "I stayed home from work today I forgot to cancel. There’s no need for anyone to come today."
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -7360,16 +7400,6 @@
      "office": false,
      "note": "Owner reports Suka has been dragging her leg more. She has reordered gabapentin; she was running low and giving only a night dose, and says she will add a morning dose once the new prescription arrives. She says the cold weather worsens Suka's arthritis.",
      "quote": "She has been dragging it more. I ordered more gabapentin."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Oct 22",
-     "source": "Margaret Bill updated contact information for Jennifer Wagar, 3:01 PM",
-     "office": false,
-     "note": "Important Notes now add that Bruno wears an anti-bark collar. Company Notes describe it as a purple collar plus a transmitter. Leave it on - the note does not say it may be removed.",
-     "quote": "has a collar with a pitch to stop barking"
     }
    ],
    "dormant": false
@@ -8255,6 +8285,16 @@
      "office": false,
      "note": "Sassie gets ear drops at both the morning and evening visit; sitter stays for them, she sits well and gets a treat after. No dose or product named in the email.",
      "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Ellie Lambacher visit report, 10:31 AM Dec 28",
+     "office": false,
+     "note": "Sassie was a little skittish about having her harness put on at the Dec 28 morning visit, but allowed it. Ellie had Lacey Govil shadowing, so two people were present, which may account for it. Stool was firm and healthy on this walk - no mucus.",
+     "quote": "She was a little skittish with getting her harness on but we got it."
     }
    ],
    "dormant": false
