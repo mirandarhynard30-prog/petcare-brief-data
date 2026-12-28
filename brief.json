@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:20:05-05:00",
+ "generated": "2026-12-28T13:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -298,6 +298,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 28",
+     "source": "Margaret Bill visit report, 12:10 PM",
+     "office": false,
+     "note": "Puck's #2 on the Dec 28 midday walk is recorded two different ways and the report does not reconcile them: Margaret's written message calls it a little soft, while the structured consistency field for Puck reads very loose/diarrhea but pet seems fine otherwise. Rusty's was firm and healthy on the same visit. This follows the Dec 19 loose entry for Puck and the Dec 18 client report of diarrhea for Rusty. Nothing in the email about food, medication or a vet, and the client has not been told.",
+     "quote": "She went number two and it was a little soft."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 26",
      "source": "Margaret Bill visit report, Dec 26 12:54 PM",
      "office": false,
@@ -323,16 +333,6 @@
      "office": false,
      "note": "Update on the digestive watch that began with the client's Dec 18 report of overnight diarrhea. On the Dec 21 morning visit Rusty went #1 and #2 and Chrissy George recorded the consistency as firm and healthy - the first firm stool recorded for Rusty since the Dec 18 message.",
      "quote": "Rusty went #1 and #2 it was healthy."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 19",
-     "source": "Margaret Bill visit report",
-     "office": false,
-     "note": "Dec 19 midday walk: Puck went #2 only a little, and Margaret recorded the consistency as loose but not concerning.",
-     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
@@ -1864,6 +1864,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 28",
+     "source": "Robin Lewis message to client, 1:05 PM",
+     "office": true,
+     "note": "OFFICE: today's visit is in doubt and nobody has answered. Sitter Robin Lewis messaged Marcella at 1:05 PM asking whether the visit is still happening today. No reply from the client appears in the mailbox. This is the household with the cat on insulin and a standing 6:30 PM earliest workable time for the feeding and injection, so confirm with her directly rather than waiting for a reply in the portal.",
+     "quote": "are we still doing visit today"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 7",
      "source": "Client message via text message, Dec 7 5:30 PM",
      "office": true,
@@ -3041,6 +3051,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 28",
+     "source": "Dan Dantimo visit report, 12:08 PM",
+     "office": false,
+     "note": "Holly went both #1 and #2 on the Dec 28 midday walk and the consistency field reads a little loose but not concerning. That is a step back from the firm and healthy reading on Dec 26 and matches the Dec 25 entry, so the digestive watch opened on Dec 22 is still live rather than closed. Quote field deliberately left empty: the identical form wording for another client on the same date collides with the de-duplication key.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 26",
      "source": "Shannon Anderson visit report, Dec 26 1:45 PM",
      "office": false,
@@ -3056,16 +3076,6 @@
      "office": false,
      "note": "Holly's #2 on the Dec 25 midday walk was recorded as a little loose, which the sitter did not consider concerning. This follows earlier reports of her having difficulty with #2, so the next sitter should note what they see rather than assume it has settled.",
      "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 24",
-     "source": "Julie Smith visit report, Dec 24 12:28 PM",
-     "office": true,
-     "note": "Second report in three days of Holly having difficulty with #2 - Julie writes she seemed to be struggling a little with it on the Dec 24 midday walk, after the Dec 22 report of a softer second #2 and possible struggling. As on Dec 22, the structured consistency field on the same report records firm and healthy, so the report contradicts itself; treat the written note as the fuller account. Two days of straining is worth raising with Lynne.",
-     "quote": "She seemed to be struggling a little bit with number two."
     }
    ],
    "dormant": false
