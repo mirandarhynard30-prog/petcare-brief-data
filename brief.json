@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:20:05-05:00",
+ "generated": "2026-12-28T05:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -822,16 +822,6 @@
      "office": true,
      "note": "Client (signs as Carol) asks by private message at 4:06 PM to ADD a visit tomorrow (Tue Dec 9): move the regular visit to about 10:30 and add a 1:30 visit on top of it. She asks directly whether the office can manage it. Unanswered as of this run - needs a reply from the office before tomorrow morning.",
      "quote": "I am wondering if there’s anyway that we could add a visit on tomorrow."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Angela Jozsa private message, 8:17 PM Dec 6",
-     "office": true,
-     "note": "Client (signs as Carol) asked by private message at 8:17 PM on Sun Dec 6 to cancel the dog walker for 'tomorrow and Friday'. She gives no calendar dates; read against the Dec 6 send date that is Mon Dec 7 and Fri Dec 11, but confirm both with her before cancelling. Still unread in the mailbox at 7:15 AM Dec 7, and Angela is not on the Dec 7 roster, so the Monday visit may already be off - the Friday cancellation still needs doing.",
-     "quote": "please cancel dog walker this week for tomorrow and Friday ?"
     }
    ],
    "dormant": false
@@ -2374,16 +2364,6 @@
      "office": true,
      "note": "Today's visit was moved up to 1:00 PM after another client cancelled. Kristin Ashick told the client she was on her way and would arrive right around 1 PM. Confirm the schedule carries the new time and Kristin as the assigned sitter.",
      "quote": "Miranda moved up Ripley's appointment to 1 o'clock"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Matt Konn private message",
-     "office": true,
-     "note": "Asked this morning for a last-minute visit today between 4 and 5pm. Confirm a visit is actually on the schedule before 4.",
-     "quote": "any way to get someone to stop by today btwn 4-5? TY!"
     },
     {
      "cat": "behavior",
@@ -5244,16 +5224,6 @@
      "quote": "Lanie will need to be hooked up on a lunge line if taken out back. Close gate when finished"
     },
     {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Beth Nickel message, 4:41 PM",
-     "office": true,
-     "note": "Beth is home. She writes that the family arrived at 3:10 PM today (Sun Dec 6) and that Tiarra was still there when they pulled up; Tiarra's own 3:24 PM report says the same, that she saw them get back mid-walk. The away service looks finished, so confirm nothing further is still on the schedule for tonight or tomorrow.",
-     "quote": "Tiarra was here when we arrived at 310 -m today."
-    },
-    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -5540,19 +5510,9 @@
      "office": false,
      "note": "Both cats are standoffish with sitters - Chloe watches from the stairs or the upstairs landing and neither wants handling.",
      "quote": "Chloe and Bella really didn’t want to be bothered."
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 5",
-     "source": "Chelsea Tompkins visit report",
-     "office": false,
-     "note": "Water sits in three places - Bella's bowl downstairs, the upstairs hall, and the bedroom. There are three litter boxes; Chelsea scooped the bedroom and laundry room ones and swept around them. The report does not say where the third box is.",
-     "quote": "I scooped two of the three litter boxes the bedroom and laundry room."
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Christine Jenison",
@@ -7332,6 +7292,46 @@
      "quote": "Yeah her eye/ face is twitching like a seizure"
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Jennifer Wagar message, 10:10 PM",
+     "office": false,
+     "note": "DIAGNOSIS. At 10:10 PM Jennifer messaged from the emergency vet that Suka's collapse, circling and facial twitching are most likely idiopathic vestibular disease. This replaces the open question from earlier tonight - the vet had already ruled out anything immediately life threatening.",
+     "quote": "Vet says it’s most likely Idiopathic Vestibular disease"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Jennifer Wagar message, 10:35 PM",
+     "office": true,
+     "note": "MEDICATION CHANGE AND DISCHARGE. At 10:35 PM Jennifer said Suka was being given a shot of anti-nausea medicine at the vet and would go home with a prescription for it plus an anti-dizziness medicine. The office needs the names, doses and timing from Jennifer before the next visit, and needs to decide whether walks resume at all - do not assume a normal walk.",
+     "quote": "They are giving her a shot of the anti nausea medicine you mentioned"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 27",
+     "source": "Jennifer Wagar message, 10:18 PM",
+     "office": false,
+     "note": "VET'S CARE INSTRUCTIONS while Suka is dizzy - keep her food and water close to her, and expect that she may not want to eat. Jennifer passed these on at 10:18 PM and said she would work out an arrangement at home and let us know, so the exact setup may change.",
+     "quote": "keeping her food and water close to her, though she may not feel like eating while she’s so dizzy"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 27",
+     "source": "Jennifer Wagar message, 10:18 PM",
+     "office": false,
+     "note": "HANDLING - the vet told Jennifer to put a towel or blanket under Suka's abdomen as a sling to hold her steady when she walks. Treat this as the way Suka is moved until the office says otherwise. Bruno is unaffected.",
+     "quote": "to use a towel or blanket or something under her, abdomen to hold her steady when she walks"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
@@ -7360,46 +7360,6 @@
      "office": false,
      "note": "Important Notes now add that Bruno wears an anti-bark collar. Company Notes describe it as a purple collar plus a transmitter. Leave it on - the note does not say it may be removed.",
      "quote": "has a collar with a pitch to stop barking"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Oct 22",
-     "source": "Margaret Bill updated contact information for Jennifer Wagar, 3:01 PM",
-     "office": false,
-     "note": "New escape-risk section in the Company Notes. Keep the screen door shut. Bruno chases delivery trucks and other dogs; Suka chases bicycles, motorcycles, cars and anything with wheels, plus squirrels. The record lists one further trigger for Suka in wording that should not be reproduced on a public page - read that line in Time To Pet.",
-     "quote": "Excape Risk Keep screen door shut. Bruno will chase fed ex trucks and other dogs"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Margaret Bill visit report, Dec 27 11:53 AM",
-     "office": true,
-     "note": "Dec 27 walk (Margaret Bill): Suka's back leg was worse and the walk was cut short - they did not stay out as long as usual. This continues the leg problem the owner reported Nov 24 when she reordered gabapentin. The sitter writes \"his back leg\" although the record refers to Suka as her, so the pronoun is the sitter's, not a second dog. Office should check with Jennifer whether the gabapentin arrived and is being given.",
-     "quote": "Suka seemed to struggle with his back leg today and we didn't stay out as long as we usually do."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Margaret Bill visit report, Dec 27 11:53 AM",
-     "office": false,
-     "note": "Same Dec 27 walk: Suka refused her two treats and dropped them for Bruno to eat, which the sitter flagged as possibly not feeling well. Bruno ate his own two treats and hers. Bruno also did not go #2 on this walk; Suka did and the consistency was recorded as firm and healthy. Next sitter should watch whether Suka takes food.",
-     "quote": "Suka didn't eat her treats. She dropped them on the floor and Bruno got them. I don't know, maybe she's not feeling good."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Jennifer Wagar message",
-     "office": true,
-     "note": "Owner confirms that Suka refusing her snacks is out of character for her. This is the owner's own read on the same visit where the sitter reported the back leg worse and the walk cut short.",
-     "quote": "That’s unusual for her to not eat her snacks.!!!!!"
     }
    ],
    "dormant": false
@@ -8269,26 +8229,6 @@
     {
      "cat": "schedule",
      "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Client private message 11:28 AM",
-     "office": true,
-     "note": "Client asks for morning and afternoon visits Monday through Friday. The message opens with 'No', answering a question the notification does not quote, and 'this week' is not tied to dates, so which week she means is unclear - confirm with her. It sits against the standing Nov 29 note that Frank covers evenings and weekends and Petcare Deluxe continues mornings and afternoons only.",
-     "quote": "No this week I need morning and afternoon Monday through Friday."
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Client private message 2:04 PM",
-     "office": true,
-     "note": "Follow-up chasing an answer to the morning-and-afternoon weekday request above. No reply from the office appears anywhere in the mailbox as of 2:10 PM, so this is an unanswered coverage question from a client who has previously lined up back-up walkers herself when she did not hear back.",
-     "quote": "Will you be able to cover that? Thanks!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
      "type": "standing",
      "date": "Nov 29",
      "source": "Client private message",
@@ -8829,7 +8769,7 @@
      "quote": "I am here for Huck's last visit for this trip."
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Alison Cushing",
@@ -9119,7 +9059,7 @@
      "quote": ""
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Lauren Ware",
@@ -9191,32 +9131,12 @@
     {
      "cat": "behavior",
      "sev": "medium",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Time To Pet profile notices 9:22-9:40 AM",
-     "office": true,
-     "note": "A pet named Lily was added to this account this morning, and the client filled in her own profile details the same morning, including correcting her name from 'Laure' to 'Lauren' - older notification emails for this account still carry the 'Laure' spelling. Her emergency contact details were completed and stay in Time To Pet. These are system notices with no handling, access or health information in them, and the brief still holds nothing at all on this client, so there is no Pet Care Note content for Lily for a sitter arriving.",
-     "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
      "type": "standing",
      "date": "Dec 6",
      "source": "Elizabeth Sigler visit report",
      "office": true,
      "note": "Visits are currently once daily in the evening at 4 PM and Lily gets one can of food at that visit. The report says one can of dry food in the same breath as describing where the wet food is kept, so whether the can is wet or dry is unclear - confirm in Time To Pet before feeding. Elizabeth notes any flavour or variety is fine.",
      "quote": "Lily is to be fed one can of dry food during evening visits"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Shannon Anderson message 6:29 PM",
-     "office": true,
-     "note": "Shannon asked the client for an apartment number at 6:29 PM because it is not on the account, then said she would update the information shortly. Check the apartment number actually made it into Time To Pet before the next visit.",
-     "quote": "Lauren, we need an apartment number if possible"
     },
     {
      "cat": "health",
@@ -9237,16 +9157,6 @@
      "office": false,
      "note": "Company Notes were filled in for this client for the first time - the Previously block was empty. Arrival details: park in front of the building or on Branch, and there is no house alarm.",
      "quote": "Park in either in front of building or on Branch"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Shannon Anderson profile edit vs Elizabeth Sigler meet-and-greet notes",
-     "office": true,
-     "note": "Two instructions about the building fob were written today and they do not agree. Shannon's Important Notes say the fob is to be kept for this week's visits; Elizabeth's meet-and-greet notes say it goes back once all scheduled visits are complete. The office should settle which applies this week. The handover details themselves stay in Time To Pet.",
-     "quote": "1 kitty-Lily, will need to keep the fob for this weeks visit"
     }
    ],
    "dormant": false
