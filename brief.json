@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:20:05-05:00",
+ "generated": "2026-12-28T15:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3924,6 +3924,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "standing",
+     "date": "Dec 28",
+     "source": "Address - Access Instructions updated by Tiarra Roberts, 2:44 PM",
+     "office": false,
+     "note": "The Address - Access Instructions block was also rewritten in the same update - the door and garage entry steps were reworded. Read the current access note in Time To Pet before this visit rather than working from memory. Deliberately not reproduced here.",
+     "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "standing",
      "date": "Oct 14",
      "source": "Tiarra Roberts contact edit 12:17pm",
      "office": true,
@@ -3949,9 +3959,19 @@
      "office": false,
      "note": "The client's own read of her two cats, which settles the contradiction flagged from this morning's report: Frank having lazy days and staying out of sight is normal for him and does not mean he is unhappy, and Theo warms up over time and will come looking for scratches. This morning's report of Frank hiding and Theo greeting is therefore consistent with the client's picture, not a reversal.",
      "quote": "And Frank has lazy days (weeks haha!), but I know he is happy with the visits"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 28",
+     "source": "Important Notes updated by Tiarra Roberts, 2:44 PM",
+     "office": false,
+     "note": "New bullet added to the Important Notes - mailbox location. Everything else in that block is unchanged.",
+     "quote": "Mailbox next to front steps"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Krysten Whitesel",
@@ -8597,6 +8617,26 @@
     {
      "cat": "health",
      "sev": "medium",
+     "type": "standing",
+     "date": "Dec 28",
+     "source": "Company Notes updated by Tiarra Roberts, 2:40 PM",
+     "office": false,
+     "note": "Feeding instructions rewritten per pet. Merlin: bowl closest to the sliding glass door, 2 scoops Kirkland Fresh (fridge, top shelf) plus 1 pump fish oil (bottom fridge door). Suzaiko: same feeding, small bowls next to Merlin's in the corner. Ruri is fed IN the crate. The previous note just said to crate the dogs for feeding with 1/2 cup Fresh Pet twice daily and 2 scoops dry food, so the amounts and the food have changed - follow the current note, not memory.",
+     "quote": "Ruri (FEED IN CRATE): 1 scoop dry food (big, white container) and 1/4 scoop Kirkland Fresh. Add water and MIX"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 28",
+     "source": "Important Notes updated by Tiarra Roberts, 2:40 PM",
+     "office": true,
+     "note": "The same update REMOVED two handling bullets that were there before: the do-not-pet-or-excite rule and the separate 'DO NOT PET' leash for Ruri. The email does not say whether that was deliberate or an editing slip, so the office should confirm before sitters stop following it. Quote below is the removed wording, not current instruction.",
+     "quote": "Do not pet or excite dogs when you enter, cannot hold bladder"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
      "type": "recent",
      "date": "Dec 25",
      "source": "Tiarra Roberts visit report, Dec 25 morning",
@@ -8613,26 +8653,6 @@
      "office": false,
      "note": "Merlin went for Suzaiko's food during the Christmas morning feed and the sitter had to block her. Lines up with the standing rule that these two cannot be left with food down. Keep them apart until both have finished.",
      "quote": "Merlin tried to eat Suzaiko's food, I prevented that."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 24",
-     "source": "Client message, Dec 24 11:34 AM",
-     "office": true,
-     "note": "The client is not sure the feeding instructions saved in Time To Pet are current, which is why she sent them by message instead. Office should reconcile her saved Pet Care Note against the Dec 24 message so sitters are not working from two versions.",
-     "quote": "I'm not entirely certain the girl's feeding instructions are up to date"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Client message 12:25 PM",
-     "office": false,
-     "note": "For today only, the client says no harnesses - the three leashes hang on the coat closet door and it does not matter which dog gets which. Note the Important Notes rewritten later the same afternoon still say leashes are next to the front door, so the two do not agree on where they are kept.",
-     "quote": "there are 3 leashes on the door of the coat closet, and it doesn't matter who gets which, and no harnesses today"
     }
    ],
    "dormant": false
