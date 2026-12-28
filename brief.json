@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T19:20:06-05:00",
+ "generated": "2026-12-27T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -717,6 +717,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 27",
+     "source": "Angela Jozsa (client private message)",
+     "office": true,
+     "note": "Private message at 7:14 PM Sun Dec 27: service is needed this week on Wednesday and Thursday only. She gives no calendar dates, so this reads as Wed Dec 30 and Thu Dec 31; confirm before cutting anything. Every other visit on her schedule this week needs removing. As on previous messages from this account the sender signs as Carol, not Angela. Unanswered.",
+     "quote": "I will only be needing service this week on Wednesday and Thursday!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 23",
      "source": "Client private message, Dec 23 6:48 AM",
      "office": true,
@@ -822,16 +832,6 @@
      "office": true,
      "note": "Client (signs as Carol) asked by private message at 8:17 PM on Sun Dec 6 to cancel the dog walker for 'tomorrow and Friday'. She gives no calendar dates; read against the Dec 6 send date that is Mon Dec 7 and Fri Dec 11, but confirm both with her before cancelling. Still unread in the mailbox at 7:15 AM Dec 7, and Angela is not on the Dec 7 roster, so the Monday visit may already be off - the Friday cancellation still needs doing.",
      "quote": "please cancel dog walker this week for tomorrow and Friday ?"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 6",
-     "source": "Client private message",
-     "office": true,
-     "note": "Sent Sun Dec 6 evening asking to cancel the dog walker for 'tomorrow' (Mon Dec 7) and Friday. She is not on today's roster, so the Monday cancellation appears to have been applied; the Friday one still needs confirming. The message is signed 'carol' rather than Angela.",
-     "quote": "Can you please cancel dog walker this week for tomorrow and Friday ?"
     }
    ],
    "dormant": false
@@ -7282,6 +7282,36 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Jennifer Wagar (client)",
+     "office": true,
+     "note": "EMERGENCY. At 7:49 PM Jennifer messaged that she got home about 20 minutes earlier, went to walk the dogs, and Suka collapsed. Suka is circling, cannot really stand, and her head is leaning to one side; she is still wagging her tail. Jennifer took her to Metro Animal Emergency and Suka is with the vet now. Jennifer says she will update when she knows more. Any sitter visiting this home needs to know Suka may not be there, and no walk should be attempted without checking with the office first.",
+     "quote": "Suka fell over. She is walking in circles and can’t really stand. Her head is leaning to one side."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Jennifer Wagar (client)",
+     "office": true,
+     "note": "OPEN QUESTION TO THE OFFICE in the same 7:49 PM message. Jennifer is building a timeline for the vet and asks whether Suka was leaning her head at all during the earlier walk or whether it was only her normal leg dragging, and when it started. She notes Suka greeted her normally and took the leash fine, so it may have been sudden. This needs an answer from whoever can reach Margaret Bill tonight.",
+     "quote": "Was she leaning her head at all or was it just her normal leg dragging?"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Margaret Bill (sitter)",
+     "office": false,
+     "note": "Margaret added detail at 7:59 PM about the Dec 27 midday walk, after the collapse: Suka stumbled for a second on the walk so Margaret turned back for home, and once home Suka took both treats and then dropped them both. Margaret also reports the dry food in the bowl by the fountain was not eaten; she does not know which dog eats from that bowl. This is further detail on the same visit the brief already carries, not a second visit.",
+     "quote": "On the walk, she stumbled for a second so I turned to home."
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
@@ -7352,6 +7382,16 @@
      "quote": "That’s unusual for her to not eat her snacks.!!!!!"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Josh Stone (sitter)",
+     "office": false,
+     "note": "Josh messaged at 7:59 PM, about his visit the previous day, Dec 26, offering it as a timeline reference: Suka was normal and healthy and he saw nothing out of the ordinary in her behavior. Useful for dating the onset.",
+     "quote": "my visit yesterday on the 26th Suka was normal and healthy"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "standing",
@@ -7360,46 +7400,6 @@
      "office": false,
      "note": "The owner's own explanation of Bruno not coming for his harness, replying to Lacey Govil's Dec 23 morning report. She says this is something he does: he sits on the couch and she has to go over and put the harness on him there. Handling point for sitters - go to him on the couch rather than waiting for him to come. This also speaks to the Dec 12 reports of Bruno not coming to the door, though the client does not link them herself.",
      "quote": "Sometimes Bruno does that where he just sits on the couch and I have to go over to him and put his harness on."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 22",
-     "source": "Client message, Dec 22 10:40 AM",
-     "office": false,
-     "note": "Jennifer messaged on the morning of Dec 22 that a family member is unexpectedly home, so the sitter may run into someone in the house. She still needs the dogs covered as scheduled. Josh acknowledged the message.",
-     "quote": ""
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 22",
-     "source": "Client message",
-     "office": false,
-     "note": "Her 11-year-old is home unexpectedly because the child's sitter is sick; dog visits still go ahead and a sitter may run into her.",
-     "quote": "My 11 year old is home. Her sitter got sick. I still need you for the dogs but you may run into her."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 21",
-     "source": "Margaret Bill message to client",
-     "office": false,
-     "note": "Margaret Bill messaged the client at 2:02 PM that she was on her way over with the remote for the collar and would leave it on the table if nobody was home. This is the button half of Bruno's beeper collar the client asked to have brought back.",
-     "quote": "I am bringing the remote for the collsr over now. I will put it on the table if no one is home."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 19",
-     "source": "Client message",
-     "office": true,
-     "note": "The button half of Bruno's beeper collar went home with Margaret by mistake. Client asked it be brought Tuesday.",
-     "quote": "I cannot find the other part of Bruno‘s beeper collar"
     }
    ],
    "dormant": false
