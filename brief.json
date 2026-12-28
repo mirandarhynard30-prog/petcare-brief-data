@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T09:20:06-05:00",
+ "generated": "2026-12-28T10:20:09-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6563,6 +6563,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 28",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "Dec 28 morning visit: Brody still had not eaten the food left from the day before. Monica gave the Galliprant with treats, took the Cosequin out of his dish, mixed it with treats and hand-fed it so he got it. He drank some water, went #1 but no #2 on either trip outside, and took one bite of food before she left.",
+     "quote": "I did give him the galliprant with the treats because he still hadn't eaten his food from yesterday."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 27",
      "source": "Monica Hopewell visit report",
      "office": true,
@@ -6650,34 +6660,24 @@
      "quote": "He will eat 1x a day during the mid-day visit."
     },
     {
-     "cat": "home",
+     "cat": "health",
      "sev": "medium",
      "type": "standing",
-     "date": "Dec 26",
-     "source": "Client message 3:04 PM",
+     "date": "Dec 28",
+     "source": "Ryan Stanton message 9:43 AM",
      "office": false,
-     "note": "Supplies are staged at the sliding back door: Brody's leash and collar combination, plus a harness the client does not use himself but sitters may use if they prefer, plus baggies and hand towels for drying his paws.",
-     "quote": "Will also have baggies and plenty of hand towels to dry his paws off at the back sliding door"
+     "note": "Owner says some days Brody just is not interested in his dry food and ends up eating the following day or night. His way of getting him started is offering a few pieces of kibble. He adds that the Cosequin is not prescription so he is not worried about a missed day.",
+     "quote": "There are some days he just doesn’t seem interested in his dry food."
     },
     {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 26",
-     "source": "Client message 2:58 PM",
-     "office": true,
-     "note": "Brody's visits start tomorrow, Dec 27. The client is away and says they are back next week, when the vet appointment falls. The message does not give a return date or a last visit date, so the end of the booking is unconfirmed here.",
-     "quote": "With Brody’s visits starting tomorrow I wanted to give the sitting group an update on him."
-    },
-    {
-     "cat": "home",
+     "cat": "behavior",
      "sev": "medium",
      "type": "standing",
-     "date": "Oct 3",
-     "source": "Tiarra Roberts updated contact information for Ryan Stanton (4:56 PM)",
+     "date": "Dec 28",
+     "source": "Ryan Stanton message 9:50 AM",
      "office": false,
-     "note": "The old note placed the bowls - one inside by the food bowl in the dining room, one outside on the patio by the back door - and said to keep the outside one full or Brody drinks from the pool. The new wording keeps the pool reason but drops both locations.",
-     "quote": "2 water bowls, bring 1 outside during visit (prevent drinking from pool) and bring back inside after visit"
+     "note": "Second feeding trick from the owner: break the treats up and put them on top of the food bowl. He also thinks Brody may simply be sick of the flavor, which has happened before.",
+     "quote": "I can also usually get him going by breaking up those treats and putting them on top of the bowl."
     }
    ],
    "dormant": false
@@ -6998,6 +6998,16 @@
      "office": false,
      "note": "Client gives a standing way to tell whether she is home: a closed front door means she is out.",
      "quote": "if front door is closed I am not home"
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Joan (Lynn) Stemmer message 9:58 AM",
+     "office": false,
+     "note": "Client wrote on the morning of Dec 28 that she would not be home during the visit. She has sometimes been home for visits, so the sitter should not expect her there.",
+     "quote": "I will not be home during visit"
     },
     {
      "cat": "schedule",
@@ -7966,6 +7976,26 @@
      "quote": "Penny did get her pill from the blue bottle."
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Thomas Rakovec visit report",
+     "office": false,
+     "note": "Bean could not be found anywhere during the Dec 28 morning visit. The other animals were all accounted for. No sign of a problem was reported, but the next sitter should confirm Bean is seen.",
+     "quote": "I looked everywhere for Bean but could not find him."
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Thomas Rakovec visit report",
+     "office": true,
+     "note": "The Dec 28 morning report answered Yes to pet supplies getting low but gave no detail anywhere in the report, so which supply is low is unknown. Office needs to ask the sitter before the next visit.",
+     "quote": ""
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -7974,26 +8004,6 @@
      "office": true,
      "note": "The family is AWAY - they left about 5 AM Dec 27. First direct client confirmation that the current visits are intended; the brief has carried an open question on this record since late November. A sitter visit did take place this morning.",
      "quote": "Sorry, we left this morning at around 5"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Client private message, Dec 27 9:52 AM",
-     "office": false,
-     "note": "SUPPLIES. Client says the chicken feed order was delayed by Amazon and is now expected Dec 30 or 31, so sitters should not expect restocked feed before then. She says the dogs' broth is in the bottom of the pantry in the laundry room.",
-     "quote": "chicken feed got delayed by Amazon deveral days and supposed to be in the 30th or 31st"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Michelle Carrara visit report, Dec 27 9:18 AM",
-     "office": false,
-     "note": "Dec 27 morning visit: indoor accidents in the living room and upstairs, both cleaned with before/after photos. Sitter also cleaned all litter boxes, vacuumed around the downstairs box, and found no eggs. She flagged broth and chicken feed as looking low - the client's message answers the feed question.",
-     "quote": "There were accidents both in the living room and upstairs."
     }
    ],
    "dormant": false
