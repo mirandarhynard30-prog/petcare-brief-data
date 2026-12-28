@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T09:50:06-05:00",
+ "generated": "2026-12-28T11:06:01-05:00",
  "date": "2026-12-28",
  "label": "Dec 28, 2026",
  "clients": [
@@ -24,18 +24,6 @@
      "staff": "Kiara Streety",
      "service": "Dog Visit-30 minute",
      "pets": "Bismark"
-    }
-   ]
-  },
-  {
-   "name": "Christine Jenison",
-   "visits": [
-    {
-     "time": "1:00 PM",
-     "sort": "1300",
-     "staff": "Shannon  Anderson",
-     "service": "Dog Visit-30 minute",
-     "pets": "Frank, Weezie or Louise"
     }
    ]
   },
@@ -76,25 +64,6 @@
      "staff": "Thomas Rakovec",
      "service": "Shadow Visit with Staff Member-30 minute",
      "pets": "Penney Rue, Valentine, Bean, Velitraxistaasch \"Stash\", Lacey, Octavia, Braxley, Manon, Opal, Onyx"
-    }
-   ]
-  },
-  {
-   "name": "Jennifer Wagar",
-   "visits": [
-    {
-     "time": "10:45 AM",
-     "sort": "1045",
-     "staff": "Lacey Govil",
-     "service": "Trainer Visit-30minute",
-     "pets": "Bruno, Suka"
-    },
-    {
-     "time": "10:45 AM",
-     "sort": "1045",
-     "staff": "Ellie Lambacher",
-     "service": "Shadow Visit with Staff Member-30 minute",
-     "pets": "Bruno, Suka"
     }
    ]
   },
@@ -376,5 +345,5 @@
    ]
   }
  ],
- "visitCount": 36
+ "visitCount": 33
 }
