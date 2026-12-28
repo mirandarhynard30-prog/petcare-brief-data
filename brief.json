@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T21:20:05-05:00",
+ "generated": "2026-12-27T22:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6612,6 +6612,16 @@
     {
      "cat": "health",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Visit report, Kristin Ashick, 9:49 PM",
+     "office": true,
+     "note": "SECOND VISIT IN A ROW WITH THE FOOD AND MEDICINE SITTING IN THE BOWL. At the 9:49 PM visit Kristin reports that Brody's food and his pills from earlier were in his bowl. Read with the 1:34 PM report, where the food and medicine were both still uneaten, this suggests Brody may not have eaten or taken his Galliprant and Cosequin all day. Her wording only places them in the bowl and does not say outright that they were untouched, so the all-day reading is likely but not certain - worth confirming with the client. Brody himself was bright: excited at the door, went #1 and #2 with firm healthy stool, and took a treat from her at the end.",
+     "quote": "He had food and his pills from earlier in there."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
      "type": "standing",
      "date": "Dec 26",
      "source": "Client message 2:58 PM",
@@ -6708,16 +6718,6 @@
      "office": false,
      "note": "The old note placed the bowls - one inside by the food bowl in the dining room, one outside on the patio by the back door - and said to keep the outside one full or Brody drinks from the pool. The new wording keeps the pool reason but drops both locations.",
      "quote": "2 water bowls, bring 1 outside during visit (prevent drinking from pool) and bring back inside after visit"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Oct 3",
-     "source": "Tiarra Roberts updated contact information for Ryan Stanton (4:56 PM)",
-     "office": true,
-     "note": "Access Instructions cut to garage entry and which opener button to use. The previous version also pointed to a lockbox on the front porch as the backup if the garage door misbehaves; that fallback is no longer written down. Codes stay in Time To Pet.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -7948,6 +7948,16 @@
     {
      "cat": "health",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Visit report, Shannon Anderson, 9:12 PM",
+     "office": true,
+     "note": "THE PM SUPPLEMENT WAS NOT GIVEN TONIGHT. The 9:12 PM sitter prepared the girls' dinner and left the supplements out, describing them as due to be given in the morning. That reading contradicts the standing instruction in the brief, which puts Gland X in at the PM visit - 1/2 tsp for Penny Rue, 1/4 tsp for Valentine - and it follows this morning's error, where both dogs were given supplements at breakfast. Her sentence is ambiguous: it may mean she left them out by accident, or that she left them out deliberately because they had already been given this morning. Either way tonight's dose did not go in, and the AM-versus-PM question the brief has been carrying is now actively confusing sitters.",
+     "quote": "I prepared their dinner, without their supplements due to be given this morning by accident."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
      "type": "standing",
      "date": "Nov 22",
      "source": "Shannon Anderson visit report",
@@ -8024,16 +8034,6 @@
      "office": false,
      "note": "Bean (cat) could not be found at the Dec 27 morning visit. The sitter checked his usual hiding spots and did not locate him. No sign of a problem reported, but sitters should expect to have to look for him and should confirm he is seen and eating at later visits.",
      "quote": "Bean was hiding."
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Client private message, Dec 27 9:46 AM",
-     "office": false,
-     "note": "Client's explanation for the Dec 27 mess: she thinks the indoor accidents happened because the family left at 5 AM, and the litter boxes were bad because their daughter skipped chores the day before. A one-off explanation, not a standing pattern.",
-     "quote": "I think the poops in the house were because we left"
     }
    ],
    "dormant": false
