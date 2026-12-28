@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T13:20:09-05:00",
+ "generated": "2026-12-28T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1871,6 +1871,36 @@
      "quote": "are we still doing visit today"
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Client message 1:32 PM",
+     "office": false,
+     "note": "INSULIN MAY ALREADY HAVE BEEN GIVEN TODAY. At 1:32 PM the client wrote that the insulin was done a while ago. She says 'she' did it and does not say who that is, so it is not stated whether this was the client herself, a household member or someone else, and no time is given beyond 'awhile ago'. Anyone arriving for the evening visit must confirm with the client before giving insulin rather than assuming the dose is still due - do not act on this note alone.",
+     "quote": "She did the insulin awhile ago."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Client message 1:37 PM",
+     "office": true,
+     "note": "OFFICE - INSULIN SUPPLY. The client says at 1:37 PM that she should probably order more insulin, noting that 10 units twice a day uses more than before. In the same message she says the needles have been bending on her and that she complained to Chewy. She does not say how much is left or that an order has actually been placed, so this is an intention rather than a confirmed reorder. Worth confirming the order went in, and that usable needles are on hand, before the household runs short.",
+     "quote": "I should probably order more. So we can do that. Using 10 units twice a day, of course takes more."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Client message 1:24 PM",
+     "office": false,
+     "note": "TODAY'S VISIT IS ON - this answers the open question from earlier today. The client replied 'Yes,' at 1:24 PM to the sitter's 1:05 PM question about whether today's visit was still happening. Sitter Robin Lewis then wrote at 1:42 PM that she would see the client tonight. The quote is left empty here deliberately: the client's reply was a single word and too short to key reliably.",
+     "quote": ""
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -1941,14 +1971,14 @@
      "quote": "Would like to watch how you give the cat insulin."
     },
     {
-     "cat": "health",
+     "cat": "schedule",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 7",
-     "source": "Robin Lewis visit report",
-     "office": false,
-     "note": "Robin Lewis's Dec 7 evening visit refers to something wrong with Sandy's tail. The message does not say what it is or how it happened, so check with the client before assuming.",
-     "quote": "I hope her tail gets better soon."
+     "date": "Dec 28",
+     "source": "Client message 1:29 PM",
+     "office": true,
+     "note": "OFFICE - JAN 4 ACCESS WINDOW. The client wrote at 1:29 PM that cleaners are coming Monday January 4 to shampoo the upholstery and that they do not know how long it will take. She does not say what this means for that day's visit or give a time, so the office needs to settle the visit timing for Jan 4 with her rather than guess.",
+     "quote": "Next Monday the 4th, cleaning women coming to shampoo upholstery, they don't know how long it will take."
     }
    ],
    "dormant": false
@@ -2454,6 +2484,16 @@
      "office": false,
      "note": "Route warning from Monica's Dec 23 report: Ripley stops dead at one particular house in the second cul-de-sac - the one with the new puppy - and will not move past it. Monica says this happens every single time, so expect it on that route.",
      "quote": "She knows exactly which house has the new puppy in the second cul-de-sac because that's the house that she stops at"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Monica Hopewell visit report 1:29 PM",
+     "office": false,
+     "note": "On the Dec 28 midday walk Ripley did the full usual route down to the second cul-de-sac and went #1 and #2, recorded as firm and healthy. Passing a blonde Golden Retriever on the way down she barked, where the sitter says she normally whines at another dog, and the sitter calls that the only difference in an otherwise normal walk. The report does not mention the limp either way, and does not say whether she passed the house with the new puppy that the standing route warning covers. The client was home for this visit.",
+     "quote": "she just barked which normally she whines when she sees another dog"
     }
    ],
    "dormant": false
@@ -6633,6 +6673,36 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 28",
+     "source": "Tiarra Roberts visit report 1:59 PM",
+     "office": false,
+     "note": "BRODY ATE - first food taken after three days of refusals. On the Dec 28 afternoon visit Tiarra found the food looking untouched. Feeding it by hand and tossing it like a treat both failed. Sprinkling treats over the bowl worked: he ate the whole bowl, she added more food with a little treat crumbled over it, and he kept eating. This is the trick that worked today, in this sitter's hands, on one visit.",
+     "quote": "I sprinkled some treats on his food bowl and he started eating, immediately."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Tiarra Roberts visit report 1:59 PM",
+     "office": false,
+     "note": "COSEQUIN WENT IN. On the same afternoon visit the supplement was given between two treats and Brody took it. The report's medication field is marked Yes. This matters because the Dec 27 visits found his pills sitting uneaten in the bowl.",
+     "quote": "I put the Cosequin supplement between two treats and he ate it."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Tiarra Roberts visit report 1:59 PM",
+     "office": false,
+     "note": "STILL LIMPING on the Dec 28 afternoon visit. The report says the limp is still there, described as a little. No leg is named in this report and nothing is said about whether it is better or worse than earlier in the week.",
+     "quote": "He was limping a little still."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 27",
      "source": "Monica Hopewell visit report",
      "office": true,
@@ -6708,36 +6778,6 @@
      "office": true,
      "note": "Two door rules in the old Pet Care Note were not carried into the new Company Notes and now appear nowhere: do not lock the door going into the house, and shut the garage door AND the second entry door while entering, because Brody has free roam. A sitter working from the new notes alone would not know either.",
      "quote": "Do not lock the door going into the house"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Oct 3",
-     "source": "Tiarra Roberts updated contact information for Ryan Stanton (4:56 PM)",
-     "office": true,
-     "note": "2 scoops of dry food from the clear container next to the kitchen table, with 2 Cosequin hip/joint tablets crumbled over it, bottle on the kitchen table. The old note also said to photograph the bowl before feeding; that line was not carried over.",
-     "quote": "He will eat 1x a day during the mid-day visit."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 28",
-     "source": "Ryan Stanton message 9:43 AM",
-     "office": false,
-     "note": "Owner says some days Brody just is not interested in his dry food and ends up eating the following day or night. His way of getting him started is offering a few pieces of kibble. He adds that the Cosequin is not prescription so he is not worried about a missed day.",
-     "quote": "There are some days he just doesn’t seem interested in his dry food."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 28",
-     "source": "Ryan Stanton message 9:50 AM",
-     "office": false,
-     "note": "Second feeding trick from the owner: break the treats up and put them on top of the food bowl. He also thinks Brody may simply be sick of the flavor, which has happened before.",
-     "quote": "I can also usually get him going by breaking up those treats and putting them on top of the bowl."
     }
    ],
    "dormant": false
@@ -8545,6 +8585,16 @@
      "quote": "Careful when entering/exiting, Merlin & Suzaiko free-roam"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Tiarra Roberts visit report 1:14 PM",
+     "office": false,
+     "note": "The sitter reported the front door handle feeling loose on the Dec 28 afternoon visit and told the client directly in the same message. Worth watching on the next visits in case it is working its way loose.",
+     "quote": "Your front door handle seems a bit loose."
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -8583,16 +8633,6 @@
      "office": false,
      "note": "For today only, the client says no harnesses - the three leashes hang on the coat closet door and it does not matter which dog gets which. Note the Important Notes rewritten later the same afternoon still say leashes are next to the front door, so the two do not agree on where they are kept.",
      "quote": "there are 3 leashes on the door of the coat closet, and it doesn't matter who gets which, and no harnesses today"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Client message 12:25 PM",
-     "office": false,
-     "note": "Cold-weather option the client offered for today's visit: walk the two little dogs only until they go #1, then take Ruri out on her own. She says Merlin and Ruri already went #2 this morning and Suzaiko usually waits until before bed, so they should not need to go again.",
-     "quote": "you can just walk the 2 little dogs until they go #1, then Ruri by herself"
     }
    ],
    "dormant": false
