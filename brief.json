@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T08:20:07-05:00",
+ "generated": "2026-12-28T09:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1403,6 +1403,16 @@
      "quote": "Check side, back gate is CLOSED (left corner) before letting them out"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Client message 8:35 AM Dec 28",
+     "office": false,
+     "note": "ONLY TWO DOGS HOME TODAY. At 8:35 AM Dec 28 Regina wrote that she has Milo with her and only the girls, India and Lila, are at the house. Today's sitter has already acknowledged it and said she will arrive around noon, so the visit is covered and nothing needs answering. Worth noting only because the standing rule in this brief about keeping Lila and India apart at the start of a visit concerns exactly the two dogs who are there. She gives no return date for Milo.",
+     "quote": "I have Milo.with me. So just the girls are home"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -1441,16 +1451,6 @@
      "office": false,
      "note": "Standing: backyard visits only, no walks. This rule is first in the Important Notes and the brief was not carrying it.",
      "quote": "Backyard visits ONLY, no walks"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 26",
-     "source": "Important and Company Notes updated by Tiarra Roberts, 12:56 PM",
-     "office": false,
-     "note": "Standing: shut the kennel doors so Milo does not steal bones. Treats are on top of the kennel in the dog room.",
-     "quote": "Shut kennel doors so Milo does not steal bones"
     }
    ],
    "dormant": false
@@ -7956,6 +7956,16 @@
      "quote": "Measure out food and measure out broth or water. Add Gland X in PM"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Shannon Anderson visit report, 8:51 AM Dec 28",
+     "office": false,
+     "note": "AM PILL CONFIRMED GIVEN THIS MORNING. After two days of dosing errors in both directions, the 8:51 AM Dec 28 report states plainly that Penny got her pill from the blue bottle. This closes out the morning half of the Gland X / AM-pill confusion for today; the report says nothing about the PM supplement, which was missed last night, so tonight is still unconfirmed. A trainee named Tom was shadowing this visit and took no photos, which is why the report has none.",
+     "quote": "Penny did get her pill from the blue bottle."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -7984,16 +7994,6 @@
      "office": false,
      "note": "Dec 27 morning visit: indoor accidents in the living room and upstairs, both cleaned with before/after photos. Sitter also cleaned all litter boxes, vacuumed around the downstairs box, and found no eggs. She flagged broth and chicken feed as looking low - the client's message answers the feed question.",
      "quote": "There were accidents both in the living room and upstairs."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Michelle Carrara visit report, 10:27 AM Dec 27",
-     "office": false,
-     "note": "Bean (cat) could not be found at the Dec 27 morning visit. The sitter checked his usual hiding spots and did not locate him. No sign of a problem reported, but sitters should expect to have to look for him and should confirm he is seen and eating at later visits.",
-     "quote": "Bean was hiding."
     }
    ],
    "dormant": false
