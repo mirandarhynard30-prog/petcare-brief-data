@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T20:20:05-05:00",
+ "generated": "2026-12-27T21:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7312,6 +7312,26 @@
      "quote": "On the walk, she stumbled for a second so I turned to home."
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Client message 8:52 PM",
+     "office": true,
+     "note": "UPDATE ON TONIGHT'S COLLAPSE. At 8:52 PM Jennifer messaged from Metro Animal Emergency that the vet has already ruled out anything immediately life threatening, and that she is back in the waiting room waiting to be seen. She adds that one of Suka's eyes is twitching and wonders whether these are seizures, and that the rest of Suka's body is OK. Still no diagnosis. Her 7:49 PM question to the office about whether Suka was leaning her head on the midday walk is still unanswered.",
+     "quote": "They already ruled out anything immediately life threatening so we are now back in the waiting room and waiting for the vet"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Client message 8:59 PM",
+     "office": false,
+     "note": "At 8:59 PM Jennifer confirmed the twitching is facial, not just the one eye, and described it as seizure-like. She attached a video with this message. This is the owner's own description, not a vet's finding - no diagnosis had been given at the time she wrote.",
+     "quote": "Yeah her eye/ face is twitching like a seizure"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
@@ -7380,26 +7400,6 @@
      "office": true,
      "note": "Owner confirms that Suka refusing her snacks is out of character for her. This is the owner's own read on the same visit where the sitter reported the back leg worse and the walk cut short.",
      "quote": "That’s unusual for her to not eat her snacks.!!!!!"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Josh Stone (sitter)",
-     "office": false,
-     "note": "Josh messaged at 7:59 PM, about his visit the previous day, Dec 26, offering it as a timeline reference: Suka was normal and healthy and he saw nothing out of the ordinary in her behavior. Useful for dating the onset.",
-     "quote": "my visit yesterday on the 26th Suka was normal and healthy"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 23",
-     "source": "Jennifer Wagar has sent you a new message.",
-     "office": false,
-     "note": "The owner's own explanation of Bruno not coming for his harness, replying to Lacey Govil's Dec 23 morning report. She says this is something he does: he sits on the couch and she has to go over and put the harness on him there. Handling point for sitters - go to him on the couch rather than waiting for him to come. This also speaks to the Dec 12 reports of Bruno not coming to the door, though the client does not link them herself.",
-     "quote": "Sometimes Bruno does that where he just sits on the couch and I have to go over to him and put his harness on."
     }
    ],
    "dormant": false
