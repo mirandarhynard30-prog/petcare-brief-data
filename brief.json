@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:20:06-05:00",
+ "generated": "2026-12-27T19:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -5184,6 +5184,16 @@
      "quote": "It was great! We did our usual route and everything went as planned"
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 27",
+     "source": "Beth Nickel private message, 6:26 PM Dec 27",
+     "office": true,
+     "note": "OFFICE - CLIENT SAYS LOUIE WAS NOT FED AT TODAY'S VISIT. Beth wrote at 6:26 PM Dec 27 that she had just got home and found Louie's food still sitting next to the sink, ready to go. She says she booked a feed visit and asks whether that is right. She adds that she does not want to be the one complaining and that she did leave a tip along with cupcakes and a thank-you note for the sitters. Unanswered as of this run and it needs a reply tonight plus a check of what was actually done at the visit.",
+     "quote": "Miranda, Louie wasn’t fed! I don’t want to be the one complaining. But today he wasn’t fed."
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -5262,16 +5272,6 @@
      "office": true,
      "note": "The no-walks rule was DELETED from Important Notes in this edit (present in Previously, absent from the new text). The brief still carries backyard-visits-only from Nov 25, and Beth's own message the same day points out where the leashes are 'if you take them for a walk'. So walks may now be allowed, but nothing says so outright. Office should settle it before tonight's overnight.",
      "quote": "No walks, backyard visit ONLY"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Client message from Beth Nickel, Dec 27 9:09 AM",
-     "office": false,
-     "note": "Beth wrote this morning that food will be prepared in advance for the 3pm feeding and the sitter only needs to add a little water to it. Her message also gave an entry detail, which is deliberately not recorded here.",
-     "quote": "Food will be ready for 3pm feeding. Just add a little h2o to hydrate."
     }
    ],
    "dormant": false
