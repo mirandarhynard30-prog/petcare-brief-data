@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T19:20:07-05:00",
+ "generated": "2026-12-28T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -11,6 +11,16 @@
     "Little Mr Sir"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Private message from Kelly Huntington, 2:27 PM Dec 28",
+     "office": true,
+     "note": "OFFICE - RESCHEDULE REQUEST WITH NO REPLY YET. At 2:27 PM Dec 28 the client asked to move her two pending visits off Thu Jan 21 and Thu Jan 28 and onto Mon Jan 18 and Mon Jan 25 as 8:00-8:30 AM visits, offering 8:30-9:00 AM as an alternative. She says she is open to any AM visit those weeks if the sitter's schedule changes. She closes by asking what the office thinks, so this needs an answer.",
+     "quote": "I have 2 pending visits for Thurs 1/21 and Thurs 1/28."
+    },
     {
      "cat": "schedule",
      "sev": "high",
@@ -120,16 +130,6 @@
      "office": true,
      "note": "Kelly does not want an extra visit added this week beyond the one already on Tuesday, and is unsure which dates the office meant. She asks whether Mon the 28th and Wed the 30th were intended, in which case either of those mornings is fine. Needs a reply confirming which dates.",
      "quote": "If you mean tomorrow and this Wed the 16 I dont really want to add another visit this week"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 13",
-     "source": "Kelly Huntington message, Dec 13 1:33 PM",
-     "office": true,
-     "note": "Kelly says she will not be home for tonight's visit or for Tuesday, and adds that she will not be able to reply to messages while she is away and will catch up when she leaves. So do not expect an answer from her on either of those visits. She does not say where she is or give a return time.",
-     "quote": "I will not be home for tonight’s visit or Tuesday but I look forward to meeting you soon!"
     }
    ],
    "dormant": false
@@ -723,6 +723,16 @@
     "Walker"
    ],
    "items": [
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Private message from Angela Jozsa, 7:19 PM Dec 28",
+     "office": true,
+     "note": "CANCELS THE WHOLE WEEK AND REVERSES HER DEC 27 MESSAGE. At 7:19 PM Dec 28 the client (signs as Carol) wrote by private message that she does not need a dog walker at all this week, and that service should resume as usual the Monday after New Year's. Her Dec 27 message asking for Wednesday and Thursday only is now void. Nothing in the message says the Wed Dec 30 and Thu Dec 31 visits have been taken off the schedule, so the office still has to pull them and confirm the restart date - she gives no calendar date for 'the Monday after New Year's', which reads as Mon Jan 4.",
+     "quote": "I’m sorry, Miranda as it is I will not need a Dog Walker this week at all."
+    },
     {
      "cat": "schedule",
      "sev": "high",
@@ -3186,9 +3196,19 @@
      "office": true,
      "note": "Same deletion took the heating-pad setting and water routine: pad in the living room corner by the tv behind the chair, 95 degrees, set in 12-hour periods; two cups by the couch filled with ice and water, towel underneath swapped when sopping; litter into the lidded can by the toilet.",
      "quote": "I usually leave this on at 95 degrees all the time."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 28",
+     "source": "Pet Care Note update by Tiarra Roberts, 2:27 PM Dec 28",
+     "office": false,
+     "note": "Notes reorganised 2:27 PM Dec 28: 'Trash day: Thursday' moved from Important Notes to Company Notes and the bullets reordered. No instruction changed - DO NOT PET still stands.",
+     "quote": ""
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Anna Caraboolad",
@@ -3408,6 +3428,16 @@
      "quote": "I would not like you to keep Tommy from walking Archie. Archie and I don’t like change."
     },
     {
+     "cat": "home",
+     "sev": "low",
+     "type": "standing",
+     "date": "Dec 28",
+     "source": "Pet Care Note update by Tiarra Roberts, 2:42 PM Dec 28",
+     "office": false,
+     "note": "Important Notes rewritten 2:42 PM Dec 28: 'poop bags' renamed '#2 bags', and the disposal line lost the words 'in complex', so the dumpster is now less precisely located. Nothing else changed.",
+     "quote": ""
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -3436,16 +3466,6 @@
      "office": false,
      "note": "Client asked at 9:26 AM for the sitter to come as soon as possible because he had a breakfast date. Thomas Rakovec had already messaged at 9:14 AM saying he would be there in 25 minutes, and the visit report came in at 10:08 AM, so the visit went ahead. No office action appears outstanding.",
      "quote": "Come soonest I have a breakfast date"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Thomas Rakovec visit report, Dec 15 morning walk",
-     "office": false,
-     "note": "Archie went both #1 and #2 on the Dec 15 morning walk and the consistency field reads firm and healthy. That follows the Dec 14 walk, where he went #1 but no #2.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -6723,6 +6743,26 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 28",
+     "source": "Client message from Ryan Stanton, 5:33 PM Dec 28",
+     "office": false,
+     "note": "NEW FOOD ON SITE AND BRODY ATE IT UNPROMPTED. The client's aunt went to the house about 5 PM Dec 28 with a different-flavour dry food and some toppers. She tried a scoop of the new food with something on top and he dug right in - taken without the hand-feeding the sitters had needed over the last few days. The client says Brody is set on food until the Dec 29 afternoon visit, and adds that he may need to go #2 that night.",
+     "quote": "She tried a scoop of the new food with something on top and he dug right in."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Client message from Ryan Stanton, 5:41 PM Dec 28",
+     "office": false,
+     "note": "FEEDING AMOUNT FOR THE NEW FOOD, confirmed by the client at 5:41 PM Dec 28: two scoops of the new food with a little topper. The two scoops match the Pet Care Note, but the container does not - the Pet Care Note says dry food is in the clear container next to the kitchen table, while the client says the new food is in a small light blue bag his aunt brought. Which one to use at the Dec 29 afternoon feed is not spelled out; the client's message reads as the new bag.",
+     "quote": "Two scoops of the new with a little topper is fine"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 27",
      "source": "Monica Hopewell visit report",
      "office": true,
@@ -6778,26 +6818,6 @@
      "office": false,
      "note": "Client confirms Brody gets 2 Cosequin on top of his food every day, ongoing. Sent as a yes-answer to a question, so it is unclear whether this is the same as the two Dog is Human vitamins already noted for the morning visit or a separate daily supplement - check the Pet Care Note before doubling up.",
      "quote": "Yes still doing 2 Cosequin on top of his food every day"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Oct 3",
-     "source": "Tiarra Roberts updated contact information for Ryan Stanton (4:56 PM)",
-     "office": false,
-     "note": "Visits are fenced-backyard potty breaks only, no walks. The long Pet Care Note was replaced by this one line and the care detail moved into Company Notes, which had been empty. First time this client has reached the brief.",
-     "quote": "FENCED BACKYARD VISITS ONLY"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "standing",
-     "date": "Oct 3",
-     "source": "Tiarra Roberts updated contact information for Ryan Stanton (4:56 PM)",
-     "office": true,
-     "note": "Two door rules in the old Pet Care Note were not carried into the new Company Notes and now appear nowhere: do not lock the door going into the house, and shut the garage door AND the second entry door while entering, because Brody has free roam. A sitter working from the new notes alone would not know either.",
-     "quote": "Do not lock the door going into the house"
     }
    ],
    "dormant": false
