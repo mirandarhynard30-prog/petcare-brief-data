@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:20:08-05:00",
+ "generated": "2026-12-29T11:20:12-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -460,6 +460,16 @@
      "quote": "He also does not like the liver one and giblet one."
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Chelsea Tompkins visit report",
+     "office": false,
+     "note": "Two large dogs were out on the walking route again, second day running. Sitter kept Gordy well back from them because they looked likely to pull their owner over.",
+     "quote": "we had to stand far back from them because it looked like they were gonna pull their owner over"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -518,6 +528,16 @@
      "office": true,
      "note": "Gordy went #2 three times on the Dec 16 morning walk and the stool consistency field was marked as diarrhea. Chelsea's written note does not mention it at all - she describes the walk as going well and says he ate his food afterward - so it is unclear whether the client was told. Worth confirming with Chelsea and checking at the next visit.",
      "quote": "It was very loose/ diarrhea but pet seems fine otherwise"
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Chelsea Tompkins visit report",
+     "office": false,
+     "note": "Gordy's stool was logged as slightly loose on this visit; sitter did not flag it as a concern.",
+     "quote": "It was a little loose but not concerning"
     },
     {
      "cat": "health",
@@ -1313,6 +1333,16 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Tiarra Roberts visit report",
+     "office": false,
+     "note": "The usual entry door is sticking and would not open; Monica could not get in on her last visit either. Tiarra came in through the front door and left through the breezeway door, and locked the front door at the handle.",
+     "quote": "The door we enter through was sticking. Monica could not get in either"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -1383,6 +1413,16 @@
      "quote": "Check side, back gate is CLOSED (left corner) before letting them out"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Client message",
+     "office": true,
+     "note": "Client replied that the breezeway door has no deadbolt and is opened with the keypad entry code (code is in Time To Pet), and asked whether that did not work. Still unanswered.",
+     "quote": "Note there is no deadbolt on the door to the breezeway."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -1411,26 +1451,6 @@
      "office": true,
      "note": "OFFICE CHECK. The standing note says Lila and India are kept apart at the start of every visit. This report has all three dogs taken out together and says nothing about separating them. The email does not say whether the rule was followed or no longer applies - confirm which.",
      "quote": "I grabbed all three pups and we had a straight out back."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 23",
-     "source": "Tiarra Roberts contact information update, 6:02 PM",
-     "office": true,
-     "note": "Important Notes edited tonight. The rule keeping Lila and India apart at the start of the visit is UNCHANGED and still stands, which answers half of the open Dec 23 question about the report that had all three dogs out together - the rule was not quietly removed. One line was added: bring #2 bags and clean up after the pups. The pre-release gate check is still absent from Important Notes after this edit.",
-     "quote": "Keep Lila and India separated, at first, during beginning of visit (high energy together)"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Nov 26",
-     "source": "Important Notes updated by Tiarra Roberts, 12:56 PM",
-     "office": false,
-     "note": "Standing: backyard visits only, no walks. This rule is first in the Important Notes and the brief was not carrying it.",
-     "quote": "Backyard visits ONLY, no walks"
     }
    ],
    "dormant": false
@@ -1703,6 +1723,16 @@
      "office": false,
      "note": "Client spells out the difference between the two dogs if one gets loose: Nova comes back when called, Astra bolts. She says the dogs have halo collars for this but they were on charge the last time Astra got out. She agrees to a garage hand-off going forward, so sitters should take and return the dogs through the garage rather than the front door.",
      "quote": "nova comes straight back when called, but astra will bolt"
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Monica Hopewell message",
+     "office": true,
+     "note": "Sitter says today's visit was Nova's day but the schedule showed Astra's picture, and the visit report's pet section is headed Astra while the write-up is about Nova. Which dog the visit is attached to needs checking in Time To Pet.",
+     "quote": "I do believe it's Nova's day even though it has Astras picture on there."
     },
     {
      "cat": "behavior",
@@ -8298,6 +8328,16 @@
     },
     {
      "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Lacey Govil visit report",
+     "office": false,
+     "note": "Sassie reacted to another dog at the back of the building - barking, jumping and a growl. Sitter moved her away from the area and she settled with gentle handling.",
+     "quote": "Sassie immediately started barking and jumping and even did a little growl!"
+    },
+    {
+     "cat": "behavior",
      "sev": "low",
      "type": "recent",
      "date": "Dec 28",
@@ -9355,6 +9395,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 29",
+     "source": "Client private message",
+     "office": true,
+     "note": "Client cancelled Murphy's walk for Friday, January 1. Needs removing from the schedule.",
+     "quote": "We will cancel Murphy’s scheduled walk on Friday, January 1st."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 17",
      "source": "Charlene & Phil Szunyog client message, Dec 17 12:02 PM",
      "office": true,
@@ -9460,16 +9510,6 @@
      "office": true,
      "note": "OFFICE ACTION. Tiarra cut the Dec 16 walk 10 minutes short because Murphy was unwell and wrote that she would have Miranda change it to a 20 minute visit. Check whether that change was actually made to the Dec 16 visit length and the billing for it. The report does not say the office ever confirmed it.",
      "quote": "We ended the walk 10 minutes early."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 8",
-     "source": "Pet Care Note updated by Tiarra Roberts",
-     "office": false,
-     "note": "The visit is a walk for Murphy - keep him moving and hurry him along if he stops to sniff.",
-     "quote": "Focus is on walking Murphy, hurry him along if he starts to sniff"
     }
    ],
    "dormant": false
