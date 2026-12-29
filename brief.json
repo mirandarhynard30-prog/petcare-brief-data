@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:20:07-05:00",
+ "generated": "2026-12-28T22:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6783,6 +6783,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 28",
+     "source": "Tiarra Roberts visit report, 9:09 PM Dec 28",
+     "office": false,
+     "note": "Evening visit about 9:09 PM Dec 28: Brody was still limping. The sitter says it seems to be his rear leg bothering him, but does not say which side. He sat down and then lay down partway around the yard.",
+     "quote": "he's still limping slightly."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 27",
      "source": "Monica Hopewell visit report",
      "office": true,
@@ -6828,16 +6838,6 @@
      "office": false,
      "note": "For this week's visits only, while the leg is sore, Brody is to be leash walked around the backyard / fence line instead of being let out to roam free as usual. It may take a couple of laps for him to do all his business; once he has, the sitter can come back inside for the rest of the visit. The client framed this as a preference for this week, not a permanent change.",
      "quote": "I would prefer he is leash walked around the backyard/fence line instead of letting him roam free per usual"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 26",
-     "source": "Client message",
-     "office": false,
-     "note": "Client confirms Brody gets 2 Cosequin on top of his food every day, ongoing. Sent as a yes-answer to a question, so it is unclear whether this is the same as the two Dog is Human vitamins already noted for the morning visit or a separate daily supplement - check the Pet Care Note before doubling up.",
-     "quote": "Yes still doing 2 Cosequin on top of his food every day"
     }
    ],
    "dormant": false
