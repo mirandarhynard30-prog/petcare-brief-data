@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:20:12-05:00",
+ "generated": "2026-12-29T12:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -318,6 +318,26 @@
      "quote": "gave Emma her eye drops"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Thomas Rakovec visit report, Dec 29 midday",
+     "office": false,
+     "note": "New indoor spot for Berry. He went #1 by the table next to the love seat, which the sitter says is a new spot; Thomas cleaned and sanitized it and put a pee pad down there as a precaution. The other pee pads were fine. Worth a look on the next visit.",
+     "quote": "Berry went #1 on a new spot right by the table by the love seat"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Thomas Rakovec visit report, Dec 29 midday",
+     "office": false,
+     "note": "Berry slid out of his diaper during this visit and the sitter put it back on. The brief already records that Berry wears a diaper; this is the first report of it coming off on its own, so check the fit on arrival.",
+     "quote": "put Bs diaper back on he slid out of"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -396,26 +416,6 @@
      "office": false,
      "note": "Berry wears a diaper and it was changed on the Dec 14 visit. The email does not say how often it needs changing.",
      "quote": "changed B diaper"
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 13",
-     "source": "Liz Wainio private message, Dec 13",
-     "office": true,
-     "note": "Liz says next week goes back to Monday through Friday and that she has entered the visit requests herself; no meals required on those visits. The submitted requests still need processing in the office.",
-     "quote": "It will be back to Monday through Friday. No meals required."
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 24",
-     "source": "Thomas Rakovec left a message for Liz Wainio.",
-     "office": false,
-     "note": "Dec 24 midday elimination fields: Stella and Berry both went #2, consistency firm and healthy. Emma went #1 but the report logs no #2. Louie's entry also reads no #2 and the email does not record whether he went #1 at all. Single visit, no other symptom reported. Outside time was kept short because of the cold.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -1464,6 +1464,16 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Harvett Ellington visit report, Dec 29 midday",
+     "office": false,
+     "note": "Bismarck refused the walk for a second day running - he met the sitter at the door but would not go out, so the visit stayed in the backyard. He still investigated everything out there. Matches the Dec 28 refusal and the client's standing note that he often does not want a full walk.",
+     "quote": "he didn't feel like going out today, so we stayed in the backyard"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -1564,14 +1574,14 @@
      "quote": "That bucket under the sink is our compost bucket! No need to clean it out or do the trash"
     },
     {
-     "cat": "behavior",
+     "cat": "home",
      "sev": "low",
      "type": "recent",
-     "date": "Dec 28",
-     "source": "Kiara Streety visit report, Dec 28 morning visit",
+     "date": "Dec 29",
+     "source": "Harvett Ellington visit report, Dec 29 midday",
      "office": false,
-     "note": "Bismark refused the walk again on the Dec 28 morning visit. He left the gate and got about two minutes down the street, turned back, was coaxed on, and turned back a second time; the sitter accepted it and spent the visit with him in the fenced back yard instead, sitting and lying down for rubs. Water bowls refilled and treats given. This is consistent with the Dec 19 standing note that he often does not want a full walk and with the short Dec 22 walk, so backyard time instead of a walk should be treated as a normal outcome for him rather than a problem. The report does not mention his hind leg either way.",
-     "quote": "he turned right around I tried to pull him to at least walk and he turned around again"
+     "note": "Supplies flagged on this visit: Bismarck's treats are getting low. The sitter did give a treat on the visit, so there were still some left.",
+     "quote": ""
     }
    ],
    "dormant": false
@@ -5651,6 +5661,16 @@
      "quote": "Our house cleaning team comes tomorrow and then every other Thursday so you can mark those as days not to come"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Shannon Anderson visit report, Dec 29 midday",
+     "office": false,
+     "note": "People were in the house during this visit. Cars in the driveway on arrival and a vacuum running in the kitchen, still going when the sitter left; the dogs barked because they were startled. Shannon checked with Miranda that the visit was still on before going in. Not stated who was there - the brief has an older note about a cleaning team, but this report does not say so.",
+     "quote": "I noticed vehicles in the driveway and double checked with Miranda to make sure we were still scheduled"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -5699,6 +5719,16 @@
      "office": true,
      "note": "On the Dec 14 midday visit Shannon reported a door not fully closed as she was shutting the garage before going inside. The message does not say which door or whether she closed it; the report's own security question says she entered through the garage and the garage door was fully closed before leaving. Worth confirming with her.",
      "quote": "As I was closing the garage before entering the home, I noticed the door was not closed all the way."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Shannon Anderson visit report, Dec 29 midday",
+     "office": false,
+     "note": "There are two water fountains, one in the kitchen and a second in the exercise room. Both were low on this visit and the sitter wiped and refilled both. Worth checking the exercise-room one as well, not just the kitchen.",
+     "quote": "I noticed the kitchen water fountain low"
     }
    ],
    "dormant": false
