@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T05:20:05-05:00",
+ "generated": "2026-12-29T06:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7948,6 +7948,26 @@
     {
      "cat": "health",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Thomas Rakovec visit report, 10:40 PM Dec 28",
+     "office": true,
+     "note": "TWO MORE INDOOR #2 ACCIDENTS AT THE DEC 28 BEDTIME VISIT. Thomas Rakovec cleaned up a couple of #2 accidents from the dogs and binned them. The report does not say which dog or where in the house. Both dogs' own #2 on this visit was recorded as firm and healthy, so the accidents are indoor messes rather than a stool-quality problem. This is the second Dec 28 visit to find a mess indoors - the 2:00 PM visit already reported a pet being sick.",
+     "quote": "there were a couple of #2 accidents from the pups which I cleaned up and tossed in the garbage"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Thomas Rakovec visit report, 10:40 PM Dec 28",
+     "office": true,
+     "note": "BEAN STILL NOT FOUND AT THE DEC 28 BEDTIME VISIT. The sitter could not find Bean again and is not treating it as a problem. Read with the earlier reports this is the fourth visit in a row - Dec 27 2:15 PM, Dec 28 morning, Dec 28 afternoon and now Dec 28 bedtime - where no sitter has laid eyes on this cat. The family is away.",
+     "quote": "Everything went great but still could find Bean"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
      "type": "standing",
      "date": "Dec 27",
      "source": "Client private message, Dec 27 10:00 AM",
@@ -8034,26 +8054,6 @@
      "office": false,
      "note": "AM PILL CONFIRMED GIVEN THIS MORNING. After two days of dosing errors in both directions, the 8:51 AM Dec 28 report states plainly that Penny got her pill from the blue bottle. This closes out the morning half of the Gland X / AM-pill confusion for today; the report says nothing about the PM supplement, which was missed last night, so tonight is still unconfirmed. A trainee named Tom was shadowing this visit and took no photos, which is why the report has none.",
      "quote": "Penny did get her pill from the blue bottle."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Thomas Rakovec visit report",
-     "office": false,
-     "note": "Bean could not be found anywhere during the Dec 28 morning visit. The other animals were all accounted for. No sign of a problem was reported, but the next sitter should confirm Bean is seen.",
-     "quote": "I looked everywhere for Bean but could not find him."
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Thomas Rakovec visit report",
-     "office": true,
-     "note": "The Dec 28 morning report answered Yes to pet supplies getting low but gave no detail anywhere in the report, so which supply is low is unknown. Office needs to ask the sitter before the next visit.",
-     "quote": ""
     }
    ],
    "dormant": false
