@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T09:20:05-05:00",
+ "generated": "2026-12-29T10:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7976,6 +7976,16 @@
      "quote": "Trying to get him out of there is usually not an easy task."
     },
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Thomas Rakovec visit report, Dec 29 9:26 AM",
+     "office": false,
+     "note": "Bean still not confirmed at the Dec 29 morning visit. The sitter searched but the report does not say whether the two spots the client gave that morning - the box spring under the bed and upstairs under the chair by the water fountain - were actually checked. Client has asked that Bean not be stressed out.",
+     "quote": "We looked for Bean everywhere but like you guys said he's prob in the bed spring"
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -8044,16 +8054,6 @@
      "office": true,
      "note": "THE PM SUPPLEMENT WAS NOT GIVEN TONIGHT. The 9:12 PM sitter prepared the girls' dinner and left the supplements out, describing them as due to be given in the morning. That reading contradicts the standing instruction in the brief, which puts Gland X in at the PM visit - 1/2 tsp for Penny Rue, 1/4 tsp for Valentine - and it follows this morning's error, where both dogs were given supplements at breakfast. Her sentence is ambiguous: it may mean she left them out by accident, or that she left them out deliberately because they had already been given this morning. Either way tonight's dose did not go in, and the AM-versus-PM question the brief has been carrying is now actively confusing sitters.",
      "quote": "I prepared their dinner, without their supplements due to be given this morning by accident."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 22",
-     "source": "Shannon Anderson visit report",
-     "office": false,
-     "note": "Penny gets an AM pill mixed into her breakfast food. Dose and details are in Time To Pet - follow them there.",
-     "quote": "I measured out everything and added Penny's AM pill to her food."
     }
    ],
    "dormant": false
