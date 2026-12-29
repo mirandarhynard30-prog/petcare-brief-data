@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T07:20:05-05:00",
+ "generated": "2026-12-29T09:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7936,6 +7936,46 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Shannon Anderson, 8:47-8:59 AM Dec 29",
+     "office": false,
+     "note": "BEAN HAS BEEN SIGHTED - this closes the run of visits with no sighting. Shannon Anderson says she saw him behind the couch on the night of Dec 28 and photographed him; she states the photo of the beady eyes was Bean and that it was the only picture she could get with her camera. She thinks he may come out again later.",
+     "quote": "I did see him last night. He may come out again later"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Derek and Shannon Larsen client message, 8:46 AM Dec 29",
+     "office": false,
+     "note": "CLIENT ASKED FOR A PROPER SEARCH FOR BEAN. They say they have not seen him on his food camera at all. Treat finding and confirming Bean as a task on each visit, not a glance.",
+     "quote": "Are you guys able to really look for Bean? We haven't seen him on his food camera at all"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 29",
+     "source": "Derek Larsen client message, 8:55 AM Dec 29",
+     "office": false,
+     "note": "CLIENT-SUPPLIED HIDING SPOTS FOR BEAN. Besides behind the couch, Derek says another spot is upstairs underneath the chair by the water fountain. Check there before concluding Bean cannot be found.",
+     "quote": "another spot Bean could be is upstairs underneath the chair by the water fountain"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 29",
+     "source": "Derek Larsen client message, 8:58 AM Dec 29",
+     "office": false,
+     "note": "BEAN'S SECOND HIDING SPOT IS INSIDE THE BOX SPRING UNDER THE CLIENTS' BED. Derek says if Bean is not under the upstairs chair he is up inside the box spring. His own method is to stomp a little and be the only one in the room. The client then wrote that he does not want Bean stressed out, so do not force him out - look, confirm, and leave him be.",
+     "quote": "Trying to get him out of there is usually not an easy task."
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -8014,46 +8054,6 @@
      "office": false,
      "note": "Penny gets an AM pill mixed into her breakfast food. Dose and details are in Time To Pet - follow them there.",
      "quote": "I measured out everything and added Penny's AM pill to her food."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 20",
-     "source": "Pet Care Note updated by Tiarra Roberts",
-     "office": false,
-     "note": "The backyard-only rule was strengthened today to say explicitly that there are no walks. Earlier the line read only 'Backyard visits ONLY'. Keep both dogs in the yard.",
-     "quote": "Backyard visits ONLY, no walks"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 20",
-     "source": "Pet Care Note rewrite by Tiarra Roberts, Nov 20 1:30 PM",
-     "office": true,
-     "note": "Per-dog feeding amounts are now in the note for the first time: 80 for Penny Rue and 25 for Valentine, fed 2x daily morning and bedtime, Fresh Pet Vital from the fridge, weighed on the scale in the right-hand drawer of the island counter across from the fridge. THE NOTE DOES NOT STATE THE UNIT for 80 and 25 - a scale is specified, so grams is plausible, but no unit is written anywhere in the note. Office should confirm the unit before a sitter guesses.",
-     "quote": "80 for Penny Rue/25 for Valentine, scale is in right-hand drawer, in island counter"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 20",
-     "source": "Pet Care Note rewrite by Tiarra Roberts, Nov 20 1:30 PM",
-     "office": false,
-     "note": "Feeding method and evening additive: measure out the food, then measure out broth or water, and add Gland X at the PM visit - 1/2 tsp for Penny Rue, 1/4 tsp for Valentine. The 1:30 PM edit changed this line from 'broth' to 'broth or water'.",
-     "quote": "Measure out food and measure out broth or water. Add Gland X in PM"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Shannon Anderson visit report, 8:51 AM Dec 28",
-     "office": false,
-     "note": "AM PILL CONFIRMED GIVEN THIS MORNING. After two days of dosing errors in both directions, the 8:51 AM Dec 28 report states plainly that Penny got her pill from the blue bottle. This closes out the morning half of the Gland X / AM-pill confusion for today; the report says nothing about the PM supplement, which was missed last night, so tonight is still unconfirmed. A trainee named Tom was shadowing this visit and took no photos, which is why the report has none.",
-     "quote": "Penny did get her pill from the blue bottle."
     }
    ],
    "dormant": false
