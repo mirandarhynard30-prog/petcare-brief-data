@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T12:20:05-05:00",
+ "generated": "2026-12-29T13:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -691,6 +691,16 @@
      "source": "Terry M private message 10:56 AM",
      "note": "Client is home today working in the basement and will not come up, so the visit runs as normal except that the sitter does not need to arm or disarm the alarm.",
      "quote": "I will be in the basement working. I will not come up from my office"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Wendy Marquard visit report",
+     "office": false,
+     "note": "Wendy kept CJ and Rex clear of a garbage truck on the walk. The report does not say whether either dog reacted, so this reads as the sitter's own precaution rather than a known trigger.",
+     "quote": "I stayed away from the garbage truck"
     }
    ],
    "dormant": false
@@ -1423,6 +1433,16 @@
      "quote": "Note there is no deadbolt on the door to the breezeway."
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Tiarra Roberts visit report",
+     "office": true,
+     "note": "Entry door had to be forced open on today's visit and Tiarra suggests the latch needs lubricating. Second report in two days of this door sticking.",
+     "quote": "We got in okay, but we did have to push the door very hard. It may need some wd-40 on the latch."
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -1441,16 +1461,6 @@
      "office": false,
      "note": "ACCESS PROBLEM on the Dec 23 drop-in: the breezeway door would not open from the outside even though it was unlocked. The sitter went in by the front door instead and left through the breezeway. Expect to use the front door on arrival.",
      "quote": "even though it was unlocked I couldn't get it open from the outside"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 23",
-     "source": "Monica Hopewell visit report",
-     "office": true,
-     "note": "OFFICE CHECK. The standing note says Lila and India are kept apart at the start of every visit. This report has all three dogs taken out together and says nothing about separating them. The email does not say whether the rule was followed or no longer applies - confirm which.",
-     "quote": "I grabbed all three pups and we had a straight out back."
     }
    ],
    "dormant": false
@@ -2776,6 +2786,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Paulo Garcia private message",
+     "office": true,
+     "note": "Client cancelled the Dec 31 and Jan 1 visits in a private message. Nothing in this two-day window shows the office acknowledging it or taking them off the schedule.",
+     "quote": "I also won’t need you guys to come Dec 31 or Jan 1"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
@@ -2846,6 +2866,16 @@
      "quote": ""
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Paulo Garcia message",
+     "office": false,
+     "note": "Client said only Archer was to be walked on today's visit because Milo was at daycare.",
+     "quote": "Only archer today, since Milo is at daycare"
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -2874,26 +2904,6 @@
      "office": true,
      "note": "Milo's #2 on the midday walk is described in the narrative as almost ice-cream texture - the first time his stool consistency has been described rather than left blank. The report's own '#2?' field for Milo was again left unanswered while the narrative says both dogs went, so the two parts of the report disagree. Worth asking Paulo whether anything changed, given the run of Milo reports since Nov 25 with #1 recorded and #2 missing.",
      "quote": "Both boys went numbers one and two (Milo number two is almost ice cream 🍦 texture)"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Harvett Ellington visit report, 11:57 AM",
-     "office": true,
-     "note": "Milo again went #1 with no #2 on the Dec 16 midday walk - his '#2?' field was left unanswered entirely rather than marked no, so the structured data understates it. Archer went both, firm and healthy. This extends the run of no-#2 days the brief has tracked for Milo since Nov 25 (Nov 25, Dec 11, Dec 14, Dec 15 and now Dec 16). The Dec 14 item already suggested mentioning it to the client; at five reports it is worth actually raising with Paulo.",
-     "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Harvett Ellington visit report, Dec 15 midday visit",
-     "office": false,
-     "note": "Milo went #1 but no #2 again on the Dec 15 midday walk, while Archer went both #1 and #2 with the consistency recorded as firm and healthy. This continues the run of no-#2 days for Milo that the brief has been tracking. On this report Milo's '#2?' question was left unanswered and only the consistency field carries the answer, so the structured data understates it.",
-     "quote": "No #2 today"
     }
    ],
    "dormant": false
