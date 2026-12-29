@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:20:05-05:00",
+ "generated": "2026-12-28T21:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -623,6 +623,16 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Wendy Marquard visit report, 12:23 PM Dec 28",
+     "office": true,
+     "note": "THE HOUSE ALARM MAY NOT HAVE BEEN ARMED after the Dec 28 visit. The sitter's written message ends by asking whether the alarm set, while the structured field on the same report records the alarm as set Yes. The report does not resolve which is right. Confirm with the client that the house was armed and check whether the sitter needs the arming step shown to her.",
+     "quote": "The alarm didn't set?"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -860,6 +870,26 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 28",
+     "source": "Jade Popovitz visit report, 9:59 AM Dec 28",
+     "office": true,
+     "note": "Chloe was WALKED again on the Dec 28 morning visit by Jade Popovitz - the latest outing logged against the walking restriction this brief has been tracking, and the first recorded since the two on Dec 23. Jade describes a full walk against the wind with Chloe sniffing both sides of the sidewalk and getting short runs in. The structured walk field reads usual route, everything went as planned. Melody was home during the visit.",
+     "quote": "Our walk went well even though she was fighting the wind."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Harvett Ellington visit report, 2:59 PM Dec 28",
+     "office": true,
+     "note": "SECOND outing of Dec 28. Harvett Ellington's afternoon visit took Chloe outside again, separately from Jade Popovitz's morning walk already in this delta. That is two outings in one day by two different sitters, the same pattern recorded on Dec 21, Dec 22 and Dec 23. Note also that Harvett's written description of the stool does not match the structured field, which reads firm and healthy.",
+     "quote": "Made numbers one and two ( more firm than ice-cream texture)."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 23",
      "source": "Elizabeth Sigler visit report, Dec 23 morning",
      "office": true,
@@ -955,26 +985,6 @@
      "office": true,
      "note": "Chloe was taken outside AGAIN on the Dec 18 afternoon visit, by Jade Popovitz - a second outing today after Kiara Streety's morning one, and the sixth the brief has recorded since the walk restriction was raised. Jade says there was almost two inches of snow and Chloe had to trudge through it to reach her grass; she kept the walk short so Chloe did not get too cold, then removed as much snow from her fur as she could and took her upstairs to eat and warm up. The structured walk field still reads usual route, everything went as planned. The walk was shortened for the weather, not because of any instruction - the restriction is still not in writing.",
      "quote": "It looks like almost two inches so Chloe had to trudge through to get to her grass."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 17",
-     "source": "Harvett Ellington visit report, Dec 17 morning visit",
-     "office": false,
-     "note": "Chloe was taken outside again on the Dec 17 morning visit by Harvett Ellington - the walk/outside-time field reads usual route, everything as planned. This follows outings on Dec 15 and Dec 16 and continues the pattern the brief has been recording since Nov 26.",
-     "quote": "Went outside to explore"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 17",
-     "source": "Elizabeth Sigler visit report, Dec 17 afternoon",
-     "office": true,
-     "note": "Chloe was taken out and WALKED again on the Dec 17 afternoon visit by Elizabeth Sigler - a second outing on Dec 17, after Harvett Ellington had already taken her out that morning. The report describes the route as going towards Fairmount, crossing near the corner house, a little past the house and back; she went #1. The walk/outside-time field reads usual route, everything as planned. The walking restriction is still being contradicted - the office needs to either lift it or tell the sitters to stop.",
-     "quote": "Today’s walk took us towards Fairmount."
     }
    ],
    "dormant": false
@@ -1132,6 +1142,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 28",
+     "source": "Tiarra Roberts visit report, 8:31 PM Dec 28",
+     "office": true,
+     "note": "Dec 28 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine and the report's medication field is answered Yes. A treat was given straight afterwards, the same sequence the brief has been flagging to the office since Dec 22. Georgie also had his paws done with paw protect, went #1 three times early in the walk and #2, consistency firm, and the sitter brought in the mail and a package.",
+     "quote": "I helped Mary Ann with his eyedrops and medicine 💊, giving him a treat afterwards."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 25",
      "source": "Tiarra Roberts visit report, Dec 25 evening",
      "office": true,
@@ -1237,16 +1257,6 @@
      "office": false,
      "note": "Dec 19 evening visit. The sitter helped Mary Ann with Georgie's eyedrops and medicine and the report's medication field is marked Yes, then gave him a treat AND ice cubes. Ice cubes are the point: this is the seventh evening the brief has recorded them since the no-ice-cubes instruction from his dental work. The Dec 18 evening report recorded none, so the pattern resumed rather than running unbroken. Otherwise a good visit - walked the usual route at 30 degrees, forward motion but no pulling, went #1 and #2 with consistency recorded as firm and healthy, paw protect on afterwards, no supplies low.",
      "quote": "Giving him a treat and ice cubes, after."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Grace Keeler visit report 8:04 PM",
-     "office": true,
-     "note": "Georgie was given an ice cube again on the Dec 16 evening visit. This is the sixth evening the brief has recorded ice cubes since the no-ice-cubes point from his dental work was first flagged - Dec 10, Dec 13, Dec 14, Dec 15 and now Dec 16 - and it is still not confirmed either way. The office needs to settle whether that restriction is lifted and tell the sitters, because a different sitter is doing it each night.",
-     "quote": "I treated Georgie to an ice cube before helping you with his nightly pill and eye drops."
     }
    ],
    "dormant": false
@@ -2459,6 +2469,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 28",
+     "source": "Monica Hopewell visit report, 1:29 PM Dec 28",
+     "office": false,
+     "note": "Follow-up on Ripley's limp watch, last recorded Dec 19 when the client said she was still limping four days on. The Dec 28 midday report makes no mention of the leg or any limp: she did the full route down to the second cul-de-sac, pulled on the leash and went both #1 and #2, consistency firm. The report does not state that the limp has resolved, only that it is not mentioned.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 24",
      "source": "Tiarra Roberts visit report, Dec 24 afternoon",
      "office": false,
@@ -2816,6 +2836,16 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Kiara Streety visit report, 12:24 PM Dec 28",
+     "office": false,
+     "note": "Milo's walk was cut short on the Dec 28 visit and finished in the backyard instead. The sitter says he was not listening, pulling a lot, and there were kids out, so she judged the backyard safer. This follows the Dec 18 report of him pulling the sitter off her feet and the Dec 17 note about chasing cars. The structured walk field still reads usual route, everything went as planned, which contradicts her written account. Archer was walked separately and was fine.",
+     "quote": "He was not really listening today and a lot of pulling and kids were out so I had to put him in the backyard"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -2876,6 +2906,16 @@
      "quote": ""
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Kiara Streety visit report, 12:24 PM Dec 28",
+     "office": false,
+     "note": "Two supply problems at the Dec 28 visit. There was no liner in the trash bin by the garage, so the sitter left the #2 bag beside the bin rather than in it. Archer's leash baggie had run out of bags and the sitter refilled it. Both dogs' water bowls were also empty on arrival and she put fresh water in both.",
+     "quote": "Poop bags by trash by garage there is no trash bag in it so I laid it next to it"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -2914,26 +2954,6 @@
      "office": false,
      "note": "Milo went #1 but no #2 again on the Dec 15 midday walk, while Archer went both #1 and #2 with the consistency recorded as firm and healthy. This continues the run of no-#2 days for Milo that the brief has been tracking. On this report Milo's '#2?' question was left unanswered and only the consistency field carries the answer, so the structured data understates it.",
      "quote": "No #2 today"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Kiara Streety visit report for Paulo Garcia, Dec 14 12:46 PM",
-     "office": false,
-     "note": "How the Dec 14 visit was run with the two dogs: Milo was walked first, then put back in his crate while Archer was leashed for his own walk. Archer met the sitter at the door and Milo was let out while treats were given and leashes sorted. One sitter's approach on one visit rather than a stated house rule. Rainy day - she wiped both dogs' paws coming back in to keep the floors clean.",
-     "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 7",
-     "source": "Harvett Ellington post-visit report, Dec 7 midday",
-     "office": false,
-     "note": "Harvett's Dec 7 midday report says Milo had a soft #2. The structured field for Milo only records that he went #2 - no consistency option was answered - so the soft stool comes from the sitter's written note. Worth watching whether it repeats.",
-     "quote": "Milo had soft number 2 and Archer went twice!!!"
     }
    ],
    "dormant": false
