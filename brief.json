@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T18:20:05-05:00",
+ "generated": "2026-12-28T19:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1901,6 +1901,16 @@
      "quote": ""
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 28",
+     "source": "Robin Lewis visit report, 6:34 PM",
+     "office": true,
+     "note": "Sitter Robin Lewis visited in the evening with the client home, and her report says she now knows where to order the insulin from - so the reorder question from earlier today has a source but the report does not say an order was placed. AMBIGUITY WORTH RESOLVING: this report names SANDY as the cat whose insulin was discussed, while every earlier note in the brief records BUTTERCUP as the cat on insulin. Confirm with the client which cat is on insulin before anyone orders or doses.",
+     "quote": "It was a pleasure to sit and brush Sandy and know where to order her insulin from."
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -1969,16 +1979,6 @@
      "office": true,
      "note": "One of the cats at this client is on INSULIN. This is the first mention of insulin anywhere in the notifications for Marcella Singer - no insulin instruction is carried in the brief and no pet is named in the message, so which cat (Buttercup or Simba), the dose and the timing are all unknown from the mail. The exchange is about watching the insulin being given before taking it on. AMBIGUITY: Time To Pet logs both messages as Robin Lewis messaging the client by Text Message only, but the wording reads as if the sitter is asking to come earlier to watch the owner do it; who said which line cannot be settled from the email. Office should confirm the insulin protocol in Time To Pet.",
      "quote": "Would like to watch how you give the cat insulin."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Client message 1:29 PM",
-     "office": true,
-     "note": "OFFICE - JAN 4 ACCESS WINDOW. The client wrote at 1:29 PM that cleaners are coming Monday January 4 to shampoo the upholstery and that they do not know how long it will take. She does not say what this means for that day's visit or give a time, so the office needs to settle the visit timing for Jan 4 with her rather than guess.",
-     "quote": "Next Monday the 4th, cleaning women coming to shampoo upholstery, they don't know how long it will take."
     }
    ],
    "dormant": false
