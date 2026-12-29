@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T17:20:06-05:00",
+ "generated": "2026-12-29T18:20:10-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2466,14 +2466,13 @@
      "quote": "She knows exactly which house has the new puppy in the second cul-de-sac because that's the house that she stops at"
     },
     {
-     "cat": "behavior",
+     "cat": "health",
      "sev": "low",
      "type": "recent",
-     "date": "Dec 28",
-     "source": "Monica Hopewell visit report 1:29 PM",
+     "date": "Dec 29",
      "office": false,
-     "note": "On the Dec 28 midday walk Ripley did the full usual route down to the second cul-de-sac and went #1 and #2, recorded as firm and healthy. Passing a blonde Golden Retriever on the way down she barked, where the sitter says she normally whines at another dog, and the sitter calls that the only difference in an otherwise normal walk. The report does not mention the limp either way, and does not say whether she passed the house with the new puppy that the standing route warning covers. The client was home for this visit.",
-     "quote": "she just barked which normally she whines when she sees another dog"
+     "note": "Ripley went #1 several times but no #2; consistency answered 'No #2 today'.",
+     "quote": "She went #1 a few times but no #2"
     }
    ],
    "dormant": false
@@ -3398,6 +3397,15 @@
      "quote": "I would not like you to keep Tommy from walking Archie. Archie and I don’t like change."
     },
     {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 29",
+     "office": false,
+     "note": "Walk cut short for the cold - sitter picked the shortened-walk option. Archie was dressed for it and still went #1 and #2, logged firm and healthy.",
+     "quote": "We went on a decent walk but cut it shorter due to the weather"
+    },
+    {
      "cat": "home",
      "sev": "low",
      "type": "standing",
@@ -3426,16 +3434,6 @@
      "office": false,
      "note": "Follow-up on Archie's left-leg limp, last actually seen on Dec 16. The Dec 21 morning report again makes no mention of the leg and Thomas Rakovec describes him as rambunctious with a great walk, so the limp appears to have resolved. Stool recorded as firm and healthy.",
      "quote": "Arrived at Rays house to walk a rambunctious Archie."
-    },
-    {
-     "cat": "schedule",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 18",
-     "source": "Client message, Dec 18 9:26 AM",
-     "office": false,
-     "note": "Client asked at 9:26 AM for the sitter to come as soon as possible because he had a breakfast date. Thomas Rakovec had already messaged at 9:14 AM saying he would be there in 25 minutes, and the visit report came in at 10:08 AM, so the visit went ahead. No office action appears outstanding.",
-     "quote": "Come soonest I have a breakfast date"
     }
    ],
    "dormant": false
@@ -3737,6 +3735,15 @@
      "office": false,
      "note": "Opting out of the mail-pickup service - her mailbox is inside the clubhouse, which has controlled access and needs a fob. No mail to collect.",
      "quote": "my mailbox is within the clubhouse that has controlled access and requires a fob to access"
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 29",
+     "office": false,
+     "note": "Usual route takes Aayla to a gated dog park. A toddler came to the fence; Aayla was friendly but unusually shy sniffing her, which the sitter had not seen before. Stool firm and healthy.",
+     "quote": "Aayla was acting super shy while smelling the toddler"
     },
     {
      "cat": "home",
@@ -8751,6 +8758,24 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 29",
+     "office": false,
+     "note": "Walk was split: both dogs round the block to the left, Lola handed back at the door first as she struggled with the pace, then Luc went round again at a faster pace. Lola went #1 but no #2. One day's report, not confirmed as the standing routine.",
+     "quote": "She did go number one but she didn't go Number two"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 29",
+     "office": false,
+     "note": "Luc met a goldendoodle he knows and plays with and pulled hard to reach her; sitter walked him past. Sitter unsure of the breed.",
+     "quote": "Luc wanted to go to her very badly, but we kept walking"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 28",
      "source": "Chrissy George visit report, Dec 28 11:30 AM walk",
      "office": false,
@@ -8766,26 +8791,6 @@
      "office": true,
      "note": "The Christmas Day midday visit was apparently not expected by the client - Josh opens the report by apologising for surprising her with it. The walk went ahead and the client was home. Office to confirm the visit was on the schedule and is billed as intended; the email does not say why it was unexpected.",
      "quote": "Sorry we surprised you with a visit today but I'm happy that it worked out in Luc and Lola's favor!"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 24",
-     "source": "Company Notes updated by Margaret Bill, Dec 24",
-     "office": false,
-     "note": "Company Notes gained one new line today: Lola has arthritis as well as Cushing's disease and cannot keep pace with Luc. Walk to Lola's pace and expect her to lag or stop. The rest of the Company Notes are unchanged from the previous version. Separately, the pet formerly recorded as Luke was renamed Luc the same morning - same dog, so earlier reports naming Luke refer to Luc.",
-     "quote": "Lola struggles to keep up with Luc due to arthritis and Cushings disease"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 24",
-     "source": "Margaret Bill visit report, Dec 24 midday",
-     "office": false,
-     "note": "The Dec 24 midday walk went to the RIGHT out of the house, then the side streets and up South Edgerton - away from the direction the notes warn about, where the neighbour's loose Newfoundland is. First report since Dec 14 that does not go left. Both went #1, Luc went #2, firm and healthy.",
-     "quote": "We went to the right and then around the side streets, and then we went straight up South Edgerton."
     }
    ],
    "dormant": false
