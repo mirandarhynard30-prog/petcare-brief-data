@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T05:20:06-05:00",
+ "generated": "2026-12-30T06:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8542,6 +8542,26 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 30",
+     "source": "Client message 5:56 AM Dec 30",
+     "office": false,
+     "note": "DO NOT FILL RURI'S CRATE WATER HIGH. The client wrote this morning that about 1/4 of the bowl is right, so Ruri does not have an accident or hold her urine too long. She says the same applies to Merlin - he tends to have accidents if he has too much access to water. Just enough for a quick drink. This is a level rule for the crate/day bowls and sits alongside the existing Dec 24 rule not to fill waters at all at evening visits.",
+     "quote": "please not fill Ruri's crate water too high. Just about 1/4 of the bowl is good"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Client message 6:08 AM Dec 30",
+     "office": false,
+     "note": "ONE-OFF FOR TODAY'S VISIT: the client asked at 6:08 AM that a sitter put 1 scoop of kibble in Ruri's bowl before leaving. She sent it as a follow-up to the water message. Today only as written - she does not say to repeat it.",
+     "quote": "could you guys put 1 scoop of kibble in Ruri's bowl before you leave today?"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -8640,26 +8660,6 @@
      "office": true,
      "note": "The same update REMOVED two handling bullets that were there before: the do-not-pet-or-excite rule and the separate 'DO NOT PET' leash for Ruri. The email does not say whether that was deliberate or an editing slip, so the office should confirm before sitters stop following it. Quote below is the removed wording, not current instruction.",
      "quote": "Do not pet or excite dogs when you enter, cannot hold bladder"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 28",
-     "source": "Pet Care Note updated by Tiarra Roberts, 2:40 PM Dec 28",
-     "office": false,
-     "note": "Water bowl locations changed in the same Dec 28 update: three bowls, either side of the table and by the sliding glass door, where the note previously said either side of the table in the dining room. Ruri's crate bowl still needs water added.",
-     "quote": "Water: 3 bowls, either side of table and by sliding glass door"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 25",
-     "source": "Tiarra Roberts visit report, Dec 25 morning",
-     "office": false,
-     "note": "Suzaiko did not want his breakfast at the Christmas morning visit. He was out beforehand and went #1 three times and #2, so he was otherwise bright. Merlin and Ruri both ate. One missed meal only - worth watching at the next visit rather than acting on.",
-     "quote": "Suzaiko didn't seem to want to eat."
     }
    ],
    "dormant": false
