@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:20:05-05:00",
+ "generated": "2026-12-30T07:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8113,6 +8113,16 @@
      "quote": "Good evening, I'm checking to make sure that Penney and Valentine got fed dinner and got their night time meds."
     },
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 29",
+     "source": "Client message 11:00 PM",
+     "office": false,
+     "note": "MOVE THE CAT PLACEMAT AND BOWL TO THE MIDDLE OF THE TABLE WHEN DOING THE CAT BOWLS. The client wrote at 11:00 PM that where the bowl sits now, something blocks the camera and they cannot tell whether Bean has actually been eating. They say that camera exists only to confirm Bean is alive, because sitters rarely see him, and it is the only camera in the house. Reposition the placemat and bowl each time the cat bowls are done so the camera has a clear view.",
+     "quote": "When you do the cat bowls, can you move the placemat and bowel closer to the middle of the table?"
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -8121,16 +8131,6 @@
      "office": false,
      "note": "A PET WAS SICK ON THE DEC 28 AFTERNOON VISIT. The report's accident question was answered 'The pet got sick and I cleaned it up (before and after pictures included)', and the written report says there was an accident upstairs and another at the top of the stairs, both cleaned up. The report does not say which animal was sick, or which of the two messes was the sickness, so that is unresolved.",
      "quote": "There was an accident up stairs and one at the top stairs."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Thomas Rakovec visit report, 10:40 PM Dec 28",
-     "office": true,
-     "note": "TWO MORE INDOOR #2 ACCIDENTS AT THE DEC 28 BEDTIME VISIT. Thomas Rakovec cleaned up a couple of #2 accidents from the dogs and binned them. The report does not say which dog or where in the house. Both dogs' own #2 on this visit was recorded as firm and healthy, so the accidents are indoor messes rather than a stool-quality problem. This is the second Dec 28 visit to find a mess indoors - the 2:00 PM visit already reported a pet being sick.",
-     "quote": "there were a couple of #2 accidents from the pups which I cleaned up and tossed in the garbage"
     }
    ],
    "dormant": false
