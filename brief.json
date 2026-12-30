@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:20:11-05:00",
+ "generated": "2026-12-30T11:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6140,14 +6140,14 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
-     "date": "Sep 21",
-     "source": "Ed Buehrle private message to office, Sep 21 2:15am, replying to the Sep 21-27 scheduling notice",
+     "date": "Dec 30",
+     "source": "Client private message 10:43 AM",
      "office": true,
-     "note": "Ed is asking whether we can check on Remi this week (Sep 21-27) at 11am and 3pm on Wednesday and Thursday, plus an 11am visit on Tuesday and Friday. His wording on the second part is \"11 am not tues and fri?\" - most likely means \"11 am on Tues and Fri\" but that is ambiguous; confirm with Ed. Needs an office reply and booking.",
-     "quote": "Are you able to check on remi this week at 11 am and 3 pm wed thurs ?"
+     "note": "URGENT, SAME DAY. Ed is out of town and the son who was meant to be home today cannot be. He is asking for visits TODAY: this morning, this afternoon, and at 5 and 8. Sent 10:43 AM and not yet answered in the mailbox. The email does not say which pet or how long, though his only pet on file is Remi.",
+     "quote": "Can you send someone over today this am and afternoon. and 5 and 8?"
     }
    ],
-   "dormant": true
+   "dormant": false
   },
   {
    "name": "Gina Sullivan",
@@ -8015,6 +8015,26 @@
     {
      "cat": "behavior",
      "sev": "high",
+     "type": "standing",
+     "date": "Dec 30",
+     "source": "Company Notes updated by Tiarra Roberts 10:38 AM",
+     "office": false,
+     "note": "NEW STANDING RULE added to Company Notes today - do not play tug of war with Penny Rue. This line was not in the previous version of the notes.",
+     "quote": "Do not play tug of war with Penny Rue"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 30",
+     "source": "Important Notes updated by Tiarra Roberts 10:37 AM",
+     "office": false,
+     "note": "MEDICATION TIMING CLARIFIED in today's Important Notes edit. The vitamins and Gland X are now written as the BEDTIME visit where the older wording said PM. Rimadyl for Penny stays at half a tablet in the AM. Doses themselves are unchanged from the previous notes.",
+     "quote": "Add Gland X in BEDTIME (Penny Rue 1/2 tsp, Valentine 1/4 tsp)"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
      "type": "recent",
      "date": "Dec 29",
      "source": "Shannon Anderson, 8:47-8:59 AM Dec 29",
@@ -8111,26 +8131,6 @@
      "office": true,
      "note": "Dinner and night meds were MISSED at the Dec 29 bedtime visit. Tiarra's 9:22 PM report said the cat bowls were checked and good but the dogs were not fed; the client noticed at 10:39 PM and asked. Tiarra returned about 11:42 PM, fed the dogs and says she added the supplements. Her follow-up report does not say whether the night meds themselves were given - that is unconfirmed, not a claim either way.",
      "quote": "Good evening, I'm checking to make sure that Penney and Valentine got fed dinner and got their night time meds."
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 29",
-     "source": "Client message 11:00 PM",
-     "office": false,
-     "note": "MOVE THE CAT PLACEMAT AND BOWL TO THE MIDDLE OF THE TABLE WHEN DOING THE CAT BOWLS. The client wrote at 11:00 PM that where the bowl sits now, something blocks the camera and they cannot tell whether Bean has actually been eating. They say that camera exists only to confirm Bean is alive, because sitters rarely see him, and it is the only camera in the house. Reposition the placemat and bowl each time the cat bowls are done so the camera has a clear view.",
-     "quote": "When you do the cat bowls, can you move the placemat and bowel closer to the middle of the table?"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Michelle Carrara visit report, 2:00 PM Dec 28",
-     "office": false,
-     "note": "A PET WAS SICK ON THE DEC 28 AFTERNOON VISIT. The report's accident question was answered 'The pet got sick and I cleaned it up (before and after pictures included)', and the written report says there was an accident upstairs and another at the top of the stairs, both cleaned up. The report does not say which animal was sick, or which of the two messes was the sickness, so that is unresolved.",
-     "quote": "There was an accident up stairs and one at the top stairs."
     }
    ],
    "dormant": false
@@ -9958,6 +9958,48 @@
      "office": false,
      "note": "A pet named Lady Plunkett was added to this account at 8:41 PM on Dec 28. The notification carries no species, age or handling detail. This is a brand-new client with no visit reports and no client messages in the last 400 days, so there are no handling, access or feeding notes for this household anywhere in the brief - read the pet's profile in Time To Pet before the visit rather than relying on this page.",
      "quote": "Doreen Plunkett has added a pet with name Lady Plunkett to their account."
+    }
+   ],
+   "dormant": false
+  },
+  {
+   "name": "Stephanie Everett",
+   "url": "https://www.timetopet.com/dashboard/client/st2bks8PnDd1",
+   "pets": [
+    "Axel",
+    "Nugget",
+    "Ace"
+   ],
+   "items": [
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Ellie Lambacher visit report 11:00 AM",
+     "office": false,
+     "note": "One of the cats regurgitated food on the carpet by the dining room table. Ellie cleaned it up and recorded it under the accident question as 'The pet got sick and I cleaned it up'. She described it as nothing too concerning. The report does not say which of the three cats was sick.",
+     "quote": "We did notice some regurgitation of some food on the carpet by the dining room table"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Ellie Lambacher visit report 11:00 AM",
+     "office": false,
+     "note": "CARE ROUTINE AS CARRIED OUT ON THE FIRST VISIT, not a confirmed standing rule - there are still no care notes in the system for this client. Ellie and Josh gave each of the three cats a quarter can of food, put the open can back in the fridge, topped off the water and did a full litter change out. The cats were friendly and welcoming.",
+     "quote": "We gave 1/4 of the food to each cat and once we gave the food we put the remaining open can in the refrigerator."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Ellie Lambacher visit report 11:00 AM",
+     "office": false,
+     "note": "Entry and exit on the first visit was through the garage. Waste went in the outside trash can. No supplies were reported low. Again, this is what the sitter did, not a documented standing instruction.",
+     "quote": "I entered through the garage door, garage door is fully closed before leaving"
     }
    ],
    "dormant": false
