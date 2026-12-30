@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:20:10-05:00",
+ "generated": "2026-12-29T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1122,6 +1122,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 29",
+     "source": "Tiarra Roberts evening visit report",
+     "office": false,
+     "note": "Dec 29 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine, then gave him treats afterwards. Same pattern as the Dec 19-28 evening visits.",
+     "quote": "I helped Mary Ann with his eyedrops and medicine"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 28",
      "source": "Tiarra Roberts visit report, 8:31 PM Dec 28",
      "office": true,
@@ -1227,16 +1237,6 @@
      "office": false,
      "note": "Georgie was given treats and ice cubes again after the eyedrops and medicine on the Dec 20 evening visit. The brief has recorded ice cubes on several previous evenings since the no-ice-cubes point from his dental work.",
      "quote": "Giving him treats and ice cubes, after."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 19",
-     "source": "Tiarra Roberts visit report, Dec 19 evening visit",
-     "office": false,
-     "note": "Dec 19 evening visit. The sitter helped Mary Ann with Georgie's eyedrops and medicine and the report's medication field is marked Yes, then gave him a treat AND ice cubes. Ice cubes are the point: this is the seventh evening the brief has recorded them since the no-ice-cubes instruction from his dental work. The Dec 18 evening report recorded none, so the pattern resumed rather than running unbroken. Otherwise a good visit - walked the usual route at 30 degrees, forward motion but no pulling, went #1 and #2 with consistency recorded as firm and healthy, paw protect on afterwards, no supplies low.",
-     "quote": "Giving him a treat and ice cubes, after."
     }
    ],
    "dormant": false
