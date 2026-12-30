@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:20:05-05:00",
+ "generated": "2026-12-30T18:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -253,6 +253,16 @@
      "office": true,
      "note": "OFFICE - UNANSWERED FEEDING QUESTION. Margaret found food sitting on top of Rusty's pen and does not know whether it should be fed at the next visit. She asked the office to let her know. No answer yet.",
      "quote": "rusty had food on top of her pen, but I wasn't sure if I should feed it to her or not next time."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Client message, 5:21 PM",
+     "office": false,
+     "note": "ANSWER TO MARGARET'S FEEDING QUESTION FROM THE EVENING VISIT. The food sitting on top of Rusty's pen is leftover from yesterday, and the client says it was fine to feed it to her today. This closes the open question in the evening visit report; the client does not say what to do with leftover food on future visits.",
+     "quote": "Thats leftover food from yesterday but totally okay if you gave it to her today!"
     },
     {
      "cat": "health",
@@ -2115,6 +2125,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Client private message, 5:33 PM",
+     "office": true,
+     "note": "OFFICE - CLIENT IS WAITING ON US TO SCHEDULE. Replying to the office at 5:33 PM, the client offers to have Shannon stop by so she can be shown how Daffodil's sling is used, and asks how to set that up. The message ends on that question, so the office owes her an answer on how to book it. She does not name a day or time.",
+     "quote": "We would be glad to have Shannon stop by if she’d like to see how it’s used."
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "standing",
@@ -2195,6 +2215,26 @@
      "quote": "a padded sling that goes under her belly to support her"
     },
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Client private message, 5:33 PM",
+     "office": true,
+     "note": "The client agrees to keep Shannon on this account for now. She is answering the office's news about Kathy's family member and calls this a transition, but the message does not say what the transition is or how long 'for now' runs.",
+     "quote": "I agree that for now, sticking with Shannon might be best during this transition."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Client private message, 5:33 PM",
+     "office": false,
+     "note": "FIRST UPDATE ON THE SLING SINCE DEC 13. The client says Daffodil has done ok with it, that they have not needed it much at home because they added more floor coverings, and that the groomer used it recently with no issues reported. This is the client's own account, not a sitter's.",
+     "quote": "Daff has seemed to do ok with the sling"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "standing",
@@ -2203,16 +2243,6 @@
      "office": false,
      "note": "Vet's assessment at an appointment the week of Dec 7: likely a combination of aging with muscle weakness, a presumed degree of hearing loss, related pain or discomfort, and potentially something neurological. Loss of peripheral vision in one eye was also noted.",
      "quote": "a combination of aging (muscle weakness, presumed degree of hearing loss), some related pain/discomfort, and potentially something neurological"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Aug 20",
-     "source": "Kathy Sullenberger",
-     "office": false,
-     "note": "A sitter confirmed she will watch for lawn-chemical warning signs; the client's original caution is not in this thread.",
-     "quote": "I will be aware of the yard chemical signs."
     }
    ],
    "dormant": false
