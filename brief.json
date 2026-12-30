@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:20:06-05:00",
+ "generated": "2026-12-29T22:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3635,6 +3635,26 @@
      "office": false,
      "note": "The building (the Ashton) has been having trouble getting Marcia's entry fob working. Her daughter asks that if a sitter cannot get in and Marcia is not there to let them in, the sitter go to the front desk and building staff will let them in. She expects it to be sorted out soon.",
      "quote": "go to the front desk and they will let you in to her apartment"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 29",
+     "source": "Client message from Sheryl, Marcia's daughter, 9:14 PM",
+     "office": false,
+     "note": "ROUTE TO APARTMENT 284 INSIDE THE ASHTON, sent by Marcia's daughter after the move. Walking in toward the front desk, turn right toward the assisted living dining room; with the dining room ahead of you, turn left and the elevators are on the left. Take the elevator to the second floor and turn left as you exit. Walk to the end of the hall and turn right, keep walking, and 284 is the first room on the right after you pass another hall on your right. The little microscope sits on the shelf outside her door, as it did at the old room.",
+     "quote": "The little microscope is on the shelf outside her door, just like it was in the other room."
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Client message from Sheryl, Marcia's daughter, 9:14 PM",
+     "office": true,
+     "note": "NO FOB AVAILABLE FOR SITTERS AS OF TONIGHT. At 9:14 PM Sheryl confirmed there is no fob for sitters to use at the moment. This hardens the earlier Dec 29 note from 'the building is having trouble getting the fob working' into a confirmed gap, so the front desk fallback is the live plan for the next visit until the office hears the fob is sorted.",
+     "quote": "as of tonight there is no fob in it"
     },
     {
      "cat": "schedule",
@@ -8075,6 +8095,46 @@
     {
      "cat": "health",
      "sev": "high",
+     "type": "standing",
+     "date": "Dec 29",
+     "source": "Important Notes updated by Tiarra Roberts",
+     "office": false,
+     "note": "DOG MEDICATION AND SUPPLEMENTS, from the client's Important Notes as they stand after the Dec 29 update. Penny gets Rimadyl, 1/2 tablet in the AM. In the PM, add Gland X - Penny Rue 1/2 tsp, Valentine 1/4 tsp. PM vitamins: Penny gets 1 full Cosequin, 1 Fortiflora and 2 big parts of hip and joint chew; Valentine gets 1/2 Cosequin, 1/2 Fortiflora and 2 corners of Penny's hip and joint chew. This regimen was not previously carried in the brief - it lived only in the client's notes.",
+     "quote": "Meds: Rimadyl for Penny, Give 1/2 tablet in AM"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 29",
+     "source": "Important Notes updated by Tiarra Roberts",
+     "office": false,
+     "note": "DOG FEEDING. Fresh Pet Vital from the fridge twice daily, at the morning and bedtime visits. Penny: 225g Fresh Pet plus 80g broth/water. Valentine: 60g fresh pet plus 25g broth/water. The scale is in the right-hand drawer of the kitchen island counter, across from the fridge, or on the counter.",
+     "quote": "Dogs are fed Fresh Pet Vital (fridge) 2x daily (morning/bedtime)"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 29",
+     "source": "Important Notes updated by Tiarra Roberts",
+     "office": false,
+     "note": "BACKYARD VISITS ONLY - no walks. The dogs go out in the fenced back yard, which is how the Dec 29 reports describe outside time.",
+     "quote": "Backyard visits ONLY, no walks"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Tiarra Roberts bedtime visit report, 9:22 PM",
+     "office": true,
+     "note": "ANOTHER INDOOR ACCIDENT AT THE DEC 29 BEDTIME VISIT. Tiarra Roberts cleaned up an accident upstairs and the report's accident question was answered 'There was a potty accident and I cleaned it up (before and after pictures included)'. The report does not say which animal. This follows the sick pet on the Dec 28 afternoon visit and two #2 accidents at the Dec 28 bedtime visit, so it is the third day running.",
+     "quote": "There was a little accident upstairs that I cleaned up."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
      "type": "recent",
      "date": "Dec 28",
      "source": "Michelle Carrara visit report, 2:00 PM Dec 28",
@@ -8101,46 +8161,6 @@
      "office": true,
      "note": "BEAN STILL NOT FOUND AT THE DEC 28 BEDTIME VISIT. The sitter could not find Bean again and is not treating it as a problem. Read with the earlier reports this is the fourth visit in a row - Dec 27 2:15 PM, Dec 28 morning, Dec 28 afternoon and now Dec 28 bedtime - where no sitter has laid eyes on this cat. The family is away.",
      "quote": "Everything went great but still could find Bean"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 27",
-     "source": "Client private message, Dec 27 10:00 AM",
-     "office": true,
-     "note": "MEDICATION TIMING CORRECTED BY CLIENT. The Dec 27 morning sitter reported preparing breakfast 'including supplements/meds'; the client wrote back that only Penney's rimadyl belongs with breakfast and every other supplement and med is for the EVENING feeding. The Nov 22 item only says 'Penny gets an AM pill mixed into her breakfast food' - it does not name it or say the rest is evening-only, so a sitter following the note as written can over-medicate. Office: reconcile into the Pet Care Note.",
-     "quote": "which should only be at night time besides Penney getting the rimadyl once in the morning"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Michelle Carrara visit report, 10:27 AM Dec 27",
-     "office": true,
-     "note": "THE SITTER HAS CONFIRMED THE MORNING MEDICATION ERROR IN HER OWN WORDS. In a follow-up report at 10:27 AM she states she accidentally gave BOTH Penny Rue and Valentine their PM supplements at the morning feeding, and that she did give Penny Rue her rimadyl. All were hand fed. This is the sitter's own account of the error the client flagged separately; it names both dogs and confirms the PM supplements were in fact administered this morning. The evening sitter must be told so the PM supplements are NOT given again tonight - double-dose risk for both dogs. Office to confirm with the client whether tonight's supplements should be skipped.",
-     "quote": "accidentally gave each of them their PM supplements-"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Tiarra Roberts visit report, 2:15 PM",
-     "office": true,
-     "note": "Bean (cat) was not in his usual spot behind the couch at the 2:15 PM visit. This is the second visit in a row with no sighting - he was also not located at the morning visit. The report does not say whether she looked anywhere else, so it is unclear whether he was searched for or simply not seen.",
-     "quote": "Bean was not behind the couch."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Visit report, Shannon Anderson, 9:12 PM",
-     "office": true,
-     "note": "THE PM SUPPLEMENT WAS NOT GIVEN TONIGHT. The 9:12 PM sitter prepared the girls' dinner and left the supplements out, describing them as due to be given in the morning. That reading contradicts the standing instruction in the brief, which puts Gland X in at the PM visit - 1/2 tsp for Penny Rue, 1/4 tsp for Valentine - and it follows this morning's error, where both dogs were given supplements at breakfast. Her sentence is ambiguous: it may mean she left them out by accident, or that she left them out deliberately because they had already been given this morning. Either way tonight's dose did not go in, and the AM-versus-PM question the brief has been carrying is now actively confusing sitters.",
-     "quote": "I prepared their dinner, without their supplements due to be given this morning by accident."
     }
    ],
    "dormant": false
