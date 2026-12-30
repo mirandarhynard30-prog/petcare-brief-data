@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:20:05-05:00",
+ "generated": "2026-12-30T13:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -523,20 +523,20 @@
      "cat": "health",
      "sev": "low",
      "type": "recent",
-     "date": "Dec 29",
-     "source": "Chelsea Tompkins visit report",
+     "date": "Dec 30",
+     "source": "Chelsea Tompkins visit report 10:29 AM",
      "office": false,
-     "note": "Gordy's stool was logged as slightly loose on this visit; sitter did not flag it as a concern.",
-     "quote": "It was a little loose but not concerning"
+     "note": "Gordy's #2 on the Dec 30 morning walk was recorded as a little loose but not concerning; he went #1 a number of times. He crossed to both sides of the street to sniff. The report does not mention the two large loose dogs the sitter reported on the route on Dec 28 and Dec 29, so this run of reports says nothing either way about them today.",
+     "quote": ""
     },
     {
      "cat": "health",
      "sev": "low",
      "type": "recent",
-     "date": "Dec 22",
-     "source": "Chelsea Tompkins visit report, Dec 22 10:32 AM",
+     "date": "Dec 29",
+     "source": "Chelsea Tompkins visit report",
      "office": false,
-     "note": "Chelsea's Dec 22 morning report records Gordy's stool as a little loose but not concerning. He went #1 several times and #2 once. Anna Marie was home during the visit and asked that the door not be locked.",
+     "note": "Gordy's stool was logged as slightly loose on this visit; sitter did not flag it as a concern.",
      "quote": "It was a little loose but not concerning"
     }
    ],
@@ -3040,6 +3040,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 30",
+     "source": "Dan Dantimo visit report 12:28 PM",
+     "office": false,
+     "note": "Holly went both #1 and #2 on the Dec 30 midday walk and the consistency field again reads a little loose but not concerning - the same wording used on Dec 25 and Dec 28, with a firm reading on Dec 26 in between. Client was home during the visit. Walk itself was normal; she was briefly distracted early on and largely ignored another dog at the cul de sac.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 28",
      "source": "Dan Dantimo visit report, 12:08 PM",
      "office": false,
@@ -3055,16 +3065,6 @@
      "office": false,
      "note": "Holly went both #1 and #2 on the Dec 26 midday walk and the consistency was recorded as firm and healthy. This is the first normal #2 recorded after the Dec 22 and Dec 24 reports of her struggling with it and the Dec 25 report of a little loose. Lynne was home during the visit.",
      "quote": "She went #1 and #2 and decided she was ready to come back home."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 25",
-     "source": "Dan Dantimo visit report, Dec 25 1:42 PM",
-     "office": false,
-     "note": "Holly's #2 on the Dec 25 midday walk was recorded as a little loose, which the sitter did not consider concerning. This follows earlier reports of her having difficulty with #2, so the next sitter should note what they see rather than assume it has settled.",
-     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
@@ -3645,6 +3645,16 @@
      "office": true,
      "note": "MOVING WITHIN THE BUILDING: the client wrote this morning that on Tuesday Dec 29 she moves to apartment 284, on the second floor of the same building she is in now. She says the lockbox will be the same and signs off 'See you next week in my new apartment'. The message also gives the full new street address, which is not recorded here - take it from the message and update the client record in Time To Pet. OFFICE: confirm the new apartment and any access change before the first visit on or after Dec 29, and make sure sitters scheduled that week are told the unit number has changed.",
      "quote": "On Tuesday, December 29, 2026 I will be moving to apartment 284 in the same building I am currently in."
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Kiara Streety visit report 12:27 PM",
+     "office": false,
+     "note": "FIRST VISIT REPORT FROM THE NEW APARTMENT and Freddy has settled - he was sitting on the chair when the sitter came in and was happy to see her. The hissing pattern held, though: she pet him while he was lying down and he turned on her, so she left him alone. Litter fully changed, fresh wet food and a cleaned bowl, no accidents, no supplies low.",
+     "quote": "I went and pet Freddy he was laying down than of course he gets mean so I left him alone"
     },
     {
      "cat": "behavior",
@@ -7389,6 +7399,26 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Client message 12:30 PM",
+     "office": false,
+     "note": "SUKA IMPROVING, client's own account at 12:30 PM Dec 30. Jennifer says Suka can walk without falling and the eye twitching has almost stopped. Her head is still tilted and she is still leaning to her left side. On the first day they got no further than across the street; today she went almost around the block at a slower pace, and Jennifer did not need any assistive device, just the harness.",
+     "quote": "She’s able to walk without falling and it seems like the eye twitching has almost stopped"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Client message 12:30 and 12:34 PM",
+     "office": true,
+     "note": "OFFICE ACTION. Jennifer confirms at 12:30 PM she needs a visit tomorrow (Thu Dec 31) and asks to lengthen the session because Suka is slower. At 12:34 PM she asks to bump it to a 45 minute for this week, says she will gladly pay the upcharge, and wants to discuss later in the week whether to go back to 30 minutes. The visit length has to be changed in the schedule; the mailbox shows no reply confirming it.",
+     "quote": "I think it would be good if we could bump it to a 45 minute for this week to see how she does"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -7487,26 +7517,6 @@
      "office": false,
      "note": "HANDLING - the vet told Jennifer to put a towel or blanket under Suka's abdomen as a sling to hold her steady when she walks. Treat this as the way Suka is moved until the office says otherwise. Bruno is unaffected.",
      "quote": "to use a towel or blanket or something under her, abdomen to hold her steady when she walks"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Josh Stone visit report, Dec 14 midday",
-     "office": true,
-     "note": "Suka went at Bruno just as the sitter was leaving the Dec 14 midday visit. Josh says Bruno is okay and that it was a first; he guessed she may have thought Bruno had food, but the cause is not known. Worth flagging to the client and watching on the next visits - the existing notes cover Bruno's reactivity to delivery trucks and other dogs, not friction between the two resident dogs.",
-     "quote": "Suka went at Bruno right before I was leaving. Not sure why, maybe she thought he had food"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Nov 24",
-     "source": "Client message via Time To Pet",
-     "office": false,
-     "note": "Owner reports Suka has been dragging her leg more. She has reordered gabapentin; she was running low and giving only a night dose, and says she will add a morning dose once the new prescription arrives. She says the cold weather worsens Suka's arthritis.",
-     "quote": "She has been dragging it more. I ordered more gabapentin."
     }
    ],
    "dormant": false
@@ -8046,6 +8056,16 @@
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 30",
+     "source": "Thomas Rakovec visit report 9:39 AM",
+     "office": false,
+     "note": "BEAN STILL NOT CONFIRMED at the Dec 30 morning visit. Thomas searched and could not find him, but reports the box spring was hanging down and says he thinks Bean must be in there. That is consistent with the client's own second hiding spot but is NOT a sighting - nobody has laid eyes on Bean since Shannon Anderson's Dec 28 night photo.",
+     "quote": "looked everywhere for Bean no luck but did see the box spring hanging down"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 29",
      "source": "Shannon Anderson, 8:47-8:59 AM Dec 29",
      "office": false,
@@ -8131,16 +8151,6 @@
      "office": true,
      "note": "ANOTHER INDOOR ACCIDENT AT THE DEC 29 BEDTIME VISIT. Tiarra Roberts cleaned up an accident upstairs and the report's accident question was answered 'There was a potty accident and I cleaned it up (before and after pictures included)'. The report does not say which animal. This follows the sick pet on the Dec 28 afternoon visit and two #2 accidents at the Dec 28 bedtime visit, so it is the third day running.",
      "quote": "There was a little accident upstairs that I cleaned up."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 29",
-     "source": "Client message + Tiarra Roberts",
-     "office": true,
-     "note": "Dinner and night meds were MISSED at the Dec 29 bedtime visit. Tiarra's 9:22 PM report said the cat bowls were checked and good but the dogs were not fed; the client noticed at 10:39 PM and asked. Tiarra returned about 11:42 PM, fed the dogs and says she added the supplements. Her follow-up report does not say whether the night meds themselves were given - that is unconfirmed, not a claim either way.",
-     "quote": "Good evening, I'm checking to make sure that Penney and Valentine got fed dinner and got their night time meds."
     }
    ],
    "dormant": false
@@ -9718,6 +9728,16 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 30",
+     "source": "Important Notes edited by Tiarra Roberts, 12:23-12:32 PM",
+     "office": false,
+     "note": "THREE LINES ADDED to Lucy's Important Notes across three edits today. 1) After crating her, close the bedroom door as well as covering the crate and turning the lights off. 2) Place the pink coat out of Lucy's reach, on the couch end table (wood/stone) by the lamp. 3) Be careful picking Lucy up - scoop from the belly. Everything else in the note is unchanged.",
+     "quote": "Careful if picking up Lucy; scoop from belly"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -9826,16 +9846,6 @@
      "office": false,
      "note": "Walking gear locations added to the note: harness and leash are kept in two different places.",
      "quote": "Yellow harness under TV, leash hanging at front door"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 12",
-     "source": "Tiarra Roberts updated Company Notes, Dec 12 11:27am",
-     "office": false,
-     "note": "New Company Notes for this client cover waste disposal and where the spare bags are. Parking is in the apartment lot. Water is one bowl in the living-room play pen; treats are in the white bowl on the kitchen island.",
-     "quote": "Dispose of #2 bags at stations around complex or dumpster"
     }
    ],
    "dormant": false
