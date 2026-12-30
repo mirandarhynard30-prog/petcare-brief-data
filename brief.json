@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T15:20:07-05:00",
+ "generated": "2026-12-30T16:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -8625,6 +8625,16 @@
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
+     "date": "Dec 30",
+     "source": "Important Notes updated by Tiarra Roberts, 3:43 PM",
+     "office": false,
+     "note": "STANDING RULE CHANGED at 3:43 PM. Important Notes used to read 'Merlin & Suzaiko free-roam' and 'Put Ruri back into crate.' They now read that BOTH Ruri and Suzaiko go back into their crates before you leave, and Merlin alone is left to roam free. Suzaiko is no longer left loose. This supersedes the Dec 7 and Dec 28 free-roam lines that are still elsewhere in this brief.",
+     "quote": "Put Ruri/Suzaiko back into crates"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "standing",
      "date": "Dec 24",
      "source": "Client message, Dec 24 11:34 AM",
      "office": false,
@@ -8682,6 +8692,16 @@
      "quote": "Careful when entering/exiting, Merlin & Suzaiko free-roam"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 30",
+     "source": "Important Notes updated by Tiarra Roberts, 3:43 PM",
+     "office": false,
+     "note": "The same 3:43 PM update wrote the low-water rule into Important Notes rather than leaving it as this morning's one-off request: all three water bowls, and Ruri's crate bowl, only about a quarter full. The client's morning message gave the reason - Merlin and Ruri have accidents if they get too much access to water.",
+     "quote": "Add water to Ruri's crate bowl ( only about 1/4 way full)"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -8700,26 +8720,6 @@
      "office": false,
      "note": "The sitter reported the front door handle feeling loose on the Dec 28 afternoon visit and told the client directly in the same message. Worth watching on the next visits in case it is working its way loose.",
      "quote": "Your front door handle seems a bit loose."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 28",
-     "source": "Company Notes updated by Tiarra Roberts, 2:40 PM",
-     "office": false,
-     "note": "Feeding instructions rewritten per pet. Merlin: bowl closest to the sliding glass door, 2 scoops Kirkland Fresh (fridge, top shelf) plus 1 pump fish oil (bottom fridge door). Suzaiko: same feeding, small bowls next to Merlin's in the corner. Ruri is fed IN the crate. The previous note just said to crate the dogs for feeding with 1/2 cup Fresh Pet twice daily and 2 scoops dry food, so the amounts and the food have changed - follow the current note, not memory.",
-     "quote": "Ruri (FEED IN CRATE): 1 scoop dry food (big, white container) and 1/4 scoop Kirkland Fresh. Add water and MIX"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 28",
-     "source": "Important Notes updated by Tiarra Roberts, 2:40 PM",
-     "office": true,
-     "note": "The same update REMOVED two handling bullets that were there before: the do-not-pet-or-excite rule and the separate 'DO NOT PET' leash for Ruri. The email does not say whether that was deliberate or an editing slip, so the office should confirm before sitters stop following it. Quote below is the removed wording, not current instruction.",
-     "quote": "Do not pet or excite dogs when you enter, cannot hold bladder"
     }
    ],
    "dormant": false
