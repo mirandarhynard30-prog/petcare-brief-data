@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:20:07-05:00",
+ "generated": "2026-12-30T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1444,6 +1444,16 @@
    ],
    "items": [
     {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Client private message, 1:36 PM",
+     "office": true,
+     "note": "OFFICE - duplicate booking to delete. The client wrote at 1:36 PM that she booked Sunday Jan 3 twice by mistake and could not work out how to remove one of them. She is asking the office to delete the duplicate. She also placed a separate service order request for Jan 2 to Jan 5 three minutes later; whether that request is the corrected version is not stated.",
+     "quote": "I made a mistake scheduling twice for Sunday Jan 3rd and then I didn’t know how to delete one of them, sorry about that!"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -1552,16 +1562,6 @@
      "office": false,
      "note": "Client's standing instruction: the bucket under the sink is the household compost bucket - do not empty it, and do not take the trash out. Their collection runs on set days.",
      "quote": "That bucket under the sink is our compost bucket! No need to clean it out or do the trash"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 29",
-     "source": "Harvett Ellington visit report, Dec 29 midday",
-     "office": false,
-     "note": "Supplies flagged on this visit: Bismarck's treats are getting low. The sitter did give a treat on the visit, so there were still some left.",
-     "quote": ""
     }
    ],
    "dormant": false
@@ -3489,6 +3489,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 30",
+     "source": "Dan Dantimo report, 1:42 PM",
+     "office": false,
+     "note": "Muffy kept trying to eat things off the ground on the Dec 30 walk and the sitter had to stop her each time. Dan routed the walk around the community streets specifically to stay away from the ponds and the goose droppings so she could not eat them. This was one sitter's choice on one visit, not a recorded standing rule.",
+     "quote": "try to eat stuff she shouldn't so I made sure that didn't happen"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 16",
      "source": "Dan Dantimo visit report",
      "office": false,
@@ -3536,6 +3546,26 @@
      "quote": "Poor Muffy is still on prescription food so she won’t be able to get table food on T-Day"
     },
     {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Dan Dantimo report, 1:42 PM",
+     "office": false,
+     "note": "Muffy met a bigger dog on the Dec 30 walk and did not like it, but recalled well when Dan told her to come. Adds to the Dec 16 report of persistent barking at a passer-by and the Dec 22 report of passing people without wanting to greet them.",
+     "quote": "She came across a bigger dog on our walk that she didn't like but she listened so well when I told her to come."
+    },
+    {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Dan Dantimo report, 1:42 PM",
+     "office": false,
+     "note": "Muffy went #1 on the Dec 30 walk but no #2. Her last two recorded consistency readings, Dec 16 and Dec 22, were both a little loose but not concerning, so there is no new reading to compare today.",
+     "quote": "She went number one on our walk but no number two."
+    },
+    {
      "cat": "health",
      "sev": "low",
      "type": "recent",
@@ -3543,26 +3573,6 @@
      "source": "Dan Dantimo visit report 1:40 PM",
      "office": false,
      "note": "Muffy's #2 on the Dec 22 walk was recorded in the consistency field as a little loose but not concerning. Same wording as her Dec 16 report, so this is the second loose reading in a week.",
-     "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 22",
-     "source": "Dan Dantimo visit report 1:40 PM",
-     "office": false,
-     "note": "Muffy passed people on the Dec 22 walk and did not want to greet them - she sniffed and walked on. No barking this time, unlike Dec 16. Dan also kept to the streets rather than the usual path to avoid goose droppings.",
-     "quote": "Muffy was not in the mood to meet people just sniff and walk"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 16",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "Muffy went #2 a couple of times on the walk and the consistency field was marked a little loose but not concerning. Dan's narrative was otherwise positive and he raised no concern. Quote omitted because the wording is a preset form option, not something the sitter wrote.",
      "quote": ""
     }
    ],
