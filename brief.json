@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T16:20:06-05:00",
+ "generated": "2026-12-30T17:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -238,6 +238,26 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 30",
+     "source": "Margaret Bill visit report, 5:02 PM Dec 30",
+     "office": false,
+     "note": "Evening visit: neither dog went #2 despite extra time outside, and neither drank water before or after the walk. Rusty showed no interest in her food; Puck started to eat. Margaret raised the possibility they are coming down with something. Watch appetite, water intake and #2 on the next visits.",
+     "quote": "Also neither dog drank before or after their walk. Puck did start to eat but Rusty didn't seem interested..."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Margaret Bill visit report, 5:02 PM Dec 30",
+     "office": true,
+     "note": "OFFICE - UNANSWERED FEEDING QUESTION. Margaret found food sitting on top of Rusty's pen and does not know whether it should be fed at the next visit. She asked the office to let her know. No answer yet.",
+     "quote": "rusty had food on top of her pen, but I wasn't sure if I should feed it to her or not next time."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 28",
      "source": "Margaret Bill visit report, 12:10 PM",
      "office": false,
@@ -273,6 +293,16 @@
      "office": false,
      "note": "Update on the digestive watch that began with the client's Dec 18 report of overnight diarrhea. On the Dec 21 morning visit Rusty went #1 and #2 and Chrissy George recorded the consistency as firm and healthy - the first firm stool recorded for Rusty since the Dec 18 message.",
      "quote": "Rusty went #1 and #2 it was healthy."
+    },
+    {
+     "cat": "behavior",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Margaret Bill visit report, 5:02 PM Dec 30",
+     "office": false,
+     "note": "One-off on this visit, not a standing rule: Rusty picked up a piece of mulch outside and did not want to give it up. Margaret got it off her. Worth watching what Rusty puts in her mouth on walks.",
+     "quote": "I had to wrestle a piece of mulch from Rusty today. She didn't want to give it up, but I got it."
     }
    ],
    "dormant": false
