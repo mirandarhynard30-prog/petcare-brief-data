@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:20:05-05:00",
+ "generated": "2026-12-29T21:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3626,6 +3626,16 @@
     "Freddy"
    ],
    "items": [
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 29",
+     "source": "Sheryl, Marcia's daughter, client message 8:24 PM",
+     "office": false,
+     "note": "The building (the Ashton) has been having trouble getting Marcia's entry fob working. Her daughter asks that if a sitter cannot get in and Marcia is not there to let them in, the sitter go to the front desk and building staff will let them in. She expects it to be sorted out soon.",
+     "quote": "go to the front desk and they will let you in to her apartment"
+    },
     {
      "cat": "schedule",
      "sev": "high",
