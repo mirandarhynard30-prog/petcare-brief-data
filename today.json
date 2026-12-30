@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:50:18-05:00",
+ "generated": "2026-12-30T11:50:26-05:00",
  "date": "2026-12-30",
  "label": "Dec 30, 2026",
  "clients": [
@@ -50,6 +50,39 @@
      "staff": "Shannon  Anderson",
      "service": "Long Range Visit-30 Minute",
      "pets": "Penney Rue, Valentine, Bean, Velitraxistaasch \"Stash\", Lacey, Octavia, Braxley, Manon, Opal, Onyx"
+    }
+   ]
+  },
+  {
+   "name": "Ed Buehrle",
+   "visits": [
+    {
+     "time": "2:30 PM",
+     "sort": "1430",
+     "staff": "Josh Stone",
+     "service": "Last Minute Visit- 30 minute",
+     "pets": "Remi"
+    },
+    {
+     "time": "4:45 PM",
+     "sort": "1645",
+     "staff": "Josh Stone",
+     "service": "Last Minute Visit- 30 minute",
+     "pets": "Remi"
+    },
+    {
+     "time": "8:00 PM",
+     "sort": "2000",
+     "staff": "Josh Stone",
+     "service": "Last Minute &Trainer 30 Minute",
+     "pets": "Remi"
+    },
+    {
+     "time": "8:00 PM",
+     "sort": "2000",
+     "staff": "Ellie Lambacher",
+     "service": "Shadow Visit with Staff Member-30 minute",
+     "pets": "Remi"
     }
    ]
   },
@@ -355,5 +388,5 @@
    ]
   }
  ],
- "visitCount": 33
+ "visitCount": 37
 }
