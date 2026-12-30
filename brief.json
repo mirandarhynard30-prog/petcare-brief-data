@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:20:07-05:00",
+ "generated": "2026-12-30T12:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -311,6 +311,16 @@
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 30",
+     "source": "Thomas Rakovec visit report, Dec 30 11:58 AM",
+     "office": false,
+     "note": "LOUIE WAS THE ONLY ONE NOT LET OUT, Dec 30 midday visit. Thomas Rakovec let everyone else out, then walked Stella and Berry. The report does not say why Louie stayed in and his only answered field is No #2 today, so it is unclear whether this is standing or a one-off. Emma had eye drops and Berry's diaper went back on, both as usual.",
+     "quote": "got to the house and let everyone out except Louie"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 29",
      "source": "Thomas Rakovec visit report, Dec 29 midday",
      "office": false,
@@ -396,16 +406,6 @@
      "office": false,
      "note": "Emma had her eye drops on the Dec 15 midday visit and the report's medication field is answered Yes.",
      "quote": "I gave Emma her eye drops"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 14",
-     "source": "Thomas Rakovec visit report, 11:59 AM",
-     "office": false,
-     "note": "Berry wears a diaper and it was changed on the Dec 14 visit. The email does not say how often it needs changing.",
-     "quote": "changed B diaper"
     }
    ],
    "dormant": false
@@ -1396,6 +1396,16 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 30",
+     "source": "Grace Keeler visit report, Dec 30 11:48 AM",
+     "office": true,
+     "note": "ENTRY DOOR FOLLOW-UP, NO PROBLEM TODAY. Grace Keeler got in on the keypad on the Dec 30 midday visit with no trouble, after Dec 23 and Dec 29 reports of the door sticking or needing force. The latch-lubricating question is still open with the office. Milo was home and the keep-apart routine was followed.",
+     "quote": ""
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 29",
      "source": "Client message",
      "office": true,
@@ -1421,16 +1431,6 @@
      "office": false,
      "note": "ONLY TWO DOGS HOME TODAY. At 8:35 AM Dec 28 Regina wrote that she has Milo with her and only the girls, India and Lila, are at the house. Today's sitter has already acknowledged it and said she will arrive around noon, so the visit is covered and nothing needs answering. Worth noting only because the standing rule in this brief about keeping Lila and India apart at the start of a visit concerns exactly the two dogs who are there. She gives no return date for Milo.",
      "quote": "I have Milo.with me. So just the girls are home"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 23",
-     "source": "Monica Hopewell visit report",
-     "office": false,
-     "note": "ACCESS PROBLEM on the Dec 23 drop-in: the breezeway door would not open from the outside even though it was unlocked. The sitter went in by the front door instead and left through the breezeway. Expect to use the front door on arrival.",
-     "quote": "even though it was unlocked I couldn't get it open from the outside"
     }
    ],
    "dormant": false
@@ -2835,6 +2835,16 @@
      "quote": ""
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Kiara Streety visit report, Dec 30 11:31 AM",
+     "office": false,
+     "note": "MILO WENT #1 ONLY AGAIN, Dec 30 - no #2, same as Dec 23. Archer went both, firm and healthy. Milo's stool has been a watch item since the Dec 17 almost ice-cream texture report.",
+     "quote": "he did do number 1 mutiple times that was it. No number 2!"
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -2863,16 +2873,6 @@
      "office": false,
      "note": "Milo went #1 but no #2 again on the Dec 23 midday walk; his consistency field reads No #2 today, Archer's firm and healthy. Continues the Dec 15 and Dec 16 pattern.",
      "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 17",
-     "source": "Harvett Ellington visit report, 1:32 PM Dec 17",
-     "office": true,
-     "note": "Milo's #2 on the midday walk is described in the narrative as almost ice-cream texture - the first time his stool consistency has been described rather than left blank. The report's own '#2?' field for Milo was again left unanswered while the narrative says both dogs went, so the two parts of the report disagree. Worth asking Paulo whether anything changed, given the run of Milo reports since Nov 25 with #1 recorded and #2 missing.",
-     "quote": "Both boys went numbers one and two (Milo number two is almost ice cream 🍦 texture)"
     }
    ],
    "dormant": false
@@ -3367,6 +3367,16 @@
      "quote": "I would not like you to keep Tommy from walking Archie. Archie and I don’t like change."
     },
     {
+     "cat": "health",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Thomas Rakovec visit report, Dec 30 10:19 AM",
+     "office": false,
+     "note": "LIMP WATCH FOLLOW-UP. The Dec 30 morning walk was the usual full route with no mention of Archie's left-leg limp, last actually seen Dec 16. Lots of energy, #1 and #2 firm and healthy. Ray was home.",
+     "quote": "Arch had lots of energy and went #1 #2"
+    },
+    {
      "cat": "behavior",
      "sev": "low",
      "type": "recent",
@@ -3394,16 +3404,6 @@
      "office": true,
      "note": "Archie walked his usual full route this morning with no problem noted, and went both #1 and #2 with firm, healthy stool. The report does not mention his left-leg limp either way, so this is an absence of any note rather than a clearance - someone still has to ask directly whether the limp from Dec 16 has resolved.",
      "quote": "It was great! We did our usual route and everything went as planned"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 21",
-     "source": "Thomas Rakovec visit report, Dec 21 morning walk",
-     "office": false,
-     "note": "Follow-up on Archie's left-leg limp, last actually seen on Dec 16. The Dec 21 morning report again makes no mention of the leg and Thomas Rakovec describes him as rambunctious with a great walk, so the limp appears to have resolved. Stool recorded as firm and healthy.",
-     "quote": "Arrived at Rays house to walk a rambunctious Archie."
     }
    ],
    "dormant": false
@@ -3596,6 +3596,16 @@
     "Freddy"
    ],
    "items": [
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Client message, Dec 30 11:38 AM",
+     "office": false,
+     "note": "FOB NOW AVAILABLE FOR SITTERS. Marcia wrote at 11:38 AM Dec 30 that an entry fob has been put out for sitters, answering the Dec 29 9:14 PM confirmation that there was none at the Ashton. Where it is kept is in her Time To Pet message and is deliberately not repeated here.",
+     "quote": ""
+    },
     {
      "cat": "home",
      "sev": "high",
@@ -6690,6 +6700,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 30",
+     "source": "Monica Hopewell visit report, Dec 30 9:47 AM",
+     "office": false,
+     "note": "LEG IMPROVING AGAIN, Dec 30 morning visit. Monica Hopewell says Brody put full pressure on the back paw instead of walking on it gently; gait still off but on the mend. All medication given; #1 and #2 firm and healthy. The report does not mention food, so it does not say whether he ate.",
+     "quote": "he was now putting full pressure on that back paw instead of walking on it gently"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 29",
      "source": "Monica Hopewell visit report, Dec 29 morning",
      "office": false,
@@ -6795,16 +6815,6 @@
      "office": false,
      "note": "Evening visit about 9:09 PM Dec 28: Brody was still limping. The sitter says it seems to be his rear leg bothering him, but does not say which side. He sat down and then lay down partway around the yard.",
      "quote": "he's still limping slightly."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Monica Hopewell visit report",
-     "office": true,
-     "note": "At the 1:34 PM visit Brody's food and his medicine were both still sitting uneaten in his bowl, so the sitter left the bowl as it was rather than refreshing it. The report does not say how long the food had been down or whether the medicine was a morning dose. The owner's reply later the same afternoon did not address the uneaten food or medicine.",
-     "quote": "he still had his food and medicine in his bowl so I did not refresh that"
     }
    ],
    "dormant": false
@@ -7090,6 +7100,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 30",
+     "source": "Dan Dantimo visit report, Dec 30 11:26 AM",
+     "office": false,
+     "note": "NO STRAINING TODAY, follow-up to Dec 28 when Boo struggled badly to pass stool. Same sitter, Dan Dantimo, says she went #1 and #2 right away with no issue. Consistency still a little loose but not concerning, matching Dec 23, 25 and 28.",
+     "quote": "I was glad to see there was no issue with her going number two"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 23",
      "source": "Dan Dantimo report, Dec 23 11:31 AM",
      "office": false,
@@ -7175,16 +7195,6 @@
      "office": false,
      "note": "Handling tip from the Dec 21 visit: Boo would not take her treats off the floor, so Tiarra Roberts washed the food bowl and put the treats in there instead, which worked. One observation from one visit, not yet a confirmed standing rule.",
      "quote": "She was a little resistant to eat them off the floor."
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 21",
-     "source": "Tiarra Roberts visit report, Dec 21 10:24 AM visit",
-     "office": false,
-     "note": "Follow-up to the Dec 18 loose stool. Boo went #1 and #2 early in the Dec 21 walk and the consistency field records firm and healthy, so the stool is back to normal.",
-     "quote": ""
     }
    ],
    "dormant": false
