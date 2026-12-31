@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:20:05-05:00",
+ "generated": "2026-12-30T21:20:10-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6275,6 +6275,16 @@
      "office": false,
      "note": "Dec 30 evening visit reported at 5:22 PM by Josh Stone. Remi went #1 only and the report records no #2 for this visit. Josh put the cone back on before leaving and brought in one envelope package from the back porch. He writes that he will be back later that evening and will feed Remi on that visit, so the last feed of the day was still outstanding when the report went out.",
      "quote": "He was happy to see me again and went out for a quick potty break, going #1 and wanting to come right back in."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Ellie Lambacher visit report, Dec 30 8:31 PM",
+     "office": false,
+     "note": "Dec 30 bedtime visit, reported by Ellie Lambacher while shadowing Josh Stone. Remi was fed 3/4 of a cup of food plus treats on this visit, so the last feed of the day did happen. His cone was taken off for the visit and put back on before leaving. He went #1 in the backyard and the report records no #2.",
+     "quote": "he got his 3/4 of a cup of food and was also given some treats."
     }
    ],
    "dormant": false
@@ -8186,6 +8196,16 @@
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 30",
+     "source": "Shannon Anderson visit report, Dec 30 9:00 PM",
+     "office": false,
+     "note": "BEAN CONFIRMED at the Dec 30 bedtime visit. Shannon Anderson found him behind the couch tucked in the corner and photographed him again. This follows the Dec 30 morning visit where he could not be found. Keep checking the client-supplied spots on each visit.",
+     "quote": "I found Bean behind the couch tucked in the corner."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 29",
      "source": "Shannon Anderson, 8:47-8:59 AM Dec 29",
      "office": false,
@@ -8251,16 +8271,6 @@
      "office": false,
      "note": "DOG FEEDING. Fresh Pet Vital from the fridge twice daily, at the morning and bedtime visits. Penny: 225g Fresh Pet plus 80g broth/water. Valentine: 60g fresh pet plus 25g broth/water. The scale is in the right-hand drawer of the kitchen island counter, across from the fridge, or on the counter.",
      "quote": "Dogs are fed Fresh Pet Vital (fridge) 2x daily (morning/bedtime)"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 29",
-     "source": "Important Notes updated by Tiarra Roberts",
-     "office": false,
-     "note": "BACKYARD VISITS ONLY - no walks. The dogs go out in the fenced back yard, which is how the Dec 29 reports describe outside time.",
-     "quote": "Backyard visits ONLY, no walks"
     }
    ],
    "dormant": false
