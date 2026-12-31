@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:20:05-05:00",
+ "generated": "2026-12-31T15:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -850,6 +850,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 31",
+     "source": "Harvett Ellington visit report, Dec 31 2:22 PM",
+     "office": true,
+     "note": "CHLOE WAS WALKED AGAIN on the Dec 31 afternoon visit by Harvett Ellington - the latest outing logged against the walking restriction this brief has been tracking, and the first Dec 31 outing recorded here. He describes a nice walk and then backyard time once she tired, and says he took the trash out, cleaned the bowls and added fresh water. His written note puts her #2 at a firm/soft mix; this report carries no structured consistency field to compare it against. No accidents. The client was home during the visit and asked that the door not be locked.",
+     "quote": "Went numbers one and two (firm/soft mix)."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 30",
      "source": "Harvett Ellington visit report, 2:21 PM Dec 30",
      "office": true,
@@ -955,16 +965,6 @@
      "office": true,
      "note": "Client replies to an office message and cancels Dec 24 and Dec 25 - no service needed either day. She says nothing about the rest of the holiday week, so the other days stand as scheduled unless she is asked.",
      "quote": "we will not need anyone in the 24th nor the 25th"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 18",
-     "source": "Kiara Streety visit report, Dec 18 10:24 AM",
-     "office": true,
-     "note": "Chloe was taken outside AGAIN on the Dec 18 morning visit, by Kiara Streety - the fifth outing the brief has recorded since Dec 16 and the latest in the pattern running back to the Nov 6 walking restriction. Kiara woke Chloe in the bedroom, put her coat and leash on and took her out; she went #1, turned straight round and went back inside, and Kiara wiped her paws. The structured walk field reads that they did not stay out long because of the weather. The client was home during the visit, upstairs in a meeting.",
-     "quote": "She didn’t seem happy to be outside at all"
     }
    ],
    "dormant": false
@@ -6225,6 +6225,16 @@
      "office": true,
      "note": "Ed agrees to a 45-minute visit tonight, leaving the length to Josh. He does not restate the time in this message; the 8 PM he confirmed at 11:40 AM is the only time still on the table. Still a message, not a booking - the visit needs entering in Time To Pet.",
      "quote": "Sure. Whatever Josh prefers. he can stay for 45 that would be great!!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Ed Buehrle message, Dec 31 2:11 PM",
+     "office": true,
+     "note": "NEW REQUEST FOR TOMORROW MORNING. At 2:11 PM Ed asks for a visit tomorrow, Thu Jan 1, at about 8:30 AM, and asks whether Josh or Margaret could take it. He writes the time as '8:30 sh?', which reads as 8:30-ish rather than a firm time, so it needs confirming. This is a message, not a booking, so nothing is on the schedule until someone adds it - and it is separate from tonight's 8 PM visit, which also still needs entering. No reply sent yet.",
+     "quote": "Would josh or margaret be able to also stop over tomorrow am. 8:30 sh?"
     },
     {
      "cat": "schedule",
