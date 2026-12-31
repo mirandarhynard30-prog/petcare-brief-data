@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:20:07-05:00",
+ "generated": "2026-12-30T19:20:08-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -701,6 +701,16 @@
      "office": true,
      "note": "Standing arrangement the client is proposing: she is approved to work from home one day a week and is trying to make it Wednesday, but it may change and she may have to go in some weeks. She asks that the recurring schedule be left as is and says she will tell the office every Monday whether that Wednesday is remote. She asks directly whether this is acceptable - needs an answer from the office. This supersedes the Oct 13 one-off Friday cancellation pattern.",
      "quote": "So let’s keep the schedule as is and l will ensure I communicate to you every Monday. Is this ok?"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Wendy Marquard visit report, 12:25 PM Dec 30",
+     "office": false,
+     "note": "ALARM WATCH - CLEAN ANSWER TODAY. Wendy Marquard's Dec 30 midday report answers the house-alarm question Yes and records the garage door fully closed on leaving. This is the first unambiguous Yes since the Dec 28 report left it open and the Dec 11 visit where the alarm would not set. Same sitter as Dec 29.",
+     "quote": ""
     },
     {
      "cat": "home",
@@ -8153,6 +8163,16 @@
      "quote": "looked everywhere for Bean no luck but did see the box spring hanging down"
     },
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Tiarra Roberts message to client, 1:54 PM Dec 30",
+     "office": true,
+     "note": "MOTION LIGHT IN THE ENTRY HALLWAY IS OFF AND NOBODY HAS ANSWERED. Tiarra Roberts wrote from inside the home at 1:54 PM saying it looks like it was switched off by accident and asking which switch turns it back on. No answer to her appears in the mail, so treat the entry hallway as unlit for anyone arriving after dark until someone confirms otherwise.",
+     "quote": "I believe the motion light in the entry hallway got turned off accidentally, how do I get that back on?"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "recent",
@@ -8231,16 +8251,6 @@
      "office": false,
      "note": "BACKYARD VISITS ONLY - no walks. The dogs go out in the fenced back yard, which is how the Dec 29 reports describe outside time.",
      "quote": "Backyard visits ONLY, no walks"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 29",
-     "source": "Tiarra Roberts bedtime visit report, 9:22 PM",
-     "office": true,
-     "note": "ANOTHER INDOOR ACCIDENT AT THE DEC 29 BEDTIME VISIT. Tiarra Roberts cleaned up an accident upstairs and the report's accident question was answered 'There was a potty accident and I cleaned it up (before and after pictures included)'. The report does not say which animal. This follows the sick pet on the Dec 28 afternoon visit and two #2 accidents at the Dec 28 bedtime visit, so it is the third day running.",
-     "quote": "There was a little accident upstairs that I cleaned up."
     }
    ],
    "dormant": false
