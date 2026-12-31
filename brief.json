@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T22:20:05-05:00",
+ "generated": "2026-12-31T05:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -832,26 +832,6 @@
      "office": true,
      "note": "Follow-up to this morning's cancellation: at 1:49 PM the client (signs as Carol) added that she also needs Friday cancelled, and that everything else stays the same. She names no calendar date; Friday of this week is Dec 18. Friday's visit still needs pulling off the schedule.",
      "quote": "Thanks Miranda! I will also need to cancel Friday! Other than that everything stays the same!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Client private message, 4:04 PM Dec 9",
-     "office": true,
-     "note": "Client (signs as Carol) asked at 4:04 PM on Dec 9 to repeat today's pattern tomorrow, Thu Dec 10: a first visit about 10 and a second about 2. This is a request in a message, not a booking, and no reply to it appears in the mailbox. It follows her 4:01 PM message the same afternoon.",
-     "quote": "A first visit about 10 second visit about two if that is possible"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Client private messages, 10:58 PM and 10:59 PM Dec 9",
-     "office": false,
-     "note": "Closes the open 4:04 PM Dec 9 request. Late on Dec 9 the client (signs as Carol) asked to confirm a visit at ten and a visit at 1 for Thu Dec 10, then replied 'That will work. Thank you!!', so today's two visits are settled at 10 AM and 1 PM - note the second is 1 PM, not the 'about two' she first asked for. She asked the question herself, so the exact times were apparently proposed in a reply that is not in this mailbox.",
-     "quote": "So do you mean a visit at ten and a visit at 1?"
     }
    ],
    "dormant": false
@@ -1142,6 +1122,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 30",
+     "source": "Grace Keeler visit report, Dec 30 8:08 PM",
+     "office": false,
+     "note": "Dec 30 evening visit: the sitter helped Georgie with his nightly medications and gave him an ice cube treat afterwards, continuing the run the brief has tracked since Dec 20. This report writes it as nightly medications and does not break out the eyedrops separately the way the Dec 20-29 reports did.",
+     "quote": "I helped Georgie with his nightly medications and gave him an ice cube treat for being such a good boy!"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 29",
      "source": "Tiarra Roberts evening visit report",
      "office": false,
@@ -1247,16 +1237,6 @@
      "office": false,
      "note": "Dec 20 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine, and the report's medication field is marked Yes. No medication name or dose is given in the report. Mary Ann was present and did the dosing herself.",
      "quote": "Next, I helped Mary Ann with his eyedrops and medicine"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 20",
-     "source": "Tiarra Roberts visit report, Dec 20 evening visit",
-     "office": false,
-     "note": "Georgie was given treats and ice cubes again after the eyedrops and medicine on the Dec 20 evening visit. The brief has recorded ice cubes on several previous evenings since the no-ice-cubes point from his dental work.",
-     "quote": "Giving him treats and ice cubes, after."
     }
    ],
    "dormant": false
@@ -2100,26 +2080,6 @@
      "office": false,
      "note": "Important Notes were empty before this morning and now carry the visit: backyard only no walks, AM/PM 2 scoops dry food, treats and food on the coffee bar by the kitchen, water bowls in dining room and on the deck, and check the front white wooden blinds are open.",
      "quote": ""
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Monica Hopewell visit report",
-     "office": false,
-     "note": "Dec 9 midday backyard visit: Mac had long zoomies up and down the fence line with the neighbour dog and came back very muddy. He resisted being towelled off, rolling over and climbing on the sitter instead of letting her wipe his feet. Expect a muddy dog and a struggle to clean him up after fence-line play.",
-     "quote": "He did give me the hardest time about wiping him off"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Monica Hopewell visit report",
-     "office": false,
-     "note": "On the Dec 9 midday visit Mac went #1 only; the report logs no #2. Single visit, no other symptom reported and the sitter raised no concern.",
-     "quote": "No #2 today"
     }
    ],
    "dormant": false
@@ -3759,16 +3719,6 @@
     {
      "cat": "home",
      "sev": "low",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Kiara Streety visit report",
-     "office": false,
-     "note": "At the Dec 9 visit the open can of wet food on the counter had less than half a portion left, so the sitter opened a fresh can, made up a half portion from it, and put the remainder in a ziploc bag in the fridge.",
-     "quote": "I opened another can and make the portion into half for him"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
      "type": "standing",
      "date": "Sep 17",
      "source": "Marcia Ontell private message, 1:58pm",
@@ -4345,26 +4295,6 @@
      "quote": "We came across a guy with two German shepherds so we turned around to head back."
     },
     {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "Jaxson's #2 on Dec 9 was recorded as a little loose, with the sitter noting it was not concerning. He went #1 several times and ate normally.",
-     "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "The sitter had to watch Jaxson on the Dec 9 walk so he would not pick anything up to eat, though he was more interested in sniffing than scavenging.",
-     "quote": "Still had to be a little cautious that he wouldn't eat anything"
-    },
-    {
      "cat": "behavior",
      "sev": "low",
      "type": "recent",
@@ -4701,7 +4631,7 @@
      "quote": "Entry: Front door."
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Lauren Stuy",
@@ -8561,36 +8491,6 @@
     {
      "cat": "behavior",
      "sev": "high",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Client private message, 8:02 PM Dec 9",
-     "office": false,
-     "note": "Written for whoever visits tomorrow (Thu Dec 10): there is a different puppy in the home, Grande, and he must NOT be let outside. He is trained on wee wee pads and will use those. Wynston and Willa can go outside. Grande is being adopted on Saturday, so this applies only until then.",
-     "quote": "Please tell them not to let him outside."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Client private message, 8:02 PM Dec 9",
-     "office": false,
-     "note": "Grande was neutered the day before (Dec 8) and will be wearing a cone - the client calls it a donut on his head. She says she gives him his pain killer in the morning herself; she does not ask the sitter to give any medication. She says he has almost all of his shots.",
-     "quote": "He will have a donut on his head and I will give him his pain killer in the morning."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Client message from Melanie Pinkerton",
-     "office": false,
-     "note": "Grande was neutered the day before this message and will be wearing a cone (owner calls it a donut). Owner says she gives him his pain medication in the morning herself. Owner says he is being adopted on Saturday.",
-     "quote": "He has almost all of his shots and just got neutered yesterday."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
      "type": "standing",
      "date": "Nov 10",
      "source": "Client message, Nov 10 8:02 AM",
@@ -9376,32 +9276,12 @@
     {
      "cat": "home",
      "sev": "medium",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Elizabeth Sigler visit report",
-     "office": false,
-     "note": "Lily's cat litter is running low. Elizabeth Sigler wrote it into her 4:18 PM Dec 9 visit report and offered to add fresh litter to the box if there is spare in the apartment. Note that the report's own supplies-getting-low question was ticked No, so the written line is the reliable part.",
-     "quote": "I just wanted to mention that her little is getting a little low"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
      "type": "standing",
      "date": "Dec 9",
      "source": "client message",
      "office": false,
      "note": "Where the spare cat litter is kept, per the client's own 4:20 PM Dec 9 reply: to the left of her pink and blue chair, possibly under blankets.",
      "quote": "There is some more litter to the left side of my pink and blue chair"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 9",
-     "source": "Elizabeth Sigler visit report",
-     "office": true,
-     "note": "Lily's cat litter is running low. Elizabeth offered to top off the box if there is extra somewhere and said she would look for it on her next visit. Client replied about cleaning supplies but did not say where spare litter is kept.",
-     "quote": "her little is getting a little low"
     },
     {
      "cat": "home",
