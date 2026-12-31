@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:20:05-05:00",
+ "generated": "2026-12-31T14:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -3080,6 +3080,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 31",
+     "source": "Dan Dantimo midday visit report, 1:38 PM",
+     "office": false,
+     "note": "THIRD LOOSE #2 IN A ROW. Holly went both #1 and #2 on the Dec 31 midday walk and the consistency field again reads a little loose but not concerning - the same wording recorded on Dec 28 and Dec 30. Dec 26 was the last firm and healthy reading. The sitter flags no other concern and describes the walk as normal; the client was home for this visit.",
+     "quote": "It was a little loose but not concerning"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 30",
      "source": "Dan Dantimo visit report 12:28 PM",
      "office": false,
@@ -3095,16 +3105,6 @@
      "office": false,
      "note": "Holly went both #1 and #2 on the Dec 28 midday walk and the consistency field reads a little loose but not concerning. That is a step back from the firm and healthy reading on Dec 26 and matches the Dec 25 entry, so the digestive watch opened on Dec 22 is still live rather than closed. Quote field deliberately left empty: the identical form wording for another client on the same date collides with the de-duplication key.",
      "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 26",
-     "source": "Shannon Anderson visit report, Dec 26 1:45 PM",
-     "office": false,
-     "note": "Holly went both #1 and #2 on the Dec 26 midday walk and the consistency was recorded as firm and healthy. This is the first normal #2 recorded after the Dec 22 and Dec 24 reports of her struggling with it and the Dec 25 report of a little loose. Lynne was home during the visit.",
-     "quote": "She went #1 and #2 and decided she was ready to come back home."
     }
    ],
    "dormant": false
