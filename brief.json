@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T11:20:06-05:00",
+ "generated": "2026-12-31T12:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4411,6 +4411,16 @@
      "cat": "home",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 31",
+     "source": "Client message 11:52 AM",
+     "office": true,
+     "note": "Client wrote at 11:52 AM that a package is being delivered this afternoon whose contents need to go in the fridge, and asked whether we can handle that. She sent a one-word 'Yes!!' at 12:07 PM that appears to answer a reply from the office, but the mail does not show what was asked, so treat the fridge request as still needing a confirmation back to her.",
+     "quote": "contents of which will need to go in the fridge."
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 27",
      "source": "Visit report from Shannon Anderson, Dec 27 8:32 AM",
      "office": true,
@@ -6175,6 +6185,16 @@
      "office": true,
      "note": "NEW SAME-DAY REQUEST at 11:01 AM: another visit tonight, around 5 and 8. A message, not a booking, so it will not show on the schedule until someone adds it. No reply sent yet. Separate from the Dec 30 request Josh covered.",
      "quote": "I'd like to schedule another visit in for this evening around 5 and 8 if possible?"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Client message 11:40 AM",
+     "office": true,
+     "note": "Follow-up to his 11:01 AM request for visits tonight. At 11:40 AM he confirms the later visit is a go and says he is checking with his son and will confirm the earlier one. He writes '3 pm' for the earlier visit here, while his 11:01 AM message said around 5, so the earlier time is ambiguous and needs confirming with him. Still a message, not a booking, so it is not on the schedule.",
+     "quote": "but the 8 is a go. thank you so much!!"
     },
     {
      "cat": "schedule",
@@ -10002,6 +10022,26 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Ellie Lambacher visit report 11:39 AM",
+     "office": false,
+     "note": "On the Dec 31 morning visit the automatic dry-food dispenser did not look like it was dispensing when Ellie and Margaret arrived, so they topped it up from the bag of dry food that was already open. They also opened a Chewy box and put away the new bag of dry food and the cans of wet food it held.",
+     "quote": ""
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Ellie Lambacher visit report 11:39 AM",
+     "office": false,
+     "note": "Feeding amounts as carried out on the Dec 31 visit, not confirmed by the client as a standing rule: each of the three cats was given 1/4 cup of wet food, and the two dishes sitting behind the wet food dishes were filled with dry food. Water bowls were refreshed with a full cup of water from a mason jar.",
+     "quote": ""
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -10020,6 +10060,16 @@
      "office": false,
      "note": "CARE ROUTINE AS CARRIED OUT ON THE FIRST VISIT, not a confirmed standing rule - there are still no care notes in the system for this client. Ellie and Josh gave each of the three cats a quarter can of food, put the open can back in the fridge, topped off the water and did a full litter change out. The cats were friendly and welcoming.",
      "quote": "We gave 1/4 of the food to each cat and once we gave the food we put the remaining open can in the refrigerator."
+    },
+    {
+     "cat": "home",
+     "sev": "low",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Ellie Lambacher visit report 11:39 AM",
+     "office": false,
+     "note": "Same visit: the solids were scooped out of the bathroom litter box, but the urine could not be, because the litter fell back out of the scooper. The family room litter box was empty. Waste went to the trash can outside the garage.",
+     "quote": ""
     },
     {
      "cat": "home",
