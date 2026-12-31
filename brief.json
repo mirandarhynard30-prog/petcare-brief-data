@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:20:06-05:00",
+ "generated": "2026-12-31T10:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7452,6 +7452,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 31",
+     "source": "Client message 9:52 AM",
+     "office": true,
+     "note": "Client reports Suka has now gone two days without a bowel movement. Reported this morning alongside her other vestibular signs; the client does not say whether a vet has been contacted about it.",
+     "quote": "She has not had a bowel movement in two days though."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 30",
      "source": "Client message 12:30 PM",
      "office": false,
@@ -7557,16 +7567,6 @@
      "office": false,
      "note": "VET'S CARE INSTRUCTIONS while Suka is dizzy - keep her food and water close to her, and expect that she may not want to eat. Jennifer passed these on at 10:18 PM and said she would work out an arrangement at home and let us know, so the exact setup may change.",
      "quote": "keeping her food and water close to her, though she may not feel like eating while she’s so dizzy"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 27",
-     "source": "Jennifer Wagar message, 10:18 PM",
-     "office": false,
-     "note": "HANDLING - the vet told Jennifer to put a towel or blanket under Suka's abdomen as a sling to hold her steady when she walks. Treat this as the way Suka is moved until the office says otherwise. Bruno is unaffected.",
-     "quote": "to use a towel or blanket or something under her, abdomen to hold her steady when she walks"
     }
    ],
    "dormant": false
