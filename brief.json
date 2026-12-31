@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:20:07-05:00",
+ "generated": "2026-12-31T13:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -348,6 +348,26 @@
      "quote": "gave Emma her eye drops"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Thomas Rakovec visit report 12:43 PM",
+     "office": false,
+     "note": "Emma had her eye drops again on the Dec 31 midday visit. This continues the run the brief records on Dec 14, 15, 23, 24 and 28.",
+     "quote": "I gave Emma her eye drops and put a new diaper on Berry"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Thomas Rakovec visit report 12:43 PM",
+     "office": false,
+     "note": "FIRST TIME BERRY'S DIAPER WAS STILL ON AT ARRIVAL. Thomas changed it and notes the old one was still in place when he got there, which he calls a first. The brief records Berry sliding out of his diaper on Dec 29.",
+     "quote": "the other one was on when I got there"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -426,26 +446,6 @@
      "office": true,
      "note": "Client replied to an office message saying she has a full day on Christmas Eve and that it works out. What was actually agreed is not visible in this thread - only her reply came through - so the Dec 24 visit arrangement still needs checking against the schedule.",
      "quote": "I do have a full day on Christmas Eve, so that works out great!"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 17",
-     "source": "Thomas Rakovec visit report, Dec 17 12:28 PM",
-     "office": false,
-     "note": "Thomas carried Emma out to the backyard rather than walking her out. The email does not say why or whether she always needs carrying, so treat it as what one sitter did on one visit. Emma's eye drops were given and Berry's diaper changed on this visit as well.",
-     "quote": "got everyone out in the backyard ( carried Emma) and everyone went #1"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 15",
-     "source": "Thomas Rakovec visit report 12:13 PM Dec 15",
-     "office": false,
-     "note": "Emma had her eye drops on the Dec 15 midday visit and the report's medication field is answered Yes.",
-     "quote": "I gave Emma her eye drops"
     }
    ],
    "dormant": false
@@ -2538,6 +2538,16 @@
     "Lenny"
    ],
    "items": [
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 31",
+     "source": "Client private message 12:29 PM",
+     "office": true,
+     "note": "CORRECTS THE PLATING RULE. The kitchen counter by the fridge is only where she dishes the food up - the plates then have to be PUT DOWN along the wall by the water bowls. The published Dec 25 note reads as though the counter is where the cats eat. She says she will set everything up tonight and send pictures, so the office should watch for those and update the Pet Care Note.",
+     "quote": "they still need their plates put down along the wall by their water bowls"
+    },
     {
      "cat": "home",
      "sev": "high",
@@ -6200,6 +6210,26 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 31",
+     "source": "Client message 12:39 PM",
+     "office": true,
+     "note": "RESOLVES THE AMBIGUOUS EARLIER VISIT. At 12:39 PM Ed writes that his son will be home at 3 and can cover the afternoon feeding, so the earlier visit he floated at 11:01 AM (around 5) and called 3 pm at 11:40 AM is no longer needed. The 8 PM visit still stands.",
+     "quote": "My son will be home at 3 so he can cover the afternoon feeding."
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Client message 1:05 PM",
+     "office": true,
+     "note": "Ed agrees to a 45-minute visit tonight, leaving the length to Josh. He does not restate the time in this message; the 8 PM he confirmed at 11:40 AM is the only time still on the table. Still a message, not a booking - the visit needs entering in Time To Pet.",
+     "quote": "Sure. Whatever Josh prefers. he can stay for 45 that would be great!!"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 30",
      "source": "Client private message 10:43 AM",
      "office": true,
@@ -8835,6 +8865,16 @@
      "quote": "lola drinks a lot of water due to Cushing's disease"
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Chrissy George visit report 12:29 PM",
+     "office": false,
+     "note": "Client was home for the Dec 31 midday visit and asked that the door not be locked on the way out. Recorded for this visit only - the email does not say it applies to other days.",
+     "quote": "Client was home during visit/ Client asked not to lock door"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -8861,16 +8901,6 @@
      "office": false,
      "note": "Workable handling for Lola's arthritis, which the Dec 24 Company Notes line says keeps her from matching Luc's pace: Chrissy George walked both dogs around the block once, handed Lola back to Rita at the house, then took Luc on for a longer second loop. Both got treats on the walk and both walked well. The client was home during the visit. One sitter's approach on one visit, not a stated rule, but it fits the standing note and is worth offering to the next sitter. The report describes the route only as around the block and does not say which direction they turned, so it neither confirms nor contradicts the standing warning about walking to the left.",
      "quote": "We walked around the block once before taking lola back home."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 25",
-     "source": "Josh Stone visit report, Dec 25 12:41 PM",
-     "office": true,
-     "note": "The Christmas Day midday visit was apparently not expected by the client - Josh opens the report by apologising for surprising her with it. The walk went ahead and the client was home. Office to confirm the visit was on the schedule and is billed as intended; the email does not say why it was unexpected.",
-     "quote": "Sorry we surprised you with a visit today but I'm happy that it worked out in Luc and Lola's favor!"
     }
    ],
    "dormant": false
