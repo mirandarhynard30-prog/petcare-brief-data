@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:20:07-05:00",
+ "generated": "2026-12-31T18:20:10-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2550,6 +2550,36 @@
      "quote": "they still need their plates put down along the wall by their water bowls"
     },
     {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Brandy Harkless has sent you a new private message.",
+     "office": true,
+     "note": "CANCELS TOMORROW MORNING. At 5:41 PM the client writes that she has just put in a cancel request for tomorrow morning because she misjudged her flight time; the notification truncates the rest of the sentence. The matching portal cancellation notice that arrived at 5:46 PM covers Fri Jan 1 8:15-8:35 AM, Cat Visit-20 Minutes. The request still has to be actioned in Time To Pet, and her Jan 1-4 stay is a separate request that is still unapproved.",
+     "quote": "i just submitted a cancel request for tomorrow morning."
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 31",
+     "source": "Brandy Harkless has sent you a new message.",
+     "office": true,
+     "note": "ANSWERS THE OPEN LITTER-ROBOT QUESTION. The client gives an actual handling instruction for the first time: keep enough litter in it, but never fill past the fill line. This supersedes the standing Sep 19 Pet Care Note rule to leave the robot alone, and closes the Dec 25 item that asked the office to confirm what handling she wanted. The Pet Care Note still says leave it alone and needs updating before the Jan 1-4 stay.",
+     "quote": "litter has to have enough in it but not filled passed that fill line"
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Brandy Harkless has sent you a new message.",
+     "office": false,
+     "note": "The client set the home up for the Jan 1-4 stay this evening and says the feeders and the Litter-Robot are now back out in the living room. Her next sentence about what container the Litter-Robot has is cut off in the notification, so the container detail is not known from the mail. She attached setup photos to this and the following message.",
+     "quote": "the feeders and the litter robot are back out in the living room."
+    },
+    {
      "cat": "home",
      "sev": "high",
      "type": "recent",
@@ -2600,6 +2630,16 @@
      "quote": "Automated litter box in living room near patio door (leave alone unless directed otherwise)"
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "standing",
+     "date": "Dec 31",
+     "source": "Brandy Harkless has sent you a new private message.",
+     "office": true,
+     "note": "NAMES A DIFFERENT COUNTER. The client now calls the counter next to the trash can the easiest one for dishing up the four plates, while the published Dec 25 note names the counter next to the fridge. The mail does not say whether these are the same counter, so the record needs settling. Where the plates are put down is unchanged - along the wall by the water bowls.",
+     "quote": "easiest counter to plate their food next to the trash can"
+    },
+    {
      "cat": "schedule",
      "sev": "medium",
      "type": "recent",
@@ -2618,46 +2658,6 @@
      "office": false,
      "note": "Answer to the mail/package offer: no mail or package collection at this home. The client says her mail and packages are delivered to a P.O. Box rather than the apartment, so there is nothing to bring in.",
      "quote": "my mail and packages get delivered to my P.o. Box not my apt. thanks anyways"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 10",
-     "source": "Client private msg",
-     "office": false,
-     "note": "Nothing to collect - mail and packages go to a P.O. box, not the apartment.",
-     "quote": "my mail and packages get delivered to my P.o. Box not my apt."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 2",
-     "source": "Important Notes update by Tiarra Roberts, 8:44 AM",
-     "office": false,
-     "note": "The two-plate feeding rule now says who gets which plate. The fish-and-shrimp plate is Xara's - the client says it is the only flavour she eats - and the other three cats split the other can. Xara picks at hers and the client expects Xander and Lenny to finish what she leaves. The only change from the previous Important Notes is the words FOR XARA on the fish-and-shrimp line.",
-     "quote": "1 can (fish & shrimp - blue can) place on ONE plate FOR XARA"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 25",
-     "source": "Client private message, 7:25 PM",
-     "office": false,
-     "note": "Client's preferred way to plate the four cats' food: do it on the kitchen counter next to the fridge, dish out all four plates first, then hand them out. The who-gets-which rules she repeats (Xara's fish-and-shrimp plate, the other flavor split three ways) are unchanged from what is already on her record.",
-     "quote": "the easiest way to feed all four is on the kitchen counter next to the fridge"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "standing",
-     "date": "Dec 25",
-     "source": "Client private message, 7:25 PM",
-     "office": false,
-     "note": "Broken trash can lid at this home - it will not stay up on its own and slams shut if released. Client flagged it so sitters are not startled by it.",
-     "quote": "the trash can lid is broken so it doesnt stay up when you lift it and it will slam if you let it go"
     }
    ],
    "dormant": false
@@ -6266,6 +6266,16 @@
      "office": true,
      "note": "TODAY'S URGENT REQUEST IS BEING COVERED. Ed's 10:43 AM message asked for visits today including 5 and 8 because he is out of town and his son cannot be home. Josh Stone's 2:54 PM report confirms the afternoon visit happened and states he is returning for both evening visits and will feed the full portion at the last one. Nothing in the mailbox confirms this back to Ed, so the client has still had no reply to his message.",
      "quote": "I am coming back around 5:30 and 8pm and will feed him a full portion at the last visit."
+    },
+    {
+     "cat": "schedule",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Ed Buehrle has sent you a new message.",
+     "office": true,
+     "note": "At 5:49 PM Ed answers a reply the office sent him some time after his 2:11 PM request for a visit tomorrow at about 8:30 AM. The notification cuts his message off at 'I know it's lat', so what he was told and whether the Jan 1 morning visit is on are not stated anywhere in the mail. Tonight's 8 PM 45-minute visit and the Jan 1 morning visit are both still messages rather than bookings. Check the conversation in Time To Pet.",
+     "quote": "Understood. Thanks."
     },
     {
      "cat": "health",
