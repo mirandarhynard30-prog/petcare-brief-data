@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T10:20:05-05:00",
+ "generated": "2026-12-31T11:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6170,6 +6170,16 @@
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 31",
+     "source": "Ed Buehrle client message, 11:01 AM Dec 31",
+     "office": true,
+     "note": "NEW SAME-DAY REQUEST at 11:01 AM: another visit tonight, around 5 and 8. A message, not a booking, so it will not show on the schedule until someone adds it. No reply sent yet. Separate from the Dec 30 request Josh covered.",
+     "quote": "I'd like to schedule another visit in for this evening around 5 and 8 if possible?"
+    },
+    {
+     "cat": "schedule",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 30",
      "source": "Client private message 10:43 AM",
      "office": true,
@@ -6760,6 +6770,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 31",
+     "source": "Monica Hopewell visit report, 10:13 AM Dec 31",
+     "office": false,
+     "note": "Dec 31 morning: 100 mg Galliprant in a treat medallion plus his two Dog Is Human vitamins, both water bowls refreshed, #1 once and #2 twice. No accidents, no supplies low. The report says nothing about the sore leg.",
+     "quote": "I gave him his 100 mg of galliprant which I wrapped up in one of those treat medallions"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 30",
      "source": "Monica Hopewell visit report, Dec 30 9:47 AM",
      "office": false,
@@ -6865,16 +6885,6 @@
      "office": false,
      "note": "STILL LIMPING on the Dec 28 afternoon visit. The report says the limp is still there, described as a little. No leg is named in this report and nothing is said about whether it is better or worse than earlier in the week.",
      "quote": "He was limping a little still."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Client message from Ryan Stanton, 5:33 PM Dec 28",
-     "office": false,
-     "note": "NEW FOOD ON SITE AND BRODY ATE IT UNPROMPTED. The client's aunt went to the house about 5 PM Dec 28 with a different-flavour dry food and some toppers. She tried a scoop of the new food with something on top and he dug right in - taken without the hand-feeding the sitters had needed over the last few days. The client says Brody is set on food until the Dec 29 afternoon visit, and adds that he may need to go #2 that night.",
-     "quote": "She tried a scoop of the new food with something on top and he dug right in."
     }
    ],
    "dormant": false
@@ -8083,6 +8093,26 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "standing",
+     "date": "Dec 31",
+     "source": "Derek and Shannon Larsen private message, 9:37 AM Dec 31",
+     "office": false,
+     "note": "CAT FEEDING ANSWERED BY THE CLIENT: one scoop at a time in the bowl, more than one scoop a day is fine. Settles the sitter question the brief has been carrying.",
+     "quote": "correct just 1 scoop at a time in the bowl, but they can have more than 1 scoop a day"
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Thomas Rakovec visit report, 10:07 AM Dec 31",
+     "office": false,
+     "note": "BEAN STILL NOT CONFIRMED on the Dec 31 morning visit. Thomas searched everywhere and believes Bean is in the bed box frame, one of the two spots the client gave. No sighting, no photo this visit.",
+     "quote": "Bean was once again a part pooper where I looked everywhere so fig he's in the bed box frame"
+    },
+    {
      "cat": "behavior",
      "sev": "high",
      "type": "standing",
@@ -8181,26 +8211,6 @@
      "office": false,
      "note": "Bean still not confirmed at the Dec 29 morning visit. The sitter searched but the report does not say whether the two spots the client gave that morning - the box spring under the bed and upstairs under the chair by the water fountain - were actually checked. Client has asked that Bean not be stressed out.",
      "quote": "We looked for Bean everywhere but like you guys said he's prob in the bed spring"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 29",
-     "source": "Important Notes updated by Tiarra Roberts",
-     "office": false,
-     "note": "DOG MEDICATION AND SUPPLEMENTS, from the client's Important Notes as they stand after the Dec 29 update. Penny gets Rimadyl, 1/2 tablet in the AM. In the PM, add Gland X - Penny Rue 1/2 tsp, Valentine 1/4 tsp. PM vitamins: Penny gets 1 full Cosequin, 1 Fortiflora and 2 big parts of hip and joint chew; Valentine gets 1/2 Cosequin, 1/2 Fortiflora and 2 corners of Penny's hip and joint chew. This regimen was not previously carried in the brief - it lived only in the client's notes.",
-     "quote": "Meds: Rimadyl for Penny, Give 1/2 tablet in AM"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 29",
-     "source": "Important Notes updated by Tiarra Roberts",
-     "office": false,
-     "note": "DOG FEEDING. Fresh Pet Vital from the fridge twice daily, at the morning and bedtime visits. Penny: 225g Fresh Pet plus 80g broth/water. Valentine: 60g fresh pet plus 25g broth/water. The scale is in the right-hand drawer of the kitchen island counter, across from the fridge, or on the counter.",
-     "quote": "Dogs are fed Fresh Pet Vital (fridge) 2x daily (morning/bedtime)"
     }
    ],
    "dormant": false
@@ -8444,6 +8454,16 @@
      "quote": ""
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Ellie Lambacher visit report, 10:29 AM Dec 31",
+     "office": false,
+     "note": "EAR DROP DOSE NAMED for the first time in the mail: one drop in each ear, after the Dec 31 morning walk. Sassie was a little skittish but took them and had a treat after. No product named.",
+     "quote": "she was given fresh water and one drop of ear medication in both ears"
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -8462,16 +8482,6 @@
      "office": false,
      "note": "Sassie reacted to another dog at the back of the building - barking, jumping and a growl. Sitter moved her away from the area and she settled with gentle handling.",
      "quote": "Sassie immediately started barking and jumping and even did a little growl!"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 30",
-     "source": "Ellie Lambacher visit report, Dec 30 10:04 AM",
-     "office": false,
-     "note": "Sassie's stool was slightly soft on the Dec 30 morning walk - not runny, sitter not concerned. Worth a second look if it continues.",
-     "quote": "her #1 looked awesome but her #2 looked a little soft but not runny"
     }
    ],
    "dormant": false
