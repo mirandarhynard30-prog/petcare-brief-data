@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T11:35:09-05:00",
+ "generated": "2026-12-31T14:05:07-05:00",
  "date": "2026-12-31",
  "label": "Dec 31, 2026",
  "clients": [
@@ -48,7 +48,14 @@
      "time": "8:00 PM",
      "sort": "2000",
      "staff": "Josh Stone",
-     "service": "Last Minute Visit- 30 minute",
+     "service": "Last Minute &Trainer 30 Minute",
+     "pets": "Remi"
+    },
+    {
+     "time": "8:00 PM",
+     "sort": "2000",
+     "staff": "Ellie Lambacher",
+     "service": "Shadow Visit with Staff Member-30 minute",
      "pets": "Remi"
     }
    ]
@@ -235,5 +242,5 @@
    ]
   }
  ],
- "visitCount": 23
+ "visitCount": 24
 }
