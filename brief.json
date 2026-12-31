@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T19:20:08-05:00",
+ "generated": "2026-12-30T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6265,6 +6265,16 @@
      "office": true,
      "note": "TODAY'S URGENT REQUEST IS BEING COVERED. Ed's 10:43 AM message asked for visits today including 5 and 8 because he is out of town and his son cannot be home. Josh Stone's 2:54 PM report confirms the afternoon visit happened and states he is returning for both evening visits and will feed the full portion at the last one. Nothing in the mailbox confirms this back to Ed, so the client has still had no reply to his message.",
      "quote": "I am coming back around 5:30 and 8pm and will feed him a full portion at the last visit."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Josh Stone visit report, 5:22 PM Dec 30",
+     "office": false,
+     "note": "Dec 30 evening visit reported at 5:22 PM by Josh Stone. Remi went #1 only and the report records no #2 for this visit. Josh put the cone back on before leaving and brought in one envelope package from the back porch. He writes that he will be back later that evening and will feed Remi on that visit, so the last feed of the day was still outstanding when the report went out.",
+     "quote": "He was happy to see me again and went out for a quick potty break, going #1 and wanting to come right back in."
     }
    ],
    "dormant": false
@@ -8772,6 +8782,16 @@
      "quote": "Add water to Ruri's crate bowl ( only about 1/4 way full)"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 30",
+     "source": "Michelle Carrara visit report, 3:26 PM Dec 30",
+     "office": false,
+     "note": "On the Dec 30 midday shadow visit Michelle Carrara filled all three water bowls to the quarter level, Suzaiko's and Merlin's as well as Ruri's, and fed Ruri one scoop of food. That is what this one sitter did on this one visit. The client's standing instruction in the brief covers Ruri's crate water only, so the quarter level for Suzaiko and Merlin is not a confirmed rule.",
+     "quote": "We also filled Suziako’s water at the same 1/4 level and put in her crate."
+    },
+    {
      "cat": "behavior",
      "sev": "medium",
      "type": "recent",
@@ -8780,16 +8800,6 @@
      "office": true,
      "note": "On the Dec 29 midday visit Monica found Merlin loose and waiting at the door and said she was not expecting it; the other two pups were crated and she leashed them up from there. The brief already carries a standing note that Merlin and Suzaiko free-roam, so worth checking the sitter saw it.",
      "quote": "I came inside the house and Merlin greeted me at the door which I was not expecting"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Tiarra Roberts visit report 1:14 PM",
-     "office": false,
-     "note": "The sitter reported the front door handle feeling loose on the Dec 28 afternoon visit and told the client directly in the same message. Worth watching on the next visits in case it is working its way loose.",
-     "quote": "Your front door handle seems a bit loose."
     }
    ],
    "dormant": false
