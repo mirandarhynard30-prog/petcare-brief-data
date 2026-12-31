@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:20:07-05:00",
+ "generated": "2026-12-31T17:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2419,6 +2419,26 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Dec 31",
+     "source": "Monica Hopewell midday visit report, Dec 31 1:55 PM",
+     "office": false,
+     "note": "Dec 31 midday report follows up the Dec 29 'No #2 today' note: Ripley went both #1 and #2, and the report's consistency field was answered 'It was firm and healthy'. The sitter disposed of the #2, gave a treat and refreshed the water. No limp was mentioned either way in this report.",
+     "quote": "she went both one and two today and when we got back to the house I disposed of her number two"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Monica Hopewell midday visit report, Dec 31 1:55 PM",
+     "office": false,
+     "note": "Route note for the Dec 31 midday walk: the sitter turned back before the end of the second cul-de-sac because a large group of people was walking there. One-off on New Year's Eve, not a standing rule, but it sits alongside the existing Dec 23 route warning about Ripley and the house she stops at.",
+     "quote": "We went down to the second cul-de-sac we didn't go all the way down because there was a large group of people walking."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 28",
      "source": "Monica Hopewell visit report, 1:29 PM Dec 28",
      "office": false,
@@ -2454,25 +2474,6 @@
      "office": true,
      "note": "OFFICE - the open front-left limp question. On the Dec 23 midday visit Ripley took a FULL walk, all the way down to the second cul-de-sac, in the rain and with the client home. Monica does not mention the limp either way, so this is the third report running (Dec 21, Dec 22, Dec 23) that is silent on it - but the first to describe a full-length walk rather than a shortened one. It does not state the limp has resolved. Close the question by asking Monica directly rather than reading the silence.",
      "quote": "I am truly surprised today that the princess named Ripley actually took a full walk today"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 23",
-     "source": "Monica Hopewell left a message for Matt Konn.",
-     "office": false,
-     "note": "Route warning from Monica's Dec 23 report: Ripley stops dead at one particular house in the second cul-de-sac - the one with the new puppy - and will not move past it. Monica says this happens every single time, so expect it on that route.",
-     "quote": "She knows exactly which house has the new puppy in the second cul-de-sac because that's the house that she stops at"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 29",
-     "office": false,
-     "note": "Ripley went #1 several times but no #2; consistency answered 'No #2 today'.",
-     "quote": "She went #1 a few times but no #2"
     }
    ],
    "dormant": false
