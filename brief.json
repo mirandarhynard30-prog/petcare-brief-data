@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:20:05-05:00",
+ "generated": "2027-01-01T12:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7523,6 +7523,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Jan 1",
+     "source": "Ellie Lambacher visit report, Jan 1 10:45 AM visit",
+     "office": true,
+     "note": "NEW symptom not reported before: Suka was not downstairs on arrival and had to be called; she came down the stairs on her own without trouble, but once down her head was tilted slightly to one side. Sitter was shadowing with Margaret Bill. No other detail given and no sitter assessment beyond this; office should decide whether the client or vet needs to hear about a head tilt.",
+     "quote": "once she got down the stairs, her head was tilted to the side a little bit"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 31",
      "source": "Client message 9:52 AM",
      "office": true,
@@ -7618,16 +7628,6 @@
      "office": false,
      "note": "DIAGNOSIS. At 10:10 PM Jennifer messaged from the emergency vet that Suka's collapse, circling and facial twitching are most likely idiopathic vestibular disease. This replaces the open question from earlier tonight - the vet had already ruled out anything immediately life threatening.",
      "quote": "Vet says it’s most likely Idiopathic Vestibular disease"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Jennifer Wagar message, 10:35 PM",
-     "office": true,
-     "note": "MEDICATION CHANGE AND DISCHARGE. At 10:35 PM Jennifer said Suka was being given a shot of anti-nausea medicine at the vet and would go home with a prescription for it plus an anti-dizziness medicine. The office needs the names, doses and timing from Jennifer before the next visit, and needs to decide whether walks resume at all - do not assume a normal walk.",
-     "quote": "They are giving her a shot of the anti nausea medicine you mentioned"
     }
    ],
    "dormant": false
