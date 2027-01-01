@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T22:20:10-05:00",
+ "generated": "2027-01-01T08:20:11-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -860,6 +860,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 31",
+     "source": "Kiara Streety visit report, 10:24 AM Dec 31",
+     "office": true,
+     "note": "CHLOE WAS WALKED TWICE ON DEC 31. This is the morning visit, separate from the Dec 31 afternoon walk already in the brief: she was woken upstairs, carried down, coat and leash on, and taken out. Two different sitters walked her the same day against the restriction in her notes.",
+     "quote": "Coat on and leash on and we went on our walk!"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 30",
      "source": "Harvett Ellington visit report, 2:21 PM Dec 30",
      "office": true,
@@ -955,16 +965,6 @@
      "source": "Elizabeth Sigler visit report, Dec 21 2:50 PM",
      "note": "Chloe was WALKED again on the Dec 21 afternoon visit by Elizabeth Sigler - a second outing today after Harvett Ellington's morning one, and the latest in the run of outings this brief has logged against the unresolved walking restriction. Route was toward Fairmount, across the street and back to the house; Chloe went #1 outside. The client was home during the visit and asked that the door not be locked. Elizabeth also refilled the water bowls and brought the bins back from the curb.",
      "quote": "Like I said before, Chloe did great on her walk. She seemed to really be enjoying the sunshine!"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 19",
-     "source": "Client private message 10:15 AM",
-     "office": true,
-     "note": "Client replies to an office message and cancels Dec 24 and Dec 25 - no service needed either day. She says nothing about the rest of the holiday week, so the other days stand as scheduled unless she is asked.",
-     "quote": "we will not need anyone in the 24th nor the 25th"
     }
    ],
    "dormant": false
@@ -1309,29 +1309,9 @@
      "office": false,
      "note": "Evee's feeding windows were widened in her Pet Care Note: morning 6-10am, lunch 12-3pm, dinner 5-7pm (previously 6-9am, 11-1pm, 5/6pm). Pumpkin changed from 1/3 can to 2 spoons per serving, mixed with a splash of water. Treats stay above the fridge and must not be left out.",
      "quote": "Pure pumpkin 2 spoons per serving in fridge"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 10",
-     "source": "Yasmeen Abrams profile update - Other/General Information, added by client, 6:06 AM Dec 10",
-     "office": false,
-     "note": "The client wrote her own feeding instruction into her profile this morning. Evee gets wet food, kept on top of the fridge, at breakfast, lunch and dinner, with rice from the fridge, and dry food as well. Her fallback rule: if the dry food runs out, feed just the wet and rice, and if there is no rice either, feed just the wet. She gives no clock times in this update, so the feeding windows already on her Pet Care Note still govern when.",
-     "quote": "EVEE GETS WET FOOD ON TOP OF FRIDGE AT BREAKFAST LUNCH & DINNER W RICE IN FRIDGE AND DRY FOOD AS WELL"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 10",
-     "source": "Yasmeen Abrams profile update, Dec 10",
-     "office": false,
-     "note": "Client added a standing feeding instruction on Dec 10: Evee gets wet food from on top of the fridge at breakfast, lunch and dinner, with rice from the fridge and dry food as well. If the dry food runs out, feed wet and rice, or wet alone if there is no rice.",
-     "quote": "EVEE GETS WET FOOD ON TOP OF FRIDGE AT BREAKFAST LUNCH & DINNER W RICE IN FRIDGE AND DRY FOOD AS WELL"
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Regina Mathews",
@@ -2082,7 +2062,7 @@
      "quote": ""
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Kristin Brewer",
@@ -4297,16 +4277,6 @@
     },
     {
      "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Visit report - Dan Dantimo",
-     "office": false,
-     "note": "Sitter turned the walk around rather than pass a man with two German shepherds. Not stated whether Jaxson is reactive.",
-     "quote": "We came across a guy with two German shepherds so we turned around to head back."
-    },
-    {
-     "cat": "behavior",
      "sev": "low",
      "type": "recent",
      "date": "Dec 11",
@@ -4314,16 +4284,6 @@
      "office": false,
      "note": "Jaxson is drawn to the corner-house lawn on the walk route; the sitter kept him off what looked like goose droppings.",
      "quote": "something about the corner house lawn he is intrigued by but I kept him away as it looked like goose droppings"
-    },
-    {
-     "cat": "health",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "Jaxson's #2 on the Dec 10 midday walk was logged as a little loose but not concerning.",
-     "quote": "It was a little loose but not concerning"
     }
    ],
    "dormant": false
@@ -4442,6 +4402,16 @@
      "cat": "home",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 31",
+     "source": "Shannon Anderson visit report, 8:52 PM Dec 31",
+     "office": true,
+     "note": "THE FRIDGE PACKAGE WAS HANDLED at the Dec 31 evening visit - taken off the porch, contents out of the box and into the fridge. Closes the client's 11:52 AM request; only the confirmation back to her is still outstanding.",
+     "quote": "I had to take it out of the box in order to put it in the fridge."
+    },
+    {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 27",
      "source": "Visit report from Shannon Anderson, Dec 27 8:32 AM",
      "office": true,
@@ -4537,16 +4507,6 @@
      "office": false,
      "note": "Escape watch at the garage door: while the sitter was checking which door led to the garage, Silas the cat made a move to slip through it. Keep him back from that door. This is one visit's observation, not a rule written in the client's notes.",
      "quote": "he thought he was going to try and sneak into the garage"
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 24",
-     "source": "Shannon Anderson visit report, 7:59 PM Dec 24",
-     "office": false,
-     "note": "Lucy's medications were not sitting out on the counter as they usually are on the Dec 24 evening visit - the sitter had to work out which cabinet they were in. She gave the apoquel and the Prozac in a small amount of peanut butter after Lucy ate, and left everything on the counter afterwards. No dose change is stated anywhere in the email.",
-     "quote": "I did have to find the cabinet that it was all in as it was not out on the counter as usual"
     }
    ],
    "dormant": false
@@ -6868,6 +6828,16 @@
      "quote": "I gave him his 100 mg of galliprant which I wrapped up in one of those treat medallions"
     },
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Ashley Corall visit report, 1:24 PM Dec 31",
+     "office": true,
+     "note": "ONE OF BRODY'S FOOD TOPPERS IS NOW FINISHED - used up at the Dec 31 midday visit, container put in the outside garbage. The report's supplies-low box still reads No, so the two disagree. Check whether a topper is left in the house before the next feeding.",
+     "quote": "I finished one of his toppers which I threw away in the garbage outside"
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -6966,16 +6936,6 @@
      "office": false,
      "note": "COSEQUIN WENT IN. On the same afternoon visit the supplement was given between two treats and Brody took it. The report's medication field is marked Yes. This matters because the Dec 27 visits found his pills sitting uneaten in the bowl.",
      "quote": "I put the Cosequin supplement between two treats and he ate it."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Tiarra Roberts visit report 1:59 PM",
-     "office": false,
-     "note": "STILL LIMPING on the Dec 28 afternoon visit. The report says the limp is still there, described as a little. No leg is named in this report and nothing is said about whether it is better or worse than earlier in the week.",
-     "quote": "He was limping a little still."
     }
    ],
    "dormant": false
@@ -8206,6 +8166,26 @@
     {
      "cat": "behavior",
      "sev": "high",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Michelle Carrara visit report, 1:52 PM Dec 31",
+     "office": false,
+     "note": "BEAN CONFIRMED at the Dec 31 midday visit - found behind the couch while the dry food bowls were checked. Same spot as the Dec 30 bedtime sighting, so behind the couch is a second confirmed hiding place alongside the box spring.",
+     "quote": "I found Bean hiding behind the couch."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Shannon Anderson visit report, 10:01 PM Dec 31",
+     "office": false,
+     "note": "BEAN NOT CONFIRMED AGAIN at the Dec 31 bedtime visit, hours after the midday sighting. The sitter looked and assumed the box spring. No sighting, no photo.",
+     "quote": "I looked for Bean but didn't see him so I'm assuming he's in the box spring tonight."
+    },
+    {
+     "cat": "behavior",
+     "sev": "high",
      "type": "standing",
      "date": "Dec 30",
      "source": "Company Notes updated by Tiarra Roberts 10:38 AM",
@@ -8282,26 +8262,6 @@
      "office": false,
      "note": "CLIENT-SUPPLIED HIDING SPOTS FOR BEAN. Besides behind the couch, Derek says another spot is upstairs underneath the chair by the water fountain. Check there before concluding Bean cannot be found.",
      "quote": "another spot Bean could be is upstairs underneath the chair by the water fountain"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 29",
-     "source": "Derek Larsen client message, 8:58 AM Dec 29",
-     "office": false,
-     "note": "BEAN'S SECOND HIDING SPOT IS INSIDE THE BOX SPRING UNDER THE CLIENTS' BED. Derek says if Bean is not under the upstairs chair he is up inside the box spring. His own method is to stomp a little and be the only one in the room. The client then wrote that he does not want Bean stressed out, so do not force him out - look, confirm, and leave him be.",
-     "quote": "Trying to get him out of there is usually not an easy task."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 29",
-     "source": "Thomas Rakovec visit report, Dec 29 9:26 AM",
-     "office": false,
-     "note": "Bean still not confirmed at the Dec 29 morning visit. The sitter searched but the report does not say whether the two spots the client gave that morning - the box spring under the bed and upstairs under the chair by the water fountain - were actually checked. Client has asked that Bean not be stressed out.",
-     "quote": "We looked for Bean everywhere but like you guys said he's prob in the bed spring"
     }
    ],
    "dormant": false
@@ -8648,39 +8608,9 @@
      "office": true,
      "note": "Brand-new client, on today's Nov 7 schedule, and there is NO Pet Care Note of any kind for either dog. She set up her own profile on Nov 6 and added two pets - Wynston (Chihuahua, smooth coat) and Willa - but no feeding amounts, handling or leash instructions, potty routine, medications or vet practice have been entered for either one, and nothing about these animals has ever come through this mailbox. A sitter arriving today has nothing to go on and should expect to ask the client in person. Office: this needs a Pet Care Note before the next visit.",
      "quote": ""
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Melanie Pinkerton (client message)",
-     "office": true,
-     "note": "Client wrote that her work territory is being expanded and she will need more service going forward. No dates or visit counts given and no booking attached - office needs to follow up on how many visits and which days.",
-     "quote": "so I will need you more."
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 10",
-     "source": "Client message in Time To Pet",
-     "office": false,
-     "note": "No more foster animals expected for about a year - Wynston and Willa are the only pets in the house again.",
-     "quote": "There won’t be anymore fosters probably for another year. Wynston and Willa will be on their own again."
-    },
-    {
-     "cat": "schedule",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 10",
-     "source": "Client message in Time To Pet",
-     "office": true,
-     "note": "Says she has been given more territory for work and expects to need more visits than she does now. No specific days or dates given yet.",
-     "quote": "I was just told that I will get more territory for work so I will need you more."
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Meagan O'Dell",
@@ -9335,7 +9265,7 @@
      "quote": "No issue with getting our mail personally"
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Laure Ware",
@@ -9425,7 +9355,7 @@
      "quote": "Park in either in front of building or on Branch"
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Gretchen Faro",
@@ -9977,7 +9907,7 @@
      "quote": ""
     }
    ],
-   "dormant": false
+   "dormant": true
   },
   {
    "name": "Joan- Gina Sullivan",
