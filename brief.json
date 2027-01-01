@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:20:05-05:00",
+ "generated": "2026-12-31T21:20:07-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4489,6 +4489,16 @@
      "quote": "She now also takes 3 pills of fluoxetine at night with the apoquel!"
     },
     {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Harvett Ellington visit report",
+     "office": false,
+     "note": "Lucy's #2 was soft on the Dec 31 evening walk. Single observation, no other signs reported and no accidents in the home.",
+     "quote": "Went numbers one and two (soft texture)."
+    },
+    {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
@@ -4527,16 +4537,6 @@
      "office": false,
      "note": "Lucy's medications were not sitting out on the counter as they usually are on the Dec 24 evening visit - the sitter had to work out which cabinet they were in. She gave the apoquel and the Prozac in a small amount of peanut butter after Lucy ate, and left everything on the counter afterwards. No dose change is stated anywhere in the email.",
      "quote": "I did have to find the cabinet that it was all in as it was not out on the counter as usual"
-    },
-    {
-     "cat": "home",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 26",
-     "source": "Elizabeth Sigler visit report, Dec 26 8:53 PM",
-     "office": false,
-     "note": "The sitter went down to the cat area specifically to look at the auto feeder and found it normal. The report does not say what prompted the check, so treat it as a check that came back clear rather than as a problem being closed.",
-     "quote": "The auto feeder looked about how it always does and nothing seems to be amiss."
     }
    ],
    "dormant": false
@@ -6248,6 +6248,16 @@
      "quote": "I'm not finding a key anywhere. Yesterday the door was unlocked."
     },
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Ellie Lambacher visit report",
+     "office": false,
+     "note": "Remi is wearing a cone and was licking his leg and paw a lot during the Dec 31 evening visit. The cone was off when she arrived (Josh had taken it off) and she put it back on before leaving. Report does not say why he is coned.",
+     "quote": "He was also given tender loving care, licked his leg, and paw a lot."
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -6296,16 +6306,6 @@
      "office": true,
      "note": "Ed sent an entry code in plain text through a Time To Pet message. The code is deliberately not recorded here - it stays in Time To Pet. Worth asking him to keep codes out of messages and in his client profile instead.",
      "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 30",
-     "source": "Josh Stone visit report, 5:22 PM Dec 30",
-     "office": false,
-     "note": "Dec 30 evening visit reported at 5:22 PM by Josh Stone. Remi went #1 only and the report records no #2 for this visit. Josh put the cone back on before leaving and brought in one envelope package from the back porch. He writes that he will be back later that evening and will feed Remi on that visit, so the last feed of the day was still outstanding when the report went out.",
-     "quote": "He was happy to see me again and went out for a quick potty break, going #1 and wanting to come right back in."
     }
    ],
    "dormant": false
