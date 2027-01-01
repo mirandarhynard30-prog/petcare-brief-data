@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:20:05-05:00",
+ "generated": "2027-01-01T16:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2399,6 +2399,16 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Jan 1",
+     "source": "Monica Hopewell, Jan 1 afternoon visit report",
+     "office": false,
+     "note": "Jan 1 afternoon walk: no mention of a limp, continuing the run of reports with no limp since the client last said she was still limping on Dec 19. Ripley went both #1 and #2 and the consistency field was answered 'It was firm and healthy'. The written note describes a straight street up and down with a lot of sniffing, while the structured walk field says the usual route - it is not clear from the email whether the route was shortened. Client was home during the visit.",
+     "quote": "She did go both one and two on our walk"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 31",
      "source": "Monica Hopewell midday visit report, Dec 31 1:55 PM",
      "office": false,
@@ -2444,16 +2454,6 @@
      "office": false,
      "note": "Ripley needed enticing to eat: the sitter added a little warm water to her food bowl, stirred it and added one treat stick, which got her eating. The email does not say whether she refused the food first, so it is unclear whether this is a new appetite problem or just this sitter's method.",
      "quote": "I added just a little bit of warm water to her food bowl, stirred it around and added 1 treat stick to it."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 23",
-     "source": "Monica Hopewell left a message for Matt Konn.",
-     "office": true,
-     "note": "OFFICE - the open front-left limp question. On the Dec 23 midday visit Ripley took a FULL walk, all the way down to the second cul-de-sac, in the rain and with the client home. Monica does not mention the limp either way, so this is the third report running (Dec 21, Dec 22, Dec 23) that is silent on it - but the first to describe a full-length walk rather than a shortened one. It does not state the limp has resolved. Close the question by asking Monica directly rather than reading the silence.",
-     "quote": "I am truly surprised today that the princess named Ripley actually took a full walk today"
     }
    ],
    "dormant": false
