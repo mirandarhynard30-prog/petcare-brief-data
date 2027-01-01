@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:20:10-05:00",
+ "generated": "2027-01-01T15:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6831,6 +6831,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Jan 1",
+     "source": "Monica Hopewell visit report",
+     "office": false,
+     "note": "Fed at the Jan 1 afternoon visit as recorded by the sitter: two scoops from the blue bag of Taste of the Wild Pacific Stream, two Cosequin pills broken up on top, then covered with sweet potato topper. He ate right away. Sitter spelled it consequin; recorded as one visit, not confirmed as the standing routine.",
+     "quote": "two consequin pills broken up on top of that"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 31",
      "source": "Monica Hopewell visit report, 10:13 AM Dec 31",
      "office": false,
@@ -6926,16 +6936,6 @@
      "office": false,
      "note": "Dec 28 morning visit: Brody still had not eaten the food left from the day before. Monica gave the Galliprant with treats, took the Cosequin out of his dish, mixed it with treats and hand-fed it so he got it. He drank some water, went #1 but no #2 on either trip outside, and took one bite of food before she left.",
      "quote": "I did give him the galliprant with the treats because he still hadn't eaten his food from yesterday."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Tiarra Roberts visit report 1:59 PM",
-     "office": false,
-     "note": "BRODY ATE - first food taken after three days of refusals. On the Dec 28 afternoon visit Tiarra found the food looking untouched. Feeding it by hand and tossing it like a treat both failed. Sprinkling treats over the bowl worked: he ate the whole bowl, she added more food with a little treat crumbled over it, and he kept eating. This is the trick that worked today, in this sitter's hands, on one visit.",
-     "quote": "I sprinkled some treats on his food bowl and he started eating, immediately."
     }
    ],
    "dormant": false
@@ -8417,6 +8417,16 @@
     {
      "cat": "health",
      "sev": "high",
+     "type": "standing",
+     "date": "Jan 1",
+     "source": "Lacey Govil visit report",
+     "office": false,
+     "note": "Joan told the sitter at the Jan 1 afternoon visit that Sassie is on kidney medication. No medication name, dose or time is given in the email.",
+     "quote": "she told me Sassie takes kidney medicine"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
      "type": "recent",
      "date": "Dec 21",
      "source": "Lacey Govil visit report, Dec 21 morning visit",
@@ -8518,21 +8528,11 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 31",
-     "source": "Ellie Lambacher visit report, 10:29 AM Dec 31",
-     "office": false,
-     "note": "EAR DROP DOSE NAMED for the first time in the mail: one drop in each ear, after the Dec 31 morning walk. Sassie was a little skittish but took them and had a treat after. No product named.",
-     "quote": "she was given fresh water and one drop of ear medication in both ears"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 30",
-     "source": "Ellie Lambacher visit report, Dec 30 10:04 AM",
-     "office": false,
-     "note": "Sassie gets ear drops. She was skittish during them on Dec 30 but took them in both ears and settled when given a treat straight after.",
-     "quote": "though she was a little skittish she got them in both ears"
+     "date": "Jan 1",
+     "source": "Lacey Govil visit report",
+     "office": true,
+     "note": "Sassie urinated twice on the Jan 1 afternoon walk, and the sitter believes she also urinated twice on the earlier walk that day - the sitter is not certain of the morning count. Sitter told Joan the team would track how often Sassie urinates each day; the office needs to pass that to every sitter on this client.",
+     "quote": "I’ve found it abnormal for her to urinate twice during a walk"
     }
    ],
    "dormant": false
