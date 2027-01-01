@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:20:06-05:00",
+ "generated": "2027-01-01T10:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6818,6 +6818,16 @@
    ],
    "items": [
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "standing",
+     "date": "Jan 1",
+     "source": "Tiarra Roberts updated contact information for Ryan Stanton, 9:37 AM",
+     "office": false,
+     "note": "NEW LINE ADDED TO IMPORTANT NOTES this morning. Comparing the Updated to and Previously blocks, the only change is a new waste rule: sitters are to bring their own #2 bags and make sure they pick up if Brody goes. Everything else in the note is unchanged. Added the same morning a sitter found no bags in the house.",
+     "quote": "Bring #2 bags, be sure we pick up, if he goes"
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -6926,16 +6936,6 @@
      "office": false,
      "note": "BRODY ATE - first food taken after three days of refusals. On the Dec 28 afternoon visit Tiarra found the food looking untouched. Feeding it by hand and tossing it like a treat both failed. Sprinkling treats over the bowl worked: he ate the whole bowl, she added more food with a little treat crumbled over it, and he kept eating. This is the trick that worked today, in this sitter's hands, on one visit.",
      "quote": "I sprinkled some treats on his food bowl and he started eating, immediately."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Tiarra Roberts visit report 1:59 PM",
-     "office": false,
-     "note": "COSEQUIN WENT IN. On the same afternoon visit the supplement was given between two treats and Brody took it. The report's medication field is marked Yes. This matters because the Dec 27 visits found his pills sitting uneaten in the bowl.",
-     "quote": "I put the Cosequin supplement between two treats and he ate it."
     }
    ],
    "dormant": false
