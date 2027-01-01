@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:20:05-05:00",
+ "generated": "2027-01-01T13:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -4472,6 +4472,26 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
+     "date": "Jan 1",
+     "source": "Elizabeth Cuffari visit report, Jan 1 morning",
+     "office": false,
+     "note": "Lucy's #2 is back to normal on the Jan 1 morning walk - the consistency field reads firm and healthy. This follows the single soft #2 on the Dec 31 evening walk, so that observation did not repeat. No accidents in the home and no other signs reported. Lucy ate, and finished the rest of her food after the walk.",
+     "quote": "It was firm and healthy"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Jan 1",
+     "source": "Elizabeth Cuffari visit report, Jan 1 morning",
+     "office": false,
+     "note": "FOURTH CLEAN ENTRY IN A ROW on the keyless lock. The Jan 1 morning visit got in on the door code and the report records no low-battery warning at all; the alarm was set and all doors checked locked on the way out. The possible-lockout worry the client raised on Dec 24 has now gone four reports without a warning, the last reported warning being Dec 27.",
+     "quote": "I entered with a door key code, I checked to make sure the all doors are locked"
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 31",
      "source": "Harvett Ellington visit report",
      "office": false,
@@ -4487,26 +4507,6 @@
      "office": true,
      "note": "Third consecutive entry on the door code with no trouble, and all doors checked locked on leaving. This report records no low-battery warning at all, which is not the same as the battery having been replaced - the open lockout question from Dec 24 and 25 is still unanswered either way.",
      "quote": "I entered with a door key code, I checked to make sure the all doors are locked"
-    },
-    {
-     "cat": "home",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 24",
-     "source": "Shannon Anderson visit report, 7:59 PM Dec 24",
-     "office": true,
-     "note": "Follow-up on the possible lockout. The Dec 24 evening visit got in on the door code with no trouble and the report records the house locked on the way out, so entry was working as of that visit. The report does NOT say the keyless entry battery was changed, so the client's worry is not confirmed resolved - Shannon had said earlier that afternoon she would take care of it that evening.",
-     "quote": "I entered with a door key code, I checked to make sure the all doors are locked"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 24",
-     "source": "Shannon Anderson visit report, 7:59 PM Dec 24",
-     "office": false,
-     "note": "Escape watch at the garage door: while the sitter was checking which door led to the garage, Silas the cat made a move to slip through it. Keep him back from that door. This is one visit's observation, not a rule written in the client's notes.",
-     "quote": "he thought he was going to try and sneak into the garage"
     }
    ],
    "dormant": false
@@ -7533,6 +7533,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Jan 1",
+     "source": "Client message 12:48 PM, Jan 1",
+     "office": true,
+     "note": "THE HEAD TILT IS STILL UNACKNOWLEDGED. Jennifer replied at 12:48 PM, after Ellie Lambacher's 11:41 AM report describing Suka's head tilted slightly to one side on the stairs. Her reply thanks the team and explains where Suka sleeps, and says nothing at all about the head tilt. Her earlier 10:09 AM update, sent before the visit, said Suka is improving each day. So nothing in the mailbox shows the client has taken in the new sign - the office still needs to raise it directly.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 31",
      "source": "Client message 9:52 AM",
      "office": true,
@@ -7618,16 +7628,6 @@
      "office": false,
      "note": "At 8:59 PM Jennifer confirmed the twitching is facial, not just the one eye, and described it as seizure-like. She attached a video with this message. This is the owner's own description, not a vet's finding - no diagnosis had been given at the time she wrote.",
      "quote": "Yeah her eye/ face is twitching like a seizure"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 27",
-     "source": "Jennifer Wagar message, 10:10 PM",
-     "office": false,
-     "note": "DIAGNOSIS. At 10:10 PM Jennifer messaged from the emergency vet that Suka's collapse, circling and facial twitching are most likely idiopathic vestibular disease. This replaces the open question from earlier tonight - the vet had already ruled out anything immediately life threatening.",
-     "quote": "Vet says it’s most likely Idiopathic Vestibular disease"
     }
    ],
    "dormant": false
@@ -8839,6 +8839,26 @@
      "cat": "home",
      "sev": "medium",
      "type": "recent",
+     "date": "Jan 1",
+     "source": "Margaret Bill visit report, Jan 1 midday",
+     "office": false,
+     "note": "Client was home for the Jan 1 midday visit and again asked that the door not be locked on the way out. This is the second consecutive midday report with that same answer - Dec 31 was the first. Still recorded per visit: neither email says it is a standing arrangement, so check each day rather than assuming.",
+     "quote": "Client was home during visit/ Client asked not to lock door"
+    },
+    {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Jan 1",
+     "source": "Margaret Bill visit report, Jan 1 midday",
+     "office": false,
+     "note": "Follow-up on Lola's pace, which the Dec 28 note ties to her arthritis. Margaret Bill says Lola dragged behind at the start of the Jan 1 midday walk, then began walking with Luc and got quicker as they went; the sitter adds she was surprised by it. Route went up the street and then around the block to the RIGHT. Lola's #2 is recorded as firm and healthy.",
+     "quote": "At first, Lola was dragging behind us, but then she started to walk with Luke"
+    },
+    {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
      "date": "Dec 31",
      "source": "Chrissy George visit report 12:29 PM",
      "office": false,
@@ -8853,25 +8873,6 @@
      "office": false,
      "note": "Walk was split: both dogs round the block to the left, Lola handed back at the door first as she struggled with the pace, then Luc went round again at a faster pace. Lola went #1 but no #2. One day's report, not confirmed as the standing routine.",
      "quote": "She did go number one but she didn't go Number two"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 29",
-     "office": false,
-     "note": "Luc met a goldendoodle he knows and plays with and pulled hard to reach her; sitter walked him past. Sitter unsure of the breed.",
-     "quote": "Luc wanted to go to her very badly, but we kept walking"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Chrissy George visit report, Dec 28 11:30 AM walk",
-     "office": false,
-     "note": "Workable handling for Lola's arthritis, which the Dec 24 Company Notes line says keeps her from matching Luc's pace: Chrissy George walked both dogs around the block once, handed Lola back to Rita at the house, then took Luc on for a longer second loop. Both got treats on the walk and both walked well. The client was home during the visit. One sitter's approach on one visit, not a stated rule, but it fits the standing note and is worth offering to the next sitter. The report describes the route only as around the block and does not say which direction they turned, so it neither confirms nor contradicts the standing warning about walking to the left.",
-     "quote": "We walked around the block once before taking lola back home."
     }
    ],
    "dormant": false
