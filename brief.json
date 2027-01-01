@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:20:06-05:00",
+ "generated": "2027-01-01T11:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -7513,6 +7513,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Jan 1",
+     "source": "Client message 10:09 AM",
+     "office": false,
+     "note": "SUKA HAS GONE. Client's own 10:09 AM update says Suka is improving a little each day and had a bowel movement for her yesterday (Dec 31). This answers the published Dec 31 item about two days without a bowel movement. No vet contact is mentioned either way.",
+     "quote": "Suka seems to be getting a little bit better each day. She did have a bowel movement for me yesterday."
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 31",
      "source": "Client message 9:52 AM",
      "office": true,
@@ -7618,16 +7628,6 @@
      "office": true,
      "note": "MEDICATION CHANGE AND DISCHARGE. At 10:35 PM Jennifer said Suka was being given a shot of anti-nausea medicine at the vet and would go home with a prescription for it plus an anti-dizziness medicine. The office needs the names, doses and timing from Jennifer before the next visit, and needs to decide whether walks resume at all - do not assume a normal walk.",
      "quote": "They are giving her a shot of the anti nausea medicine you mentioned"
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 27",
-     "source": "Jennifer Wagar message, 10:18 PM",
-     "office": false,
-     "note": "VET'S CARE INSTRUCTIONS while Suka is dizzy - keep her food and water close to her, and expect that she may not want to eat. Jennifer passed these on at 10:18 PM and said she would work out an arrangement at home and let us know, so the exact setup may change.",
-     "quote": "keeping her food and water close to her, though she may not feel like eating while she’s so dizzy"
     }
    ],
    "dormant": false
@@ -8505,6 +8505,16 @@
      "quote": ""
     },
     {
+     "cat": "behavior",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Jan 1",
+     "source": "Ellie Lambacher visit report, Jan 1 morning",
+     "office": false,
+     "note": "Sassie chewed on her harness while it was being put on at the Jan 1 morning visit. Once on, the sitter noticed it was sitting crooked during the walk but it did not come off; she straightened it afterwards back inside. One observation, not yet a pattern.",
+     "quote": "Sassie was a little sassy with getting her harness on as she chewed on it a little"
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -8523,16 +8533,6 @@
      "office": false,
      "note": "Sassie gets ear drops. She was skittish during them on Dec 30 but took them in both ears and settled when given a treat straight after.",
      "quote": "though she was a little skittish she got them in both ears"
-    },
-    {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 29",
-     "source": "Lacey Govil visit report",
-     "office": false,
-     "note": "Sassie reacted to another dog at the back of the building - barking, jumping and a growl. Sitter moved her away from the area and she settled with gentle handling.",
-     "quote": "Sassie immediately started barking and jumping and even did a little growl!"
     }
    ],
    "dormant": false
