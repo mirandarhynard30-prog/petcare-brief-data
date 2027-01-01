@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:20:06-05:00",
+ "generated": "2027-01-01T14:20:10-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2968,6 +2968,16 @@
    ],
    "items": [
     {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Jan 1",
+     "source": "Dan Dantimo visit report, Jan 1 early afternoon",
+     "office": true,
+     "note": "LOOSE STOOL AGAIN on the Jan 1 afternoon walk - Dan Dantimo answered the consistency question with a little loose but not concerning. That makes Dec 28, Dec 30, Dec 31 and Jan 1, four loose stools in five days, all judged not concerning by the sitters individually. Holly otherwise walked well, was eager to get out, went #1 and #2, and led the way home. No sitter has reported this pattern to the client and no vet contact is on record.",
+     "quote": "It was a little loose but not concerning"
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -3075,16 +3085,6 @@
      "source": "Dan Dantimo visit report 12:28 PM",
      "office": false,
      "note": "Holly went both #1 and #2 on the Dec 30 midday walk and the consistency field again reads a little loose but not concerning - the same wording used on Dec 25 and Dec 28, with a firm reading on Dec 26 in between. Client was home during the visit. Walk itself was normal; she was briefly distracted early on and largely ignored another dog at the cul de sac.",
-     "quote": ""
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 28",
-     "source": "Dan Dantimo visit report, 12:08 PM",
-     "office": false,
-     "note": "Holly went both #1 and #2 on the Dec 28 midday walk and the consistency field reads a little loose but not concerning. That is a step back from the firm and healthy reading on Dec 26 and matches the Dec 25 entry, so the digestive watch opened on Dec 22 is still live rather than closed. Quote field deliberately left empty: the identical form wording for another client on the same date collides with the de-duplication key.",
      "quote": ""
     }
    ],
