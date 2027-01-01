@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T08:20:11-05:00",
+ "generated": "2027-01-01T09:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1122,6 +1122,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Dec 31",
+     "source": "Kristin Ashick visit report, Dec 31 evening (8:31 PM)",
+     "office": true,
+     "note": "Dec 31 evening visit: medication was administered and Georgie went #1 and #2, firm and healthy. The report answers the medication question Yes but names no medication or dose, so the Dec 30 note is still the only record of what the nightly routine actually is.",
+     "quote": ""
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 30",
      "source": "Grace Keeler visit report, Dec 30 8:08 PM",
      "office": false,
@@ -1227,16 +1237,6 @@
      "office": true,
      "note": "Client cancels the Christmas morning walk - Fri Dec 25. She sent this to the office as a private message, so the sitter schedule will not reflect it until someone removes the visit. She named only Xmas morning and said nothing about the rest of the holiday week, so this does not settle her other dates. Separately, in a public message six minutes earlier she confirmed tonight's visit with Tiarra Roberts, which is unchanged.",
      "quote": "You can cancel the walk for Xmas morning."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 20",
-     "source": "Tiarra Roberts visit report, Dec 20 evening visit",
-     "office": false,
-     "note": "Dec 20 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine, and the report's medication field is marked Yes. No medication name or dose is given in the report. Mary Ann was present and did the dosing herself.",
-     "quote": "Next, I helped Mary Ann with his eyedrops and medicine"
     }
    ],
    "dormant": false
@@ -8144,6 +8144,16 @@
    ],
    "items": [
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Jan 1",
+     "source": "Thomas Rakovec visit report, Jan 1 morning",
+     "office": false,
+     "note": "BEAN NOT CONFIRMED AGAIN on the Jan 1 morning visit, but the litter box was heavily used, so he is eating and active somewhere in the house. First indirect evidence rather than a sighting; the last confirmed sighting is still the Dec 31 midday visit behind the couch.",
+     "quote": "No sign of bean but the litter box was pretty used"
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "standing",
@@ -8252,16 +8262,6 @@
      "office": false,
      "note": "CLIENT ASKED FOR A PROPER SEARCH FOR BEAN. They say they have not seen him on his food camera at all. Treat finding and confirming Bean as a task on each visit, not a glance.",
      "quote": "Are you guys able to really look for Bean? We haven't seen him on his food camera at all"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "standing",
-     "date": "Dec 29",
-     "source": "Derek Larsen client message, 8:55 AM Dec 29",
-     "office": false,
-     "note": "CLIENT-SUPPLIED HIDING SPOTS FOR BEAN. Besides behind the couch, Derek says another spot is upstairs underneath the chair by the water fountain. Check there before concluding Bean cannot be found.",
-     "quote": "another spot Bean could be is upstairs underneath the chair by the water fountain"
     }
    ],
    "dormant": false
