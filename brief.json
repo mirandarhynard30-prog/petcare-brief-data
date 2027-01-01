@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T18:20:10-05:00",
+ "generated": "2026-12-31T20:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -6238,6 +6238,16 @@
      "quote": "Would josh or margaret be able to also stop over tomorrow am. 8:30 sh?"
     },
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Josh Stone visit message 7:43 PM",
+     "office": false,
+     "note": "At the evening visit Josh could not find a key anywhere; the door had been unlocked the day before. Ed then sent entry instructions back by message, so entry was resolved. Do not assume a key is available - check Time To Pet for current entry details before arriving.",
+     "quote": "I'm not finding a key anywhere. Yesterday the door was unlocked."
+    },
+    {
      "cat": "schedule",
      "sev": "high",
      "type": "recent",
@@ -6278,6 +6288,16 @@
      "quote": "Understood. Thanks."
     },
     {
+     "cat": "home",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Dec 31",
+     "source": "Ed Buehrle message 7:47 PM",
+     "office": true,
+     "note": "Ed sent an entry code in plain text through a Time To Pet message. The code is deliberately not recorded here - it stays in Time To Pet. Worth asking him to keep codes out of messages and in his client profile instead.",
+     "quote": ""
+    },
+    {
      "cat": "health",
      "sev": "medium",
      "type": "recent",
@@ -6286,16 +6306,6 @@
      "office": false,
      "note": "Dec 30 evening visit reported at 5:22 PM by Josh Stone. Remi went #1 only and the report records no #2 for this visit. Josh put the cone back on before leaving and brought in one envelope package from the back porch. He writes that he will be back later that evening and will feed Remi on that visit, so the last feed of the day was still outstanding when the report went out.",
      "quote": "He was happy to see me again and went out for a quick potty break, going #1 and wanting to come right back in."
-    },
-    {
-     "cat": "health",
-     "sev": "medium",
-     "type": "recent",
-     "date": "Dec 30",
-     "source": "Ellie Lambacher visit report, Dec 30 8:31 PM",
-     "office": false,
-     "note": "Dec 30 bedtime visit, reported by Ellie Lambacher while shadowing Josh Stone. Remi was fed 3/4 of a cup of food plus treats on this visit, so the last feed of the day did happen. His cone was taken off for the visit and put back on before leaving. He went #1 in the backyard and the report records no #2.",
-     "quote": "he got his 3/4 of a cup of food and was also given some treats."
     }
    ],
    "dormant": false
