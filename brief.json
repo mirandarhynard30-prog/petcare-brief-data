@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T06:20:07-05:00",
+ "generated": "2027-01-02T07:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -1112,6 +1112,16 @@
      "cat": "health",
      "sev": "high",
      "type": "recent",
+     "date": "Jan 1",
+     "source": "Jan 1 evening visit report - Tiarra Roberts",
+     "office": true,
+     "note": "HEAVY URINATION ON THE JAN 1 EVENING WALK. Tiarra Roberts counted at least 8 or 9 #1s, three of them at the start of the walk, and calls it a record for him. She helped Mary Ann with the eyedrops and medicine and the medication question was answered Yes. Georgie walked well with no pulling and showed no other signs. The daily medication is still recorded nowhere by name or dose.",
+     "quote": "I think we have a record on amount of #1's: at least 8 or 9!"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
      "date": "Dec 31",
      "source": "Kristin Ashick visit report, Dec 31 evening (8:31 PM)",
      "office": true,
@@ -1217,16 +1227,6 @@
      "office": false,
      "note": "Dec 21 evening visit: the sitter helped Mary Ann give Georgie his eyedrops and medicine, then gave him treats and ice cubes after. The report's medication field is answered Yes. This continues the nightly eyedrops-and-medicine pattern the brief has recorded since Dec 12.",
      "quote": "I helped Mary Ann with his eyedrops and medicine"
-    },
-    {
-     "cat": "schedule",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 20",
-     "source": "Mary Ann Mckeever private message, Dec 20 1:46 PM",
-     "office": true,
-     "note": "Client cancels the Christmas morning walk - Fri Dec 25. She sent this to the office as a private message, so the sitter schedule will not reflect it until someone removes the visit. She named only Xmas morning and said nothing about the rest of the holiday week, so this does not settle her other dates. Separately, in a public message six minutes earlier she confirmed tonight's visit with Tiarra Roberts, which is unchanged.",
-     "quote": "You can cancel the walk for Xmas morning."
     }
    ],
    "dormant": false
@@ -4472,21 +4472,21 @@
      "cat": "health",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 31",
-     "source": "Harvett Ellington visit report",
+     "date": "Jan 1",
+     "source": "Jan 1 evening visit report - Elizabeth Cuffari",
      "office": false,
-     "note": "Lucy's #2 was soft on the Dec 31 evening walk. Single observation, no other signs reported and no accidents in the home.",
-     "quote": "Went numbers one and two (soft texture)."
+     "note": "Lucy's #2 was firm and healthy again at the Jan 1 EVENING visit, the second good result of that day after the morning walk. Medication was given. It was raining so they stayed out only long enough for her to go. Recorded as a separate visit from the Jan 1 morning entry.",
+     "quote": "I got here this evening and took Lucy out right away."
     },
     {
      "cat": "home",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 26",
-     "source": "Elizabeth Sigler visit report, Dec 26 8:53 PM",
-     "office": true,
-     "note": "Third consecutive entry on the door code with no trouble, and all doors checked locked on leaving. This report records no low-battery warning at all, which is not the same as the battery having been replaced - the open lockout question from Dec 24 and 25 is still unanswered either way.",
-     "quote": "I entered with a door key code, I checked to make sure the all doors are locked"
+     "date": "Jan 1",
+     "source": "Jan 1 evening visit report - Elizabeth Cuffari",
+     "office": false,
+     "note": "FIFTH CLEAN ENTRY IN A ROW on the keyless lock - the Jan 1 EVENING visit also got in on the door code with no low-battery warning, and all doors were checked locked on leaving. No quote is recorded because the entry answer on this report is word for word the same as the Jan 1 morning one.",
+     "quote": ""
     }
    ],
    "dormant": false
@@ -6828,6 +6828,16 @@
      "quote": "Backyard visits ONLY, no walks (leash and take out in backyard-no free roam, keep leash on and walk around the backyard)"
     },
     {
+     "cat": "home",
+     "sev": "high",
+     "type": "recent",
+     "date": "Jan 1",
+     "source": "Jan 1 evening visit report - Tiarra Roberts",
+     "office": true,
+     "note": "BEEF AND SWEET POTATO MEDALLION TREATS ARE OUT. Tiarra gave Brody the last one at the Jan 1 evening visit and flagged supplies as getting low on the report. He particularly likes that flavour, so the office needs to tell Ryan or arrange a replacement.",
+     "quote": "I gave him the last beef and sweet potato medallions treat."
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "recent",
@@ -6906,16 +6916,6 @@
      "office": false,
      "note": "ATE LUNCH EAGERLY WITH COSEQUIN at the Dec 29 midday visit. Ashley Corall made his lunch, added his Cosequin and the topper, and he ate it straight away. Second full meal of the day with a supplement in it.",
      "quote": "He was definitely hungry but he waited patiently while I made his lunch and added his cosequin and topper. He dug right into it."
-    },
-    {
-     "cat": "health",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 29",
-     "source": "Ashley Corall visit report, Dec 29 midday",
-     "office": false,
-     "note": "WEIGHT ON THE BACK LEG at the Dec 29 midday visit, with the sitter deliberately slow-walking him. Consistent with the morning report of improvement. The leash-walk-only rule for the sore leg was still being followed.",
-     "quote": "He put weight on his back leg but I made sure we slow-walked, and then we just sat."
     }
    ],
    "dormant": false
@@ -8134,6 +8134,26 @@
      "quote": "No sign of bean but the litter box was pretty used"
     },
     {
+     "cat": "behavior",
+     "sev": "high",
+     "type": "recent",
+     "date": "Jan 1",
+     "source": "Jan 1 afternoon and evening visit reports - Michelle Carrara and Shannon Anderson",
+     "office": false,
+     "note": "BEAN WAS SEEN TWICE ON JAN 1, which closes the not-confirmed run the Jan 1 morning entry opened. Michelle Carrara found him behind the couch on the afternoon visit. Shannon Anderson found him tucked into the corner behind the couch that evening; he vanished when she moved to photograph his tail but came back out while she was outside with the girls and she got the picture then. She left the light above the sink on for the camera. Still no report of Bean being seen eating.",
+     "quote": "I did find Bean tucked into the corner behind the couch"
+    },
+    {
+     "cat": "health",
+     "sev": "high",
+     "type": "recent",
+     "date": "Jan 1",
+     "source": "Client message from Shannon Larsen, Jan 1 8:58 PM",
+     "office": true,
+     "note": "OFFICE - CLIENT SAYS PENNEY IS DEPRESSED. Shannon wrote at 8:58 PM that she has been away almost two months and Penney is definitely depressed, and thanked the team for the company until they are back. The sitter replied a minute later with thanks only; nobody has answered the point about Penney.",
+     "quote": "I've been away for almost 2 months, so she's definitely depressed..."
+    },
+    {
      "cat": "health",
      "sev": "high",
      "type": "standing",
@@ -8222,26 +8242,6 @@
      "office": false,
      "note": "BEAN CONFIRMED at the Dec 30 bedtime visit. Shannon Anderson found him behind the couch tucked in the corner and photographed him again. This follows the Dec 30 morning visit where he could not be found. Keep checking the client-supplied spots on each visit.",
      "quote": "I found Bean behind the couch tucked in the corner."
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 29",
-     "source": "Shannon Anderson, 8:47-8:59 AM Dec 29",
-     "office": false,
-     "note": "BEAN HAS BEEN SIGHTED - this closes the run of visits with no sighting. Shannon Anderson says she saw him behind the couch on the night of Dec 28 and photographed him; she states the photo of the beady eyes was Bean and that it was the only picture she could get with her camera. She thinks he may come out again later.",
-     "quote": "I did see him last night. He may come out again later"
-    },
-    {
-     "cat": "behavior",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 29",
-     "source": "Derek and Shannon Larsen client message, 8:46 AM Dec 29",
-     "office": false,
-     "note": "CLIENT ASKED FOR A PROPER SEARCH FOR BEAN. They say they have not seen him on his food camera at all. Treat finding and confirming Bean as a task on each visit, not a glance.",
-     "quote": "Are you guys able to really look for Bean? We haven't seen him on his food camera at all"
     }
    ],
    "dormant": false
