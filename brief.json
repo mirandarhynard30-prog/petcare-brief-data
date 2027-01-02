@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:20:05-05:00",
+ "generated": "2027-01-01T20:20:06-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -2610,34 +2610,34 @@
      "quote": "Automated litter box in living room near patio door (leave alone unless directed otherwise)"
     },
     {
-     "cat": "behavior",
-     "sev": "medium",
-     "type": "standing",
-     "date": "Dec 31",
-     "source": "Brandy Harkless has sent you a new private message.",
-     "office": true,
-     "note": "NAMES A DIFFERENT COUNTER. The client now calls the counter next to the trash can the easiest one for dishing up the four plates, while the published Dec 25 note names the counter next to the fridge. The mail does not say whether these are the same counter, so the record needs settling. Where the plates are put down is unchanged - along the wall by the water bowls.",
-     "quote": "easiest counter to plate their food next to the trash can"
-    },
-    {
-     "cat": "schedule",
+     "cat": "home",
      "sev": "medium",
      "type": "recent",
-     "date": "Dec 25",
-     "source": "Client private message, 7:25 PM",
+     "date": "Jan 1",
+     "source": "Tiarra Roberts evening visit report, Jan 1 7:21 PM",
      "office": true,
-     "note": "Client messaged that she has put in a request for Jan 1-4, 2027. The request itself is sitting in Time To Pet awaiting approval; she is asking the office, not a sitter.",
-     "quote": "i submitted a request for jan 1st-4th."
+     "note": "First visit of the Jan 1-4 stay after the client's Dec 31 corrections. The flavor split matches the standing rule - Xara's fish-and-shrimp plate kept separate and the second flavor divided across three plates - but the report does not say where the plates were put down, so the Dec 31 correction that they go along the wall by the water bowls is still unconfirmed in writing. Worth one line to the sitter rather than assuming.",
+     "quote": "Todays flavor with the fish and shrimp (on one plate) is salmon and shrimp in gravy, split between 3 plates."
+    },
+    {
+     "cat": "health",
+     "sev": "medium",
+     "type": "recent",
+     "date": "Jan 1",
+     "source": "Tiarra Roberts evening visit report, Jan 1 7:21 PM",
+     "office": false,
+     "note": "Xara was given her own plate and walked away from it without eating at the Jan 1 evening visit. Consistent with the standing note that she picks at her food, but this is a dated instance of her leaving it entirely. She did use the litter box during the visit.",
+     "quote": "She did walk away from it, deciding to sniff my shoes."
     },
     {
      "cat": "home",
      "sev": "medium",
-     "type": "standing",
-     "date": "Dec 10",
-     "source": "Brandy Harkless has sent you a new private message.",
+     "type": "recent",
+     "date": "Jan 1",
+     "source": "Tiarra Roberts evening visit report, Jan 1 7:21 PM",
      "office": false,
-     "note": "Answer to the mail/package offer: no mail or package collection at this home. The client says her mail and packages are delivered to a P.O. Box rather than the apartment, so there is nothing to bring in.",
-     "quote": "my mail and packages get delivered to my P.o. Box not my apt. thanks anyways"
+     "note": "The Litter-Robot was serviced at the Jan 1 evening visit - bag emptied, unit cycled and checked that it runs. This follows the client's Dec 25 instruction to take care of the robot during this stay rather than the older leave-it-alone rule, so the newer instruction is reaching sitters. Xara used it immediately after the bag was replaced.",
+     "quote": "I emptied the bag in the LitterRobot, cycling it and making sure it would work properly"
     }
    ],
    "dormant": false
