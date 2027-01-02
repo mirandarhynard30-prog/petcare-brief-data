@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T22:20:05-05:00",
+ "generated": "2027-01-02T05:20:05-05:00",
  "window": "Rolling history back to Aug 18, 2026",
  "clients": [
   {
@@ -681,16 +681,6 @@
      "office": true,
      "note": "Client cancelled tomorrow's visit (Mon Dec 14) herself on the schedule - their garage door broke late Saturday night and Terry is arranging a repair person for Monday, so he will be home. She says he may also be home Tuesday if the repair cannot be scheduled for Monday, and that they will try to give advance notice if Tuesday needs cancelling too. Tuesday is NOT cancelled as of this message - watch for a follow-up.",
      "quote": "I cancelled tomorrows visit on the schedule, but wanted to let you know that our garage door broke late last night"
-    },
-    {
-     "cat": "home",
-     "sev": "high",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Wendy Marquard visit report",
-     "office": true,
-     "note": "Sitter could not get the alarm to set when leaving the Dec 11 visit. Doors were locked and the garage door was closed. Office needs to confirm with the client whether the alarm is faulty or the arming instructions have changed.",
-     "quote": "I tried to set the alarm but it wasn't working?"
     },
     {
      "cat": "schedule",
@@ -4274,16 +4264,6 @@
      "office": false,
      "note": "Jaxson's #2 in the backyard was recorded as a little loose, flagged by the sitter as not concerning. First time this has been noted - watch the next visit to see whether it firms up.",
      "quote": "It was a little loose but not concerning"
-    },
-    {
-     "cat": "behavior",
-     "sev": "low",
-     "type": "recent",
-     "date": "Dec 11",
-     "source": "Dan Dantimo visit report",
-     "office": false,
-     "note": "Jaxson is drawn to the corner-house lawn on the walk route; the sitter kept him off what looked like goose droppings.",
-     "quote": "something about the corner house lawn he is intrigued by but I kept him away as it looked like goose droppings"
     }
    ],
    "dormant": false
